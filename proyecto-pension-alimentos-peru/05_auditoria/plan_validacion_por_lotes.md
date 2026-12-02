@@ -97,3 +97,61 @@ Los seis están aceptados en nivel B o C hasta su validación (K4, por aceptaci�
   1. Si después de la Ley 31932 se publicó una modificación del reglamento del REDAM (D.S. 008-2019-JUS) o una nueva directiva o resolución del Consejo Ejecutivo del Poder Judicial que la adecúe (la Directiva 018-2022-CE-PJ es anterior).
   2. La práctica actual: si el REDAM recibe la inscripción directa, y con qué requisitos y formato.
 - **Dónde buscar:** El Peruano (normas legales posteriores a la Ley 31932); resoluciones administrativas del CE-PJ; portal del REDAM del Poder Judicial (o una consulta directa).
+
+---
+
+## Lote 1: resultado (02/12/2026)
+
+Análisis en `05_auditoria/lote1_analisis.md`; fuentes en `evidencias_aportadas.csv` (EVI-001 a EVI-015). Ninguna decisión cambia de nivel. Hay ocho propuestas (PROP-L1-01 a PROP-L1-08) pendientes de aprobación. Sigue abierto: el texto oficial de las casaciones, el cotejo de la Ley 29990 en SPIJ, la ratificación de la Convención Interamericana y la práctica del REDAM.
+
+## Lote 2: hallazgos de auditoría de impacto alto
+
+Los seis tienen la misma estructura: una decisión afirmaba en A algo que otra parte de la investigación deja controvertido. Hoy rige una **bajada provisional**: el agente no afirma el punto discutido. Cerrar cada hallazgo requiere dos cosas: información que se puede buscar (**a buscar**) y una decisión del equipo legal (**a decidir**).
+
+### 2.1 · AH-001 y AH-002 · Conciliación en el proceso de alimentos con indicios de violencia
+
+- **Decisiones:** R1-72 (A con bajada provisional), R1-31 (C) y R1-60 (A). Las tres no son coherentes entre sí.
+- **Punto:** el CNA 170, segundo párrafo (texto de la Ley 29990), dice «En los procesos de violencia familiar no hay audiencia de conciliación». ¿Alcanza al proceso de alimentos cuando hay indicios de violencia?
+- **A buscar:**
+  1. El texto oficial de la **Ley 29990** (El Peruano, 26/01/2013). Sirve también para P-001.
+  2. Jurisprudencia o plenos de familia sobre la conciliación en la audiencia única de alimentos cuando hay violencia.
+- **A decidir:** dejar una sola regla para R1-72, R1-31 y R1-60. La auditoría propone limitar R1-72 al texto y remitir el proceso de alimentos a R4.5 y R1-31 en nivel B o C.
+
+### 2.2 · AH-003 · Competencia del juez de paz letrado sin prueba del vínculo (CO-1)
+
+- **Decisión:** R1-01 (con bajada provisional en la parte «sin prueba del vínculo»).
+- **Punto:** el CNA 96 (Ley 29824) no exige prueba del vínculo; el TUO de la LOPJ, art. 57, lit. a), sí exige «prueba indubitable del vínculo familiar».
+- **A buscar:**
+  1. El texto vigente del art. 57 del TUO de la LOPJ, por si fue modificado después de las Leyes 27155 y 28439.
+  2. Jurisprudencia o plenos jurisdiccionales de familia sobre qué norma prevalece.
+- **A decidir:** cerrar CO-1, por ejemplo con el criterio de ley posterior y especial, y dejar constancia.
+
+### 2.3 · AH-005 · Desde cuándo se deben las pensiones (TI-5, B08)
+
+- **Decisión:** R2-05 (con bajada provisional en el inicio del devengo).
+- **Punto:** el CPC 568 fija que los intereses corren desde el día siguiente a la notificación de la demanda. ¿Rige esa fecha también para el devengo de las pensiones?
+- **A buscar:**
+  1. Casaciones o plenos sobre el inicio del devengo en la fijación de alimentos.
+  2. El estado del proyecto de ley en seguimiento (PL-03 del monitor). Coincide con P-007 (lote 3).
+- **A decidir:** separar R2-05: el contenido de la liquidación y los intereses en A; el inicio del devengo en C, con remisión a TI-5.
+
+### 2.4 · AH-007 · Asignación anticipada: ¿siempre en el auto admisorio o de oficio a los 3 días?
+
+- **Decisiones:** R1-23 y R1-24 (con bajada provisional). Se apoyan en B-007 y B-040, ambas VT con reserva.
+- **Punto:** el CNA 167-A, lit. f (Ley 31464) la incluye en el auto admisorio sin pedido. El CPC 675 (Ley 29803) la concede a pedido, o de oficio si no se pide en 3 días.
+- **A buscar:**
+  1. Los textos vigentes de ambos artículos.
+  2. Jurisprudencia o directivas sobre cómo se articulan en el proceso único y en el sumarísimo.
+- **A decidir:** qué regla prevalece en cada vía, o redactar ambas decisiones sin afirmar cuál prevalece.
+
+### 2.5 · AH-011 · Qué títulos habilitan el REDAM
+
+- **Decisión:** R3-02 (con bajada provisional).
+- **Punto:**
+  - La Ley 28970, art. 1, habla de devengadas «durante el proceso judicial de alimentos».
+  - El reglamento (D.S. 008-2019-JUS, art. 2.2) amplía a procesos cautelares y a la ejecución de actas de conciliación extrajudicial.
+  - Siguen abiertos el acta de DEMUNA (TI-2) y la cautelar por violencia (TI-7).
+- **A buscar:**
+  1. El texto vigente del reglamento (arts. 2.2 y 4.1) y cualquier modificación posterior.
+  2. Jurisprudencia o práctica del REDAM sobre inscripciones por acta de DEMUNA o por cautelar de violencia. Coincide con P-023 y con la consulta de P-006.
+- **A decidir:** si el reglamento puede ampliar la ley. Mientras tanto, limitar R3-02 al texto y excluir expresamente el acta de DEMUNA y la cautelar de violencia.
