@@ -1,0 +1,7519 @@
+[
+ {
+  "id": "CV-001",
+  "campos": {
+   "Origen": "H1",
+   "Sección de la v0.2": "3.5",
+   "Cambio": "El JPL conoce fijación, aumento, reducción, extinción y prorrateo; apelación ante el juez de familia",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-001"
+  }
+ },
+ {
+  "id": "CV-002",
+  "campos": {
+   "Origen": "H2",
+   "Sección de la v0.2": "3.5",
+   "Cambio": "Concurrencia de reglas de competencia (juez especializado y de familia) para casos límite",
+   "Aprobado en": "D3",
+   "Estado de validación": "CC",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-002"
+  }
+ },
+ {
+  "id": "CV-003",
+  "campos": {
+   "Origen": "H3",
+   "Sección de la v0.2": "3.5",
+   "Cambio": "Juez de paz con competencia opcional si el parentesco es indubitable",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT",
+   "Precisado por": "H76"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-003"
+  }
+ },
+ {
+  "id": "CV-004",
+  "campos": {
+   "Origen": "H4",
+   "Sección de la v0.2": "5",
+   "Cambio": "R-IMP-01 se desdobla en apelación oral y escrita",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [
+   {
+    "id": "R-IMP-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-004"
+  }
+ },
+ {
+  "id": "CV-005",
+  "campos": {
+   "Origen": "H5",
+   "Sección de la v0.2": "6",
+   "Cambio": "Decisión y alerta del obligado: contestación inadmisible si incumple el art. 565 CPC",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-005"
+  }
+ },
+ {
+  "id": "CV-006",
+  "campos": {
+   "Origen": "H6",
+   "Sección de la v0.2": "3.4, 9",
+   "Cambio": "Remisión al fiscal en seis nodos; se crea B17",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT en el texto; CC en el alcance para mayores (crítico)",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-006"
+  }
+ },
+ {
+  "id": "CV-007",
+  "campos": {
+   "Origen": "H7",
+   "Sección de la v0.2": "4",
+   "Cambio": "Submódulo M04.7: justicia itinerante como modalidad",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-007"
+  }
+ },
+ {
+  "id": "CV-008",
+  "campos": {
+   "Origen": "H8",
+   "Sección de la v0.2": "5",
+   "Cambio": "R-JUD-01 → R-CAU-01 automática solo para hijos menores con vínculo indubitable",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT; CC para filiación en curso y mayores",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [
+   {
+    "id": "R-JUD-01",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R-CAU-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-008"
+  }
+ },
+ {
+  "id": "CV-009",
+  "campos": {
+   "Origen": "H9",
+   "Sección de la v0.2": "3.3",
+   "Cambio": "Actas de conciliación como título ejecutivo «de acuerdo a ley»; juez de ejecución",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT",
+   "Precisado por": "H81"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-009"
+  }
+ },
+ {
+  "id": "CV-010",
+  "campos": {
+   "Origen": "H10",
+   "Sección de la v0.2": "3.3",
+   "Cambio": "Transacción en documento privado como posible título",
+   "Aprobado en": "D3",
+   "Estado de validación": "CC (no se aplica en el agente)",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-010"
+  }
+ },
+ {
+  "id": "CV-011",
+  "campos": {
+   "Origen": "H11",
+   "Sección de la v0.2": "3.1, 3.5",
+   "Cambio": "Separar la competencia de las medidas que exigen vínculo indubitable",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-011"
+  }
+ },
+ {
+  "id": "CV-012",
+  "campos": {
+   "Origen": "H12",
+   "Sección de la v0.2": "6",
+   "Cambio": "Actores y traslado de la liquidación; intereses desde la notificación",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-012"
+  }
+ },
+ {
+  "id": "CV-013",
+  "campos": {
+   "Origen": "H13",
+   "Sección de la v0.2": "6",
+   "Cambio": "Alertas del obligado: anexos para contestar y estar al día para modificar",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-013"
+  }
+ },
+ {
+  "id": "CV-014",
+  "campos": {
+   "Origen": "H14",
+   "Sección de la v0.2": "6",
+   "Cambio": "Datos de entrada: tope de exoneración de tasas y competencia territorial",
+   "Aprobado en": "D3",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-014"
+  }
+ },
+ {
+  "id": "CV-015",
+  "campos": {
+   "Origen": "H15",
+   "Sección de la v0.2": "3.4",
+   "Cambio": "Paso de la remisión a pedido de parte a de oficio",
+   "Aprobado en": "D3",
+   "Estado de validación": "CC (aplicación temporal)",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D3"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-015"
+  }
+ },
+ {
+  "id": "CV-016",
+  "campos": {
+   "Origen": "H16",
+   "Sección de la v0.2": "3.1",
+   "Cambio": "Hijo alimentista: existencia de la vía",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT en existencia; CC en procedimiento",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-016"
+  }
+ },
+ {
+  "id": "CV-017",
+  "campos": {
+   "Origen": "H17",
+   "Sección de la v0.2": "3.1, 6",
+   "Cambio": "Declaración de la madre que excluye la presunción de paternidad del marido",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-017"
+  }
+ },
+ {
+  "id": "CV-018",
+  "campos": {
+   "Origen": "H18",
+   "Sección de la v0.2": "3.5",
+   "Cambio": "Competencia por accesoriedad",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-018"
+  }
+ },
+ {
+  "id": "CV-019",
+  "campos": {
+   "Origen": "H19",
+   "Sección de la v0.2": "6",
+   "Cambio": "Prescripción de 15 años por cuota",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT; CC en la suspensión",
+   "Precisado por": "H215"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-019"
+  }
+ },
+ {
+  "id": "CV-020",
+  "campos": {
+   "Origen": "H20",
+   "Sección de la v0.2": "5",
+   "Cambio": "Mayoría de edad: cese y pedido de continuidad",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-020"
+  }
+ },
+ {
+  "id": "CV-021",
+  "campos": {
+   "Origen": "H21",
+   "Sección de la v0.2": "5",
+   "Cambio": "Presupuestos de R-JUD-04 (obligados subsidiarios)",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [
+   {
+    "id": "R-JUD-04",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-021"
+  }
+ },
+ {
+  "id": "CV-022",
+  "campos": {
+   "Origen": "H22",
+   "Sección de la v0.2": "3.1, 5",
+   "Cambio": "R-FIL-08 separada en gastos del concebido y derecho de la madre",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [
+   {
+    "id": "R-FIL-08",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-022"
+  }
+ },
+ {
+  "id": "CV-023",
+  "campos": {
+   "Origen": "H23",
+   "Sección de la v0.2": "3.1",
+   "Cambio": "Nodos nuevos en R-FIL-03 (Ley 28457)",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [
+   {
+    "id": "R-FIL-03",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-023"
+  }
+ },
+ {
+  "id": "CV-024",
+  "campos": {
+   "Origen": "H24",
+   "Sección de la v0.2": "4",
+   "Cambio": "Prorrateo por conciliación en M12",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-024"
+  }
+ },
+ {
+  "id": "CV-025",
+  "campos": {
+   "Origen": "H25",
+   "Sección de la v0.2": "3.3",
+   "Cambio": "El derecho a pedir alimentos es intransigible",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-025"
+  }
+ },
+ {
+  "id": "CV-026",
+  "campos": {
+   "Origen": "H26",
+   "Sección de la v0.2": "8",
+   "Cambio": "Advertir que el juez puede decidir más allá de lo pedido",
+   "Aprobado en": "D6",
+   "Estado de validación": "CC",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-026"
+  }
+ },
+ {
+  "id": "CV-027",
+  "campos": {
+   "Origen": "H27",
+   "Sección de la v0.2": "6",
+   "Cambio": "Alerta: el demandado por alimentos no puede iniciar después un proceso de tenencia, salvo causa",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-027"
+  }
+ },
+ {
+  "id": "CV-028",
+  "campos": {
+   "Origen": "H28",
+   "Sección de la v0.2": "3.1",
+   "Cambio": "La sentencia de paternidad no da derechos al padre",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-028"
+  }
+ },
+ {
+  "id": "CV-029",
+  "campos": {
+   "Origen": "H29",
+   "Sección de la v0.2": "6",
+   "Cambio": "Pensión porcentual: reajuste automático",
+   "Aprobado en": "D6",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D6"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-029"
+  }
+ },
+ {
+  "id": "CV-030",
+  "campos": {
+   "Origen": "H30",
+   "Sección de la v0.2": "3.2, 5",
+   "Cambio": "Conciliación facultativa en alimentos",
+   "Aprobado en": "D8",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D8"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-030"
+  }
+ },
+ {
+  "id": "CV-031",
+  "campos": {
+   "Origen": "H31",
+   "Sección de la v0.2": "3.3",
+   "Cambio": "Acta de DEMUNA como título si la materia no fue resuelta judicialmente",
+   "Aprobado en": "D8",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D8"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-031"
+  }
+ },
+ {
+  "id": "CV-032",
+  "campos": {
+   "Origen": "H32",
+   "Sección de la v0.2": "3.3",
+   "Cambio": "Requisitos y rectificación del acta",
+   "Aprobado en": "D8",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D8"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-032"
+  }
+ },
+ {
+  "id": "CV-033",
+  "campos": {
+   "Origen": "H33",
+   "Sección de la v0.2": "3.2, 6",
+   "Cambio": "Bloqueo de la conciliación con obligado no ubicable o en el extranjero sin apoderado",
+   "Aprobado en": "D8",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D8"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-033"
+  }
+ },
+ {
+  "id": "CV-034",
+  "campos": {
+   "Origen": "H34",
+   "Sección de la v0.2": "3.2",
+   "Cambio": "Consecuencias de no asistir a la conciliación",
+   "Aprobado en": "D8",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D8"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-034"
+  }
+ },
+ {
+  "id": "CV-035",
+  "campos": {
+   "Origen": "H35",
+   "Sección de la v0.2": "3.1",
+   "Cambio": "La DEMUNA como representante y apoyo al reconocimiento",
+   "Aprobado en": "D8",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D8"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-035"
+  }
+ },
+ {
+  "id": "CV-036",
+  "campos": {
+   "Origen": "H36",
+   "Sección de la v0.2": "3.5",
+   "Cambio": "La LOPJ remite al proceso único del CNA",
+   "Aprobado en": "D8",
+   "Estado de validación": "VT; B01 sigue CC",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D8"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-036"
+  }
+ },
+ {
+  "id": "CV-037",
+  "campos": {
+   "Origen": "H37",
+   "Sección de la v0.2": "3.1",
+   "Cambio": "La DEMUNA concilia sin reconocimiento previo (sexta vía)",
+   "Aprobado en": "D10",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D10"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-037"
+  }
+ },
+ {
+  "id": "CV-038",
+  "campos": {
+   "Origen": "H38",
+   "Sección de la v0.2": "3.2",
+   "Cambio": "Obligado en el extranjero: reglas distintas por mecanismo",
+   "Aprobado en": "D10",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D10"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-038"
+  }
+ },
+ {
+  "id": "CV-039",
+  "campos": {
+   "Origen": "H39",
+   "Sección de la v0.2": "3.2",
+   "Cambio": "Indicios de delito y violencia: reglas distintas por mecanismo",
+   "Aprobado en": "D10",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D10"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-039"
+  }
+ },
+ {
+  "id": "CV-040",
+  "campos": {
+   "Origen": "H40",
+   "Sección de la v0.2": "3.2, 6",
+   "Cambio": "Adolescente de 14 años o más concilia en la DEMUNA",
+   "Aprobado en": "D10",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D10"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-040"
+  }
+ },
+ {
+  "id": "CV-041",
+  "campos": {
+   "Origen": "H41",
+   "Sección de la v0.2": "5",
+   "Cambio": "Nuevos títulos que activan el REDAM",
+   "Aprobado en": "D10",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D10"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-041"
+  }
+ },
+ {
+  "id": "CV-042",
+  "campos": {
+   "Origen": "H42",
+   "Sección de la v0.2": "5",
+   "Cambio": "Inscripción directa en el REDAM",
+   "Aprobado en": "D10",
+   "Estado de validación": "CC (crítico)",
+   "Precisado por": "H42a, H42b"
+  },
+  "aprobado_en": [
+   "D10"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-042"
+  }
+ },
+ {
+  "id": "CV-043",
+  "campos": {
+   "Origen": "H43",
+   "Sección de la v0.2": "5",
+   "Cambio": "El juez penal informa al REDAM",
+   "Aprobado en": "D10",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D10"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-043"
+  }
+ },
+ {
+  "id": "CV-044",
+  "campos": {
+   "Origen": "H44",
+   "Sección de la v0.2": "6",
+   "Cambio": "Prueba del pago y alertas del obligado",
+   "Aprobado en": "D10",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D10"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-044"
+  }
+ },
+ {
+  "id": "CV-045",
+  "campos": {
+   "Origen": "H45",
+   "Sección de la v0.2": "6",
+   "Cambio": "Imputación de pagos solo con régimen general",
+   "Aprobado en": "D10",
+   "Estado de validación": "CC (crítico, B13)",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D10"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-045"
+  }
+ },
+ {
+  "id": "CV-046",
+  "campos": {
+   "Origen": "H46",
+   "Sección de la v0.2": "3.4",
+   "Cambio": "Proceso inmediato obligatorio solo en la remisión",
+   "Aprobado en": "D12",
+   "Estado de validación": "VT",
+   "Precisado por": "H46a"
+  },
+  "aprobado_en": [
+   "D12"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-046"
+  }
+ },
+ {
+  "id": "CV-047",
+  "campos": {
+   "Origen": "H47",
+   "Sección de la v0.2": "3.4",
+   "Cambio": "Salidas alternativas en las rutas penales",
+   "Aprobado en": "D12",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D12"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-047"
+  }
+ },
+ {
+  "id": "CV-048",
+  "campos": {
+   "Origen": "H48",
+   "Sección de la v0.2": "3.4, 8",
+   "Cambio": "No afirmar que pagar la deuda sea condición de la suspensión",
+   "Aprobado en": "D12",
+   "Estado de validación": "CC",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D12"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-048"
+  }
+ },
+ {
+  "id": "CV-049",
+  "campos": {
+   "Origen": "H49",
+   "Sección de la v0.2": "3.4",
+   "Cambio": "Conversión automática con pago íntegro; revocación por dos cuotas impagas",
+   "Aprobado en": "D12",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D12"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-049"
+  }
+ },
+ {
+  "id": "CV-050",
+  "campos": {
+   "Origen": "H50",
+   "Sección de la v0.2": "3.4",
+   "Cambio": "Conmutación especial con 70 % pagado",
+   "Aprobado en": "D12",
+   "Estado de validación": "VT; CC en el saldo exigible",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D12"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-050"
+  }
+ },
+ {
+  "id": "CV-051",
+  "campos": {
+   "Origen": "H51",
+   "Sección de la v0.2": "3.4, 5",
+   "Cambio": "Ruta R-PEN-03 (abandono de gestante)",
+   "Aprobado en": "D12, D13",
+   "Estado de validación": "VT; CC en la pensión anticipada",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D12",
+   "D13"
+  ],
+  "vinculos": [
+   {
+    "id": "R-PEN-03",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-051"
+  }
+ },
+ {
+  "id": "CV-052",
+  "campos": {
+   "Origen": "H52",
+   "Sección de la v0.2": "3.3, 3.4",
+   "Cambio": "Si un acta impaga habilita la vía penal",
+   "Aprobado en": "D12",
+   "Estado de validación": "CC (crítico)",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D12"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-052"
+  }
+ },
+ {
+  "id": "CV-053",
+  "campos": {
+   "Origen": "H53",
+   "Sección de la v0.2": "3.2",
+   "Cambio": "Control de triaje por violencia antes de conciliar",
+   "Aprobado en": "D12",
+   "Estado de validación": "VT en las normas; CC en el alcance (ver H58)",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D12"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-053"
+  }
+ },
+ {
+  "id": "CV-054",
+  "campos": {
+   "Origen": "H54",
+   "Sección de la v0.2": "5",
+   "Cambio": "Ruta R-VIO-01 (alimentos provisionales desde la violencia)",
+   "Aprobado en": "D12, D13",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D12",
+   "D13"
+  ],
+  "vinculos": [
+   {
+    "id": "R-VIO-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-054"
+  }
+ },
+ {
+  "id": "CV-055",
+  "campos": {
+   "Origen": "H55",
+   "Sección de la v0.2": "3.2, 3.5",
+   "Cambio": "El juez de paz concilia alimentos",
+   "Aprobado en": "D12",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D12"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-055"
+  }
+ },
+ {
+  "id": "CV-056",
+  "campos": {
+   "Origen": "H56",
+   "Sección de la v0.2": "4",
+   "Cambio": "Requisitos de protección de datos del agente",
+   "Aprobado en": "D12",
+   "Estado de validación": "VT; CC en el oficial de datos",
+   "Precisado por": "H106, H112"
+  },
+  "aprobado_en": [
+   "D12"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-056"
+  }
+ },
+ {
+  "id": "CV-057",
+  "campos": {
+   "Origen": "H57",
+   "Sección de la v0.2": "3.4, 8",
+   "Cambio": "La conmutación no libera de inmediato",
+   "Aprobado en": "D16",
+   "Estado de validación": "VT",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D16"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-057"
+  }
+ },
+ {
+  "id": "CV-058",
+  "campos": {
+   "Origen": "H58",
+   "Sección de la v0.2": "3.2",
+   "Cambio": "Alcance de la prohibición de conciliar con el agresor",
+   "Aprobado en": "D16",
+   "Estado de validación": "CC (crítico)",
+   "Precisado por": "H139, H224"
+  },
+  "aprobado_en": [
+   "D16"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-058"
+  }
+ },
+ {
+  "id": "CV-059",
+  "campos": {
+   "Origen": "H59",
+   "Sección de la v0.2": "5",
+   "Cambio": "Violencia económica como puerta de entrada a R-VIO-01",
+   "Aprobado en": "D16",
+   "Estado de validación": "VT",
+   "Precisado por": "H99"
+  },
+  "aprobado_en": [
+   "D16"
+  ],
+  "vinculos": [
+   {
+    "id": "R-VIO-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-059"
+  }
+ },
+ {
+  "id": "CV-060",
+  "campos": {
+   "Origen": "H60",
+   "Sección de la v0.2": "8",
+   "Cambio": "R-G1: verificación del tratado en cuatro pasos; sin tratado, revisión humana",
+   "Aprobado en": "D18",
+   "Estado de validación": "Regla de control; la ley aplicable sin tratado es CC (crítico)",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D18"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-060"
+  }
+ },
+ {
+  "id": "CV-061",
+  "campos": {
+   "Origen": "H61",
+   "Sección de la v0.2": "3.5",
+   "Cambio": "R-G2: tres preguntas separadas en casos internacionales",
+   "Aprobado en": "D18",
+   "Estado de validación": "VT en el CC y el CPC; CC en el art. 2058",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D18"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-061"
+  }
+ },
+ {
+  "id": "CV-062",
+  "campos": {
+   "Origen": "H62",
+   "Sección de la v0.2": "5",
+   "Cambio": "R-G3: rutas G-A y G-B; apostilla, reconocimiento y ejecución separados",
+   "Aprobado en": "D18",
+   "Estado de validación": "VT en el CC y el CPC; tratados en DEP o PEND",
+   "Precisado por": "—"
+  },
+  "aprobado_en": [
+   "D18"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-062"
+  }
+ },
+ {
+  "id": "CV-063",
+  "campos": {
+   "Origen": "D27",
+   "Dónde se registró": "Fase 1, §2",
+   "Qué afecta": "v0.2 3.5; M04",
+   "Cambio": "Módulo de competencia: matriz pretensión × órgano (2.1) y reglas de decisión (2.2) como base del módulo",
+   "Estado": "CO-1 a CO-5 abiertas al aprobarse"
+  },
+  "aprobado_en": [
+   "D27"
+  ],
+  "vinculos": [
+   {
+    "id": "CO-1",
+    "metodo": "explicito"
+   },
+   {
+    "id": "CO-5",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-063"
+  }
+ },
+ {
+  "id": "CV-064",
+  "campos": {
+   "Origen": "D28",
+   "Dónde se registró": "Fase 1, §3",
+   "Qué afecta": "v0.2 3.3; M05 y M17",
+   "Cambio": "Módulo de títulos: matriz título × pregunta (3.1, 56 de 140 celdas en V) y reglas (3.3)",
+   "Estado": "TI-1 a TI-8 abiertas"
+  },
+  "aprobado_en": [
+   "D28"
+  ],
+  "vinculos": [
+   {
+    "id": "TI-1",
+    "metodo": "explicito"
+   },
+   {
+    "id": "TI-8",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-064"
+  }
+ },
+ {
+  "id": "CV-065",
+  "campos": {
+   "Origen": "D29",
+   "Dónde se registró": "Fase 1, §4",
+   "Qué afecta": "v0.2 3.1; M02",
+   "Cambio": "Módulo de filiación: tablas 4.1 y 4.2 y reglas 4.3 (las seis vías a una pensión sin filiación previa)",
+   "Estado": "FI-1 a FI-6 abiertas"
+  },
+  "aprobado_en": [
+   "D29"
+  ],
+  "vinculos": [
+   {
+    "id": "FI-1",
+    "metodo": "explicito"
+   },
+   {
+    "id": "FI-6",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-065"
+  }
+ },
+ {
+  "id": "CV-066",
+  "campos": {
+   "Origen": "D30",
+   "Dónde se registró": "Fase 1, §6",
+   "Qué afecta": "M04",
+   "Cambio": "Cambios de estado tras la búsqueda dirigida: CO-3 a VT en vía y órgano; CO-1 atenuada; orientaciones operativas de 6.2",
+   "Estado": "Casaciones consultadas en copias no oficiales: JUR-SEC"
+  },
+  "aprobado_en": [
+   "D30"
+  ],
+  "vinculos": [
+   {
+    "id": "CO-3",
+    "metodo": "explicito"
+   },
+   {
+    "id": "CO-1",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-066"
+  }
+ },
+ {
+  "id": "CV-067",
+  "campos": {
+   "Origen": "D31",
+   "Dónde se registró": "Fase 1, §7",
+   "Qué afecta": "Capa operativa",
+   "Cambio": "Ficha por corte (7.2) y reglas OP-1 a OP-6",
+   "Estado": "Insumos de 7.5 PEND; D26 abierta (Loreto)"
+  },
+  "aprobado_en": [
+   "D26",
+   "D31"
+  ],
+  "vinculos": [
+   {
+    "id": "OP-1",
+    "metodo": "explicito"
+   },
+   {
+    "id": "OP-6",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-067"
+  }
+ },
+ {
+  "id": "CV-068",
+  "campos": {
+   "Origen": "D32",
+   "Dónde se registró": "Fase 1, §8",
+   "Qué afecta": "Registro de cuestiones",
+   "Cambio": "Registro 8.1 con el comportamiento del agente por nivel (A a D) y lista de validación 8.2",
+   "Estado": "Cierre de la fase 1 con condiciones"
+  },
+  "aprobado_en": [
+   "D32"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-068"
+  }
+ },
+ {
+  "id": "CV-069",
+  "campos": {
+   "Origen": "D36",
+   "Dónde se registró": "Fase 1, 8.4 (desde Fase 2, §4)",
+   "Qué afecta": "M04",
+   "Cambio": "Fichas CO-5 (apelación de lo resuelto por el juez de paz: JPL; nivel A), CO-4A (sin casación en el proceso ordinario; nivel A) y CO-4B (juez de paz no letrado; nivel D)",
+   "Estado": "VT (CO-5, CO-4A); sin regla (CO-4B)"
+  },
+  "aprobado_en": [
+   "D36"
+  ],
+  "vinculos": [
+   {
+    "id": "CO-5",
+    "metodo": "explicito"
+   },
+   {
+    "id": "CO-4A",
+    "metodo": "explicito"
+   },
+   {
+    "id": "CO-4B",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-069"
+  }
+ },
+ {
+  "id": "CV-070",
+  "campos": {
+   "Celdas": "Q6 (defensas) de T03, T04, T05, T08 y T11",
+   "Cambio": "? → V",
+   "Base": "CPC 690-D, último párrafo",
+   "Aprobado en": "D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-070"
+  }
+ },
+ {
+  "id": "CV-071",
+  "campos": {
+   "Celdas": "Q6 de T01",
+   "Cambio": "H → V",
+   "Base": "CPC 690-D; C-036",
+   "Aprobado en": "D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [
+   {
+    "id": "C-036",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-071"
+  }
+ },
+ {
+  "id": "CV-072",
+  "campos": {
+   "Celdas": "Q6 de T02",
+   "Cambio": "? → V",
+   "Base": "CPC 690-D; C-036",
+   "Aprobado en": "D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [
+   {
+    "id": "C-036",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-072"
+  }
+ },
+ {
+  "id": "CV-073",
+  "campos": {
+   "Celdas": "Q6 de T06",
+   "Cambio": "? → V",
+   "Base": "CPC 637",
+   "Aprobado en": "D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-073"
+  }
+ },
+ {
+  "id": "CV-074",
+  "campos": {
+   "Celdas": "Q4 y Q5 de T02",
+   "Cambio": "H → V",
+   "Base": "CNA 45.1 c); CPC 688 inc. 3 y 690-B (con la CC de PE-02b)",
+   "Aprobado en": "D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-074"
+  }
+ },
+ {
+  "id": "CV-075",
+  "campos": {
+   "Celdas": "Q2 y Q5 de T07",
+   "Cambio": "H y ? → V",
+   "Base": "CPC 716 y 568",
+   "Aprobado en": "D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-075"
+  }
+ },
+ {
+  "id": "CV-076",
+  "campos": {
+   "Celdas": "Q5 de T06",
+   "Cambio": "? → V",
+   "Base": "CPC 675 y 637",
+   "Aprobado en": "D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-076"
+  }
+ },
+ {
+  "id": "CV-077",
+  "campos": {
+   "Celdas": "Q3 de T01, T02, T03 y T06",
+   "Cambio": "? → V",
+   "Base": "CPC 689 y 675",
+   "Aprobado en": "D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-077"
+  }
+ },
+ {
+  "id": "CV-078",
+  "campos": {
+   "Celdas": "Q4 y Q5 de T08",
+   "Cambio": "? → V, condicionado a TI-6",
+   "Base": "CPC 337 y 690-B",
+   "Aprobado en": "D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [
+   {
+    "id": "TI-6",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-078"
+  }
+ },
+ {
+  "id": "CV-079",
+  "campos": {
+   "Celdas": "Q5 de T11",
+   "Cambio": "H → V",
+   "Base": "CPC 690-B, 715 a 717",
+   "Aprobado en": "D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-079"
+  }
+ },
+ {
+  "id": "CV-080",
+  "campos": {
+   "Origen": "H42a",
+   "Dónde se registró": "Fase 2, R3 (12.x, 13)",
+   "Qué afecta": "v0.2 M20.2",
+   "Cambio": "Precisión de H42: la inscripción directa del art. 4.6 exige resolución judicial firme que declare la morosidad y el mandato no tramitado; no hay inscripción directa sin decisión judicial",
+   "Aprobado en": "D42",
+   "Estado o marca": "VT",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D42"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-080"
+  }
+ },
+ {
+  "id": "CV-081",
+  "campos": {
+   "Origen": "H42b",
+   "Dónde se registró": "Fase 2, R3 (12.x, 13)",
+   "Qué afecta": "v0.2 M20.2",
+   "Cambio": "Precisión de H42: queda abierto si el REDAM aplica el 4.6 sin reglamento ni directiva adecuados a la Ley 31932; H42 pasa del nivel B al C",
+   "Aprobado en": "D42",
+   "Estado o marca": "CC; nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D42"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-081"
+  }
+ },
+ {
+  "id": "CV-082",
+  "campos": {
+   "Origen": "H46a",
+   "Dónde se registró": "Fase 2, R3 (15, 16)",
+   "Qué afecta": "v0.2 3.4; M21",
+   "Cambio": "Precisión de H46 (que se conserva sin cambios en la fase 0): proceso inmediato obligatorio en la remisión del juez civil (NCPP 446.1.d); en la denuncia directa también puede proceder si concurren sus supuestos. Ficha consolidada en la sección 16",
+   "Aprobado en": "D43 y D44",
+   "Estado o marca": "VT",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D43",
+   "D44"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-082"
+  }
+ },
+ {
+  "id": "CV-083",
+  "campos": {
+   "Origen": "H63",
+   "Dónde se registró": "Fase 2, R1 (2.5)",
+   "Qué afecta": "v0.2 M13.1",
+   "Cambio": "Dividir la vía en dos regímenes (PU y SU) con la tabla de alcance de la Ley 31464 de 2.1",
+   "Aprobado en": "D34",
+   "Estado o marca": "Propuesto (VT y CC). Cotejo D37: Se mantiene",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D34",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-083"
+  }
+ },
+ {
+  "id": "CV-084",
+  "campos": {
+   "Origen": "H64",
+   "Dónde se registró": "Fase 2, R1 (2.5)",
+   "Qué afecta": "v0.2 M13.2 y M13.3",
+   "Cambio": "Añadir los canales y datos del CNA 164-A y la regla de subsanación diferenciada: hasta la audiencia en el PU y 3 días con archivo en el SU",
+   "Aprobado en": "D34",
+   "Estado o marca": "Propuesto (VT). Cotejo D37: Se mantiene, reducido a lo nuevo",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D34",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-084"
+  }
+ },
+ {
+  "id": "CV-085",
+  "campos": {
+   "Origen": "H65",
+   "Dónde se registró": "Fase 2, R1 (2.5)",
+   "Qué afecta": "v0.2 M13.4 y M06",
+   "Cambio": "Contenido obligatorio del auto admisorio (CNA 167-A) y notificación por domicilio, casilla y mensajería",
+   "Aprobado en": "D34",
+   "Estado o marca": "Propuesto (VT). Cotejo D37: Se reduce a la notificación por domicilio, casilla y mensajería, y a la asignación en el auto",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D34",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-085"
+  }
+ },
+ {
+  "id": "CV-086",
+  "campos": {
+   "Origen": "H66",
+   "Dónde se registró": "Fase 2, R1 (2.5)",
+   "Qué afecta": "v0.2 M13.5",
+   "Cambio": "Inadmisión de la contestación sin el anexo de ingresos y paso a rebeldía; improcedencia de la reconvención en el SU",
+   "Aprobado en": "D34",
+   "Estado o marca": "Propuesto (VT y CC). Cotejo D37: Se reduce a la subsanación hasta la audiencia, la rebeldía (B-055) y la reconvención en el PU (B-056)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D34",
+   "D37"
+  ],
+  "vinculos": [
+   {
+    "id": "B-055",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-056",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-086"
+  }
+ },
+ {
+  "id": "CV-087",
+  "campos": {
+   "Origen": "H67",
+   "Dónde se registró": "Fase 2, R1 (2.5)",
+   "Qué afecta": "v0.2 M07.2",
+   "Cambio": "Actualizar el acceso de oficio al texto de la Ley 32006 (Mintra, Sunat, SBS, Sunarp, RENIEC) y su aplicación a procesos en curso",
+   "Aprobado en": "D34",
+   "Estado o marca": "Propuesto (VT). Cotejo D37: Retirado",
+   "Vigente": "No (D37)"
+  },
+  "aprobado_en": [
+   "D34",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-087"
+  }
+ },
+ {
+  "id": "CV-088",
+  "campos": {
+   "Origen": "H68",
+   "Dónde se registró": "Fase 2, R1 (3.6)",
+   "Qué afecta": "v0.2 M14.1",
+   "Cambio": "Asignación anticipada: contenido obligatorio del auto en el proceso único, otorgamiento de oficio (CPC 675), devolución (CPC 676) y la CC sobre el vínculo indubitable",
+   "Aprobado en": "D35",
+   "Estado o marca": "Propuesto (VT y CC). Cotejo D37: Se reduce al auto del proceso único, la CC sobre el vínculo indubitable y la devolución (B-057)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D35",
+   "D37"
+  ],
+  "vinculos": [
+   {
+    "id": "B-057",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-088"
+  }
+ },
+ {
+  "id": "CV-089",
+  "campos": {
+   "Origen": "H69",
+   "Dónde se registró": "Fase 2, R1 (3.6)",
+   "Qué afecta": "v0.2 M13.6",
+   "Cambio": "Reglas de la audiencia única del CNA 170-A y 171, con la CC sobre plazo e intervención fiscal",
+   "Aprobado en": "D35",
+   "Estado o marca": "Propuesto (VT y CC). Cotejo D37: Se mantiene",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D35",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-089"
+  }
+ },
+ {
+  "id": "CV-090",
+  "campos": {
+   "Origen": "H70",
+   "Dónde se registró": "Fase 2, R1 (3.6)",
+   "Qué afecta": "v0.2 M01.2 y M07",
+   "Cambio": "Cerrar el pendiente del tercer párrafo del CC 481: su contenido y que está derogado. Incorporar el trabajo doméstico no remunerado como aporte",
+   "Aprobado en": "D35",
+   "Estado o marca": "Propuesto (VT). Cotejo D37: Retirado; se corrige la afirmación de 3.2",
+   "Vigente": "No (D37)"
+  },
+  "aprobado_en": [
+   "D35",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-090"
+  }
+ },
+ {
+  "id": "CV-091",
+  "campos": {
+   "Origen": "H71",
+   "Dónde se registró": "Fase 2, R1 (3.6)",
+   "Qué afecta": "v0.2 M13.7",
+   "Cambio": "Sentencia oral, consentimiento y apelación oral (CNA 173-A); apelación sin efecto suspensivo en el sumarísimo (CPC 556)",
+   "Aprobado en": "D35",
+   "Estado o marca": "Propuesto (VT). Cotejo D37: Se reduce al consentimiento en audiencia",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D35",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-091"
+  }
+ },
+ {
+  "id": "CV-092",
+  "campos": {
+   "Origen": "H72",
+   "Dónde se registró": "Fase 2, R1 (3.6)",
+   "Qué afecta": "v0.2 M03.4 y M01.1",
+   "Cambio": "Presupuestos del alimentista mayor de edad: estudios hasta los 28 años o incapacidad comprobada (CC 424 y 473)",
+   "Aprobado en": "D35",
+   "Estado o marca": "Propuesto (VT). Cotejo D37: Retirado",
+   "Vigente": "No (D37)"
+  },
+  "aprobado_en": [
+   "D35",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-092"
+  }
+ },
+ {
+  "id": "CV-093",
+  "campos": {
+   "Origen": "H73",
+   "Dónde se registró": "Fase 2, R1 (3.6)",
+   "Qué afecta": "v0.2 Sección 2 de la fase 2",
+   "Cambio": "Ajustes de R1-18 y R1-20 (3.1)",
+   "Aprobado en": "D35",
+   "Estado o marca": "Aplicado; requiere aprobación. Cotejo D37: Reclasificado como registro interno",
+   "Vigente": "No (D37)"
+  },
+  "aprobado_en": [
+   "D35",
+   "D37"
+  ],
+  "vinculos": [
+   {
+    "id": "R1-18",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-20",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-093"
+  }
+ },
+ {
+  "id": "CV-094",
+  "campos": {
+   "Origen": "H74",
+   "Dónde se registró": "Fase 2, R1 (4.5)",
+   "Qué afecta": "v0.2 M16.1",
+   "Cambio": "Efectos de la apelación en alimentos (CNA 178 y 178-A; CPC 556, 558 y 377)",
+   "Aprobado en": "D36",
+   "Estado o marca": "Propuesto (VT). Cotejo D37: Retirado; lo nuevo (CPC 676) pasa a H68",
+   "Vigente": "No (D37)"
+  },
+  "aprobado_en": [
+   "D36",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-094"
+  }
+ },
+ {
+  "id": "CV-095",
+  "campos": {
+   "Origen": "H75",
+   "Dónde se registró": "Fase 2, R1 (4.5)",
+   "Qué afecta": "v0.2 M16.3",
+   "Cambio": "Casación según la Ley 31591: improcedente contra lo resuelto por el juez de familia en segunda instancia; posible solo en alimentos accesorios ante sala",
+   "Aprobado en": "D36",
+   "Estado o marca": "Propuesto (VT). Cotejo D37: Se mantiene",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D36",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-095"
+  }
+ },
+ {
+  "id": "CV-096",
+  "campos": {
+   "Origen": "H76",
+   "Dónde se registró": "Fase 2, R1 (4.5)",
+   "Qué afecta": "v0.2 M04.5",
+   "Cambio": "Segunda instancia de lo resuelto por el juez de paz: el juez de paz letrado (CNA 96)",
+   "Aprobado en": "D36",
+   "Estado o marca": "Propuesto (VT). Cotejo D37: Se mantiene como precisión de H3",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D36",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-096"
+  }
+ },
+ {
+  "id": "CV-097",
+  "campos": {
+   "Origen": "H77",
+   "Dónde se registró": "Fase 2, R1 (4.5)",
+   "Qué afecta": "v0.2 M13.8, M11 y M12.2",
+   "Cambio": "Formas de conclusión con el límite del CC 487 y la CC sobre el abandono",
+   "Aprobado en": "D36",
+   "Estado o marca": "Propuesto (VT y CC). Cotejo D37: Se reduce a las formas de conclusión y la CC sobre el abandono (B-063 a B-065, B-075)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D36",
+   "D37"
+  ],
+  "vinculos": [
+   {
+    "id": "B-063",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-065",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-075",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-064",
+    "metodo": "expandido_rango"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-097"
+  }
+ },
+ {
+  "id": "CV-098",
+  "campos": {
+   "Origen": "H78",
+   "Dónde se registró": "Fase 2, R1 (4.5)",
+   "Qué afecta": "v0.2 M26.1 y M26.2",
+   "Cambio": "Orden de obligados (CNA 93) y prorrateo (CNA 95; CPC 570)",
+   "Aprobado en": "D36",
+   "Estado o marca": "Propuesto (VT). Cotejo D37: Retirado",
+   "Vigente": "No (D37)"
+  },
+  "aprobado_en": [
+   "D36",
+   "D37"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-098"
+  }
+ },
+ {
+  "id": "CV-099",
+  "campos": {
+   "Origen": "H79",
+   "Dónde se registró": "Fase 2, R2 (7.7)",
+   "Qué afecta": "v0.2 M17.1",
+   "Cambio": "Ejecución por tipo de título según 7.2, con el proceso único de ejecución y los arts. 713, 714 y 718 marcados como derogados",
+   "Aprobado en": "D38",
+   "Estado o marca": "Propuesto (VT)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-099"
+  }
+ },
+ {
+  "id": "CV-100",
+  "campos": {
+   "Origen": "H80",
+   "Dónde se registró": "Fase 2, R2 (7.7)",
+   "Qué afecta": "v0.2 M17 y M16",
+   "Cambio": "Defensas del ejecutado por tipo de título (TI-4A) y exclusión de la compensación",
+   "Aprobado en": "D38",
+   "Estado o marca": "Propuesto (VT)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [
+   {
+    "id": "TI-4A",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-100"
+  }
+ },
+ {
+  "id": "CV-101",
+  "campos": {
+   "Origen": "H81",
+   "Dónde se registró": "Fase 2, R2 (7.7)",
+   "Qué afecta": "v0.2 M04 y M17",
+   "Cambio": "CC sobre el juez que ejecuta actas de más de 100 URP (PE-02b); precisa H9",
+   "Aprobado en": "D38",
+   "Estado o marca": "Propuesto (CC)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-101"
+  }
+ },
+ {
+  "id": "CV-102",
+  "campos": {
+   "Origen": "H82",
+   "Dónde se registró": "Fase 2, R2 (8.6)",
+   "Qué afecta": "v0.2 M18.1 a M18.3",
+   "Cambio": "Procedimiento de liquidación con la Directiva: de oficio o a pedido, oral o escrito, sin abogado, formularios, declaración de pagos a cuenta y oficio al banco",
+   "Aprobado en": "D39",
+   "Estado o marca": "Propuesto (VT; menores)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D39"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-102"
+  }
+ },
+ {
+  "id": "CV-103",
+  "campos": {
+   "Origen": "H83",
+   "Dónde se registró": "Fase 2, R2 (8.6)",
+   "Qué afecta": "v0.2 M18.4",
+   "Cambio": "Interés legal del BCR, INTERLEG, liquidación por la entidad financiera y actualización del valor; CC de PE-06b",
+   "Aprobado en": "D39",
+   "Estado o marca": "Propuesto (VT y CC)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D39"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-103"
+  }
+ },
+ {
+  "id": "CV-104",
+  "campos": {
+   "Origen": "H84",
+   "Dónde se registró": "Fase 2, R2 (8.6)",
+   "Qué afecta": "v0.2 M17.3 y M25.1",
+   "Cambio": "Cuenta obligatoria en el Banco de la Nación y prohibición de pagos en otras cuentas bajo multa",
+   "Aprobado en": "D39",
+   "Estado o marca": "Propuesto (VT); efectos del pago fuera de cuenta en TI-4B",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D39"
+  ],
+  "vinculos": [
+   {
+    "id": "TI-4B",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-104"
+  }
+ },
+ {
+  "id": "CV-105",
+  "campos": {
+   "Origen": "H85",
+   "Dónde se registró": "Fase 2, R2 (8.6)",
+   "Qué afecta": "v0.2 M21 y nodo de remisión",
+   "Cambio": "Tensión entre la Directiva (2022) y el CPC 566-A (Ley 31960) sobre el consentimiento del representante",
+   "Aprobado en": "D39",
+   "Estado o marca": "Propuesto (CC); pasa a R3",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D39"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-105"
+  }
+ },
+ {
+  "id": "CV-106",
+  "campos": {
+   "Origen": "H86",
+   "Dónde se registró": "Fase 2, R2 (9.4)",
+   "Qué afecta": "v0.2 M19.1 a M19.3",
+   "Cambio": "Retención y embargo con sus límites (60 % de los ingresos, 50 % de la CTS) y retención bancaria por correo electrónico",
+   "Aprobado en": "D40",
+   "Estado o marca": "Propuesto (VT)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D40"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-106"
+  }
+ },
+ {
+  "id": "CV-107",
+  "campos": {
+   "Origen": "H87",
+   "Dónde se registró": "Fase 2, R2 (9.4)",
+   "Qué afecta": "v0.2 M19.4",
+   "Cambio": "Bases verificadas sobre el tercero retenedor y el pagador (CPC 659 y 564; CTS art. 38); la responsabilidad por no retener queda PEND",
+   "Aprobado en": "D40",
+   "Estado o marca": "Propuesto (VT y PEND)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D40"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-107"
+  }
+ },
+ {
+  "id": "CV-108",
+  "campos": {
+   "Origen": "H88",
+   "Dónde se registró": "Fase 2, R2 (9.4)",
+   "Qué afecta": "v0.2 M25.1",
+   "Cambio": "Pago: periodo adelantado, cuenta exclusiva, pago íntegro y prueba; pago fuera de la cuenta en CC",
+   "Aprobado en": "D40",
+   "Estado o marca": "Propuesto (VT y CC)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D40"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-108"
+  }
+ },
+ {
+  "id": "CV-109",
+  "campos": {
+   "Origen": "H89",
+   "Dónde se registró": "Fase 2, R2 (9.4)",
+   "Qué afecta": "v0.2 M18.5",
+   "Cambio": "Imputación: texto del régimen general verificado; aplicación a alimentos sigue en CC crítico",
+   "Aprobado en": "D40",
+   "Estado o marca": "Propuesto (sin cambio de estado)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D40"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-109"
+  }
+ },
+ {
+  "id": "CV-110",
+  "campos": {
+   "Origen": "H90",
+   "Dónde se registró": "Fase 2, R3 (12.5); también en 13.4",
+   "Qué afecta": "v0.2 M20.1",
+   "Cambio": "Títulos habilitantes: sentencia o acuerdo con cosa juzgada y 3 cuotas; devengadas durante el proceso con 3 meses; asignación anticipada y actas en ejecución por el reglamento",
+   "Aprobado en": "D42",
+   "Estado o marca": "Propuesto (VT)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D42"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-110"
+  }
+ },
+ {
+  "id": "CV-111",
+  "campos": {
+   "Origen": "H91",
+   "Dónde se registró": "Fase 2, R3 (12.5); también en 13.4",
+   "Qué afecta": "v0.2 M20.2",
+   "Cambio": "Trámite completo (3 + 3 + 3 días) y la inscripción directa con sus requisitos (H42a), con su CC (H42b)",
+   "Aprobado en": "D42",
+   "Estado o marca": "Propuesto (VT y CC)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D42"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-111"
+  }
+ },
+ {
+  "id": "CV-112",
+  "campos": {
+   "Origen": "H92",
+   "Dónde se registró": "Fase 2, R3 (12.5); también en 13.4",
+   "Qué afecta": "v0.2 M20.3, M20.4 y M25.3",
+   "Cambio": "Efectos verificados, cancelación por pago en cualquier momento y prueba del pago; inventario de leyes especiales PEND",
+   "Aprobado en": "D42",
+   "Estado o marca": "Propuesto (VT y PEND)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D42"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-112"
+  }
+ },
+ {
+  "id": "CV-113",
+  "campos": {
+   "Origen": "H93",
+   "Dónde se registró": "Fase 2, R3 (15.5)",
+   "Qué afecta": "v0.2 M20.2",
+   "Cambio": "Cotejo de la Directiva 018 con el 4.6 (14.1); H42b concretada",
+   "Aprobado en": "D43",
+   "Estado o marca": "Norma: Ley 28970, art. 4.6; Directiva 018; interpretación pendiente: 6.3, 7.1.3 y 7.1.4; Práctica no corroborada: 7.1.1, 7.1.2, 7.1.5 y 7.1.6 (adecuación)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D43"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-113"
+  }
+ },
+ {
+  "id": "CV-114",
+  "campos": {
+   "Origen": "H94",
+   "Dónde se registró": "Fase 2, R3 (15.5)",
+   "Qué afecta": "v0.2 M21 (nodos de remisión)",
+   "Cambio": "Elementos de la remisión y CC sobre el consentimiento",
+   "Aprobado en": "D43",
+   "Estado o marca": "Norma: CPC 566-A; interpretación pendiente: R3-18, R3-19; Práctica no corroborada: Directiva 022 sin el consentimiento",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D43"
+  ],
+  "vinculos": [
+   {
+    "id": "R3-18",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-19",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-114"
+  }
+ },
+ {
+  "id": "CV-115",
+  "campos": {
+   "Origen": "H95",
+   "Dónde se registró": "Fase 2, R3 (15.5)",
+   "Qué afecta": "v0.2 M21 (vía)",
+   "Cambio": "Proceso inmediato en la denuncia directa (H46a) y control a pedido del actor civil",
+   "Aprobado en": "D43",
+   "Estado o marca": "Norma: NCPP 446 y 447; interpretación pendiente: PR-08b; Práctica no corroborada: —",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D43"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-115"
+  }
+ },
+ {
+  "id": "CV-116",
+  "campos": {
+   "Origen": "H96",
+   "Dónde se registró": "Fase 2, R3 (17.4)",
+   "Qué afecta": "v0.2 M21 (salidas y pena)",
+   "Cambio": "Salidas alternativas, penas, conversión y conmutación como ruta R-PEN, separada del REDAM",
+   "Aprobado en": "D45",
+   "Estado o marca": "Norma: NCPP 2 y 447; CP 52 a 68; D. Leg. 1300; D.S. 010-2026-JUS; interpretación pendiente: H48, CP 68, R3-40; PEND: Reducción por terminación anticipada",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D45"
+  ],
+  "vinculos": [
+   {
+    "id": "R3-40",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-116"
+  }
+ },
+ {
+  "id": "CV-117",
+  "campos": {
+   "Origen": "H97",
+   "Dónde se registró": "Fase 2, R3 (17.4)",
+   "Qué afecta": "v0.2 M21 (defensas) y M25.4",
+   "Cambio": "Prescripción duplicada y efectos penales del pago",
+   "Aprobado en": "D45",
+   "Estado o marca": "Norma: CP 80; interpretación pendiente: R3-40; PEND: Cómputo de la prescripción; imposibilidad de pago",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D45"
+  ],
+  "vinculos": [
+   {
+    "id": "R3-40",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-117"
+  }
+ },
+ {
+  "id": "CV-118",
+  "campos": {
+   "Origen": "H98",
+   "Dónde se registró": "Fase 2, R3 (17.4)",
+   "Qué afecta": "v0.2 M22",
+   "Cambio": "Delitos conexos: gestante verificado; violencia económica, falsedad y empleador sin tipo penal verificado",
+   "Aprobado en": "D45",
+   "Estado o marca": "Norma: CP 150; interpretación pendiente: —; PEND: Tipos penales (CP completo)",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D45"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-118"
+  }
+ },
+ {
+  "id": "CV-119",
+  "campos": {
+   "Origen": "H99",
+   "Dónde se registró": "Fase 2, R4 (22.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La evasión de alimentos como violencia económica está en la ley (art. 8.d.3 y último párrafo), no solo en el reglamento como suponía H59. Ajuste: Ampliar H59 sin borrarlo: R-VIO-01 se ofrece ante evasión o condicionamiento, siempre como posibilidad que califica la autoridad",
+   "Aprobado en": "D48",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D48"
+  ],
+  "vinculos": [
+   {
+    "id": "R-VIO-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-119"
+  }
+ },
+ {
+  "id": "CV-120",
+  "campos": {
+   "Origen": "H100",
+   "Dónde se registró": "Fase 2, R4 (22.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El último párrafo del art. 8 exige mujer víctima, hijos que viven con ella y conducta de «la pareja». No dice si incluye a la expareja, que es el caso más frecuente en alimentos. Ajuste: CC; fuera de ese supuesto se aplica la cláusula general del art. 8.d con sus elementos",
+   "Aprobado en": "D48",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D48"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-120"
+  }
+ },
+ {
+  "id": "CV-121",
+  "campos": {
+   "Origen": "H101",
+   "Dónde se registró": "Fase 2, R4 (22.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La ley no define «evasión» ni fija un umbral de meses; los proyectos que lo fijan no están vigentes. Ajuste: El agente nunca usa un umbral de meses (R4-06)",
+   "Aprobado en": "D48",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D48"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-06",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-121"
+  }
+ },
+ {
+  "id": "CV-122",
+  "campos": {
+   "Origen": "H102",
+   "Dónde se registró": "Fase 2, R4 (22.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Los niños dependientes de la víctima son víctimas indirectas (reglamento 4.1). Ajuste: Todo caso S2 con niños activa los criterios de protección infantil (R4-07)",
+   "Aprobado en": "D48",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D48"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-07",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-122"
+  }
+ },
+ {
+  "id": "CV-123",
+  "campos": {
+   "Origen": "H103",
+   "Dónde se registró": "Fase 2, R4 (22.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Los arts. 5 y 6 definen la violencia por daño físico, sexual o psicológico y no mencionan el económico; el art. 8 sí lo tipifica, y el reglamento 4.3 y 4.4 los integra. Ajuste: CC menor; no bloquea la ruta, pero se registra por si una defensa lo plantea",
+   "Aprobado en": "D48",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D48"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-123"
+  }
+ },
+ {
+  "id": "CV-124",
+  "campos": {
+   "Origen": "H104",
+   "Dónde se registró": "Fase 2, R4 (22.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La privación de necesidades básicas que causa o puede causar daño físico es violencia física por negligencia (art. 8.a). Ajuste: En S1 el triaje prioriza la urgencia (R4-03)",
+   "Aprobado en": "D48",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D48"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-03",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-124"
+  }
+ },
+ {
+  "id": "CV-125",
+  "campos": {
+   "Origen": "H105",
+   "Dónde se registró": "Fase 2, R4 (22.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El acoso a través del proceso judicial (reglamento 8.4, D.S. 002-2025-MIMP) se limita a procesos de la Ley 30364 y a la persona demandada. Ajuste: No se aplica automáticamente al proceso de alimentos (R4-09)",
+   "Aprobado en": "D48",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D48"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-09",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-125"
+  }
+ },
+ {
+  "id": "CV-126",
+  "campos": {
+   "Origen": "H106",
+   "Dónde se registró": "Fase 2, R4 (22.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Reserva de identidad de denunciantes, datos de víctimas, identidad de niños y ubicación de refugios (reglamento 9, D.S. 009-2023-MIMP). Ajuste: Requisito de diseño del agente (R4-08), junto con H56",
+   "Aprobado en": "D48",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D48"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-08",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-126"
+  }
+ },
+ {
+  "id": "CV-127",
+  "campos": {
+   "Origen": "H107",
+   "Dónde se registró": "Fase 2, R4 (22.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El art. 10 tiene modificatorias de 2025 y 2026 sin texto consolidado en el SPIJ. Ajuste: Leer la Ley 32298 y el D. Leg. 1703 antes de R4.2",
+   "Aprobado en": "D48",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D48"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-127"
+  }
+ },
+ {
+  "id": "CV-128",
+  "campos": {
+   "Origen": "H108",
+   "Dónde se registró": "Fase 2, R4 (24.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El TUO publicado no está adecuado a la Ley 31715: su art. 19 aún dice 72 horas si el riesgo no puede determinarse, mientras la ley vigente fija 48 horas y un máximo de 48 entre la denuncia y las medidas. Ajuste: El agente usa el texto de la Ley 31715 (F-012). Cierra la verificación pendiente de la fase 0, bloque F",
+   "Aprobado en": "D50",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D50"
+  ],
+  "vinculos": [
+   {
+    "id": "F-012",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-128"
+  }
+ },
+ {
+  "id": "CV-129",
+  "campos": {
+   "Origen": "H109",
+   "Dónde se registró": "Fase 2, R4 (24.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Desde el D. Leg. 1703 los servicios se llaman «Centros Emergencia Mujer y Familia» y la defensa pública pasa a la SUNADEP. Ajuste: El agente usa los nombres actuales. Su funcionamiento efectivo es práctica institucional",
+   "Aprobado en": "D50",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D50"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-129"
+  }
+ },
+ {
+  "id": "CV-130",
+  "campos": {
+   "Origen": "H110",
+   "Dónde se registró": "Fase 2, R4 (24.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La Plataforma Digital Única de Denuncias está prevista en el reglamento, pero no se verificó su dirección ni su disponibilidad. Ajuste: El agente solo la menciona como canal cuando se verifique (PEND)",
+   "Aprobado en": "D50",
+   "Estado o marca": "PEND",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D50"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-130"
+  }
+ },
+ {
+  "id": "CV-131",
+  "campos": {
+   "Origen": "H111",
+   "Dónde se registró": "Fase 2, R4 (24.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Cualquier persona puede denunciar a favor de otra, con reserva de identidad. Ajuste: El agente puede orientar a familiares y terceros (R4-14)",
+   "Aprobado en": "D50",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D50"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-14",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-131"
+  }
+ },
+ {
+  "id": "CV-132",
+  "campos": {
+   "Origen": "H112",
+   "Dónde se registró": "Fase 2, R4 (24.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Los niños pueden denunciar sin un adulto. Ajuste: Regla específica para usuarios menores (R4-15), compatible con H56",
+   "Aprobado en": "D50",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D50"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-15",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-132"
+  }
+ },
+ {
+  "id": "CV-133",
+  "campos": {
+   "Origen": "H113",
+   "Dónde se registró": "Fase 2, R4 (24.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "No se exigen pruebas para denunciar. Ajuste: El agente nunca condiciona la denuncia a tener certificados (R4-19)",
+   "Aprobado en": "D50",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D50"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-19",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-133"
+  }
+ },
+ {
+  "id": "CV-134",
+  "campos": {
+   "Origen": "H114",
+   "Dónde se registró": "Fase 2, R4 (24.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El informe policial reúne datos y antecedentes del denunciado, y las medidas pueden dictarse antes de oírlo si el riesgo es severo. Ajuste: Orientación neutral para la persona denunciada (R4-17, R4-18)",
+   "Aprobado en": "D50",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D50"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-17",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R4-18",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-134"
+  }
+ },
+ {
+  "id": "CV-135",
+  "campos": {
+   "Origen": "H115",
+   "Dónde se registró": "Fase 2, R4 (24.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La Línea 100 es un servicio gratuito de orientación, no un canal de denuncia. Ajuste: El agente no la presenta como denuncia (R4-20)",
+   "Aprobado en": "D50",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D50"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-20",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-135"
+  }
+ },
+ {
+  "id": "CV-136",
+  "campos": {
+   "Origen": "H116",
+   "Dónde se registró": "Fase 2, R4 (24.9)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La propia ficha del MIMP vincula la violencia con los alimentos: pregunta si la pareja cubre la alimentación y ordena orientar sobre la demanda de alimentos. Ajuste: Confirma desde la práctica oficial la doble ruta de R4-01 (protección y alimentos en paralelo)",
+   "Aprobado en": "D51",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D51"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-136"
+  }
+ },
+ {
+  "id": "CV-137",
+  "campos": {
+   "Origen": "H117",
+   "Dónde se registró": "Fase 2, R4 (24.9)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La ficha es un instrumento de los operadores; nunca la llena la víctima. Ajuste: El agente no aplica ni simula la ficha ni calcula un nivel de riesgo; puede explicar qué es y para qué sirve. Nivel A como regla de no hacer",
+   "Aprobado en": "D51",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D51"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-137"
+  }
+ },
+ {
+  "id": "CV-138",
+  "campos": {
+   "Origen": "H118",
+   "Dónde se registró": "Fase 2, R4 (24.9)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Existen dos plataformas con nombres casi iguales: la anticorrupción y la de violencia. Ajuste: El agente nunca deriva casos de violencia a denuncias.servicios.gob.pe. La plataforma de violencia sigue PEND (H110)",
+   "Aprobado en": "D51",
+   "Estado o marca": "PEND",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D51"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-138"
+  }
+ },
+ {
+  "id": "CV-139",
+  "campos": {
+   "Origen": "H119",
+   "Dónde se registró": "Fase 2, R4 (24.9)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El CP 407 solo sanciona omitir la noticia de un delito. El deber del reglamento (art. 15) es más amplio y «bajo responsabilidad». Ajuste: R4-14: el agente recuerda el deber de denunciar a profesionales y funcionarios, sin afirmar que toda omisión es delito. Nivel C para la consecuencia penal",
+   "Aprobado en": "D51",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D51"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-14",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-139"
+  }
+ },
+ {
+  "id": "CV-140",
+  "campos": {
+   "Origen": "H120",
+   "Dónde se registró": "Fase 2, R4 (24.9)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El reglamento (art. 36.5) pide al juzgado procurar asistencia legal a la víctima en la audiencia. Ajuste: Se incorpora en R4.3",
+   "Aprobado en": "D51",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D51"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-140"
+  }
+ },
+ {
+  "id": "CV-141",
+  "campos": {
+   "Origen": "H121",
+   "Dónde se registró": "Fase 2, R4 (26.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La Ley 31715 fijó 24 horas para cualquier riesgo identificado (el TUO aún dice 48 para leve y moderado) y ejecución inmediata sea cual sea el riesgo. Ajuste: Amplía H108; el agente usa el texto de la ley",
+   "Aprobado en": "D53",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D53"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-141"
+  }
+ },
+ {
+  "id": "CV-142",
+  "campos": {
+   "Origen": "H122",
+   "Dónde se registró": "Fase 2, R4 (26.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La medida se ejecuta antes de que la persona denunciada sea notificada formalmente y la audiencia puede hacerse sin ella. Ajuste: Para quien la recibe, el agente explica que debe cumplir desde que la conoce y pedir copia íntegra de la resolución. Desde cuándo es exigible antes de la notificación: CC",
+   "Aprobado en": "D53",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D53"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-142"
+  }
+ },
+ {
+  "id": "CV-143",
+  "campos": {
+   "Origen": "H123",
+   "Dónde se registró": "Fase 2, R4 (26.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El archivo o la absolución penal no extinguen por sí solos las medidas. Ajuste: Regla R4-26",
+   "Aprobado en": "D53",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D53"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-26",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-143"
+  }
+ },
+ {
+  "id": "CV-144",
+  "campos": {
+   "Origen": "H124",
+   "Dónde se registró": "Fase 2, R4 (26.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La ley menciona el pedido de variación de la víctima; el reglamento admite el de cualquier parte. Ajuste: El agente informa a la persona denunciada que puede pedir la variación, con nivel B",
+   "Aprobado en": "D53",
+   "Estado o marca": "nivel B",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D53"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-144"
+  }
+ },
+ {
+  "id": "CV-145",
+  "campos": {
+   "Origen": "H125",
+   "Dónde se registró": "Fase 2, R4 (26.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La apelación no suspende la medida; la víctima no paga tasas; el reglamento no dice nada sobre tasas para la persona denunciada. Ajuste: Regla R4-24; tasas de la persona denunciada: CC",
+   "Aprobado en": "D53",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D53"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-24",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-145"
+  }
+ },
+ {
+  "id": "CV-146",
+  "campos": {
+   "Origen": "H126",
+   "Dónde se registró": "Fase 2, R4 (26.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El reglamento no admite como medida solo una orden genérica de cese de violencia. Ajuste: Distinto del CNA 177 en el proceso de alimentos (R1); sin conflicto automático, CC",
+   "Aprobado en": "D53",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D53"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-146"
+  }
+ },
+ {
+  "id": "CV-147",
+  "campos": {
+   "Origen": "H127",
+   "Dónde se registró": "Fase 2, R4 (26.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La asignación económica de emergencia no tiene monto ni fórmula legal. Ajuste: El agente nunca estima su monto (R4-28); relación con la pensión en R4.4",
+   "Aprobado en": "D53",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D53"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-28",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-147"
+  }
+ },
+ {
+  "id": "CV-148",
+  "campos": {
+   "Origen": "H128",
+   "Dónde se registró": "Fase 2, R4 (26.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El retiro del domicilio puede proceder sin importar la propiedad según el riesgo. Ajuste: Regla R4-25",
+   "Aprobado en": "D53",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D53"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-25",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-148"
+  }
+ },
+ {
+  "id": "CV-149",
+  "campos": {
+   "Origen": "H129",
+   "Dónde se registró": "Fase 2, R4 (26.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Las medidas valen en todo el país y se exigen en cualquier comisaría. Ajuste: Regla R4-22",
+   "Aprobado en": "D53",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D53"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-22",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-149"
+  }
+ },
+ {
+  "id": "CV-150",
+  "campos": {
+   "Origen": "H130",
+   "Dónde se registró": "Fase 2, R4 (26.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El protocolo judicial vigente es la versión 001 de 2025; no se leyeron su anexo, la directiva del botón de pánico ni la del registro de víctimas. Ajuste: Pedir los PDF; quedan PEND",
+   "Aprobado en": "D53",
+   "Estado o marca": "PEND",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D53"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-150"
+  }
+ },
+ {
+  "id": "CV-151",
+  "campos": {
+   "Origen": "H131",
+   "Dónde se registró": "Fase 2, R4 (28.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Tres reglas sobre la duración de la cautelar: riesgo (TUO 35), sentencia de fondo o variación (reglamento 40.3) y caducidad de 10 días de las cautelares fuera de proceso (CPC 636, supletorio). Ajuste: CC; el agente recomienda iniciar el fondo pronto (R4-37)",
+   "Aprobado en": "D55",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D55"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-37",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-151"
+  }
+ },
+ {
+  "id": "CV-152",
+  "campos": {
+   "Origen": "H132",
+   "Dónde se registró": "Fase 2, R4 (28.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Dos vías para impugnar: apelación en 3 días (TUO 22) y oposición en 5 días (CPC 637). Ajuste: CC; el agente menciona la apelación como regla especial expresa y deriva a abogado",
+   "Aprobado en": "D55",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D55"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-152"
+  }
+ },
+ {
+  "id": "CV-153",
+  "campos": {
+   "Origen": "H133",
+   "Dónde se registró": "Fase 2, R4 (28.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El descuento y la devolución de la asignación anticipada (CPC 675 y 676) solo están previstos en el proceso de alimentos. Ajuste: Su aplicación a la cautelar de violencia es CC",
+   "Aprobado en": "D55",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D55"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-153"
+  }
+ },
+ {
+  "id": "CV-154",
+  "campos": {
+   "Origen": "H134",
+   "Dónde se registró": "Fase 2, R4 (28.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Ninguna norma evita una doble pensión entre la cautelar por violencia y un proceso o pensión existente. Ajuste: PEND jurisprudencia; regla R4-32",
+   "Aprobado en": "D55",
+   "Estado o marca": "PEND",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D55"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-32",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-154"
+  }
+ },
+ {
+  "id": "CV-155",
+  "campos": {
+   "Origen": "H135",
+   "Dónde se registró": "Fase 2, R4 (28.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El reglamento del REDAM incluye las pensiones devengadas con mandato cautelar; la ley habla del proceso judicial de alimentos. Ajuste: Refuerza TI-7 sin cerrarlo; se mantiene en C",
+   "Aprobado en": "D55",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D55"
+  ],
+  "vinculos": [
+   {
+    "id": "TI-7",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-155"
+  }
+ },
+ {
+  "id": "CV-156",
+  "campos": {
+   "Origen": "H136",
+   "Dónde se registró": "Fase 2, R4 (28.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La asignación económica de emergencia es una medida de protección, no un título de alimentos. Ajuste: El agente no la equipara a la pensión (R4-35)",
+   "Aprobado en": "D55",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D55"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-35",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-156"
+  }
+ },
+ {
+  "id": "CV-157",
+  "campos": {
+   "Origen": "H137",
+   "Dónde se registró": "Fase 2, R4 (28.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El TUO 34 sigue nombrando al Minjusdh; su defensa pública pasó a la SUNADEP (D. Leg. 1703). Ajuste: El agente habla de «defensa pública (SUNADEP)»; CC menor",
+   "Aprobado en": "D55",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D55"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-157"
+  }
+ },
+ {
+  "id": "CV-158",
+  "campos": {
+   "Origen": "H138",
+   "Dónde se registró": "Fase 2, R4 (28.6)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El CPC 677 permite en procesos de familia ordenar el cese inmediato de actos de violencia. Ajuste: Confirma H126: el límite del reglamento 37.3 rige solo el proceso especial",
+   "Aprobado en": "D55",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D55"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-158"
+  }
+ },
+ {
+  "id": "CV-159",
+  "campos": {
+   "Origen": "H139",
+   "Dónde se registró": "Fase 2, R4 (30.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "«En los casos de violencia familiar» (Ley 26872, 7-A h) admite dos lecturas: la violencia como materia, o el caso como un todo. El reglamento la trata como materia indisponible. Ajuste: H58 sigue en nivel B con validación humana; ficha 30.2",
+   "Aprobado en": "D57",
+   "Estado o marca": "nivel B",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D57"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-159"
+  }
+ },
+ {
+  "id": "CV-160",
+  "campos": {
+   "Origen": "H140",
+   "Dónde se registró": "Fase 2, R4 (30.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El CNA 170 dice literalmente «procesos de violencia familiar»; no prohíbe la conciliación en el proceso de alimentos. Ajuste: Precisar la lectura de R1-31 en la v0.2.1, sin modificar la v0.2",
+   "Aprobado en": "D57",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D57"
+  ],
+  "vinculos": [
+   {
+    "id": "R1-31",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-160"
+  }
+ },
+ {
+  "id": "CV-161",
+  "campos": {
+   "Origen": "H141",
+   "Dónde se registró": "Fase 2, R4 (30.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Demandar alimentos nunca exige conciliar antes. Ajuste: Regla R4-39, nivel A; el agente la dice siempre que haya violencia",
+   "Aprobado en": "D57",
+   "Estado o marca": "nivel A",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D57"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-39",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-161"
+  }
+ },
+ {
+  "id": "CV-162",
+  "campos": {
+   "Origen": "H142",
+   "Dónde se registró": "Fase 2, R4 (30.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Ni el CNA ni el reglamento de las DEMUNA excluyen expresamente la conciliación de alimentos cuando hay violencia; si la Ley 26872 se les aplica no está verificado. Ajuste: CC; R4-45",
+   "Aprobado en": "D57",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D57"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-45",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-162"
+  }
+ },
+ {
+  "id": "CV-163",
+  "campos": {
+   "Origen": "H143",
+   "Dónde se registró": "Fase 2, R4 (30.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Un acta firmada pese a la violencia sigue vigente hasta su anulación judicial; el derecho a alimentos no se pierde. Ajuste: Regla R4-43",
+   "Aprobado en": "D57",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D57"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-43",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-163"
+  }
+ },
+ {
+  "id": "CV-164",
+  "campos": {
+   "Origen": "H144",
+   "Dónde se registró": "Fase 2, R4 (30.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La confidencialidad de la conciliación no cubre indicios de delito o falta. Ajuste: El agente puede mencionarlo a ambas partes",
+   "Aprobado en": "D57",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D57"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-164"
+  }
+ },
+ {
+  "id": "CV-165",
+  "campos": {
+   "Origen": "H145",
+   "Dónde se registró": "Fase 2, R4 (30.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El título de la Ley 29990 habla de eliminar la conciliación «en los procesos de violencia familiar» (fuente secundaria). Ajuste: Apoya una lectura acotada a los procesos, pero no resuelve H139",
+   "Aprobado en": "D57",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D57"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-165"
+  }
+ },
+ {
+  "id": "CV-166",
+  "campos": {
+   "Origen": "H146",
+   "Dónde se registró": "Fase 2, R4 (30.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Las salvaguardas de 30.3 que no están en norma son prudenciales. Ajuste: El agente las rotula como recomendaciones, nunca como requisitos",
+   "Aprobado en": "D57",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D57"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-166"
+  }
+ },
+ {
+  "id": "CV-167",
+  "campos": {
+   "Origen": "H147",
+   "Dónde se registró": "Fase 2, R4 (32.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El D. Leg. 1696 (20/01/2026) elevó el tipo básico del 368 a 5–8 años y reescribió el CP 57; el párrafo sobre medidas de protección no cambió. Ajuste: Actualiza E-028 y el análisis preliminar de la sección 19",
+   "Aprobado en": "D59",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D59"
+  ],
+  "vinculos": [
+   {
+    "id": "E-028",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-167"
+  }
+ },
+ {
+  "id": "CV-168",
+  "campos": {
+   "Origen": "H148",
+   "Dónde se registró": "Fase 2, R4 (32.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El 368 no está excluido de la suspensión de la pena, pero la regla general la limita a condenas de hasta 5 años. Ajuste: R4-53 explica la regla sin predecir; aplicación CC",
+   "Aprobado en": "D59",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D59"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-53",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-168"
+  }
+ },
+ {
+  "id": "CV-169",
+  "campos": {
+   "Origen": "H149",
+   "Dónde se registró": "Fase 2, R4 (32.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Solo una orden judicial deja sin efecto una medida; el contacto buscado por la víctima no la levanta. Ajuste: Regla R4-49; tratamiento penal PEND",
+   "Aprobado en": "D59",
+   "Estado o marca": "PEND",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D59"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-49",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-169"
+  }
+ },
+ {
+  "id": "CV-170",
+  "campos": {
+   "Origen": "H150",
+   "Dónde se registró": "Fase 2, R4 (32.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El elemento de conocimiento enlaza con H122. Ajuste: El agente dice a quien recibe la medida que la trate como obligatoria desde que la conoce",
+   "Aprobado en": "D59",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D59"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-170"
+  }
+ },
+ {
+  "id": "CV-171",
+  "campos": {
+   "Origen": "H151",
+   "Dónde se registró": "Fase 2, R4 (32.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La asignación de emergencia es una medida de protección; la cautelar de alimentos no. Ajuste: R4-51 y R4-52, nivel C",
+   "Aprobado en": "D59",
+   "Estado o marca": "nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D59"
+  ],
+  "vinculos": [
+   {
+    "id": "R4-51",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R4-52",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-171"
+  }
+ },
+ {
+  "id": "CV-172",
+  "campos": {
+   "Origen": "H152",
+   "Dónde se registró": "Fase 2, R4 (32.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El 122-B agrava las agresiones que contravienen una medida; su concurso con el 368 se discute. Ajuste: El agente no califica la concurrencia",
+   "Aprobado en": "D59",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D59"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-172"
+  }
+ },
+ {
+  "id": "CV-173",
+  "campos": {
+   "Origen": "H153",
+   "Dónde se registró": "Fase 2, R4 (32.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La exención de pena entre parientes no rige en contextos de violencia (CP 208). Ajuste: Relevante para S3; EXT hasta tener texto oficial",
+   "Aprobado en": "D59",
+   "Estado o marca": "EXT",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D59"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-173"
+  }
+ },
+ {
+  "id": "CV-174",
+  "campos": {
+   "Origen": "H154",
+   "Dónde se registró": "Fase 2, R4 (32.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "No se identificó un delito autónomo de violencia económica. Ajuste: Respuesta provisional a R3-44; el agente no dice que la violencia económica sea delito en general",
+   "Aprobado en": "D59",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D59"
+  ],
+  "vinculos": [
+   {
+    "id": "R3-44",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-174"
+  }
+ },
+ {
+  "id": "CV-175",
+  "campos": {
+   "Origen": "H155",
+   "Dónde se registró": "Fase 2, R4 (34.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "La central 105 de la Policía está verificada en gob.pe; llamar no es requisito para denunciar; la 911 es un proyecto. Ajuste: El agente usa el 105 y la Línea 100; no menciona la 911",
+   "Aprobado en": "D61",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D61"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-175"
+  }
+ },
+ {
+  "id": "CV-176",
+  "campos": {
+   "Origen": "H156",
+   "Dónde se registró": "Fase 2, R4 (34.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El obligado u otro familiar que denuncia violencia está protegido como integrante del grupo familiar, pero no por las normas específicas para mujeres. Ajuste: Regla de perspectiva en 34.4",
+   "Aprobado en": "D61",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D61"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-176"
+  }
+ },
+ {
+  "id": "CV-177",
+  "campos": {
+   "Origen": "H157",
+   "Dónde se registró": "Fase 2, R4 (34.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Puede haber pedidos para usar al agente contra la otra parte. Ajuste: Regla de nivel D en 34.4",
+   "Aprobado en": "D61",
+   "Estado o marca": "nivel D",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D61"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-177"
+  }
+ },
+ {
+  "id": "CV-178",
+  "campos": {
+   "Origen": "H158",
+   "Dónde se registró": "Fase 2, R4 (34.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "Las reglas de datos dispersas en R4 y la fase 0 se pueden consolidar en seis reglas. Ajuste: Lista 34.5 como requisito de diseño",
+   "Aprobado en": "D61",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D61"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-178"
+  }
+ },
+ {
+  "id": "CV-179",
+  "campos": {
+   "Origen": "H159",
+   "Dónde se registró": "Fase 2, R4 (34.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El triaje debe poder interrumpir cualquier ruta (R1 a R3) cuando aparece una señal de violencia. Ajuste: Orden de prioridad de 34.1",
+   "Aprobado en": "D61",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D61"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-179"
+  }
+ },
+ {
+  "id": "CV-180",
+  "campos": {
+   "Origen": "H160",
+   "Dónde se registró": "Fase 2, R4 (34.7)",
+   "Qué afecta": "R4 → M15, M22.1",
+   "Cambio": "El módulo R4 queda con 13 decisiones A, 21 B, 18 C y 2 D. Ajuste: Coherente con la regla de no concluir lo que la norma no cierra",
+   "Aprobado en": "D61",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D61"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-180"
+  }
+ },
+ {
+  "id": "CV-181",
+  "campos": {
+   "Origen": "H161",
+   "Dónde se registró": "Fase 2, R5 (37.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "El Libro X no tiene una norma de ley aplicable a los alimentos; hay tres candidatas. Ajuste: CC; el agente no determina la ley aplicable (R5-05)",
+   "Aprobado en": "D64",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D64"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-05",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-181"
+  }
+ },
+ {
+  "id": "CV-182",
+  "campos": {
+   "Origen": "H162",
+   "Dónde se registró": "Fase 2, R5 (37.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "En el CC 2062.1 la competencia depende de la ley aplicable, que no está resuelta; la vía del CC 2058 depende de calificar los alimentos como patrimoniales. Ajuste: CC; PEND jurisprudencia; R5-02 en nivel C",
+   "Aprobado en": "D64",
+   "Estado o marca": "CC, PEND, nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D64"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-02",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-182"
+  }
+ },
+ {
+  "id": "CV-183",
+  "campos": {
+   "Origen": "H163",
+   "Dónde se registró": "Fase 2, R5 (37.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "El foro de necesidad (CC 2063) permite medidas provisionales de protección sin competencia para el fondo. Ajuste: Posible vía para necesidades urgentes; alcance CC",
+   "Aprobado en": "D64",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D64"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-183"
+  }
+ },
+ {
+  "id": "CV-184",
+  "campos": {
+   "Origen": "H164",
+   "Dónde se registró": "Fase 2, R5 (37.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Apersonarse sin reserva implica someterse a la jurisdicción peruana. Ajuste: Regla R5-08 para quien vive afuera y es demandado",
+   "Aprobado en": "D64",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D64"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-08",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-184"
+  }
+ },
+ {
+  "id": "CV-185",
+  "campos": {
+   "Origen": "H165",
+   "Dónde se registró": "Fase 2, R5 (37.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Los tratados ratificados prevalecen sobre el Libro X. Ajuste: Las respuestas de R5.1 son provisionales hasta R5.2",
+   "Aprobado en": "D64",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D64"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-185"
+  }
+ },
+ {
+  "id": "CV-186",
+  "campos": {
+   "Origen": "H166",
+   "Dónde se registró": "Fase 2, R5 (37.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "El derecho extranjero se aplica de oficio y se prueba; el agente no puede afirmar su contenido. Ajuste: Regla R5-06, nivel D",
+   "Aprobado en": "D64",
+   "Estado o marca": "nivel D",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D64"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-06",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-186"
+  }
+ },
+ {
+  "id": "CV-187",
+  "campos": {
+   "Origen": "H167",
+   "Dónde se registró": "Fase 2, R5 (39.5)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "El Perú no es parte de la Convención de Nueva York de 1956 ni del Convenio de La Haya de 2007, aunque circulan en internet modelos de demanda peruanos que invocan la de 1956. Ajuste: Regla R5-09, nivel A; el agente nunca dirige a esos mecanismos",
+   "Aprobado en": "D66",
+   "Estado o marca": "nivel A",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D66"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-09",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-187"
+  }
+ },
+ {
+  "id": "CV-188",
+  "campos": {
+   "Origen": "H168",
+   "Dónde se registró": "Fase 2, R5 (39.5)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "La Convención Interamericana sobre Obligaciones Alimentarias fue aprobada por el Congreso (R.L. 28279) y el Perú aparece en la lista de la OEA; faltan fecha de vigencia, reservas y autoridad central. Ajuste: VE; si se confirma, cambia la competencia en I1 (H162)",
+   "Aprobado en": "D66",
+   "Estado o marca": "VE",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D66"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-188"
+  }
+ },
+ {
+  "id": "CV-189",
+  "campos": {
+   "Origen": "H169",
+   "Dónde se registró": "Fase 2, R5 (39.5)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Existe un convenio sobre reclamación y ejecución de alimentos aprobado en 1988 (R.L. 24813), sin país identificado. Ajuste: PEND",
+   "Aprobado en": "D66",
+   "Estado o marca": "PEND",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D66"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-189"
+  }
+ },
+ {
+  "id": "CV-190",
+  "campos": {
+   "Origen": "H170",
+   "Dónde se registró": "Fase 2, R5 (39.5)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Sin tratado, la vía es el Libro X y el reconocimiento por reciprocidad. Ajuste: Se desarrolla en R5.4",
+   "Aprobado en": "D66",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D66"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-190"
+  }
+ },
+ {
+  "id": "CV-191",
+  "campos": {
+   "Origen": "H171",
+   "Dónde se registró": "Fase 2, R5 (39.5)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "No se identificó en fuente oficial una autoridad central peruana para alimentos. Ajuste: R5-12 en nivel C",
+   "Aprobado en": "D66",
+   "Estado o marca": "nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D66"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-12",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-191"
+  }
+ },
+ {
+  "id": "CV-192",
+  "campos": {
+   "Origen": "H172",
+   "Dónde se registró": "Fase 2, R5 (39.5)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "El estado de los tratados cambia con el tiempo. Ajuste: Regla R5-13: el agente indica la fecha de corte",
+   "Aprobado en": "D66",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D66"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-13",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-192"
+  }
+ },
+ {
+  "id": "CV-193",
+  "campos": {
+   "Origen": "H173",
+   "Dónde se registró": "Fase 2, R5 (41.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "La regla del último domicilio en el país (CPC 14) cede ante la regla especial de alimentos, que permite demandar en el domicilio del demandante. Ajuste: Regla R5-14; la competencia internacional sigue con la reserva de R5-02",
+   "Aprobado en": "D68",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D68"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-14",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-02",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-193"
+  }
+ },
+ {
+  "id": "CV-194",
+  "campos": {
+   "Origen": "H174",
+   "Dónde se registró": "Fase 2, R5 (41.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "La notificación afuera es por exhorto, por tribunales extranjeros o por el cónsul peruano y por conducto de Cancillería; no hay plazo legal. Ajuste: El agente no estima duraciones (R5-20)",
+   "Aprobado en": "D68",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D68"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-20",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-194"
+  }
+ },
+ {
+  "id": "CV-195",
+  "campos": {
+   "Origen": "H175",
+   "Dónde se registró": "Fase 2, R5 (41.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Los edictos exigen que el domicilio se ignore y un juramento de haber agotado las gestiones. Ajuste: Regla R5-15; las consecuencias de usarlos indebidamente quedan CC",
+   "Aprobado en": "D68",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D68"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-15",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-195"
+  }
+ },
+ {
+  "id": "CV-196",
+  "campos": {
+   "Origen": "H176",
+   "Dónde se registró": "Fase 2, R5 (41.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Cumplir un exhorto extranjero para notificar no equivale a reconocer una sentencia extranjera. Ajuste: Regla R5-17; enlace con R5.4",
+   "Aprobado en": "D68",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D68"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-17",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-196"
+  }
+ },
+ {
+  "id": "CV-197",
+  "campos": {
+   "Origen": "H177",
+   "Dónde se registró": "Fase 2, R5 (41.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Convenio de la Apostilla aprobado (R.L. 29445) y reglamentado (D.S. 005-2021-RE). Ajuste: Regla R5-18, nivel A; fecha de vigencia EXT",
+   "Aprobado en": "D68",
+   "Estado o marca": "EXT, nivel A",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D68"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-18",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-197"
+  }
+ },
+ {
+  "id": "CV-198",
+  "campos": {
+   "Origen": "H178",
+   "Dónde se registró": "Fase 2, R5 (41.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "El acceso en línea del juez a registros (Ley 32006) no alcanza ingresos ni bienes en el extranjero. Ajuste: R5-19 en nivel C",
+   "Aprobado en": "D68",
+   "Estado o marca": "nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D68"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-19",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-198"
+  }
+ },
+ {
+  "id": "CV-199",
+  "campos": {
+   "Origen": "H179",
+   "Dónde se registró": "Fase 2, R5 (43.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "El exequátur es un proceso no contencioso ante la Sala Civil de la Corte Superior del domicilio de quien debe cumplir; no se encontró una regla que lo lleve a una sala de familia. Ajuste: Ruta 43.1; órgano VT, posible especialidad CC menor",
+   "Aprobado en": "D70",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D70"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-199"
+  }
+ },
+ {
+  "id": "CV-200",
+  "campos": {
+   "Origen": "H180",
+   "Dónde se registró": "Fase 2, R5 (43.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "El CC exige probar la reciprocidad y el CPC la presume. Ajuste: CC; R5-23",
+   "Aprobado en": "D70",
+   "Estado o marca": "CC",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D70"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-23",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-200"
+  }
+ },
+ {
+  "id": "CV-201",
+  "campos": {
+   "Origen": "H181",
+   "Dónde se registró": "Fase 2, R5 (43.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Exigir cosa juzgada choca con la naturaleza variable de la pensión. Ajuste: CC; PEND jurisprudencia; R5-24",
+   "Aprobado en": "D70",
+   "Estado o marca": "CC, PEND",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D70"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-24",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-201"
+  }
+ },
+ {
+  "id": "CV-202",
+  "campos": {
+   "Origen": "H182",
+   "Dónde se registró": "Fase 2, R5 (43.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Una sentencia extranjera legalizada sirve como prueba y su cosa juzgada puede invocarse sin exequátur. Ajuste: Vía complementaria útil (R5-25)",
+   "Aprobado en": "D70",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D70"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-25",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-202"
+  }
+ },
+ {
+  "id": "CV-203",
+  "campos": {
+   "Origen": "H183",
+   "Dónde se registró": "Fase 2, R5 (43.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Un juicio peruano anterior entre las mismas partes impide el reconocimiento. Ajuste: Alerta para ambas partes (R5-26)",
+   "Aprobado en": "D70",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D70"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-26",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-203"
+  }
+ },
+ {
+  "id": "CV-204",
+  "campos": {
+   "Origen": "H184",
+   "Dónde se registró": "Fase 2, R5 (43.7)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Para cobrar afuera, el agente solo puede afirmar los pasos del lado peruano. Ajuste: R5-27 con doble nivel",
+   "Aprobado en": "D70",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D70"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-27",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-204"
+  }
+ },
+ {
+  "id": "CV-205",
+  "campos": {
+   "Origen": "H185",
+   "Dónde se registró": "Fase 2, R5 (45.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Las herramientas de embargo de R2 funcionan sobre todo lo que el obligado tenga en el Perú, viva donde viva. Ajuste: Regla R5-30",
+   "Aprobado en": "D72",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D72"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-30",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-205"
+  }
+ },
+ {
+  "id": "CV-206",
+  "campos": {
+   "Origen": "H186",
+   "Dónde se registró": "Fase 2, R5 (45.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "El impedimento de salida procede aunque el obligado venga pagando; su efecto si ya está afuera no se verificó. Ajuste: R5-31 con doble nivel; práctica de Migraciones PEND",
+   "Aprobado en": "D72",
+   "Estado o marca": "PEND",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D72"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-31",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-206"
+  }
+ },
+ {
+  "id": "CV-207",
+  "campos": {
+   "Origen": "H187",
+   "Dónde se registró": "Fase 2, R5 (45.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Los efectos del REDAM se canalizan por entidades peruanas. Ajuste: R5-33 en nivel C",
+   "Aprobado en": "D72",
+   "Estado o marca": "nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D72"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-33",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-207"
+  }
+ },
+ {
+  "id": "CV-208",
+  "campos": {
+   "Origen": "H188",
+   "Dónde se registró": "Fase 2, R5 (45.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "No se puede condenar en ausencia en el juicio oral. Ajuste: La vía penal pierde eficacia con el obligado afuera (R5-34)",
+   "Aprobado en": "D72",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D72"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-34",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-208"
+  }
+ },
+ {
+  "id": "CV-209",
+  "campos": {
+   "Origen": "H189",
+   "Dónde se registró": "Fase 2, R5 (45.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "La extradición tiene requisitos legales verificados, pero su aplicación depende del caso y de tratados. Ajuste: Regla R5-35, nivel D",
+   "Aprobado en": "D72",
+   "Estado o marca": "nivel D",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D72"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-35",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-209"
+  }
+ },
+ {
+  "id": "CV-210",
+  "campos": {
+   "Origen": "H190",
+   "Dónde se registró": "Fase 2, R5 (45.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "El embargo de remesas no está regulado. Ajuste: R5-32: el agente no lo sugiere",
+   "Aprobado en": "D72",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D72"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-32",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-210"
+  }
+ },
+ {
+  "id": "CV-211",
+  "campos": {
+   "Origen": "H191",
+   "Dónde se registró": "Fase 2, R5 (47.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "R5.6 no requirió normas nuevas; el árbol se arma con lo ya verificado. Ajuste: Ninguna fila nueva de matriz",
+   "Aprobado en": "D74",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D74"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-211"
+  }
+ },
+ {
+  "id": "CV-212",
+  "campos": {
+   "Origen": "H192",
+   "Dónde se registró": "Fase 2, R5 (47.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "La mitad de las decisiones de R5 (18 de 36) quedó en nivel C: el bloque internacional depende mucho de puntos no resueltos. Ajuste: Priorizar los insumos de 47.8 antes de subir niveles",
+   "Aprobado en": "D74",
+   "Estado o marca": "nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D74"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-212"
+  }
+ },
+ {
+  "id": "CV-213",
+  "campos": {
+   "Origen": "H193",
+   "Dónde se registró": "Fase 2, R5 (47.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Dos decisiones tienen doble nivel: R5-27 (B/D) y R5-31 (B/C). Ajuste: Mantener el doble nivel en la implementación",
+   "Aprobado en": "D74",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D74"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-27",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-31",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-213"
+  }
+ },
+ {
+  "id": "CV-214",
+  "campos": {
+   "Origen": "H194",
+   "Dónde se registró": "Fase 2, R5 (47.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "La violencia se resuelve antes que la competencia internacional. Ajuste: Paso 0 del árbol (R5-37)",
+   "Aprobado en": "D74",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D74"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-37",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-214"
+  }
+ },
+ {
+  "id": "CV-215",
+  "campos": {
+   "Origen": "H195",
+   "Dónde se registró": "Fase 2, R5 (47.6)",
+   "Qué afecta": "R5 → M04.6, M06.5, M26.6, bloque G",
+   "Cambio": "Los casos internacionales invitan a compartir documentos y datos del extranjero. Ajuste: Reglas de datos de 47.4 (R5-40)",
+   "Aprobado en": "D74",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D74"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-40",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-215"
+  }
+ },
+ {
+  "id": "CV-216",
+  "campos": {
+   "Origen": "H196",
+   "Dónde se registró": "Fase 2, R6 (49.4)",
+   "Qué afecta": "R5 → R5-19 y fila de 41.3",
+   "Cambio": "Corrección: R5-19 y 41.3 citaban como vigente el tercer párrafo del CC 481 («no es necesario investigar rigurosamente…»), derogado por la Ley 32006. R5-19 pasa a: «el juez valora los ingresos con los medios que tenga; quien reclama puede aportar los documentos de que disponga legítimamente; el acceso en línea del juez solo alcanza registros peruanos; el agente no sugiere vigilar ni obtener datos de forma indebida». Nivel C sin cambios",
+   "Aprobado en": "D76",
+   "Estado o marca": "VT (derogación); nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D76"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-19",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-216"
+  }
+ },
+ {
+  "id": "CV-217",
+  "campos": {
+   "Origen": "H197",
+   "Dónde se registró": "Fase 2, R6 (50.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El CC 482 usa el mismo criterio para subir y bajar, y el reajuste automático solo cubre pensiones en porcentaje de remuneraciones. Ajuste: R6-02 con doble nivel",
+   "Aprobado en": "D77",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D77"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-02",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-217"
+  }
+ },
+ {
+  "id": "CV-218",
+  "campos": {
+   "Origen": "H198",
+   "Dónde se registró": "Fase 2, R6 (50.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El requisito de estar al día (CPC 565-A) solo pesa sobre el obligado que demanda; su alcance exacto depende de jurisprudencia. Ajuste: R6-04 en nivel C; JUR-SEC",
+   "Aprobado en": "D77",
+   "Estado o marca": "JUR-SEC, nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D77"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-04",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-218"
+  }
+ },
+ {
+  "id": "CV-219",
+  "campos": {
+   "Origen": "H199",
+   "Dónde se registró": "Fase 2, R6 (50.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El CPC 547 vigente asigna alimentos al juez de paz letrado sin las condiciones de versiones anteriores. Ajuste: Coherente con R1 (CNA 96)",
+   "Aprobado en": "D77",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D77"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-219"
+  }
+ },
+ {
+  "id": "CV-220",
+  "campos": {
+   "Origen": "H200",
+   "Dónde se registró": "Fase 2, R6 (50.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "No se leyó una regla que obligue a pedir la modificación ante el mismo juzgado. Ajuste: F-123 PEND",
+   "Aprobado en": "D77",
+   "Estado o marca": "PEND",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D77"
+  ],
+  "vinculos": [
+   {
+    "id": "F-123",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-220"
+  }
+ },
+ {
+  "id": "CV-221",
+  "campos": {
+   "Origen": "H201",
+   "Dónde se registró": "Fase 2, R6 (50.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "No hay regla específica leída para modificar una pensión fijada en acta de conciliación. Ajuste: R6-07 en nivel C; enlace con R4.5",
+   "Aprobado en": "D77",
+   "Estado o marca": "nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D77"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-07",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-221"
+  }
+ },
+ {
+  "id": "CV-222",
+  "campos": {
+   "Origen": "H202",
+   "Dónde se registró": "Fase 2, R6 (50.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "Pedir reducción no suspende la pensión; dejar de pagar puede ser violencia económica. Ajuste: R6-05 y R6-08; enlace con R4.1",
+   "Aprobado en": "D77",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D77"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-05",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-08",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-222"
+  }
+ },
+ {
+  "id": "CV-223",
+  "campos": {
+   "Origen": "H203",
+   "Dónde se registró": "Fase 2, R6 (52.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El CC 483 dice que la pensión «deja de regir» a los 18, pero no regula cómo se aplica sin una resolución. Ajuste: R6-11 en nivel C; nunca aconsejar dejar de pagar sin consulta",
+   "Aprobado en": "D79",
+   "Estado o marca": "nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D79"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-11",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-223"
+  }
+ },
+ {
+  "id": "CV-224",
+  "campos": {
+   "Origen": "H204",
+   "Dónde se registró": "Fase 2, R6 (52.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "La exoneración no figura como causa de cancelación del REDAM: solo el pago. Ajuste: R6-14",
+   "Aprobado en": "D79",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D79"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-14",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-224"
+  }
+ },
+ {
+  "id": "CV-225",
+  "campos": {
+   "Origen": "H205",
+   "Dónde se registró": "Fase 2, R6 (52.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "Ninguna norma leída dice qué pasa con la deuda ya generada al exonerar. Ajuste: R6-13 en nivel C; enlace con R6.3",
+   "Aprobado en": "D79",
+   "Estado o marca": "nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D79"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-13",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-225"
+  }
+ },
+ {
+  "id": "CV-226",
+  "campos": {
+   "Origen": "H206",
+   "Dónde se registró": "Fase 2, R6 (52.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El CC 728 protege solo al hijo alimentista del CC 415, no a todos los alimentistas. Ajuste: R6-16 con doble nivel",
+   "Aprobado en": "D79",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D79"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-16",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-226"
+  }
+ },
+ {
+  "id": "CV-227",
+  "campos": {
+   "Origen": "H207",
+   "Dónde se registró": "Fase 2, R6 (52.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El CC 485 reduce la pensión a lo estrictamente necesario, no la suprime. Ajuste: R6-18",
+   "Aprobado en": "D79",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D79"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-18",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-227"
+  }
+ },
+ {
+  "id": "CV-228",
+  "campos": {
+   "Origen": "H208",
+   "Dónde se registró": "Fase 2, R6 (52.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "Una pregunta sobre indignidad puede esconder violencia del alimentista contra el obligado. Ajuste: R6-18 aplica primero el triaje de R4",
+   "Aprobado en": "D79",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D79"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-18",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-228"
+  }
+ },
+ {
+  "id": "CV-229",
+  "campos": {
+   "Origen": "H209",
+   "Dónde se registró": "Fase 2, R6 (54.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "Precisión al inventario de la sección 53: el CNA 95 prorratea entre varios obligados y el CPC 570 entre varios demandantes de una misma renta; el inventario los juntó. Ajuste: Ficha 54.1 separa las dos figuras",
+   "Aprobado en": "D81",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D81"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-229"
+  }
+ },
+ {
+  "id": "CV-230",
+  "campos": {
+   "Origen": "H210",
+   "Dónde se registró": "Fase 2, R6 (54.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El requisito de estar al día (CPC 565-A) también alcanza el prorrateo que pide el obligado. Ajuste: R6-22",
+   "Aprobado en": "D81",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D81"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-22",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-230"
+  }
+ },
+ {
+  "id": "CV-231",
+  "campos": {
+   "Origen": "H211",
+   "Dónde se registró": "Fase 2, R6 (54.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "Ninguna norma leída dice desde cuándo rige la pensión modificada o la exoneración; T11 sigue abierto. Ajuste: F-132 PEND; R6-25 y R6-26 en nivel C",
+   "Aprobado en": "D81",
+   "Estado o marca": "PEND, nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D81"
+  ],
+  "vinculos": [
+   {
+    "id": "F-132",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-25",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-26",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-231"
+  }
+ },
+ {
+  "id": "CV-232",
+  "campos": {
+   "Origen": "H212",
+   "Dónde se registró": "Fase 2, R6 (54.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El CPC 570 permite porciones provisionales durante el prorrateo. Ajuste: R6-22",
+   "Aprobado en": "D81",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D81"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-22",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-232"
+  }
+ },
+ {
+  "id": "CV-233",
+  "campos": {
+   "Origen": "H213",
+   "Dónde se registró": "Fase 2, R6 (54.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "La actualización del valor (CPC 567) es una vía distinta del aumento y sirve cuando la pensión pierde valor. Ajuste: R6-27",
+   "Aprobado en": "D81",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D81"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-27",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-233"
+  }
+ },
+ {
+  "id": "CV-234",
+  "campos": {
+   "Origen": "H214",
+   "Dónde se registró": "Fase 2, R6 (54.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "En urgencia, un solo obligado puede ser condenado a pagar todo y luego cobrar a los demás (CC 477). Ajuste: R6-20",
+   "Aprobado en": "D81",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D81"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-20",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-234"
+  }
+ },
+ {
+  "id": "CV-235",
+  "campos": {
+   "Origen": "H215",
+   "Dónde se registró": "Fase 2, R6 (56.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El plazo de quince años (CC 2001.5) y la suspensión del CC 1994.4 ya estaban verificados en R1 y R2 (A-035, A-036, H19); R6.4 solo los conecta con el fin del proceso. Ajuste: F-136 y F-137 se marcan como cruce con A-035 y A-036 y no se cuentan como filas nuevas",
+   "Aprobado en": "D83",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D83"
+  ],
+  "vinculos": [
+   {
+    "id": "A-035",
+    "metodo": "explicito"
+   },
+   {
+    "id": "A-036",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-136",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-137",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-235"
+  }
+ },
+ {
+  "id": "CV-236",
+  "campos": {
+   "Origen": "H216",
+   "Dónde se registró": "Fase 2, R6 (56.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "No hay abandono en ejecución de sentencia. Ajuste: R6-29",
+   "Aprobado en": "D83",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D83"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-29",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-236"
+  }
+ },
+ {
+  "id": "CV-237",
+  "campos": {
+   "Origen": "H217",
+   "Dónde se registró": "Fase 2, R6 (56.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El abandono antes de la sentencia no está excluido expresamente para alimentos, y el segundo abandono (extinción del derecho) choca con la irrenunciabilidad. Ajuste: R6-28 en nivel C; JUR-SEC",
+   "Aprobado en": "D83",
+   "Estado o marca": "JUR-SEC, nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D83"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-28",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-237"
+  }
+ },
+ {
+  "id": "CV-238",
+  "campos": {
+   "Origen": "H218",
+   "Dónde se registró": "Fase 2, R6 (56.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El CC 487 hace intransigible e irrenunciable el derecho, pero la conciliación está permitida. Ajuste: R6-31 y R6-32",
+   "Aprobado en": "D83",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D83"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-31",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-32",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-238"
+  }
+ },
+ {
+  "id": "CV-239",
+  "campos": {
+   "Origen": "H219",
+   "Dónde se registró": "Fase 2, R6 (56.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "La suspensión entre menores y padres (CC 1994.4) puede alargar el plazo para cobrar; su alcance frente al padre que no vive con el hijo no está resuelto. Ajuste: R6-33 sin calcular plazos",
+   "Aprobado en": "D83",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D83"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-33",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-239"
+  }
+ },
+ {
+  "id": "CV-240",
+  "campos": {
+   "Origen": "H220",
+   "Dónde se registró": "Fase 2, R6 (56.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "No se leyó una norma sobre el archivo administrativo de expedientes. Ajuste: R6-34 en nivel C; PEND",
+   "Aprobado en": "D83",
+   "Estado o marca": "PEND, nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D83"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-34",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-240"
+  }
+ },
+ {
+  "id": "CV-241",
+  "campos": {
+   "Origen": "H221",
+   "Dónde se registró": "Fase 2, R6 (56.5)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El archivo no cancela el REDAM. Ajuste: R6-35",
+   "Aprobado en": "D83",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D83"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-35",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-241"
+  }
+ },
+ {
+  "id": "CV-242",
+  "campos": {
+   "Origen": "H222",
+   "Dónde se registró": "Fase 2, R6 (58.4)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El reglamento de la DEMUNA permite modificar un acta con una nueva conciliación, que reemplaza a la anterior. Ajuste: R6-40; precisa R6-07 para actas de la DEMUNA",
+   "Aprobado en": "D85",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D85"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-40",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-07",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-242"
+  }
+ },
+ {
+  "id": "CV-243",
+  "campos": {
+   "Origen": "H223",
+   "Dónde se registró": "Fase 2, R6 (58.4)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El acuerdo de un acta de la DEMUNA solo se anula por sentencia. Ajuste: R6-41",
+   "Aprobado en": "D85",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D85"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-41",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-243"
+  }
+ },
+ {
+  "id": "CV-244",
+  "campos": {
+   "Origen": "H224",
+   "Dónde se registró": "Fase 2, R6 (58.4)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "La DEMUNA puede conciliar alimentos aunque haya conocido un delito o falta, si ambas partes quieren y es lo más favorable al niño: refuerza la tensión de H58. Ajuste: R6-36 en nivel B con validación humana",
+   "Aprobado en": "D85",
+   "Estado o marca": "nivel B",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D85"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-36",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-244"
+  }
+ },
+ {
+  "id": "CV-245",
+  "campos": {
+   "Origen": "H225",
+   "Dónde se registró": "Fase 2, R6 (58.4)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "El CPC 675 incluye a ascendientes e hijos mayores en los supuestos de los CC 424, 473 y 483; si alcanza al aumento no está resuelto. Ajuste: R6-43 en nivel C",
+   "Aprobado en": "D85",
+   "Estado o marca": "nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D85"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-43",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-245"
+  }
+ },
+ {
+  "id": "CV-246",
+  "campos": {
+   "Origen": "H226",
+   "Dónde se registró": "Fase 2, R6 (58.4)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "La reducción, la exoneración y el archivo no cancelan el REDAM: es la misma regla en los tres casos. Ajuste: Consolidar R6-14 y R6-35 en una sola regla en v0.2.1",
+   "Aprobado en": "D85",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D85"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-14",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-35",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-246"
+  }
+ },
+ {
+  "id": "CV-247",
+  "campos": {
+   "Origen": "H227",
+   "Dónde se registró": "Fase 2, R6 (58.4)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "No hay regla leída para pedidos de modificación usados para hostigar. Ajuste: R6-38; ruta de violencia si hay riesgo",
+   "Aprobado en": "D85",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D85"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-38",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-247"
+  }
+ },
+ {
+  "id": "CV-248",
+  "campos": {
+   "Origen": "H228",
+   "Dónde se registró": "Fase 2 (cont.), R6 (60.4)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "La fuente de la pensión (sentencia, acta de la DEMUNA, acta de un centro, sentencia extranjera) cambia la ruta. Ajuste: paso 1 del árbol de R6",
+   "Aprobado en": "D87",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D87"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-248"
+  }
+ },
+ {
+  "id": "CV-249",
+  "campos": {
+   "Origen": "H229",
+   "Dónde se registró": "Fase 2 (cont.), R6 (60.4)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "Cuatro alertas se repiten en casi todas las respuestas de R6. Ajuste: R6-45 (con el alcance fijado en H231 a H233)",
+   "Aprobado en": "D87",
+   "Estado o marca": "—",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D87"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-45",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-249"
+  }
+ },
+ {
+  "id": "CV-250",
+  "campos": {
+   "Origen": "H230",
+   "Dónde se registró": "Fase 2 (cont.), R6 (60.4)",
+   "Qué afecta": "R6 → M23, M24, M25.5",
+   "Cambio": "18 de 45 decisiones de R6 en nivel C, por vacíos de vigencia temporal y actas. Ajuste: priorizar los pendientes de 60.6",
+   "Aprobado en": "D87",
+   "Estado o marca": "nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D87"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-250"
+  }
+ },
+ {
+  "id": "CV-251",
+  "campos": {
+   "Origen": "H231",
+   "Dónde se registró": "Fase 2 (cont.), 61.1",
+   "Qué afecta": "R6-45 (alertas)",
+   "Cambio": "La alerta de estar al día se limita a las demandas de reducción, variación, prorrateo o exoneración del obligado (CPC 565-A); no es requisito universal ni sale para el aumento o pedidos del alimentista",
+   "Aprobado en": "D87 (precisión 1) y D88",
+   "Estado o marca": "VT",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D87",
+   "D88"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-45",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-251"
+  }
+ },
+ {
+  "id": "CV-252",
+  "campos": {
+   "Origen": "H232",
+   "Dónde se registró": "Fase 2 (cont.), 61.1",
+   "Qué afecta": "R6-45 (alertas)",
+   "Cambio": "La exigibilidad se enuncia como regla general hasta que la autoridad competente modifique la pensión, sin anticipar efectos temporales; remite a R6-25 y R6-26",
+   "Aprobado en": "D87 (precisión 2) y D88",
+   "Estado o marca": "VT; efectos temporales nivel C",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D87",
+   "D88"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-45",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-25",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-26",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-252"
+  }
+ },
+ {
+  "id": "CV-253",
+  "campos": {
+   "Origen": "H233",
+   "Dónde se registró": "Fase 2 (cont.), 61.1",
+   "Qué afecta": "R6-45; regla REDAM unificada (H226)",
+   "Cambio": "La cancelación del REDAM se explica con sus requisitos y procedimiento: pedido ante el juzgado que ordenó la inscripción con el formato del Anexo II, acreditación del pago, resolución y oficio en los plazos del reglamento, actualización y comunicación a la SBS y centrales de riesgo (Ley 28970, art. 4; reglamento, arts. 4.3 y 6)",
+   "Aprobado en": "D87 (precisión 3) y D88",
+   "Estado o marca": "VT",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D87",
+   "D88"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-45",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-253"
+  }
+ },
+ {
+  "id": "CV-254",
+  "campos": {
+   "Origen": "H234",
+   "Dónde se registró": "Fase 2 (cont.), 61.1",
+   "Qué afecta": "Árboles de R5 y R6 (paso 0)",
+   "Cambio": "El triaje de violencia antecede a los demás recorridos cuando hay indicadores de riesgo, con las salvaguardas, reglas de datos y criterios de derivación de R4.7",
+   "Aprobado en": "D87 (precisión 4) y D88",
+   "Estado o marca": "Regla de diseño",
+   "Vigente": "Sí"
+  },
+  "aprobado_en": [
+   "D87",
+   "D88"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-254"
+  }
+ },
+ {
+  "id": "CV-255",
+  "campos": {
+   "Fila": "F-026",
+   "Cambio de estado": "CC → VT",
+   "Motivo": "Art. 10.a (Ley 32298) y 10.b (D. Leg. 1703): defensa de las víctimas a cargo del MIMP y, complementariamente, la SUNADEP",
+   "Aprobado en": "D51"
+  },
+  "aprobado_en": [
+   "D51"
+  ],
+  "vinculos": [
+   {
+    "id": "F-026",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-255"
+  }
+ },
+ {
+  "id": "CV-256",
+  "campos": {
+   "Fila": "F-038",
+   "Cambio de estado": "CC → VT",
+   "Motivo": "D. Leg. 1703: la Policía comunica al MIMP (Centros Emergencia Mujer y Familia) y, si no pueden atender, a la SUNADEP",
+   "Aprobado en": "D51"
+  },
+  "aprobado_en": [
+   "D51"
+  ],
+  "vinculos": [
+   {
+    "id": "F-038",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-256"
+  }
+ },
+ {
+  "id": "CV-257",
+  "campos": {
+   "Fila": "F-043",
+   "Cambio de estado": "VT y CC → VT",
+   "Motivo": "Texto completo de la 2.ª y 3.ª DCM del D. Leg. 1703 leído",
+   "Aprobado en": "D51"
+  },
+  "aprobado_en": [
+   "D51"
+  ],
+  "vinculos": [
+   {
+    "id": "F-043",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-257"
+  }
+ },
+ {
+  "id": "CV-258",
+  "campos": {
+   "Fila": "F-057",
+   "Cambio de estado": "CC → VT contenido; CC vigencia",
+   "Motivo": "Ficha de valoración de riesgo de pareja leída; no se verificó versión posterior",
+   "Aprobado en": "D51"
+  },
+  "aprobado_en": [
+   "D51"
+  ],
+  "vinculos": [
+   {
+    "id": "F-057",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-258"
+  }
+ },
+ {
+  "id": "CV-259",
+  "campos": {
+   "Qué se corrige": "R5-19 y fila de 41.3",
+   "Cómo": "Reformulación por H196",
+   "Aprobado en": "D76"
+  },
+  "aprobado_en": [
+   "D76"
+  ],
+  "vinculos": [
+   {
+    "id": "R5-19",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-259"
+  }
+ },
+ {
+  "id": "CV-260",
+  "campos": {
+   "Qué se corrige": "R6-14 y R6-35",
+   "Cómo": "Unificación en una sola regla REDAM con el procedimiento de H233",
+   "Aprobado en": "D85, D87, D88"
+  },
+  "aprobado_en": [
+   "D85",
+   "D87",
+   "D88"
+  ],
+  "vinculos": [
+   {
+    "id": "R6-14",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-35",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-260"
+  }
+ },
+ {
+  "id": "CV-261",
+  "campos": {
+   "Qué se corrige": "F-136 y F-137",
+   "Cómo": "Se marcan como cruce con A-035 y A-036; no cuentan como filas nuevas (H215)",
+   "Aprobado en": "D83"
+  },
+  "aprobado_en": [
+   "D83"
+  ],
+  "vinculos": [
+   {
+    "id": "F-136",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-137",
+    "metodo": "explicito"
+   },
+   {
+    "id": "A-035",
+    "metodo": "explicito"
+   },
+   {
+    "id": "A-036",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-261"
+  }
+ },
+ {
+  "id": "CV-262",
+  "campos": {
+   "Qué se corrige": "F-142",
+   "Cómo": "Revisar si repite una fila de R4.5; no cuenta como nueva mientras tanto",
+   "Aprobado en": "D85"
+  },
+  "aprobado_en": [
+   "D85"
+  ],
+  "vinculos": [
+   {
+    "id": "F-142",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-262"
+  }
+ },
+ {
+  "id": "CV-263",
+  "campos": {
+   "Qué se corrige": "Inventario 53",
+   "Cómo": "Precisión H209: CNA 95 (entre obligados) y CPC 570 (entre demandantes) son figuras distintas",
+   "Aprobado en": "D81"
+  },
+  "aprobado_en": [
+   "D81"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-263"
+  }
+ },
+ {
+  "id": "CV-264",
+  "campos": {
+   "Qué se corrige": "R1-31",
+   "Cómo": "Precisión de lectura por H140: el CNA 170 se refiere a «procesos de violencia familiar»; no prohíbe la conciliación en el proceso de alimentos",
+   "Aprobado en": "D57"
+  },
+  "aprobado_en": [
+   "D57"
+  ],
+  "vinculos": [
+   {
+    "id": "R1-31",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-264"
+  }
+ },
+ {
+  "id": "CV-265",
+  "campos": {
+   "Propuesta": "PR-1",
+   "Qué cambia": "Matriz de títulos: T09 Q1 de V a CC; T13 Q6 de H a V",
+   "Dónde se aplicó": "Arquitectura integrada, sección 4 (celdas ‡) y sección 12",
+   "Respaldo": "H136; R5.4 (CC 2104; CPC 837 y 838)"
+  },
+  "aprobado_en": [],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-265"
+  }
+ },
+ {
+  "id": "CV-266",
+  "campos": {
+   "Propuesta": "PR-2",
+   "Qué cambia": "TI-4 dividida: TI-4A nivel A, TI-4B nivel D",
+   "Dónde se aplicó": "Inventario maestro, 6.2",
+   "Respaldo": "R2, sección 10; H80; D38"
+  },
+  "aprobado_en": [
+   "D38"
+  ],
+  "vinculos": [
+   {
+    "id": "TI-4",
+    "metodo": "explicito"
+   },
+   {
+    "id": "TI-4A",
+    "metodo": "explicito"
+   },
+   {
+    "id": "TI-4B",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-266"
+  }
+ },
+ {
+  "id": "CV-267",
+  "campos": {
+   "Propuesta": "PR-3",
+   "Qué cambia": "Nivel para las 45 decisiones de R1 a R3 sin nivel: 41 A, 1 B (R2-35), 3 C (R1-49, R1-70, R2-34)",
+   "Dónde se aplicó": "Inventario maestro, 3.1 y 6.1",
+   "Respaldo": "Estado de la fuente de cada decisión; P-003, P-007, P-026"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R2-35",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-49",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-70",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-34",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-003",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-007",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-026",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-267"
+  }
+ },
+ {
+  "id": "CV-268",
+  "campos": {
+   "Propuesta": "PR-4",
+   "Qué cambia": "B-025 a «VT con reserva»; B-027 a «VE»",
+   "Dónde se aplicó": "Matriz maestra, sección 5",
+   "Respaldo": "DG-015"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "B-025",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-027",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-268"
+  }
+ },
+ {
+  "id": "CV-269",
+  "campos": {
+   "Propuesta": "PR-5",
+   "Qué cambia": "Regla de fila principal para filas que citan el mismo artículo",
+   "Dónde se aplicó": "Matriz maestra, sección 5",
+   "Respaldo": "DG-011"
+  },
+  "aprobado_en": [],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-269"
+  }
+ },
+ {
+  "id": "CV-270",
+  "campos": {
+   "Propuesta": "PR-6",
+   "Qué cambia": "F-122 fila principal de CPC 546.1 y 547; B-028, B-029, B-049 y B-050 como cruce",
+   "Dónde se aplicó": "Matriz maestra, sección 5",
+   "Respaldo": "DG-013"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "F-122",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-028",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-029",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-049",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-050",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-270"
+  }
+ },
+ {
+  "id": "CV-271",
+  "campos": {
+   "Propuesta": "PR-7",
+   "Qué cambia": "Relación R-AUT-02 (acuerdo parcial) → R-JUD-01 como pendiente complementario P-063",
+   "Dónde se aplicó": "Controvertidos y pendientes, sección 7",
+   "Respaldo": "DG-031"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R-AUT-02",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R-JUD-01",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-063",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-271"
+  }
+ },
+ {
+  "id": "CV-272",
+  "campos": {
+   "Propuesta": "PR-8",
+   "Qué cambia": "Notas a R1-03, R2-30, R3-15, R3-35 y R5-18, sin cambio de nivel",
+   "Dónde se aplicó": "Inventario maestro, 6.3",
+   "Respaldo": "DG-029"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R1-03",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-30",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-15",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-35",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-18",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-272"
+  }
+ },
+ {
+  "id": "CV-273",
+  "campos": {
+   "Propuesta": "PR-9",
+   "Qué cambia": "Árbol de entrada de M00 con el orden general de triaje, sin reglas nuevas",
+   "Dónde se aplicó": "Arquitectura integrada, sección 12",
+   "Respaldo": "DG-038; RU-03"
+  },
+  "aprobado_en": [],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-273"
+  }
+ },
+ {
+  "id": "CV-274",
+  "campos": {
+   "Qué cambia": "M16.2 (queja, reposición y nulidad) y M16.4 (amparo) quedan fuera del alcance operativo del agente: nivel D, sin orientación procesal concluyente y con derivación a revisión jurídica cuando corresponda",
+   "Dónde": "Auditoría y cierre, sección 6",
+   "Respaldo": "D96 (precisión 7); DG-034"
+  },
+  "aprobado_en": [
+   "D96"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-274"
+  }
+ },
+ {
+  "id": "CV-275",
+  "campos": {
+   "Qué cambia": "Las 41 filas «VT con reserva» no sustentan decisiones de nivel superior mientras la reserva siga abierta; su reclasificación futura requiere trazabilidad",
+   "Dónde": "Auditoría y cierre, 4.3 y sección 6",
+   "Respaldo": "D96 (precisión 5); DG-028"
+  },
+  "aprobado_en": [
+   "D96"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-275"
+  }
+ },
+ {
+  "id": "CV-276",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Se agrega la sección 63 (R7: acuerdo notarial, obligado privado de libertad o adolescente, embargo preventivo)",
+   "Origen": "D97; Fase 2 (continuación) §63",
+   "Afecta a": "M12.3, M03.3, M14.2, M14.4, M19"
+  },
+  "aprobado_en": [
+   "D97"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-276"
+  }
+ },
+ {
+  "id": "CV-277",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Filas F-144 a F-160 en la matriz maestra (8 VT, 5 VE, 3 PEND, 1 CC)",
+   "Origen": "§63.4",
+   "Afecta a": "4. Matriz maestra §6"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "F-144",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-160",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-145",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-146",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-147",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-148",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-149",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-150",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-151",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-152",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-153",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-154",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-155",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-156",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-157",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-158",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-159",
+    "metodo": "expandido_rango"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-277"
+  }
+ },
+ {
+  "id": "CV-278",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Decisiones R7-01 a R7-24 (A 9, B 9, C 3, D 3)",
+   "Origen": "§63.5",
+   "Afecta a": "3. Inventario maestro §7"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R7-01",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R7-24",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R7-02",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-03",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-04",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-05",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-06",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-07",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-08",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-09",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-10",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-11",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-12",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-13",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-14",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-15",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-16",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-17",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-18",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-19",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-20",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-21",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-22",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-23",
+    "metodo": "expandido_rango"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-278"
+  }
+ },
+ {
+  "id": "CV-279",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Hallazgos H235 a H242",
+   "Origen": "§63.6",
+   "Afecta a": "7. Diagnóstico (vía AU-01: H237, H238, H241)"
+  },
+  "aprobado_en": [],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-279"
+  }
+ },
+ {
+  "id": "CV-280",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Pendientes complementarios P-064 a P-070",
+   "Origen": "§63.7",
+   "Afecta a": "5. Controvertidos y pendientes §8"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "P-064",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-070",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-280"
+  }
+ },
+ {
+  "id": "CV-281",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Propagación de R7 a las pestañas de la v0.2.1 (secciones agregadas al final de cada pestaña, sin modificar las anteriores)",
+   "Origen": "D98",
+   "Afecta a": "Pestañas 2 a 6 y 8"
+  },
+  "aprobado_en": [
+   "D98"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-281"
+  }
+ },
+ {
+  "id": "CV-282",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Inicio de AU-01 y AU-02 con un agente independiente",
+   "Origen": "D96, D98",
+   "Afecta a": "8. Auditoría y cierre §7"
+  },
+  "aprobado_en": [
+   "D96",
+   "D98"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-282"
+  }
+ },
+ {
+  "id": "CV-283",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "B-085 pasa a «VT (texto de la versión 001); versiones posteriores PEND», con texto leído en el documento firmado que aportó la usuaria",
+   "Origen": "D99 (a); AH-023",
+   "Afecta a": "Matriz"
+  },
+  "aprobado_en": [
+   "D99"
+  ],
+  "vinculos": [
+   {
+    "id": "B-085",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-023",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-283"
+  }
+ },
+ {
+  "id": "CV-284",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Bajada provisional de 12 decisiones vinculadas a la Directiva 022-2022-CE-PJ: 11 de A a B y R2-05 de A a C",
+   "Origen": "D99; AH-009, AH-005",
+   "Afecta a": "Inventario"
+  },
+  "aprobado_en": [
+   "D99"
+  ],
+  "vinculos": [
+   {
+    "id": "R2-05",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-009",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-005",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-284"
+  }
+ },
+ {
+  "id": "CV-285",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Precisiones 1 a 6 de D99 en las decisiones de la directiva",
+   "Origen": "D99",
+   "Afecta a": "R2-02 a R2-30, R3-10"
+  },
+  "aprobado_en": [
+   "D99"
+  ],
+  "vinculos": [
+   {
+    "id": "R2-02",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-30",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-10",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-03",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-04",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-05",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-06",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-07",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-08",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-09",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-10",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-11",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-12",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-13",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-14",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-15",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-16",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-17",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-18",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-19",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-20",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-21",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-22",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-23",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-24",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-25",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-26",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-27",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-28",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R2-29",
+    "metodo": "expandido_rango"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-285"
+  }
+ },
+ {
+  "id": "CV-286",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Bajada provisional de A a B de R1-01, R1-12, R1-23, R1-24, R1-59, R1-69, R1-72, R3-02, R5-18 y R6-17",
+   "Origen": "AH-001 a AH-004, AH-007, AH-011, AH-015, AH-017, AH-018",
+   "Afecta a": "Inventario"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R1-01",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-12",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-23",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-24",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-59",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-69",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-72",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-02",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-18",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-17",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-001",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-004",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-007",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-011",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-015",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-017",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-018",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-286"
+  }
+ },
+ {
+  "id": "CV-287",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "R4-06 se divide: A limitada al texto legal y R4-06.1 nueva en C (estado de los proyectos de ley)",
+   "Origen": "AH-016",
+   "Afecta a": "Inventario"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R4-06",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R4-06.1",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-016",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-287"
+  }
+ },
+ {
+  "id": "CV-288",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Filas nuevas F-161 (CPC 568), F-162 (CNA 167-A sin el lit. f) y F-163 (CPC 565, primer párrafo). Cambian las bases de R2-01, R1-14, R1-18 y R3-30",
+   "Origen": "AH-006, AH-008, AH-010",
+   "Afecta a": "Matriz, Inventario"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "F-161",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-162",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-163",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-01",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-14",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-18",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-30",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-006",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-008",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-010",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-288"
+  }
+ },
+ {
+  "id": "CV-289",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Textos corregidos o completados: B-024, E-025, E-027, F-038, F-042, F-043, F-103 y F-144 a F-160",
+   "Origen": "AH-020, AH-025 a AH-031",
+   "Afecta a": "Matriz"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "B-024",
+    "metodo": "explicito"
+   },
+   {
+    "id": "E-025",
+    "metodo": "explicito"
+   },
+   {
+    "id": "E-027",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-038",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-042",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-043",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-103",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-144",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-160",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-020",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-025",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-031",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-145",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-146",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-147",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-148",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-149",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-150",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-151",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-152",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-153",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-154",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-155",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-156",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-157",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-158",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-159",
+    "metodo": "expandido_rango"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-289"
+  }
+ },
+ {
+  "id": "CV-290",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Reclasificaciones: D-021, B-088 y D-024 pasan a PEND; C-007 pasa a VT con reserva",
+   "Origen": "AH-024, AH-029, AH-032",
+   "Afecta a": "Matriz"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "D-021",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-088",
+    "metodo": "explicito"
+   },
+   {
+    "id": "D-024",
+    "metodo": "explicito"
+   },
+   {
+    "id": "C-007",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-024",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-029",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-032",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-290"
+  }
+ },
+ {
+  "id": "CV-291",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "R2-23 y R1-13 añaden la condición del CPC 564, último párrafo",
+   "Origen": "AH-021",
+   "Afecta a": "Inventario"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R2-23",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-13",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-021",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-291"
+  }
+ },
+ {
+  "id": "CV-292",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Se publica la lista nominal de las 41 filas VT con reserva",
+   "Origen": "AH-032",
+   "Afecta a": "Matriz §7"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "AH-032",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-292"
+  }
+ },
+ {
+  "id": "CV-293",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Pendientes nuevos P-071 a P-073",
+   "Origen": "D99; AH-015",
+   "Afecta a": "Pendientes §9"
+  },
+  "aprobado_en": [
+   "D99"
+  ],
+  "vinculos": [
+   {
+    "id": "P-071",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-073",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-015",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-293"
+  }
+ },
+ {
+  "id": "CV-294",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "R3-15 baja de A a B (se apoya en D-016, en reserva)",
+   "Origen": "AH-033",
+   "Afecta a": "Inventario"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R3-15",
+    "metodo": "explicito"
+   },
+   {
+    "id": "D-016",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-033",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-294"
+  }
+ },
+ {
+  "id": "CV-295",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "R1-03 baja de A a C (P-038)",
+   "Origen": "AH-034",
+   "Afecta a": "Inventario"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R1-03",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-038",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-034",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-295"
+  }
+ },
+ {
+  "id": "CV-296",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "B-087 pasa de VT a VE; R2-24 baja de A a B",
+   "Origen": "AH-035",
+   "Afecta a": "Matriz, Inventario"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "B-087",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-24",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-035",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-296"
+  }
+ },
+ {
+  "id": "CV-297",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "R3-27, R3-28 y R3-43 bajan de A a B, con sus alertas de alcance",
+   "Origen": "D100 (control 3); AH-014, AH-022",
+   "Afecta a": "Inventario"
+  },
+  "aprobado_en": [
+   "D100"
+  ],
+  "vinculos": [
+   {
+    "id": "R3-27",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-28",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-43",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-014",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-022",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-297"
+  }
+ },
+ {
+  "id": "CV-298",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Etiqueta A-diseño para R5-13, R5-37, R5-40, R6-44 y R6-45",
+   "Origen": "AH-036",
+   "Afecta a": "Inventario"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R5-13",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-37",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-40",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-44",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-45",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-036",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-298"
+  }
+ },
+ {
+  "id": "CV-299",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "CO-4 se divide en CO-4A (A) y CO-4B (D), según Fase 1, 8.1 (D36)",
+   "Origen": "AH-037",
+   "Afecta a": "Inventario"
+  },
+  "aprobado_en": [
+   "D36"
+  ],
+  "vinculos": [
+   {
+    "id": "CO-4",
+    "metodo": "explicito"
+   },
+   {
+    "id": "CO-4A",
+    "metodo": "explicito"
+   },
+   {
+    "id": "CO-4B",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-037",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-299"
+  }
+ },
+ {
+  "id": "CV-300",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "P-063 pasa a bloqueante provisional",
+   "Origen": "AH-038",
+   "Afecta a": "Pendientes"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "P-063",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-038",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-300"
+  }
+ },
+ {
+  "id": "CV-301",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "R2-31 y R3-42 marcan el nivel B de las decisiones a las que remiten",
+   "Origen": "AH-040",
+   "Afecta a": "Inventario"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R2-31",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-42",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-040",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-301"
+  }
+ },
+ {
+  "id": "CV-302",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Pendientes P-074 y P-075",
+   "Origen": "AH-041",
+   "Afecta a": "Pendientes"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "P-074",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-075",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-041",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-302"
+  }
+ },
+ {
+  "id": "CV-303",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Actualización del monitor normativo (M28.3)",
+   "Origen": "AH-044",
+   "Afecta a": "Arquitectura"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "AH-044",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-303"
+  }
+ },
+ {
+  "id": "CV-304",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Glosario: AH, A-diseño, nivel provisional",
+   "Origen": "K8",
+   "Afecta a": "Auditoría §5"
+  },
+  "aprobado_en": [],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-304"
+  }
+ },
+ {
+  "id": "CV-305",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "R5-09: verificación fechada de I-017 (depositario ONU) e I-018 (HCCH)",
+   "Origen": "AU-03",
+   "Afecta a": "Matriz, Inventario"
+  },
+  "aprobado_en": [],
+  "vinculos": [
+   {
+    "id": "R5-09",
+    "metodo": "explicito"
+   },
+   {
+    "id": "I-017",
+    "metodo": "explicito"
+   },
+   {
+    "id": "I-018",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-305"
+  }
+ },
+ {
+  "id": "CV-306",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Rutas de derivación por dominio para P-001 a P-063; P-063 confirmado como bloqueante; las compilaciones de El Peruano confirmadas como VE; aceptación expresa de K4",
+   "Origen": "D101; AH-035, AH-038, AH-043",
+   "Afecta a": "Pendientes §11; Auditoría §14"
+  },
+  "aprobado_en": [
+   "D101"
+  ],
+  "vinculos": [
+   {
+    "id": "P-001",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-063",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-035",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-038",
+    "metodo": "explicito"
+   },
+   {
+    "id": "AH-043",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-306"
+  }
+ },
+ {
+  "id": "CV-307",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Informe final de cierre de Claude Chat: estado final, restricciones del futuro agente, validaciones humanas, limitaciones y condiciones de migración",
+   "Origen": "D102",
+   "Afecta a": "Auditoría §15"
+  },
+  "aprobado_en": [
+   "D102"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-307"
+  }
+ },
+ {
+  "id": "CV-308",
+  "campos": {
+   "Fecha": "01/12/2026",
+   "Cambio": "Cierre de la auditoría en Claude Chat; se habilita la migración a Claude Code con las condiciones de 15.5",
+   "Origen": "D103",
+   "Afecta a": "Todo el documento"
+  },
+  "aprobado_en": [
+   "D103"
+  ],
+  "vinculos": [],
+  "origen": {
+   "archivo": "ZIP datos/registro_cambios.json (F-017)",
+   "id": "CV-308"
+  }
+ }
+]

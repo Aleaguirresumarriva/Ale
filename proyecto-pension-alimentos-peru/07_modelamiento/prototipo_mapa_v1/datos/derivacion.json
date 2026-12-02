@@ -1,0 +1,143 @@
+[
+ {
+  "id": "DER-01",
+  "dominio": "Civil y familia (25)",
+  "pendientes": [
+   "P-007",
+   "P-008",
+   "P-010",
+   "P-011",
+   "P-012",
+   "P-013",
+   "P-014",
+   "P-015",
+   "P-019",
+   "P-020",
+   "P-021",
+   "P-025",
+   "P-026",
+   "P-027",
+   "P-028",
+   "P-029",
+   "P-030",
+   "P-031",
+   "P-038",
+   "P-039",
+   "P-052",
+   "P-055",
+   "P-061",
+   "P-062",
+   "P-063"
+  ],
+  "ruta_derivacion": "Revisión jurídica: abogado o defensa pública",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T316",
+   "seccion": "5. Registro único de controvertidos y pendientes (C5) > 11. Rutas de derivación de P-001 a P-063 (D101, CV-306)"
+  }
+ },
+ {
+  "id": "DER-02",
+  "dominio": "Penal (9)",
+  "pendientes": [
+   "P-002",
+   "P-004",
+   "P-009",
+   "P-035",
+   "P-036",
+   "P-037",
+   "P-042",
+   "P-047",
+   "P-054"
+  ],
+  "ruta_derivacion": "Abogado penal o defensa pública",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T316",
+   "seccion": "5. Registro único de controvertidos y pendientes (C5) > 11. Rutas de derivación de P-001 a P-063 (D101, CV-306)"
+  }
+ },
+ {
+  "id": "DER-03",
+  "dominio": "Violencia (9)",
+  "pendientes": [
+   "P-001",
+   "P-032",
+   "P-033",
+   "P-034",
+   "P-048",
+   "P-049",
+   "P-050",
+   "P-051",
+   "P-056"
+  ],
+  "ruta_derivacion": "Triaje de R4 y derivación a los servicios de protección registrados en R4",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T316",
+   "seccion": "5. Registro único de controvertidos y pendientes (C5) > 11. Rutas de derivación de P-001 a P-063 (D101, CV-306)"
+  }
+ },
+ {
+  "id": "DER-04",
+  "dominio": "Internacional (9)",
+  "pendientes": [
+   "P-005",
+   "P-016",
+   "P-017",
+   "P-018",
+   "P-041",
+   "P-043",
+   "P-044",
+   "P-045",
+   "P-046"
+  ],
+  "ruta_derivacion": "Revisión jurídica y autoridad competente según R5",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T316",
+   "seccion": "5. Registro único de controvertidos y pendientes (C5) > 11. Rutas de derivación de P-001 a P-063 (D101, CV-306)"
+  }
+ },
+ {
+  "id": "DER-05",
+  "dominio": "REDAM y ejecución (7)",
+  "pendientes": [
+   "P-003",
+   "P-006",
+   "P-022",
+   "P-023",
+   "P-024",
+   "P-040",
+   "P-053"
+  ],
+  "ruta_derivacion": "Juzgado del proceso",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T316",
+   "seccion": "5. Registro único de controvertidos y pendientes (C5) > 11. Rutas de derivación de P-001 a P-063 (D101, CV-306)"
+  }
+ },
+ {
+  "id": "DER-06",
+  "dominio": "Interno (4)",
+  "pendientes": [
+   "P-057",
+   "P-058",
+   "P-059",
+   "P-060"
+  ],
+  "ruta_derivacion": "No se deriva al usuario: lo resuelve el equipo de Juztina, y el agente no responde sobre el punto",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T316",
+   "seccion": "5. Registro único de controvertidos y pendientes (C5) > 11. Rutas de derivación de P-001 a P-063 (D101, CV-306)"
+  }
+ }
+]

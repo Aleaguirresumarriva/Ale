@@ -1,0 +1,40 @@
+{
+ "niveles": [
+  {
+   "clave": "A_juridica",
+   "etiqueta": "A jurídica",
+   "texto": "Se afirma como regla, con fuente y fecha de corte."
+  },
+  {
+   "clave": "A_diseno",
+   "etiqueta": "A-diseño",
+   "texto": "Gobierna el comportamiento del agente; nunca se presenta como norma."
+  },
+  {
+   "clave": "B",
+   "etiqueta": "B",
+   "texto": "Orienta y alerta; la respuesta concluyente requiere revisión humana."
+  },
+  {
+   "clave": "C",
+   "etiqueta": "C",
+   "texto": "Orienta con alerta explícita de controversia, sin conclusión."
+  },
+  {
+   "clave": "D",
+   "etiqueta": "D",
+   "texto": "No responde el fondo; deriva según la tabla por dominio."
+  }
+ ],
+ "estados_fuente": {
+  "VT": "Verificado en el texto oficial",
+  "VT-RES": "VT con reserva: no sostiene decisiones A (CV-275)",
+  "VE": "Verificado en fuente oficial distinta de SPIJ",
+  "CC": "Controvertido",
+  "EXT": "Extractos o fuente no oficial",
+  "PEND": "No leído",
+  "NC": "No consultado",
+  "PL": "Proyecto de ley"
+ },
+ "origen": "ZIP README.md (F-001), secciones «Niveles del agente» y «Estados de fuente»"
+}

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "R1",
+  "nombre": "Proceso judicial de alimentos",
+  "cubre_v021": "M13 (núcleo), M06, M07, M14.1, M11, M16, M03",
+  "n_decisiones_tabla": "72",
+  "cierre": "D36 y D37",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T287",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2",
+   "id": "R1"
+  }
+ },
+ {
+  "id": "R2",
+  "nombre": "Ejecución y cobro",
+  "cubre_v021": "M17, M18, M19, M25.1–25.2",
+  "n_decisiones_tabla": "36",
+  "cierre": "D40",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T287",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2",
+   "id": "R2"
+  }
+ },
+ {
+  "id": "R3",
+  "nombre": "REDAM y vía penal",
+  "cubre_v021": "M20, M21, M22, M25.3–25.4",
+  "n_decisiones_tabla": "46",
+  "cierre": "D45 y D46",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T287",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2",
+   "id": "R3"
+  }
+ },
+ {
+  "id": "R4",
+  "nombre": "Violencia y mecanismos de protección",
+  "cubre_v021": "M15, M22.1",
+  "n_decisiones_tabla": "54",
+  "cierre": "D61",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T287",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2",
+   "id": "R4"
+  }
+ },
+ {
+  "id": "R5",
+  "nombre": "Ámbito internacional",
+  "cubre_v021": "M04.6, M06.5, M26.6, bloque G",
+  "n_decisiones_tabla": "40",
+  "cierre": "D74",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T287",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2",
+   "id": "R5"
+  }
+ },
+ {
+  "id": "R6",
+  "nombre": "Dinámica: modificación, exoneración, extinción y archivo",
+  "cubre_v021": "M23, M24, M25.5",
+  "n_decisiones_tabla": "45",
+  "cierre": "D87",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T287",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2",
+   "id": "R6"
+  }
+ },
+ {
+  "id": "R7",
+  "nombre": "Supuestos especiales (remanentes de cobertura)",
+  "cubre_v021": "M12.3, M08, M17, M01.3, M06, M07, M19, M21, M03.3, M20, M14.2, M14.4",
+  "n_decisiones_tabla": "24",
+  "cierre": "D98",
+  "nota": "R7 no es una ruta nueva: son supuestos que cruzan las rutas existentes (C3 §7).",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T297",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)"
+  }
+ },
+ {
+  "id": "F1",
+  "nombre": "Fase 1: módulos estructurales y capa operativa",
+  "cubre_v021": "M04, M05, M17, M02, M27",
+  "n_decisiones_tabla": "22 cuestiones (ver MIG-006)",
+  "cierre": "D31 y siguientes",
+  "nota": "Agrupación del prototipo para las cuestiones CO, TI, FI y OP; no es un módulo de ruta de la fuente.",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T290",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 3. Decisiones del agente > 3.2 Cuestiones de los módulos estructurales (fase 1)"
+  }
+ }
+]

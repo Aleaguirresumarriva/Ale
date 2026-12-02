@@ -1,0 +1,119 @@
+[
+ {
+  "id": "K1",
+  "criterio": "C1 a C8 aprobados",
+  "estado_paso5": "Cumplido",
+  "evidencia": "C1 a C7 por D88 a D94; C8 por D96",
+  "estado_final_D101": "Cumplido",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T348",
+   "seccion": "8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5)",
+   "estado_final": "T350"
+  }
+ },
+ {
+  "id": "K2",
+  "criterio": "Ninguna decisión del agente sin nivel",
+  "estado_paso5": "Cumplido",
+  "evidencia": "318 decisiones con nivel; CO-4 corregida (CV-299); R4-06.1 en C",
+  "estado_final_D101": "Cumplido",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T348",
+   "seccion": "8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5)",
+   "estado_final": "T350"
+  }
+ },
+ {
+  "id": "K3",
+  "criterio": "Cada fila no VT plena vinculada a un pendiente o en reserva permanente",
+  "estado_paso5": "Cumplido",
+  "evidencia": "41 filas en reserva publicadas (Matriz §7.3); VE, NC y PL en P-055; PEND, CC y EXT en sus pendientes o en P-074 y P-075",
+  "estado_final_D101": "Cumplido",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T348",
+   "seccion": "8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5)",
+   "estado_final": "T350"
+  }
+ },
+ {
+  "id": "K4",
+  "criterio": "Cada punto crítico con validación jurídica o aceptación expresa de seguir en B",
+  "estado_paso5": "Pendiente",
+  "evidencia": "P-001 a P-006 están en B o menos (11.3); falta la validación o la aceptación expresa",
+  "estado_final_D101": "Cumplido por aceptación expresa (D101). La validación del equipo legal queda como pendiente residual",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T348",
+   "seccion": "8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5)",
+   "estado_final": "T350"
+  }
+ },
+ {
+  "id": "K5",
+  "criterio": "Cada vacío investigado o fuera de alcance, con comportamiento definido",
+  "estado_paso5": "Cumplido",
+  "evidencia": "R7 investigado (D98); queja, reposición, nulidad y amparo en nivel D con derivación (CV-274)",
+  "estado_final_D101": "Cumplido",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T348",
+   "seccion": "8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5)",
+   "estado_final": "T350"
+  }
+ },
+ {
+  "id": "K6",
+  "criterio": "Pendientes complementarios listados, con dónde buscarlos, y no bloqueantes",
+  "estado_paso5": "Cumplido con una condición",
+  "evidencia": "33 complementarios con fuente o derivación; falta fijar la clase de P-063 (D101)",
+  "estado_final_D101": "Cumplido (P-063 clasificado)",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T348",
+   "seccion": "8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5)",
+   "estado_final": "T350"
+  }
+ },
+ {
+  "id": "K7",
+  "criterio": "Fecha de corte declarada y plan de actualización",
+  "estado_paso5": "Cumplido",
+  "evidencia": "Corte 01/12/2026; monitor M28.3 actualizado (11.4); cotejo integral en SPIJ antes de producción",
+  "estado_final_D101": "Cumplido",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T348",
+   "seccion": "8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5)",
+   "estado_final": "T350"
+  }
+ },
+ {
+  "id": "K8",
+  "criterio": "Glosario de códigos y guía de lectura",
+  "estado_paso5": "Cumplido",
+  "evidencia": "Glosario de la sección 5, ampliado con AH, A-diseño y nivel provisional (CV-304)",
+  "estado_final_D101": "Cumplido",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T348",
+   "seccion": "8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5)",
+   "estado_final": "T350"
+  }
+ },
+ {
+  "id": "K9",
+  "criterio": "La auditoría no deja errores críticos abiertos",
+  "estado_paso5": "Pendiente",
+  "evidencia": "No hay decisiones A sobre fuentes no verificadas. Siguen abiertos para el equipo legal seis hallazgos de impacto alto, con medida provisional (AH-001, 002, 003, 005, 007 y 011), y AH-043 (rutas de derivación de P-001 a P-063), que D96 exige para el cierre",
+  "estado_final_D101": "Cumplido con medidas provisionales. No quedan decisiones A sobre fuentes sin verificar, y cada controversia tiene nivel, restricción y derivación. Seis hallazgos de impacto alto siguen abiertos para el equipo legal, con bajada provisional vigente (AH-001, 002, 003, 005, 007 y 011). El cierre definitivo de esos hallazgos corresponde al equipo legal (D96)",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T348",
+   "seccion": "8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5)",
+   "estado_final": "T350"
+  }
+ }
+]

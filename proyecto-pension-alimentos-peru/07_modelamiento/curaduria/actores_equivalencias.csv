@@ -1,0 +1,50 @@
+token_literal,actor_procesal,perspectiva,estado,nota
+Ambas,,Ambas partes,propuesta,La decisión se dirige a las dos perspectivas
+Quien cobra,,Lado alimentista,propuesta,
+Quien reclama alimentos,,Lado alimentista,propuesta,
+"Quien reclama alimentos, viva donde viva",,Lado alimentista,propuesta,
+Quien recibe alimentos,,Lado alimentista,propuesta,
+Alimentista,Parte: alimentista,Lado alimentista,propuesta,
+Al,,Lado alimentista,propuesta,Abreviatura de la columna «Persp.» de T258 (R7); lectura propuesta como «alimentista»
+Gestante,Parte: alimentista,Lado alimentista,propuesta,
+"Niña, niño o adolescente",,Lado alimentista,propuesta,R4: persona que parece menor de edad (34.4)
+Quien pide protección,,Lado víctima o protegido,propuesta,R4
+Quien paga,,Lado obligado,propuesta,
+Obligado,Parte: obligado,Lado obligado,propuesta,
+Obligados,Parte: obligado,Lado obligado,propuesta,
+Ob,,Lado obligado,propuesta,Abreviatura de la columna «Persp.» de T258 (R7); lectura propuesta como «obligado»
+Quien es denunciado,,Lado denunciado,propuesta,R4
+Quien la recibe,,Lado denunciado,propuesta,R4-24 a R4-30: quien recibió una medida de protección
+Quien recibe la medida,,Lado denunciado,propuesta,R4
+Demandante,Parte: demandante,,propuesta,No se asigna perspectiva: en R6 el demandante puede ser el obligado
+Demandado,Parte: demandado,,propuesta,No se asigna perspectiva por la misma razón
+Ejecutante,Parte: ejecutante,,propuesta,
+Partes,Partes,Ambas partes,propuesta,
+Acreedor,Parte: alimentista,Lado alimentista,propuesta,
+Acreedores,Parte: alimentista,Lado alimentista,propuesta,
+Representante,Parte: representante,,propuesta,
+Actor civil,Parte: actor civil,,propuesta,Proceso penal
+Juez,Órgano jurisdiccional,,propuesta,
+Juzgado,Órgano jurisdiccional,,propuesta,
+Juez de familia,Órgano jurisdiccional,,propuesta,
+Juez civil,Órgano jurisdiccional,,propuesta,
+Juez penal,Órgano jurisdiccional,,propuesta,
+Superior,Órgano jurisdiccional,,propuesta,Instancia superior
+Corte Suprema,Órgano jurisdiccional,,propuesta,
+Secretario,Auxiliar jurisdiccional,,propuesta,
+Especialista legal,Auxiliar jurisdiccional,,propuesta,
+Auxiliar,Auxiliar jurisdiccional,,propuesta,
+Equipo técnico,Auxiliar jurisdiccional,,propuesta,Equipo multidisciplinario del juzgado
+Fiscal,Ministerio Público,,propuesta,
+REDAM,Registro o entidad pública,,propuesta,
+Registro,Registro o entidad pública,,propuesta,
+Entidades,Registro o entidad pública,,propuesta,
+Estado,Registro o entidad pública,,propuesta,
+Banco,Tercero obligado a colaborar,,propuesta,
+Empleador,Tercero obligado a colaborar,,propuesta,
+Empleador o pagador,Tercero obligado a colaborar,,propuesta,
+Tercero retenedor,Tercero obligado a colaborar,,propuesta,
+Depositario,Tercero obligado a colaborar,,propuesta,
+Tercero,Tercero,Tercero,propuesta,R4: tercero que denuncia (34.4)
+Terceros,Tercero,,propuesta,
+Profesional,,Profesional que consulta,propuesta,R4-46: fuera del alcance (nivel D)

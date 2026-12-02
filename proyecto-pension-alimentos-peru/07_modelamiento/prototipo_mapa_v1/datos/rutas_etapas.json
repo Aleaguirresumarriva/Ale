@@ -1,0 +1,1636 @@
+[
+ {
+  "id": "RE-001",
+  "ruta": "R-AUT-01",
+  "etapa": "R7.S1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-01",
+    "fila": "B-041",
+    "mod_fila": "M05, M17 / R-EJE-01, R-EJE-02, R-AUT-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-002",
+  "ruta": "R-AUT-02",
+  "etapa": "R4.1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R4-10",
+    "fila": "F-005",
+    "mod_fila": "M09 / R-AUT-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R4-10",
+    "fila": "F-014",
+    "mod_fila": "M09 / R-AUT-02, R-VIO-01"
+   }
+  ],
+  "n_evidencias": 2,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-003",
+  "ruta": "R-AUT-02",
+  "etapa": "R4.5",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R4-41",
+    "fila": "F-005",
+    "mod_fila": "M09 / R-AUT-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R4-41",
+    "fila": "F-014",
+    "mod_fila": "M09 / R-AUT-02, R-VIO-01"
+   }
+  ],
+  "n_evidencias": 2,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-004",
+  "ruta": "R-AUT-03",
+  "etapa": "R7.S3",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M03.3",
+    "fila": "C-033",
+    "mod_fila": "M03.3, M10; R-AUT-03"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-005",
+  "ruta": "R-CAU-01",
+  "etapa": "R1.3",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.4",
+    "fila": "B-007",
+    "mod_fila": "M13.4, M14.1 / R-JUD-01, R-CAU-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-006",
+  "ruta": "R-CAU-01",
+  "etapa": "R1.5",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M14.1",
+    "fila": "B-007",
+    "mod_fila": "M13.4, M14.1 / R-JUD-01, R-CAU-01"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M14.1",
+    "fila": "B-040",
+    "mod_fila": "M14.1 / R-CAU-01"
+   }
+  ],
+  "n_evidencias": 2,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-007",
+  "ruta": "R-CAU-01",
+  "etapa": "R3.1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-02",
+    "fila": "D-013",
+    "mod_fila": "M20.1 / R-EJE-05, R-CAU-01, R-EJE-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-008",
+  "ruta": "R-CAU-02",
+  "etapa": "R2.5",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-20",
+    "fila": "B-039",
+    "mod_fila": "M19 / R-EJE-04, R-CAU-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-009",
+  "ruta": "R-CAU-02",
+  "etapa": "R7.S2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-07",
+    "fila": "B-039",
+    "mod_fila": "M19 / R-EJE-04, R-CAU-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-010",
+  "ruta": "R-CAU-02",
+  "etapa": "R7.S4",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-21",
+    "fila": "B-039",
+    "mod_fila": "M19 / R-EJE-04, R-CAU-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-011",
+  "ruta": "R-EJE-01",
+  "etapa": "R2.3",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-13",
+    "fila": "B-035",
+    "mod_fila": "M17.2, M17.3 / R-EJE-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-012",
+  "ruta": "R-EJE-01",
+  "etapa": "R2.6",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-29",
+    "fila": "B-035",
+    "mod_fila": "M17.2, M17.3 / R-EJE-01"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-32",
+    "fila": "D-022",
+    "mod_fila": "M17.3, M25.1 / R-EJE-01, R-FIN-01"
+   }
+  ],
+  "n_evidencias": 2,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-013",
+  "ruta": "R-EJE-01",
+  "etapa": "R3.3",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-15",
+    "fila": "D-022",
+    "mod_fila": "M17.3, M25.1 / R-EJE-01, R-FIN-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-014",
+  "ruta": "R-EJE-01",
+  "etapa": "R7.S1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-01",
+    "fila": "B-041",
+    "mod_fila": "M05, M17 / R-EJE-01, R-EJE-02, R-AUT-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-015",
+  "ruta": "R-EJE-02",
+  "etapa": "R3.1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-02",
+    "fila": "D-013",
+    "mod_fila": "M20.1 / R-EJE-05, R-CAU-01, R-EJE-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-016",
+  "ruta": "R-EJE-02",
+  "etapa": "R7.S1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-01",
+    "fila": "B-041",
+    "mod_fila": "M05, M17 / R-EJE-01, R-EJE-02, R-AUT-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-017",
+  "ruta": "R-EJE-03",
+  "etapa": "R1.8",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.7",
+    "fila": "B-010",
+    "mod_fila": "M13.7, M16.1, M18.1 / R-JUD-01, R-IMP-01, R-EJE-03"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-018",
+  "ruta": "R-EJE-03",
+  "etapa": "R2.2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-01",
+    "fila": "B-010",
+    "mod_fila": "M13.7, M16.1, M18.1 / R-JUD-01, R-IMP-01, R-EJE-03"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-10",
+    "fila": "A-035",
+    "mod_fila": "M01.5, M18 / R-EJE-03"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-10",
+    "fila": "A-036",
+    "mod_fila": "M01.5 / R-EJE-03"
+   }
+  ],
+  "n_evidencias": 3,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-019",
+  "ruta": "R-EJE-03",
+  "etapa": "R2.3",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-14",
+    "fila": "B-036",
+    "mod_fila": "M18.4 / R-EJE-03"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-020",
+  "ruta": "R-EJE-03",
+  "etapa": "R2.7",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-35",
+    "fila": "D-023",
+    "mod_fila": "M18.5 / R-EJE-03, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-021",
+  "ruta": "R-EJE-03",
+  "etapa": "R3.C:Cruce",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-46",
+    "fila": "D-023",
+    "mod_fila": "M18.5 / R-EJE-03, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-022",
+  "ruta": "R-EJE-04",
+  "etapa": "R2.5",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-20",
+    "fila": "B-039",
+    "mod_fila": "M19 / R-EJE-04, R-CAU-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-023",
+  "ruta": "R-EJE-04",
+  "etapa": "R3.3",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-12",
+    "fila": "D-007",
+    "mod_fila": "M20.3, M19 / R-EJE-04, R-EJE-05"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-12",
+    "fila": "D-009",
+    "mod_fila": "M19 / R-EJE-04"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-12",
+    "fila": "D-019",
+    "mod_fila": "M19 / R-EJE-04"
+   }
+  ],
+  "n_evidencias": 3,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-024",
+  "ruta": "R-EJE-04",
+  "etapa": "R7.S2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-07",
+    "fila": "B-039",
+    "mod_fila": "M19 / R-EJE-04, R-CAU-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-025",
+  "ruta": "R-EJE-04",
+  "etapa": "R7.S4",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-21",
+    "fila": "B-039",
+    "mod_fila": "M19 / R-EJE-04, R-CAU-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-026",
+  "ruta": "R-EJE-05",
+  "etapa": "R3.1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-01",
+    "fila": "D-001",
+    "mod_fila": "M20.1 / R-EJE-05"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-02",
+    "fila": "D-013",
+    "mod_fila": "M20.1 / R-EJE-05, R-CAU-01, R-EJE-02"
+   }
+  ],
+  "n_evidencias": 2,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-027",
+  "ruta": "R-EJE-05",
+  "etapa": "R3.2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-05",
+    "fila": "D-004",
+    "mod_fila": "M20.2, M21 / R-EJE-05, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-05",
+    "fila": "D-015",
+    "mod_fila": "M20.2, M25.1 / R-EJE-05, R-FIN-01"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-06",
+    "fila": "D-014",
+    "mod_fila": "M20.2 / R-EJE-05"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-06",
+    "fila": "D-020",
+    "mod_fila": "M20.2 / R-EJE-05"
+   }
+  ],
+  "n_evidencias": 4,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-028",
+  "ruta": "R-EJE-05",
+  "etapa": "R3.3",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-11",
+    "fila": "D-002",
+    "mod_fila": "M20 / R-EJE-05"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-11",
+    "fila": "D-003",
+    "mod_fila": "M20 / R-EJE-05"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-11",
+    "fila": "D-005",
+    "mod_fila": "M20.3 / R-EJE-05"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-12",
+    "fila": "D-006",
+    "mod_fila": "M20.3 / R-EJE-05"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-12",
+    "fila": "D-007",
+    "mod_fila": "M20.3, M19 / R-EJE-04, R-EJE-05"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-12",
+    "fila": "D-017",
+    "mod_fila": "M20.3 / R-EJE-05"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-13",
+    "fila": "D-010",
+    "mod_fila": "M20.3, M25 / R-EJE-05, R-FIN-01"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-13",
+    "fila": "D-018",
+    "mod_fila": "M20.3 / R-EJE-05"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-15",
+    "fila": "D-015",
+    "mod_fila": "M20.2, M25.1 / R-EJE-05, R-FIN-01"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-15",
+    "fila": "D-016",
+    "mod_fila": "M20.2, M20.4 / R-EJE-05"
+   }
+  ],
+  "n_evidencias": 10,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-029",
+  "ruta": "R-EJE-05",
+  "etapa": "R3.6",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-30",
+    "fila": "D-004",
+    "mod_fila": "M20.2, M21 / R-EJE-05, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-030",
+  "ruta": "R-EJE-05",
+  "etapa": "R7.S1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-02",
+    "fila": "D-001",
+    "mod_fila": "M20.1 / R-EJE-05"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-031",
+  "ruta": "R-EJE-05",
+  "etapa": "R7.S3",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-15",
+    "fila": "D-001",
+    "mod_fila": "M20.1 / R-EJE-05"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-032",
+  "ruta": "R-FIL-02",
+  "etapa": "R1.11",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M02.5",
+    "fila": "A-046",
+    "mod_fila": "M02.4, M02.5 / R-FIL-02, R-FIL-03"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-033",
+  "ruta": "R-FIL-02",
+  "etapa": "R1.2",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.2",
+    "fila": "A-052",
+    "mod_fila": "M02.4, M04, M13.2 / R-FIL-02, R-FIL-03"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-034",
+  "ruta": "R-FIL-03",
+  "etapa": "R1.11",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M04.4",
+    "fila": "A-056",
+    "mod_fila": "M02.5, M04.4 / R-FIL-03, R-JUD-03"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M02.5",
+    "fila": "A-045",
+    "mod_fila": "M02.4, M02.5 / R-FIL-03"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M02.5",
+    "fila": "A-046",
+    "mod_fila": "M02.4, M02.5 / R-FIL-02, R-FIL-03"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M02.5",
+    "fila": "A-051",
+    "mod_fila": "M02.5 / R-FIL-03"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M02.5",
+    "fila": "A-056",
+    "mod_fila": "M02.5, M04.4 / R-FIL-03, R-JUD-03"
+   }
+  ],
+  "n_evidencias": 5,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-035",
+  "ruta": "R-FIL-03",
+  "etapa": "R1.2",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.2",
+    "fila": "A-052",
+    "mod_fila": "M02.4, M04, M13.2 / R-FIL-02, R-FIL-03"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-036",
+  "ruta": "R-FIL-04",
+  "etapa": "R1.11",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M02.5",
+    "fila": "A-016",
+    "mod_fila": "M02.5 / R-FIL-04"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-037",
+  "ruta": "R-FIN-01",
+  "etapa": "R2.6",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-32",
+    "fila": "D-022",
+    "mod_fila": "M17.3, M25.1 / R-EJE-01, R-FIN-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-038",
+  "ruta": "R-FIN-01",
+  "etapa": "R3.2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-05",
+    "fila": "D-015",
+    "mod_fila": "M20.2, M25.1 / R-EJE-05, R-FIN-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-039",
+  "ruta": "R-FIN-01",
+  "etapa": "R3.3",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-13",
+    "fila": "D-010",
+    "mod_fila": "M20.3, M25 / R-EJE-05, R-FIN-01"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-15",
+    "fila": "D-015",
+    "mod_fila": "M20.2, M25.1 / R-EJE-05, R-FIN-01"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-15",
+    "fila": "D-022",
+    "mod_fila": "M17.3, M25.1 / R-EJE-01, R-FIN-01"
+   }
+  ],
+  "n_evidencias": 3,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-040",
+  "ruta": "R-IMP-01",
+  "etapa": "R1.8",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.7",
+    "fila": "B-010",
+    "mod_fila": "M13.7, M16.1, M18.1 / R-JUD-01, R-IMP-01, R-EJE-03"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-041",
+  "ruta": "R-IMP-01",
+  "etapa": "R2.2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-01",
+    "fila": "B-010",
+    "mod_fila": "M13.7, M16.1, M18.1 / R-JUD-01, R-IMP-01, R-EJE-03"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-042",
+  "ruta": "R-JUD-01",
+  "etapa": "R1.2",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.3",
+    "fila": "B-006",
+    "mod_fila": "M13.3 / R-JUD-01"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.2",
+    "fila": "B-004",
+    "mod_fila": "M13.2 / R-JUD-01"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.2",
+    "fila": "B-005",
+    "mod_fila": "M13.2 / R-JUD-01"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.2",
+    "fila": "B-031",
+    "mod_fila": "M13.2, M27 / R-JUD-01"
+   }
+  ],
+  "n_evidencias": 4,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-043",
+  "ruta": "R-JUD-01",
+  "etapa": "R1.3",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.4",
+    "fila": "B-007",
+    "mod_fila": "M13.4, M14.1 / R-JUD-01, R-CAU-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-044",
+  "ruta": "R-JUD-01",
+  "etapa": "R1.4",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.5",
+    "fila": "B-008",
+    "mod_fila": "M13.5, M03.5 / R-JUD-01"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.5",
+    "fila": "B-033",
+    "mod_fila": "M13.5 / R-JUD-01"
+   }
+  ],
+  "n_evidencias": 2,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-045",
+  "ruta": "R-JUD-01",
+  "etapa": "R1.5",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M14.1",
+    "fila": "B-007",
+    "mod_fila": "M13.4, M14.1 / R-JUD-01, R-CAU-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-046",
+  "ruta": "R-JUD-01",
+  "etapa": "R1.6",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.6",
+    "fila": "B-009",
+    "mod_fila": "M13.6 / R-JUD-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-047",
+  "ruta": "R-JUD-01",
+  "etapa": "R1.8",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.7",
+    "fila": "B-010",
+    "mod_fila": "M13.7, M16.1, M18.1 / R-JUD-01, R-IMP-01, R-EJE-03"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.7",
+    "fila": "D-011",
+    "mod_fila": "M13.7 / R-JUD-01"
+   }
+  ],
+  "n_evidencias": 2,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-048",
+  "ruta": "R-JUD-01",
+  "etapa": "R2.2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-01",
+    "fila": "B-010",
+    "mod_fila": "M13.7, M16.1, M18.1 / R-JUD-01, R-IMP-01, R-EJE-03"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-049",
+  "ruta": "R-JUD-01",
+  "etapa": "R2.5",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-23",
+    "fila": "B-018",
+    "mod_fila": "M07.2 / R-JUD-01, R-MOD"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-050",
+  "ruta": "R-JUD-01",
+  "etapa": "R3.3",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-16",
+    "fila": "D-011",
+    "mod_fila": "M13.7 / R-JUD-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-051",
+  "ruta": "R-JUD-01",
+  "etapa": "R7.S2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-06",
+    "fila": "A-027",
+    "mod_fila": "M01.2 / R-JUD-01, R-MOD"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-052",
+  "ruta": "R-JUD-01",
+  "etapa": "R7.S4",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-20",
+    "fila": "B-031",
+    "mod_fila": "M13.2, M27 / R-JUD-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-053",
+  "ruta": "R-JUD-02",
+  "etapa": "R1.1",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.1",
+    "fila": "B-028",
+    "mod_fila": "M13.1 / R-JUD-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-054",
+  "ruta": "R-JUD-03",
+  "etapa": "R1.11",
+  "evidencias": [
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M04.4",
+    "fila": "A-056",
+    "mod_fila": "M02.5, M04.4 / R-FIL-03, R-JUD-03"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M04.4",
+    "fila": "A-057",
+    "mod_fila": "M04.4 / R-JUD-03"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M02.5",
+    "fila": "A-056",
+    "mod_fila": "M02.5, M04.4 / R-FIL-03, R-JUD-03"
+   }
+  ],
+  "n_evidencias": 3,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-055",
+  "ruta": "R-JUD-04",
+  "etapa": "R7.S2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-09",
+    "fila": "A-026",
+    "mod_fila": "M26.3 / R-JUD-04"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-09",
+    "fila": "A-039",
+    "mod_fila": "M26.3 / R-JUD-04"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-10",
+    "fila": "A-026",
+    "mod_fila": "M26.3 / R-JUD-04"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-10",
+    "fila": "A-039",
+    "mod_fila": "M26.3 / R-JUD-04"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M01.3",
+    "fila": "A-024",
+    "mod_fila": "M01.3, M26.2 / R-JUD-04"
+   }
+  ],
+  "n_evidencias": 5,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-056",
+  "ruta": "R-PEN-01",
+  "etapa": "R2.4",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-16",
+    "fila": "B-022",
+    "mod_fila": "M21 (E01–E04) / R-PEN-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-057",
+  "ruta": "R-PEN-01",
+  "etapa": "R3.4",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-17",
+    "fila": "B-022",
+    "mod_fila": "M21 (E01–E04) / R-PEN-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-058",
+  "ruta": "R-PEN-01",
+  "etapa": "R3.5",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-22",
+    "fila": "E-001",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-23",
+    "fila": "E-002",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-23",
+    "fila": "E-003",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 3,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-059",
+  "ruta": "R-PEN-01",
+  "etapa": "R3.6",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-29",
+    "fila": "E-016",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-060",
+  "ruta": "R-PEN-01",
+  "etapa": "R3.C:Ejecución penal",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-36",
+    "fila": "E-018",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-36",
+    "fila": "E-019",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-36",
+    "fila": "E-024",
+    "mod_fila": "M21 / R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-37",
+    "fila": "E-025",
+    "mod_fila": "M21 / R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 4,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-061",
+  "ruta": "R-PEN-01",
+  "etapa": "R3.C:R-PEN",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-35",
+    "fila": "E-001",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-35",
+    "fila": "E-005",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-35",
+    "fila": "E-011",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-39",
+    "fila": "E-026",
+    "mod_fila": "M21 / R-PEN-01, R-PEN-02, R-PEN-03"
+   }
+  ],
+  "n_evidencias": 4,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-062",
+  "ruta": "R-PEN-01",
+  "etapa": "R3.C:R-PEN-DEN y R-PEN-PI",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-31",
+    "fila": "E-014",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-32",
+    "fila": "E-014",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-32",
+    "fila": "E-002",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-33",
+    "fila": "E-016",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-34",
+    "fila": "E-012",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-34",
+    "fila": "E-013",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 6,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-063",
+  "ruta": "R-PEN-01",
+  "etapa": "R7.S1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-02",
+    "fila": "B-022",
+    "mod_fila": "M21 (E01–E04) / R-PEN-01"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-02",
+    "fila": "E-001",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 2,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-064",
+  "ruta": "R-PEN-01",
+  "etapa": "R7.S2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-11",
+    "fila": "E-001",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-065",
+  "ruta": "R-PEN-02",
+  "etapa": "R2.7",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R2-35",
+    "fila": "D-023",
+    "mod_fila": "M18.5 / R-EJE-03, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-066",
+  "ruta": "R-PEN-02",
+  "etapa": "R3.2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-05",
+    "fila": "D-004",
+    "mod_fila": "M20.2, M21 / R-EJE-05, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-067",
+  "ruta": "R-PEN-02",
+  "etapa": "R3.5",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-22",
+    "fila": "E-001",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-23",
+    "fila": "E-002",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-23",
+    "fila": "E-003",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 3,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-068",
+  "ruta": "R-PEN-02",
+  "etapa": "R3.6",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-25",
+    "fila": "B-023",
+    "mod_fila": "M21 (E05) / R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-29",
+    "fila": "E-016",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-30",
+    "fila": "D-004",
+    "mod_fila": "M20.2, M21 / R-EJE-05, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 3,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-069",
+  "ruta": "R-PEN-02",
+  "etapa": "R3.C:Cruce",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-46",
+    "fila": "D-023",
+    "mod_fila": "M18.5 / R-EJE-03, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-070",
+  "ruta": "R-PEN-02",
+  "etapa": "R3.C:Ejecución penal",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-36",
+    "fila": "E-018",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-36",
+    "fila": "E-019",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-36",
+    "fila": "E-024",
+    "mod_fila": "M21 / R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-37",
+    "fila": "E-025",
+    "mod_fila": "M21 / R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 4,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-071",
+  "ruta": "R-PEN-02",
+  "etapa": "R3.C:R-PEN",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-35",
+    "fila": "E-001",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-35",
+    "fila": "E-005",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-35",
+    "fila": "E-011",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-39",
+    "fila": "E-026",
+    "mod_fila": "M21 / R-PEN-01, R-PEN-02, R-PEN-03"
+   }
+  ],
+  "n_evidencias": 4,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-072",
+  "ruta": "R-PEN-02",
+  "etapa": "R3.C:R-PEN-DEN y R-PEN-PI",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-31",
+    "fila": "E-014",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-32",
+    "fila": "E-014",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-32",
+    "fila": "E-002",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-33",
+    "fila": "E-016",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-34",
+    "fila": "E-012",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   },
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-34",
+    "fila": "E-013",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 6,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-073",
+  "ruta": "R-PEN-02",
+  "etapa": "R7.S1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-02",
+    "fila": "E-001",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-074",
+  "ruta": "R-PEN-02",
+  "etapa": "R7.S2",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R7-11",
+    "fila": "E-001",
+    "mod_fila": "R-PEN-01, R-PEN-02"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-075",
+  "ruta": "R-PEN-03",
+  "etapa": "R3.C:R-PEN",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R3-39",
+    "fila": "E-026",
+    "mod_fila": "M21 / R-PEN-01, R-PEN-02, R-PEN-03"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-076",
+  "ruta": "R-VIO-01",
+  "etapa": "R4.1",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R4-10",
+    "fila": "F-014",
+    "mod_fila": "M09 / R-AUT-02, R-VIO-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "RE-077",
+  "ruta": "R-VIO-01",
+  "etapa": "R4.5",
+  "evidencias": [
+   {
+    "tipo": "decision_cita_fila",
+    "decision": "R4-41",
+    "fila": "F-014",
+    "mod_fila": "M09 / R-AUT-02, R-VIO-01"
+   }
+  ],
+  "n_evidencias": 1,
+  "estado": "propuesta (pendiente de aprobación)",
+  "codigo_es_del_prototipo": true
+ }
+]

@@ -1,0 +1,206 @@
+[
+ {
+  "id": "B01",
+  "codigo_literal": "B01",
+  "estado_fase0": "Avanzada: la LOPJ remite al proceso único del CNA",
+  "que_faltaba": "Vía para mayores de edad (CC)",
+  "avance": "CO-3 en VT para vía y órgano (sumarísimo ante el JPL; D30). Queda CC si rigen las reglas de la Ley 31464",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B02",
+  "codigo_literal": "B02",
+  "estado_fase0": "Avanzada: hijo alimentista vigente",
+  "que_faltaba": "Procedimiento (CC)",
+  "avance": "FI-1 sigue en CC (nivel C); en la vía 3 el agente no afirma la vía ni el juez",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B03",
+  "codigo_literal": "B03",
+  "estado_fase0": "Resuelta para la fijación: la conciliación es facultativa",
+  "que_faltaba": "Otros supuestos y violencia (H58)",
+  "avance": "H58 en nivel B con validación humana (D57); H139, H224 y DNA 43.3 refuerzan la tensión",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B04",
+  "codigo_literal": "B04",
+  "estado_fase0": "Resuelta para los tres tipos de acta",
+  "que_faltaba": "—",
+  "avance": "Sin avance registrado",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B05",
+  "codigo_literal": "B05",
+  "estado_fase0": "Avanzada: vía y juez de ejecución de actas",
+  "que_faltaba": "Defensas en la ejecución",
+  "avance": "Q6 (defensas) en V para ocho títulos (D38); defensas por tipo de título (H80, TI-4A). TI-4 sigue en nivel D en el registro 8.1 (ver DG-024)",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B06",
+  "codigo_literal": "B06",
+  "estado_fase0": "Avanzada: remisión y proceso inmediato verificados",
+  "que_faltaba": "Si un acta habilita la vía penal (H52); forma y retiro del consentimiento",
+  "avance": "H46a (proceso inmediato en la denuncia directa); TI-1 sigue en CC crítico (nivel B, AC-1)",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B07",
+  "codigo_literal": "B07",
+  "estado_fase0": "Avanzada",
+  "que_faltaba": "Casación en alimentos y filiación especial",
+  "avance": "CO-4A en nivel A (sin casación en el proceso ordinario); CO-4B en nivel D",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B08",
+  "codigo_literal": "B08",
+  "estado_fase0": "Avanzada: intereses desde la notificación de la demanda",
+  "que_faltaba": "Desde cuándo corren las pensiones (CC); hay un proyecto de ley en seguimiento (PL-03)",
+  "avance": "TI-5 sigue en CC; para modificaciones, F-132 PEND y R6-25/R6-26 en nivel C (H211)",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B09",
+  "codigo_literal": "B09",
+  "estado_fase0": "Avanzada: 15 años (CC art. 2001 inc. 5); la prescripción penal se duplica",
+  "que_faltaba": "Suspensión durante la minoría de edad (CC)",
+  "avance": "Suspensión del CC 1994.4: alcance frente al padre que no vive con el hijo en CC (H219)",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B10",
+  "codigo_literal": "B10",
+  "estado_fase0": "Avanzada: de oficio para hijos menores con vínculo indubitable",
+  "que_faltaba": "Monto, devolución y filiación en curso",
+  "avance": "H68: auto del proceso único, devolución (CPC 676) y CC sobre el vínculo indubitable",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B11",
+  "codigo_literal": "B11",
+  "estado_fase0": "Avanzada: asignación económica de emergencia, cautelares de alimentos que duran hasta la sentencia de fondo, límites a la conciliación",
+  "que_faltaba": "Alcance de la prohibición de conciliar (H58)",
+  "avance": "R4.3 y R4.4 cerrados; H58 sigue en nivel B",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B12",
+  "codigo_literal": "B12",
+  "estado_fase0": "Resuelta, salvo dos puntos",
+  "que_faltaba": "Acta de DEMUNA como título para el REDAM; inscripción directa frente al reglamento (H42)",
+  "avance": "H42a (VT) y H42b (CC, nivel C) por D42; TI-2 sigue en C",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B13",
+  "codigo_literal": "B13",
+  "estado_fase0": "Abierta: solo hay régimen general de imputación de pagos",
+  "que_faltaba": "Regla específica o criterio jurisprudencial",
+  "avance": "TI-8 en nivel B (crítico); H89 confirma solo el régimen general",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B14",
+  "codigo_literal": "B14",
+  "estado_fase0": "Avanzada",
+  "que_faltaba": "Efectos sobre devengados (CC)",
+  "avance": "FI-2 sigue en CC (JUR-SEC)",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B15",
+  "codigo_literal": "B15",
+  "estado_fase0": "Avanzada: la pensión deja de regir salvo pedido de continuidad",
+  "que_faltaba": "Legitimación del hijo mayor (CC)",
+  "avance": "H203: cómo deja de regir sin resolución, nivel C (R6-11)",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B16",
+  "codigo_literal": "B16",
+  "estado_fase0": "Resuelta",
+  "que_faltaba": "—",
+  "avance": "Sin avance registrado",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ },
+ {
+  "id": "B17",
+  "codigo_literal": "B17 (nueva)",
+  "estado_fase0": "Avanzada: el art. 149 CP no distingue la edad del alimentista",
+  "que_faltaba": "Si el juez remite de oficio por el art. 566-A en mayores (CC)",
+  "avance": "Sigue crítico, nivel B",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T267",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17"
+  }
+ }
+]

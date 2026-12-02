@@ -1,0 +1,948 @@
+[
+ {
+  "id": "DG-001",
+  "apariciones": [
+   {
+    "tabla": "T277",
+    "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)",
+    "id_literal": "DG-001",
+    "campos": {
+     "Hallazgo": "H90 a H92 aparecen en dos tablas (12.5 y 13.4): es el mismo cambio, con columnas de trazabilidad en la segunda",
+     "Tratamiento propuesto": "Se cuentan una vez (CV-110 a CV-112), con referencia a ambas"
+    }
+   },
+   {
+    "tabla": "T326",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 3. Duplicidades",
+    "id_literal": "DG-001",
+    "campos": {
+     "Duplicidad": "H90 a H92 en dos tablas",
+     "Tratamiento": "Resuelto: se cuentan una vez (CV-110 a CV-112)"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T277",
+   "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)"
+  }
+ },
+ {
+  "id": "DG-002",
+  "apariciones": [
+   {
+    "tabla": "T277",
+    "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)",
+    "id_literal": "DG-002",
+    "campos": {
+     "Hallazgo": "H196 se registró en un párrafo (49.4), no en una tabla de hallazgos",
+     "Tratamiento propuesto": "Incorporado como CV-216"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T277",
+   "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)"
+  }
+ },
+ {
+  "id": "DG-003",
+  "apariciones": [
+   {
+    "tabla": "T277",
+    "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)",
+    "id_literal": "DG-003",
+    "campos": {
+     "Hallazgo": "La fase 1 aprobó cambios por decisión, sin identificadores H",
+     "Tratamiento propuesto": "Registrados como CV-063 a CV-069 con la decisión como origen"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T277",
+   "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)"
+  }
+ },
+ {
+  "id": "DG-004",
+  "apariciones": [
+   {
+    "tabla": "T277",
+    "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)",
+    "id_literal": "DG-004",
+    "campos": {
+     "Hallazgo": "Los 20 cambios de celdas de D38 no se reflejaron en la tabla 3.1 de la pestaña Fase 1",
+     "Tratamiento propuesto": "La pestaña Fase 1 queda como historial; los cambios se aplican en la matriz de títulos de la v0.2.1 (C4)"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-004",
+    "campos": {
+     "Inconsistencia": "Los 20 cambios de celdas de D38 no se habían pasado a la tabla 3.1 de la fase 1",
+     "Tratamiento": "Resuelto en la matriz de títulos v0.2.1"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T277",
+   "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)"
+  }
+ },
+ {
+  "id": "DG-005",
+  "apariciones": [
+   {
+    "tabla": "T277",
+    "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)",
+    "id_literal": "DG-005",
+    "campos": {
+     "Hallazgo": "H226, R6-14, R6-35 y la alerta de 60.2 dicen «solo el pago cancela el REDAM», más simple que lo que exige H233",
+     "Tratamiento propuesto": "En C3 la regla unificada usa el procedimiento completo de H233"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-005",
+    "campos": {
+     "Inconsistencia": "H226, R6-14, R6-35 y la alerta de 60.2 simplificaban la cancelación del REDAM",
+     "Tratamiento": "Resuelto: regla unificada RU-01"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T277",
+   "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)"
+  }
+ },
+ {
+  "id": "DG-006",
+  "apariciones": [
+   {
+    "tabla": "T277",
+    "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)",
+    "id_literal": "DG-006",
+    "campos": {
+     "Hallazgo": "En R1 a R3 el estado de los cambios figura como «Propuesto» aunque luego se aprobaron",
+     "Tratamiento propuesto": "Se conserva el texto original; la aprobación consta en la columna de decisión"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T277",
+   "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)"
+  }
+ },
+ {
+  "id": "DG-007",
+  "apariciones": [
+   {
+    "tabla": "T277",
+    "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)",
+    "id_literal": "DG-007",
+    "campos": {
+     "Hallazgo": "Las tablas de hallazgos de R4 a R6 no tienen columna de estado; las marcas se extrajeron del texto",
+     "Tratamiento propuesto": "El estado normativo de cada disposición se toma de la matriz maestra (C2)"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T277",
+   "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)"
+  }
+ },
+ {
+  "id": "DG-008",
+  "apariciones": [
+   {
+    "tabla": "T277",
+    "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)",
+    "id_literal": "DG-008",
+    "campos": {
+     "Hallazgo": "Varios ajustes de la fase 0 fueron precisados después (por ejemplo, H3 por H76, H42 por H42a y H42b con cambio de nivel, H46 por H46a, H59 por H99)",
+     "Tratamiento propuesto": "Columna «Precisado por» en 2.1; en C4 se aplica la versión precisada"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-008",
+    "campos": {
+     "Inconsistencia": "Ajustes de la fase 0 precisados después",
+     "Tratamiento": "Resuelto: columna «Precisado por» en C1"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T277",
+   "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)"
+  }
+ },
+ {
+  "id": "DG-009",
+  "apariciones": [
+   {
+    "tabla": "T277",
+    "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)",
+    "id_literal": "DG-009",
+    "campos": {
+     "Hallazgo": "Seis cambios se retiraron o reclasificaron en D37 (H67, H70, H72, H73, H74 y H78)",
+     "Tratamiento propuesto": "Se conservan en el registro marcados «No (D37)»; no se reutilizan"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T277",
+   "seccion": "2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)"
+  }
+ },
+ {
+  "id": "DG-010",
+  "apariciones": [
+   {
+    "tabla": "T302",
+    "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)",
+    "id_literal": "DG-010",
+    "campos": {
+     "Hallazgo": "Los cierres de módulo llevaban un conteo acumulado de 391 VT sobre 448. La reconstrucción fila por fila da 371 VT sin reserva y 40 VT con reserva (411). La diferencia viene de cómo se contaron en cada cierre las filas con «VT texto / CC» o con versiones posteriores pendientes",
+     "Tratamiento propuesto": "La v0.2.1 usa la reconstrucción y separa las dos categorías; los conteos de las secciones de origen no se editan"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-010",
+    "campos": {
+     "Inconsistencia": "Conteo acumulado de 391 VT frente a la reconstrucción (371 VT y 40 VT con reserva)",
+     "Tratamiento": "Resuelto: la v0.2.1 usa la reconstrucción con dos categorías"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T302",
+   "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)"
+  }
+ },
+ {
+  "id": "DG-011",
+  "apariciones": [
+   {
+    "tabla": "T302",
+    "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)",
+    "id_literal": "DG-011",
+    "campos": {
+     "Hallazgo": "51 grupos de filas citan el mismo artículo (sección 3). Muchos son reverificaciones en un módulo posterior (por ejemplo, G-001 a G-013 frente a I-002 a I-043, o A-025 a A-033 frente a F-120 a F-131) y otros tratan párrafos distintos",
+     "Tratamiento propuesto": "No se borra ninguna fila. En C7 se designa la fila principal de cada grupo; hasta entonces, el conteo de 448 es de filas, no de artículos distintos"
+    }
+   },
+   {
+    "tabla": "T326",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 3. Duplicidades",
+    "id_literal": "DG-011",
+    "campos": {
+     "Duplicidad": "51 grupos de filas de la matriz citan el mismo artículo",
+     "Tratamiento": "Propuesta PR-5"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T302",
+   "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)"
+  }
+ },
+ {
+  "id": "DG-012",
+  "apariciones": [
+   {
+    "tabla": "T302",
+    "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)",
+    "id_literal": "DG-012",
+    "campos": {
+     "Hallazgo": "El prefijo F mezcla dos materias: violencia (F-001 a F-119) y dinámica de la pensión de R6 (F-120 a F-143)",
+     "Tratamiento propuesto": "Se conserva la numeración; la columna «Módulo / ruta» distingue la materia"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-012",
+    "campos": {
+     "Inconsistencia": "El prefijo F mezcla violencia y dinámica de la pensión",
+     "Tratamiento": "Se conserva; la columna «Módulo / ruta» distingue la materia"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T302",
+   "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)"
+  }
+ },
+ {
+  "id": "DG-013",
+  "apariciones": [
+   {
+    "tabla": "T302",
+    "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)",
+    "id_literal": "DG-013",
+    "campos": {
+     "Hallazgo": "Las filas B-049 a B-051 (Fase 1, 6.1) se superponen con B-028 a B-030; B-051 ya estaba anulada. B-049 y B-050 (CPC 546 y 547) también se cruzan con F-122",
+     "Tratamiento propuesto": "Revisar en C7 si B-049 y B-050 quedan como cruce"
+    }
+   },
+   {
+    "tabla": "T326",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 3. Duplicidades",
+    "id_literal": "DG-013",
+    "campos": {
+     "Duplicidad": "B-049 y B-050 se superponen con B-028, B-029 y F-122 (CPC 546 y 547)",
+     "Tratamiento": "Propuesta PR-6"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T302",
+   "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)"
+  }
+ },
+ {
+  "id": "DG-014",
+  "apariciones": [
+   {
+    "tabla": "T302",
+    "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)",
+    "id_literal": "DG-014",
+    "campos": {
+     "Hallazgo": "F-119, E-028 y E-029 se definieron en párrafos, no en tablas",
+     "Tratamiento propuesto": "Incorporadas a la matriz con su estado (VT, EXT, EXT)"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T302",
+   "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)"
+  }
+ },
+ {
+  "id": "DG-015",
+  "apariciones": [
+   {
+    "tabla": "T302",
+    "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)",
+    "id_literal": "DG-015",
+    "campos": {
+     "Hallazgo": "Hay estados fuera de la lista acordada: «Ídem / CC» (B-025), «VE+» (B-027) y «NC» (C-029, C-030)",
+     "Tratamiento propuesto": "Se conservan como están; en C7 se propone normalizarlos (B-025 → VT con reserva; B-027 → VE; C-029 y C-030 → PEND)"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-015",
+    "campos": {
+     "Inconsistencia": "Estados fuera de la lista acordada: «Ídem / CC» (B-025) y «VE+» (B-027). Corrección a lo dicho en C2: NC sí es un estado de la lista acordada, así que C-029 y C-030 no requieren cambio",
+     "Tratamiento": "Propuesta PR-4"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T302",
+   "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)"
+  }
+ },
+ {
+  "id": "DG-016",
+  "apariciones": [
+   {
+    "tabla": "T302",
+    "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)",
+    "id_literal": "DG-016",
+    "campos": {
+     "Hallazgo": "Cinco filas de la fase 0 fueron precisadas en la fase 2 (C-039, D-021, F-005, F-007 y F-014)",
+     "Tratamiento propuesto": "La precisión figura en «Observaciones»; el texto original de la fase 0 se conserva"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T302",
+   "seccion": "4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016)"
+  }
+ },
+ {
+  "id": "DG-017",
+  "apariciones": [
+   {
+    "tabla": "T293",
+    "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)",
+    "id_literal": "DG-017",
+    "campos": {
+     "Hallazgo": "En R1 a R3, 45 decisiones no aparecen en las tablas de nivel de su bloque: son reglas de ruta (actos, plazos, consecuencias) sin un comportamiento del agente asignado",
+     "Tratamiento propuesto": "En C7 se propone asignarles nivel o confirmar que solo describen la ruta"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-017",
+    "campos": {
+     "Inconsistencia": "45 decisiones de R1 a R3 sin nivel asignado",
+     "Tratamiento": "Propuesta PR-3"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T293",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)"
+  }
+ },
+ {
+  "id": "DG-018",
+  "apariciones": [
+   {
+    "tabla": "T293",
+    "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)",
+    "id_literal": "DG-018",
+    "campos": {
+     "Hallazgo": "R1-31 aparece en dos tablas (3.3 y 29.1); la segunda es una cita de R4.5",
+     "Tratamiento propuesto": "Se cuenta una vez; la precisión de H140 se anota como ajuste"
+    }
+   },
+   {
+    "tabla": "T326",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 3. Duplicidades",
+    "id_literal": "DG-018",
+    "campos": {
+     "Duplicidad": "R1-31 en dos tablas",
+     "Tratamiento": "Resuelto: se cuenta una vez"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T293",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)"
+  }
+ },
+ {
+  "id": "DG-019",
+  "apariciones": [
+   {
+    "tabla": "T293",
+    "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)",
+    "id_literal": "DG-019",
+    "campos": {
+     "Hallazgo": "Varias decisiones remiten a cuestiones que siguen en C o PEND (por ejemplo, R5-02, R6-25, R6-26, R6-43)",
+     "Tratamiento propuesto": "Se conservan en su nivel; el registro único de pendientes (C5) las separa en bloqueantes y complementarias"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-019",
+    "campos": {
+     "Inconsistencia": "Decisiones que remiten a cuestiones abiertas",
+     "Tratamiento": "Resuelto: registradas en C5"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T293",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)"
+  }
+ },
+ {
+  "id": "DG-020",
+  "apariciones": [
+   {
+    "tabla": "T293",
+    "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)",
+    "id_literal": "DG-020",
+    "campos": {
+     "Hallazgo": "Los módulos M08 (acuerdo privado), M27 (capa operativa) y M28 (monitor normativo) no tuvieron un módulo de ruta propio",
+     "Tratamiento propuesto": "En C4 se marcan como módulos sin investigación de ruta; en C8 se decide si bloquean el cierre"
+    }
+   },
+   {
+    "tabla": "T325",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos",
+    "id_literal": "DG-020",
+    "campos": {
+     "Vacío": "M08 (acuerdo privado), M27 (capa operativa) y M28 (monitor normativo) no tuvieron módulo de ruta propio",
+     "Efecto": "M08 depende de TI-6 (P-025); M27 y M28 dependen de insumos complementarios",
+     "Tratamiento": "Pasa a C8: decidir si bloquean el cierre"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T293",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)"
+  }
+ },
+ {
+  "id": "DG-021",
+  "apariciones": [
+   {
+    "tabla": "T293",
+    "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)",
+    "id_literal": "DG-021",
+    "campos": {
+     "Hallazgo": "Hay tres juegos de códigos de cuestiones con niveles: CO, TI y FI (fase 1), los puntos críticos de D24 y las decisiones R1 a R6",
+     "Tratamiento propuesto": "Se mantienen; C5 los reúne en un solo registro con remisión cruzada"
+    }
+   },
+   {
+    "tabla": "T326",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 3. Duplicidades",
+    "id_literal": "DG-021",
+    "campos": {
+     "Duplicidad": "Tres juegos de códigos de cuestiones con niveles (CO, TI, FI; críticos de D24; R1 a R6)",
+     "Tratamiento": "Resuelto en C5 con remisión cruzada"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T293",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)"
+  }
+ },
+ {
+  "id": "DG-022",
+  "apariciones": [
+   {
+    "tabla": "T268",
+    "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 11. Hallazgos para el diagnóstico (DG-022 a DG-025)",
+    "id_literal": "DG-022",
+    "campos": {
+     "Hallazgo": "Varias celdas de la matriz de títulos podrían cambiar con lo verificado en R4 a R6 (T09 Q1, T11 Q3, T13 Q3/Q6/Q8/Q9, T14 Q8), pero ninguna se aprobó como cambio de celda",
+     "Tratamiento propuesto": "Quedan listadas en 4; se deciden en C7"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-022 y DG-030",
+    "campos": {
+     "Inconsistencia": "Celdas de la matriz de títulos que la fase 2 contradice o completa (T09 Q1 frente a H136; T13 Q6 tras R5.4)",
+     "Tratamiento": "Propuesta PR-1"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T268",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 11. Hallazgos para el diagnóstico (DG-022 a DG-025)"
+  }
+ },
+ {
+  "id": "DG-023",
+  "apariciones": [
+   {
+    "tabla": "T268",
+    "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 11. Hallazgos para el diagnóstico (DG-022 a DG-025)",
+    "id_literal": "DG-023",
+    "campos": {
+     "Hallazgo": "La tabla 2.1 de la fase 1 seguía diciendo «por determinar» para los alimentos de mayores de edad, aunque D30 pasó CO-3 a VT",
+     "Tratamiento propuesto": "Actualizada en la matriz v0.2.1 (sección 6)"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-023",
+    "campos": {
+     "Inconsistencia": "La tabla 2.1 de la fase 1 seguía en «por determinar» para mayores de edad",
+     "Tratamiento": "Resuelto en la matriz de competencia v0.2.1"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T268",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 11. Hallazgos para el diagnóstico (DG-022 a DG-025)"
+  }
+ },
+ {
+  "id": "DG-024",
+  "apariciones": [
+   {
+    "tabla": "T268",
+    "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 11. Hallazgos para el diagnóstico (DG-022 a DG-025)",
+    "id_literal": "DG-024",
+    "campos": {
+     "Hallazgo": "TI-4 (defensas del ejecutado) sigue en nivel D en el registro 8.1, mientras D38 puso Q6 en V para ocho títulos y H80 ordenó las defensas por tipo de título",
+     "Tratamiento propuesto": "Revisar en C7 si TI-4 pasa a C o se divide (TI-4A resuelta, TI-4B abierta)"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-024",
+    "campos": {
+     "Inconsistencia": "TI-4 en nivel D frente a Q6 en V para ocho títulos",
+     "Tratamiento": "Propuesta PR-2"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T268",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 11. Hallazgos para el diagnóstico (DG-022 a DG-025)"
+  }
+ },
+ {
+  "id": "DG-025",
+  "apariciones": [
+   {
+    "tabla": "T268",
+    "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 11. Hallazgos para el diagnóstico (DG-022 a DG-025)",
+    "id_literal": "DG-025",
+    "campos": {
+     "Hallazgo": "La sección 3.2 de la v0.2 (atributos de cada mecanismo) quedó con muchas celdas «por investigar» que la fase 0, R4.5 y R6.5 respondieron en parte",
+     "Tratamiento propuesto": "La v0.2.1 resume el resultado en la sección 3; una tabla de atributos actualizada puede armarse en C7 si la necesitas"
+    }
+   },
+   {
+    "tabla": "T325",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos",
+    "id_literal": "DG-025",
+    "campos": {
+     "Vacío": "La tabla de atributos de los mecanismos autocompositivos (v0.2, 3.2) quedó con celdas «por investigar» que luego se respondieron en parte",
+     "Efecto": "La v0.2.1 resume el resultado en prosa",
+     "Tratamiento": "Pasa a C8 (opcional)"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T268",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 11. Hallazgos para el diagnóstico (DG-022 a DG-025)"
+  }
+ },
+ {
+  "id": "DG-026",
+  "apariciones": [
+   {
+    "tabla": "T311",
+    "seccion": "5. Registro único de controvertidos y pendientes (C5) > 6. Hallazgos para el diagnóstico (DG-026 a DG-028)",
+    "id_literal": "DG-026",
+    "campos": {
+     "Hallazgo": "Los pendientes estaban repartidos en al menos ocho listas (cierre de la fase 0, registro 8.1 de la fase 1, cierres de R2, R3, R4, R5 y R6, y hallazgos sueltos) con códigos distintos (B, AC, CO, TI, FI, PE, PR, PJ, PV, H)",
+     "Tratamiento propuesto": "Este registro los reúne con un código único (P) y conserva los códigos de origen"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T311",
+   "seccion": "5. Registro único de controvertidos y pendientes (C5) > 6. Hallazgos para el diagnóstico (DG-026 a DG-028)"
+  }
+ },
+ {
+  "id": "DG-027",
+  "apariciones": [
+   {
+    "tabla": "T311",
+    "seccion": "5. Registro único de controvertidos y pendientes (C5) > 6. Hallazgos para el diagnóstico (DG-026 a DG-028)",
+    "id_literal": "DG-027",
+    "campos": {
+     "Hallazgo": "Algunos pendientes se repiten bajo varios códigos (por ejemplo, B13 = TI-8 = PE-10 = PR-13 = AC-2)",
+     "Tratamiento propuesto": "Se agrupan en una sola entrada (P-003)"
+    }
+   },
+   {
+    "tabla": "T326",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 3. Duplicidades",
+    "id_literal": "DG-027",
+    "campos": {
+     "Duplicidad": "Un mismo pendiente con varios códigos (por ejemplo, B13 = TI-8 = PE-10 = PR-13 = AC-2)",
+     "Tratamiento": "Resuelto: una entrada en C5 (P-003)"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T311",
+   "seccion": "5. Registro único de controvertidos y pendientes (C5) > 6. Hallazgos para el diagnóstico (DG-026 a DG-028)"
+  }
+ },
+ {
+  "id": "DG-028",
+  "apariciones": [
+   {
+    "tabla": "T311",
+    "seccion": "5. Registro único de controvertidos y pendientes (C5) > 6. Hallazgos para el diagnóstico (DG-026 a DG-028)",
+    "id_literal": "DG-028",
+    "campos": {
+     "Hallazgo": "Hay 77 filas de la matriz que no son VT plenas y 91 decisiones en nivel C o D (anexos A y B); no todas tienen un pendiente propio, porque muchas son reservas de alcance que solo una revisión jurídica puede cerrar",
+     "Tratamiento propuesto": "La auditoría (C8) debe decidir si cada una queda como reserva permanente o pasa a un pendiente"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T311",
+   "seccion": "5. Registro único de controvertidos y pendientes (C5) > 6. Hallazgos para el diagnóstico (DG-026 a DG-028)"
+  }
+ },
+ {
+  "id": "DG-029",
+  "apariciones": [
+   {
+    "tabla": "T322",
+    "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033)",
+    "id_literal": "DG-029",
+    "campos": {
+     "Hallazgo": "Cuatro decisiones de nivel A se apoyan en filas con reserva (R1-03, R3-15, R3-35, R5-18), además de R2-30 con versión posterior pendiente",
+     "Tratamiento propuesto": "En C7 se revisa cada una; R4-06 es coherente"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-029",
+    "campos": {
+     "Inconsistencia": "Decisiones de nivel A apoyadas en filas con reserva (R1-03, R2-30, R3-15, R3-35, R5-18)",
+     "Tratamiento": "Propuesta PR-8"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T322",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033)"
+  }
+ },
+ {
+  "id": "DG-030",
+  "apariciones": [
+   {
+    "tabla": "T322",
+    "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033)",
+    "id_literal": "DG-030",
+    "campos": {
+     "Hallazgo": "Tensión entre violencia y títulos: T09 Q1 en V frente a H136 (la asignación económica de emergencia no es título de alimentos)",
+     "Tratamiento propuesto": "Se decide en C7 junto con DG-022"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-022 y DG-030",
+    "campos": {
+     "Inconsistencia": "Celdas de la matriz de títulos que la fase 2 contradice o completa (T09 Q1 frente a H136; T13 Q6 tras R5.4)",
+     "Tratamiento": "Propuesta PR-1"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T322",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033)"
+  }
+ },
+ {
+  "id": "DG-031",
+  "apariciones": [
+   {
+    "tabla": "T322",
+    "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033)",
+    "id_literal": "DG-031",
+    "campos": {
+     "Hallazgo": "De las 12 relaciones de la v0.2 en NC, 11 quedaron verificadas o clasificadas (VT, CC o PEND); una (R-AUT-02 parcial → R-JUD-01) no tuvo cambio registrado",
+     "Tratamiento propuesto": "En C7 se decide si se investiga o se marca como pendiente complementario"
+    }
+   },
+   {
+    "tabla": "T325",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos",
+    "id_literal": "DG-031",
+    "campos": {
+     "Vacío": "La relación R-AUT-02 (acuerdo parcial) → R-JUD-01 de la v0.2 no tuvo cambio registrado",
+     "Efecto": "Sin efecto en decisiones actuales",
+     "Tratamiento": "Propuesta PR-7"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T322",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033)"
+  }
+ },
+ {
+  "id": "DG-032",
+  "apariciones": [
+   {
+    "tabla": "T322",
+    "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033)",
+    "id_literal": "DG-032",
+    "campos": {
+     "Hallazgo": "Tensión entre competencia y ejecución por las actas de más de 100 URP (CPC 690-B frente a CNA 96)",
+     "Tratamiento propuesto": "Ya es P-022; se mantiene en nivel C"
+    }
+   },
+   {
+    "tabla": "T328",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",
+    "id_literal": "DG-032",
+    "campos": {
+     "Inconsistencia": "CPC 690-B frente a CNA 96 en actas de más de 100 URP",
+     "Tratamiento": "Resuelto en el registro: se mantiene como P-022 (nivel C)"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T322",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033)"
+  }
+ },
+ {
+  "id": "DG-033",
+  "apariciones": [
+   {
+    "tabla": "T322",
+    "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033)",
+    "id_literal": "DG-033",
+    "campos": {
+     "Hallazgo": "Conviven dos sistemas de códigos con la letra R: las rutas de la v0.2 (R-JUD-01, R-EJE-03) y las decisiones de los módulos de ruta (R1-01 a R6-45)",
+     "Tratamiento propuesto": "Glosario de códigos en la auditoría (C8)"
+    }
+   },
+   {
+    "tabla": "T326",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 3. Duplicidades",
+    "id_literal": "DG-033",
+    "campos": {
+     "Duplicidad": "Dos sistemas de códigos con la letra R (rutas de la v0.2 y decisiones de la fase 2)",
+     "Tratamiento": "Pasa a C8: glosario de códigos"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T322",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033)"
+  }
+ },
+ {
+  "id": "DG-034",
+  "apariciones": [
+   {
+    "tabla": "T325",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos",
+    "id_literal": "DG-034",
+    "campos": {
+     "Vacío": "M16.2 (queja, reposición y nulidad) y M16.4 (amparo) no se investigaron; R1 cubrió apelación y casación",
+     "Efecto": "El agente no tiene reglas sobre esos recursos",
+     "Tratamiento": "Pasa a C8"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T325",
+   "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos"
+  }
+ },
+ {
+  "id": "DG-035",
+  "apariciones": [
+   {
+    "tabla": "T325",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos",
+    "id_literal": "DG-035",
+    "campos": {
+     "Vacío": "M12.3 (acuerdo notarial) no se investigó",
+     "Efecto": "Sin reglas; no se encontró norma citada en la fase 0 ni en la fase 2",
+     "Tratamiento": "Pasa a C8"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T325",
+   "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos"
+  }
+ },
+ {
+  "id": "DG-036",
+  "apariciones": [
+   {
+    "tabla": "T325",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos",
+    "id_literal": "DG-036",
+    "campos": {
+     "Vacío": "M26.5 (obligado preso o adolescente) no se investigó; solo el obligado fallecido (R6.2) y sin ingresos formales (R1, M07.3)",
+     "Efecto": "Sin reglas para esos supuestos",
+     "Tratamiento": "Pasa a C8"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T325",
+   "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos"
+  }
+ },
+ {
+  "id": "DG-037",
+  "apariciones": [
+   {
+    "tabla": "T325",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos",
+    "id_literal": "DG-037",
+    "campos": {
+     "Vacío": "M14.2 (embargo preventivo durante el proceso) quedó remitido al catálogo cautelar general (R1, PJ-10) sin una ficha propia",
+     "Efecto": "R2 cubre el embargo en ejecución, no el preventivo",
+     "Tratamiento": "Pasa a C8"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T325",
+   "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos"
+  }
+ },
+ {
+  "id": "DG-038",
+  "apariciones": [
+   {
+    "tabla": "T325",
+    "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos",
+    "id_literal": "DG-038",
+    "campos": {
+     "Vacío": "El diagnóstico de entrada M00 no tiene un árbol único: hay árboles de triaje en R4.7, R5.6 y R6.6, pero no uno que ordene R1 a R3",
+     "Efecto": "Se aplica RU-03 y el orden general de la v0.2.1 (sección 1)",
+     "Tratamiento": "Propuesta PR-9"
+    }
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T325",
+   "seccion": "7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos"
+  }
+ }
+]

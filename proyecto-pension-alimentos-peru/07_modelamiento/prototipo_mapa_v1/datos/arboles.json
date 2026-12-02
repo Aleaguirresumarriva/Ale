@@ -1,0 +1,909 @@
+[
+ {
+  "id": "ARB-R4",
+  "titulo": "Árbol de triaje de violencia (R4.7, §34.1)",
+  "tabla": "T144",
+  "pasos": [
+   {
+    "paso": "0. Urgencia",
+    "pregunta": "¿Hay peligro actual o inminente para alguien, o un niño en peligro?",
+    "ramas": [
+     {
+      "si": "Detiene las demás preguntas; indica llamar al 105 o ir a la comisaría y menciona la Línea 100",
+      "destino": "R4-03, R4-12, R4-22, R4-47",
+      "vinculos": [
+       {
+        "id": "R4-03",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R4-12",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R4-22",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R4-47",
+        "metodo": "explicito"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "1. Riesgo sin urgencia",
+    "pregunta": "¿Hay amenazas, control, armas, medidas incumplidas o niños sin lo básico?",
+    "ramas": [
+     {
+      "si": "Ofrece la ruta de protección en paralelo a la de alimentos y deriva a atención especializada",
+      "destino": "R4-01, R4-11, R4-13",
+      "vinculos": [
+       {
+        "id": "R4-01",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R4-11",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R4-13",
+        "metodo": "explicito"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "2. Situación",
+    "pregunta": "¿Es S1, S2, S3 o S4?",
+    "ramas": [
+     {
+      "si": "Lleva al submódulo que corresponde (R4.1 a R4.6)",
+      "destino": "R4-01 a R4-54",
+      "vinculos": [
+       {
+        "id": "R4-01",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R4-54",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R4-02",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-03",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-04",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-05",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-06",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-07",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-08",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-09",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-10",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-11",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-12",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-13",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-14",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-15",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-16",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-17",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-18",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-19",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-20",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-21",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-22",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-23",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-24",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-25",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-26",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-27",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-28",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-29",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-30",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-31",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-32",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-33",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-34",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-35",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-36",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-37",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-38",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-39",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-40",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-41",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-42",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-43",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-44",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-45",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-46",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-47",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-48",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-49",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-50",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-51",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-52",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R4-53",
+        "metodo": "expandido_rango"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "3. Perspectiva",
+    "pregunta": "¿Quién escribe: quien pide protección o recibe alimentos, quien es denunciado o paga, un tercero, un menor o un profesional?",
+    "ramas": [
+     {
+      "si": "Aplica las reglas de esa perspectiva (34.4)",
+      "destino": "Ver 34.4",
+      "vinculos": []
+     }
+    ]
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T144",
+   "seccion": "Fase 2. Módulos de ruta > 34. R4.7: triaje del agente y cierre del módulo R4 > 34.1 Árbol de triaje"
+  },
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "ARB-R5",
+  "titulo": "Árbol de triaje internacional (R5.6, §47.1)",
+  "tabla": "T205",
+  "pasos": [
+   {
+    "paso": "0",
+    "pregunta": "¿Hay riesgo o violencia, viva donde viva cada parte?",
+    "ramas": [
+     {
+      "si": "Sí",
+      "destino": "Primero el triaje de violencia de R4.7; luego vuelve a este árbol (47.2)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "1",
+    "pregunta": "¿Ya existe una sentencia o acuerdo de alimentos?",
+    "ramas": [
+     {
+      "si": "Sí, extranjera, y se quiere hacer valer en el Perú (I3)",
+      "destino": "Exequátur y usos sin exequátur: R5-22 a R5-26; si pregunta quien paga, R5-28",
+      "vinculos": [
+       {
+        "id": "R5-22",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-26",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-28",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-23",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R5-24",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R5-25",
+        "metodo": "expandido_rango"
+       }
+      ]
+     },
+     {
+      "si": "Sí, peruana, y se quiere cobrar afuera (I3)",
+      "destino": "Pasos del lado peruano: R5-27 (B en el Perú, D sobre el otro país)",
+      "vinculos": [
+       {
+        "id": "R5-27",
+        "metodo": "explicito"
+       }
+      ]
+     },
+     {
+      "si": "Sí, peruana, y el obligado vive afuera",
+      "destino": "Cobro con el obligado afuera: R5-30 a R5-34",
+      "vinculos": [
+       {
+        "id": "R5-30",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-34",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-31",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R5-32",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R5-33",
+        "metodo": "expandido_rango"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "2",
+    "pregunta": "¿Hay o hubo un proceso de alimentos en otro país?",
+    "ramas": [
+     {
+      "si": "Sí (I3 o I4)",
+      "destino": "R5-04 y R5-26: informarlo al juez",
+      "vinculos": [
+       {
+        "id": "R5-04",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-26",
+        "metodo": "explicito"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "3",
+    "pregunta": "Sin sentencia: ¿dónde vive el obligado?",
+    "ramas": [
+     {
+      "si": "En el Perú, viva donde viva el alimentista (I2)",
+      "destino": "R5-01 (A): juez peruano y rutas de R1",
+      "vinculos": [
+       {
+        "id": "R5-01",
+        "metodo": "explicito"
+       }
+      ]
+     },
+     {
+      "si": "Afuera, y el alimentista en el Perú (I1)",
+      "destino": "R5-02 (C) sobre competencia; notificación R5-14 y R5-15; necesidad urgente R5-03",
+      "vinculos": [
+       {
+        "id": "R5-02",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-14",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-15",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-03",
+        "metodo": "explicito"
+       }
+      ]
+     },
+     {
+      "si": "Ambos en países distintos y se discute juez o ley (I4)",
+      "destino": "R5-02, R5-05 (C) y R5-06 (D)",
+      "vinculos": [
+       {
+        "id": "R5-02",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-05",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-06",
+        "metodo": "explicito"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "4",
+    "pregunta": "¿Quién pregunta?",
+    "ramas": [
+     {
+      "si": "Quien paga y vive afuera",
+      "destino": "R5-08, R5-16, R5-17 y R5-36",
+      "vinculos": [
+       {
+        "id": "R5-08",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-16",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-17",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-36",
+        "metodo": "explicito"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "Siempre",
+    "pregunta": "¿La respuesta depende de un tratado?",
+    "ramas": [
+     {
+      "si": "Sí",
+      "destino": "R5-07, R5-10 y R5-13: no afirmar ni negar lo no verificado y dar la fecha de corte (47.3)",
+      "vinculos": [
+       {
+        "id": "R5-07",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-10",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R5-13",
+        "metodo": "explicito"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "Siempre",
+    "pregunta": "¿Pregunta por el derecho o los trámites del otro país?",
+    "ramas": [
+     {
+      "si": "Sí",
+      "destino": "R5-06 (D): deriva",
+      "vinculos": [
+       {
+        "id": "R5-06",
+        "metodo": "explicito"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T205",
+   "seccion": "Fase 2. Módulos de ruta > 47. R5.6: triaje internacional y cierre de R5 (investigación) > 47.1 Árbol de triaje internacional (PI-11a y PI-11b)"
+  },
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "ARB-R6",
+  "titulo": "Árbol de triaje de R6 (R6.6, §60.1)",
+  "tabla": "T244",
+  "pasos": [
+   {
+    "paso": "0",
+    "pregunta": "¿Hay riesgo o violencia?",
+    "ramas": [
+     {
+      "si": "Sí",
+      "destino": "Primero R4.7; luego vuelve aquí con los cruces de R6.5 (R6-36 a R6-38)",
+      "vinculos": [
+       {
+        "id": "R6-36",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-38",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-37",
+        "metodo": "expandido_rango"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "1",
+    "pregunta": "¿Ya hay una pensión fijada?",
+    "ramas": [
+     {
+      "si": "No",
+      "destino": "Fuera de R6: va a R1 (fijación)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "1",
+    "pregunta": "¿De dónde viene?",
+    "ramas": [
+     {
+      "si": "Sentencia peruana",
+      "destino": "Pasos 2 y 3",
+      "vinculos": []
+     },
+     {
+      "si": "Acta de la DEMUNA",
+      "destino": "Nueva conciliación en la DEMUNA (R6-40) o vía judicial; anulación solo por juez (R6-41)",
+      "vinculos": [
+       {
+        "id": "R6-40",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-41",
+        "metodo": "explicito"
+       }
+      ]
+     },
+     {
+      "si": "Acta de un centro de conciliación",
+      "destino": "R6-07 y R6-42 (C)",
+      "vinculos": [
+       {
+        "id": "R6-07",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-42",
+        "metodo": "explicito"
+       }
+      ]
+     },
+     {
+      "si": "Sentencia extranjera reconocida",
+      "destino": "R5-29 (C)",
+      "vinculos": [
+       {
+        "id": "R5-29",
+        "metodo": "explicito"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "2",
+    "pregunta": "¿Qué se quiere?",
+    "ramas": [
+     {
+      "si": "Subir la pensión",
+      "destino": "R6-01, R6-02, R6-27, R6-43",
+      "vinculos": [
+       {
+        "id": "R6-01",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-02",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-27",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-43",
+        "metodo": "explicito"
+       }
+      ]
+     },
+     {
+      "si": "Bajarla",
+      "destino": "R6-03 a R6-05, R6-37",
+      "vinculos": [
+       {
+        "id": "R6-03",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-05",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-37",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-04",
+        "metodo": "expandido_rango"
+       }
+      ]
+     },
+     {
+      "si": "Dejar de pagar (exoneración, hijo con 18 años)",
+      "destino": "R6-10 a R6-13, R6-19",
+      "vinculos": [
+       {
+        "id": "R6-10",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-13",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-19",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-11",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R6-12",
+        "metodo": "expandido_rango"
+       }
+      ]
+     },
+     {
+      "si": "Repartirla entre varios obligados o alimentistas",
+      "destino": "R6-20 a R6-23",
+      "vinculos": [
+       {
+        "id": "R6-20",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-23",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-21",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R6-22",
+        "metodo": "expandido_rango"
+       }
+      ]
+     },
+     {
+      "si": "Pagar de otra forma",
+      "destino": "R6-24",
+      "vinculos": [
+       {
+        "id": "R6-24",
+        "metodo": "explicito"
+       }
+      ]
+     },
+     {
+      "si": "Saber desde cuándo rige un cambio",
+      "destino": "R6-25, R6-26 (C)",
+      "vinculos": [
+       {
+        "id": "R6-25",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-26",
+        "metodo": "explicito"
+       }
+      ]
+     },
+     {
+      "si": "Terminar el proceso, desistirse, arreglar, o saber si la deuda prescribe",
+      "destino": "R6-28 a R6-34",
+      "vinculos": [
+       {
+        "id": "R6-28",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-34",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-29",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R6-30",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R6-31",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R6-32",
+        "metodo": "expandido_rango"
+       },
+       {
+        "id": "R6-33",
+        "metodo": "expandido_rango"
+       }
+      ]
+     },
+     {
+      "si": "Murió una de las partes",
+      "destino": "R6-16, R6-17",
+      "vinculos": [
+       {
+        "id": "R6-16",
+        "metodo": "explicito"
+       },
+       {
+        "id": "R6-17",
+        "metodo": "explicito"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "3",
+    "pregunta": "¿Alguna parte vive afuera?",
+    "ramas": [
+     {
+      "si": "Sí",
+      "destino": "R6-39 y reglas de R5",
+      "vinculos": [
+       {
+        "id": "R6-39",
+        "metodo": "explicito"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "paso": "Siempre",
+    "pregunta": "—",
+    "ramas": [
+     {
+      "si": "—",
+      "destino": "Alertas comunes de 60.2",
+      "vinculos": []
+     }
+    ]
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T244",
+   "seccion": "Fase 2 (continuación) > 60. R6.6: triaje y cierre de R6 (investigación) > 60.1 Árbol de triaje de R6 (PD-31 y PD-33)"
+  },
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "PUE-R4",
+  "titulo": "Puertas de entrada de la denuncia por violencia (R4.2, §24.4)",
+  "tabla": "T091",
+  "tipo": "puertas",
+  "pasos": [
+   {
+    "paso": "Comisaría (cualquier especialidad)",
+    "pregunta": "Registra de inmediato, aplica la ficha, patrullaje si el riesgo es severo, comunica al CEM y Familia",
+    "ramas": [
+     {
+      "si": "Plazo: 24 horas",
+      "destino": "Remite a: Juzgado de familia (copia) y fiscalía penal (originales)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "Fiscalía de familia, penal o mixta",
+    "pregunta": "Recibe, aplica la ficha, dispone exámenes, coordina apoyo a la víctima",
+    "ramas": [
+     {
+      "si": "Plazo: 24 horas",
+      "destino": "Remite a: Juzgado de familia; la penal sigue investigando",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "Juzgado de familia (o de paz letrado o de paz)",
+    "pregunta": "Aplica la ficha, cita a audiencia, dicta medidas",
+    "ramas": [
+     {
+      "si": "Plazo: 24 o 48 horas desde que conoce la denuncia (R4.3)",
+      "destino": "Remite a: Fiscalía penal si hay delito",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "Plataforma Digital Única",
+    "pregunta": "Canal digital hacia las mismas entidades",
+    "ramas": [
+     {
+      "si": "Plazo: Los de la entidad que recibe",
+      "destino": "Remite a: —",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "Línea 100, Chat 100 y CEM y Familia",
+    "pregunta": "Orientación y atención; no reemplazan la denuncia",
+    "ramas": [
+     {
+      "si": "Plazo: —",
+      "destino": "Remite a: Articulan con la Policía y el sistema de justicia",
+      "vinculos": []
+     }
+    ]
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T091",
+   "seccion": "Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.4 Mapa de puertas de entrada"
+  },
+  "codigo_es_del_prototipo": true
+ }
+]

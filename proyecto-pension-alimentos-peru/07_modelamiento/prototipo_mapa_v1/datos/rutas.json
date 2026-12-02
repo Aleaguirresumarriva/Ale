@@ -1,0 +1,864 @@
+[
+ {
+  "id": "R-INI-01",
+  "nombre": "Diagnóstico",
+  "clase": "Entrada",
+  "presupuestos": "Ninguno",
+  "resultados_posibles": "Ruta o rutas candidatas · derivación humana · información insuficiente (repreguntar)",
+  "cambios_cv": "—",
+  "familia": "INI",
+  "orden_catalogo": 0,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-INI-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-FIL-01",
+  "nombre": "Reconocimiento voluntario",
+  "clase": "Autónoma",
+  "presupuestos": "Voluntad del padre (NC)",
+  "resultados_posibles": "Filiación determinada · negativa del padre (pasa a R-FIL-02 o R-FIL-03)",
+  "cambios_cv": "—",
+  "familia": "FIL",
+  "orden_catalogo": 1,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-FIL-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-FIL-02",
+  "nombre": "Proceso especial de filiación sin alimentos",
+  "clase": "Autónoma",
+  "presupuestos": "Legitimidad; competencia del JPL (VT)",
+  "resultados_posibles": "Filiación declarada · ADN negativo con demanda infundada · conclusión sin pronunciamiento de fondo",
+  "cambios_cv": "—",
+  "familia": "FIL",
+  "orden_catalogo": 2,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-FIL-02",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-032",
+   "RE-033"
+  ]
+ },
+ {
+  "id": "R-FIL-03",
+  "nombre": "Proceso especial con alimentos acumulados",
+  "clase": "Autónoma, alternativa a R-FIL-01 seguida de R-JUD-01",
+  "presupuestos": "Ídem (VT)",
+  "resultados_posibles": "Filiación y pensión · filiación sin pensión · demanda infundada",
+  "cambios_cv": "CV-023",
+  "familia": "FIL",
+  "orden_catalogo": 3,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-FIL-03",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-034",
+   "RE-035"
+  ]
+ },
+ {
+  "id": "R-FIL-04",
+  "nombre": "Declaración de paternidad por la vía general",
+  "clase": "Autónoma",
+  "presupuestos": "Supuestos por determinar (NC)",
+  "resultados_posibles": "Filiación declarada · infundada · improcedente",
+  "cambios_cv": "—",
+  "familia": "FIL",
+  "orden_catalogo": 4,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-FIL-04",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-036"
+  ]
+ },
+ {
+  "id": "R-FIL-05",
+  "nombre": "Impugnación de paternidad registrada",
+  "clase": "Autónoma, condicionante",
+  "presupuestos": "Legitimación y plazos (NC)",
+  "resultados_posibles": "Paternidad registral anulada (habilita R-FIL-01 a 04) · infundada",
+  "cambios_cv": "—",
+  "familia": "FIL",
+  "orden_catalogo": 5,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-FIL-05",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-FIL-06",
+  "nombre": "Corrección de inscripción controvertida",
+  "clase": "Autónoma",
+  "presupuestos": "Según vía (NC)",
+  "resultados_posibles": "Inscripción corregida o anulada · desestimación",
+  "cambios_cv": "—",
+  "familia": "FIL",
+  "orden_catalogo": 6,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-FIL-06",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-FIL-07",
+  "nombre": "Pretensión alimentaria sin filiación",
+  "clase": "Alternativa",
+  "presupuestos": "CC art. 415 (NC)",
+  "resultados_posibles": "Pensión · infundada · vía inexistente si no se corrobora",
+  "cambios_cv": "—",
+  "familia": "FIL",
+  "orden_catalogo": 7,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-FIL-07",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-FIL-08",
+  "nombre": "Alimentos del concebido o de la gestante",
+  "clase": "Autónoma",
+  "presupuestos": "Embarazo; vínculo (NC)",
+  "resultados_posibles": "Pensión o gastos fijados · infundada",
+  "cambios_cv": "CV-022",
+  "familia": "FIL",
+  "orden_catalogo": 8,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-FIL-08",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-AUT-01",
+  "nombre": "Acuerdo privado",
+  "clase": "Alternativa",
+  "presupuestos": "Capacidad (NC)",
+  "resultados_posibles": "Acuerdo cumplido · incumplido sin título ejecutivo (por investigar) · sin acuerdo",
+  "cambios_cv": "—",
+  "familia": "AUT",
+  "orden_catalogo": 9,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-AUT-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-001"
+  ]
+ },
+ {
+  "id": "R-AUT-02",
+  "nombre": "Conciliación extrajudicial",
+  "clase": "Alternativa o requisito (B03)",
+  "presupuestos": "Materia conciliable (NC)",
+  "resultados_posibles": "Acuerdo total (T01) · parcial (T01 y demanda por el resto) · falta de acuerdo · inasistencia de una o ambas partes · conclusión por otras causas",
+  "cambios_cv": "—",
+  "familia": "AUT",
+  "orden_catalogo": 10,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-AUT-02",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-002",
+   "RE-003"
+  ]
+ },
+ {
+  "id": "R-AUT-03",
+  "nombre": "Conciliación ante DEMUNA",
+  "clase": "Alternativa",
+  "presupuestos": "Competencia (NC)",
+  "resultados_posibles": "Acuerdo (T02) · sin acuerdo · inasistencia · derivación",
+  "cambios_cv": "—",
+  "familia": "AUT",
+  "orden_catalogo": 11,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-AUT-03",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-004"
+  ]
+ },
+ {
+  "id": "R-AUT-04",
+  "nombre": "Conciliación judicial",
+  "clase": "Incidente de R-JUD-01 y R-FIL-03",
+  "presupuestos": "Proceso en curso",
+  "resultados_posibles": "Acuerdo aprobado (T03) · sin acuerdo (sigue el proceso)",
+  "cambios_cv": "—",
+  "familia": "AUT",
+  "orden_catalogo": 12,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-AUT-04",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-AUT-05",
+  "nombre": "Otros mecanismos",
+  "clase": "Alternativa",
+  "presupuestos": "NC",
+  "resultados_posibles": "Por investigar; si no se corroboran, la ruta se elimina",
+  "cambios_cv": "—",
+  "familia": "AUT",
+  "orden_catalogo": 13,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-AUT-05",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-JUD-01",
+  "nombre": "Alimentos autónomos (menor)",
+  "clase": "Autónoma",
+  "presupuestos": "Filiación determinada; competencia (NC)",
+  "resultados_posibles": "Sentencia fundada (T04) · fundada en parte · infundada · improcedente · conclusión anticipada (T03, T08, desistimiento, abandono)",
+  "cambios_cv": "CV-008",
+  "familia": "JUD",
+  "orden_catalogo": 14,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-JUD-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-042",
+   "RE-043",
+   "RE-044",
+   "RE-045",
+   "RE-046",
+   "RE-047",
+   "RE-048",
+   "RE-049",
+   "RE-050",
+   "RE-051",
+   "RE-052"
+  ]
+ },
+ {
+  "id": "R-JUD-02",
+  "nombre": "Alimentos de mayor de edad",
+  "clase": "Autónoma",
+  "presupuestos": "Vía por determinar (B01)",
+  "resultados_posibles": "Ídem",
+  "cambios_cv": "—",
+  "familia": "JUD",
+  "orden_catalogo": 15,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-JUD-02",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-053"
+  ]
+ },
+ {
+  "id": "R-JUD-03",
+  "nombre": "Alimentos acumulados a divorcio, separación o tenencia",
+  "clase": "Acumulable",
+  "presupuestos": "Reglas de acumulación (NC)",
+  "resultados_posibles": "Pensión en la sentencia del principal · desacumulación",
+  "cambios_cv": "—",
+  "familia": "JUD",
+  "orden_catalogo": 16,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-JUD-03",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-054"
+  ]
+ },
+ {
+  "id": "R-JUD-04",
+  "nombre": "Alimentos contra obligados subsidiarios",
+  "clase": "Alternativa",
+  "presupuestos": "Imposibilidad del progenitor (NC)",
+  "resultados_posibles": "Pensión · infundada",
+  "cambios_cv": "CV-021",
+  "familia": "JUD",
+  "orden_catalogo": 17,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-JUD-04",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-055"
+  ]
+ },
+ {
+  "id": "R-CAU-01",
+  "nombre": "Asignación anticipada",
+  "clase": "Incidente",
+  "presupuestos": "Proceso iniciado; incluida en el auto admisorio (VT)",
+  "resultados_posibles": "Concedida (T06) · denegada · modificada",
+  "cambios_cv": "CV-008",
+  "familia": "CAU",
+  "orden_catalogo": 18,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-CAU-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-005",
+   "RE-006",
+   "RE-007"
+  ]
+ },
+ {
+  "id": "R-CAU-02",
+  "nombre": "Embargo preventivo e impedimento de salida",
+  "clase": "Incidente",
+  "presupuestos": "Requisitos cautelares (NC)",
+  "resultados_posibles": "Concedida · denegada · levantada",
+  "cambios_cv": "—",
+  "familia": "CAU",
+  "orden_catalogo": 19,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-CAU-02",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-008",
+   "RE-009",
+   "RE-010"
+  ]
+ },
+ {
+  "id": "R-VIO-01",
+  "nombre": "Medidas de protección con contenido económico",
+  "clase": "Paralela",
+  "presupuestos": "Hecho de violencia (NC)",
+  "resultados_posibles": "Medida dictada (T09) · denegada · variada",
+  "cambios_cv": "CV-054, CV-059, CV-119",
+  "familia": "VIO",
+  "orden_catalogo": 20,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-VIO-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "decisiones_que_la_citan": [
+   "R3-44",
+   "R4-01"
+  ],
+  "etapas_candidatas": [
+   "RE-076",
+   "RE-077"
+  ]
+ },
+ {
+  "id": "R-IMP-01",
+  "nombre": "Apelación de la sentencia",
+  "clase": "Incidente",
+  "presupuestos": "Plazo de 3 días; sin efecto suspensivo en alimentos (VT)",
+  "resultados_posibles": "Confirmada · revocada · reformada · nula",
+  "cambios_cv": "CV-004",
+  "familia": "IMP",
+  "orden_catalogo": 21,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-IMP-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-040",
+   "RE-041"
+  ]
+ },
+ {
+  "id": "R-IMP-02",
+  "nombre": "Otros recursos (queja, nulidad, casación, amparo)",
+  "clase": "Incidente o autónoma",
+  "presupuestos": "Procedencia (NC)",
+  "resultados_posibles": "Admitido · rechazado · fundado · infundado",
+  "cambios_cv": "—",
+  "familia": "IMP",
+  "orden_catalogo": 22,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-IMP-02",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-EJE-01",
+  "nombre": "Ejecución de sentencia o auto",
+  "clase": "Condicionada",
+  "presupuestos": "Resolución exigible (VT para sentencia apelada)",
+  "resultados_posibles": "Pago · pago parcial · impago (habilita R-EJE-03 a 05)",
+  "cambios_cv": "—",
+  "familia": "EJE",
+  "orden_catalogo": 23,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-EJE-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-011",
+   "RE-012",
+   "RE-013",
+   "RE-014"
+  ]
+ },
+ {
+  "id": "R-EJE-02",
+  "nombre": "Ejecución de acta",
+  "clase": "Condicionada",
+  "presupuestos": "Carácter de título (B04)",
+  "resultados_posibles": "Mandato ejecutivo · contradicción fundada · improcedente",
+  "cambios_cv": "—",
+  "familia": "EJE",
+  "orden_catalogo": 24,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-EJE-02",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-015",
+   "RE-016"
+  ]
+ },
+ {
+  "id": "R-EJE-03",
+  "nombre": "Liquidación de devengados",
+  "clase": "Incidente",
+  "presupuestos": "Sentencia expedida (CNA art. 173-A, VT)",
+  "resultados_posibles": "Liquidación aprobada (T07) · observada y corregida",
+  "cambios_cv": "—",
+  "familia": "EJE",
+  "orden_catalogo": 25,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-EJE-03",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-017",
+   "RE-018",
+   "RE-019",
+   "RE-020",
+   "RE-021"
+  ]
+ },
+ {
+  "id": "R-EJE-04",
+  "nombre": "Coerción posterior al título",
+  "clase": "Incidente",
+  "presupuestos": "Bienes o ingresos (NC)",
+  "resultados_posibles": "Retención o embargo efectivo · infructuoso",
+  "cambios_cv": "—",
+  "familia": "EJE",
+  "orden_catalogo": 26,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-EJE-04",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-022",
+   "RE-023",
+   "RE-024",
+   "RE-025"
+  ]
+ },
+ {
+  "id": "R-EJE-05",
+  "nombre": "Inscripción en el REDAM",
+  "clase": "Condicionada",
+  "presupuestos": "Títulos y cuotas (NC)",
+  "resultados_posibles": "Inscrito · denegado · cancelado",
+  "cambios_cv": "—",
+  "familia": "EJE",
+  "orden_catalogo": 27,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-EJE-05",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-026",
+   "RE-027",
+   "RE-028",
+   "RE-029",
+   "RE-030",
+   "RE-031"
+  ]
+ },
+ {
+  "id": "R-PEN-01",
+  "nombre": "Remisión de copias al fiscal",
+  "clase": "Condicionada",
+  "presupuestos": "Sentencia firme, liquidación, requerimiento y consentimiento expreso (VT)",
+  "resultados_posibles": "Remitido · no remitido (falta de consentimiento o de presupuestos) · pago que lo evita",
+  "cambios_cv": "—",
+  "familia": "PEN",
+  "orden_catalogo": 28,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-PEN-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-056",
+   "RE-057",
+   "RE-058",
+   "RE-059",
+   "RE-060",
+   "RE-061",
+   "RE-062",
+   "RE-063",
+   "RE-064"
+  ]
+ },
+ {
+  "id": "R-PEN-02",
+  "nombre": "Proceso penal por omisión",
+  "clase": "Autónoma, paralela a R-EJE",
+  "presupuestos": "Copias recibidas; proceso inmediato obligatorio para el fiscal (VT)",
+  "resultados_posibles": "Condena (efectiva o suspendida) · absolución · salida alternativa · archivo",
+  "cambios_cv": "—",
+  "familia": "PEN",
+  "orden_catalogo": 29,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-PEN-02",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-065",
+   "RE-066",
+   "RE-067",
+   "RE-068",
+   "RE-069",
+   "RE-070",
+   "RE-071",
+   "RE-072",
+   "RE-073",
+   "RE-074"
+  ]
+ },
+ {
+  "id": "R-PEN-03",
+  "nombre": "Inicio penal por otras vías",
+  "clase": "Por determinar",
+  "presupuestos": "B06 (NC)",
+  "resultados_posibles": "Por investigar; si no se corrobora, la ruta se elimina",
+  "cambios_cv": "CV-051",
+  "familia": "PEN",
+  "orden_catalogo": 30,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-PEN-03",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "decisiones_que_la_citan": [
+   "R3-38",
+   "R3-43"
+  ],
+  "etapas_candidatas": [
+   "RE-075"
+  ]
+ },
+ {
+  "id": "R-PEN-04",
+  "nombre": "Beneficios en ejecución penal",
+  "clase": "Condicionada",
+  "presupuestos": "Condena; pago (D.S. 010-2026-JUS: VE)",
+  "resultados_posibles": "Conmutación recomendada · denegada · conversión (NC)",
+  "cambios_cv": "—",
+  "familia": "PEN",
+  "orden_catalogo": 31,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-PEN-04",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-PEN-05",
+  "nombre": "Otros delitos conexos",
+  "clase": "Autónoma",
+  "presupuestos": "Tipicidad propia (NC)",
+  "resultados_posibles": "Según el delito",
+  "cambios_cv": "—",
+  "familia": "PEN",
+  "orden_catalogo": 32,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-PEN-05",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-MOD-01",
+  "nombre": "Aumento",
+  "clase": "Autónoma",
+  "presupuestos": "Título previo; variación (NC)",
+  "resultados_posibles": "Nueva pensión (T11) · infundada",
+  "cambios_cv": "—",
+  "familia": "MOD",
+  "orden_catalogo": 33,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-MOD-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-MOD-02",
+  "nombre": "Reducción",
+  "clase": "Autónoma",
+  "presupuestos": "Estar al día (CPC art. 565-A, NC)",
+  "resultados_posibles": "Nueva pensión · improcedente · infundada",
+  "cambios_cv": "—",
+  "familia": "MOD",
+  "orden_catalogo": 34,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-MOD-02",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-MOD-03",
+  "nombre": "Prorrateo",
+  "clase": "Autónoma",
+  "presupuestos": "Pluralidad de alimentistas u obligados (NC)",
+  "resultados_posibles": "Distribución · infundada",
+  "cambios_cv": "—",
+  "familia": "MOD",
+  "orden_catalogo": 35,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-MOD-03",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-MOD-04",
+  "nombre": "Cambio de forma de prestar",
+  "clase": "Autónoma",
+  "presupuestos": "Motivo (NC)",
+  "resultados_posibles": "Forma cambiada · infundada",
+  "cambios_cv": "—",
+  "familia": "MOD",
+  "orden_catalogo": 36,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-MOD-04",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-MOD-05",
+  "nombre": "Exoneración",
+  "clase": "Autónoma",
+  "presupuestos": "Causal; estar al día (NC)",
+  "resultados_posibles": "Exonerado desde una fecha · improcedente · infundada",
+  "cambios_cv": "—",
+  "familia": "MOD",
+  "orden_catalogo": 37,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-MOD-05",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-MOD-06",
+  "nombre": "Extinción por evento",
+  "clase": "Condicionada",
+  "presupuestos": "Muerte u otro evento (NC)",
+  "resultados_posibles": "Extinción de la obligación futura · devengados subsistentes o no (por investigar)",
+  "cambios_cv": "—",
+  "familia": "MOD",
+  "orden_catalogo": 38,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-MOD-06",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-ESP-01",
+  "nombre": "Alimentos con elemento internacional",
+  "clase": "Autónoma o condicionada",
+  "presupuestos": "Tratados (NC)",
+  "resultados_posibles": "Por investigar; si no hay vía, derivación humana",
+  "cambios_cv": "—",
+  "familia": "ESP",
+  "orden_catalogo": 39,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-ESP-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  }
+ },
+ {
+  "id": "R-FIN-01",
+  "nombre": "Satisfacción y cierre",
+  "clase": "Terminal",
+  "presupuestos": "Pago total o extinción",
+  "resultados_posibles": "Medidas levantadas · salida del REDAM · archivo · efectos penales del pago",
+  "cambios_cv": "—",
+  "familia": "FIN",
+  "orden_catalogo": 40,
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "id": "R-FIN-01",
+   "resultados": "T446 (v0.2 §5.1)"
+  },
+  "etapas_candidatas": [
+   "RE-037",
+   "RE-038",
+   "RE-039"
+  ]
+ },
+ {
+  "id": "EV-TITULO",
+  "nombre": "Título previo (T01–T05, T11)",
+  "clase": "Evento o condición",
+  "presupuestos": "",
+  "resultados_posibles": "",
+  "cambios_cv": "",
+  "familia": "EV",
+  "orden_catalogo": 99,
+  "es_evento": true,
+  "nota": "Aparece como origen de una relación en T447/T319; no es una ruta del catálogo. El código EV-* es del prototipo.",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.2 Relaciones entre rutas"
+  }
+ },
+ {
+  "id": "EV-PAGO",
+  "nombre": "Pago",
+  "clase": "Evento o condición",
+  "presupuestos": "",
+  "resultados_posibles": "",
+  "cambios_cv": "",
+  "familia": "EV",
+  "orden_catalogo": 99,
+  "es_evento": true,
+  "nota": "Aparece como origen de una relación en T447/T319; no es una ruta del catálogo. El código EV-* es del prototipo.",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.2 Relaciones entre rutas"
+  }
+ }
+]

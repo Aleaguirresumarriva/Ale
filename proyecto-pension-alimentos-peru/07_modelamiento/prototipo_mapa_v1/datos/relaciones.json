@@ -1,0 +1,813 @@
+[
+ {
+  "id": "REL-01",
+  "origen_texto": "R-FIL-01, 02, 04",
+  "destino_texto": "R-JUD-01, R-AUT-01 a 03",
+  "tipo": "Presupuesto",
+  "fundamento_v02": "Filiación establecida",
+  "estado_v02": "NC",
+  "automatica_v02": "No: requiere decisión de parte",
+  "estado_v021": "VT y CC: la filiación no siempre es presupuesto; seis vías a una pensión (Fase 1, 4.2)",
+  "cambios_cv": "CV-065",
+  "relacion_t319": "R-FIL-01, 02, 04 → R-JUD-01, R-AUT-01 a 03",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-FIL-01",
+    "a": "R-JUD-01",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-FIL-01",
+    "a": "R-AUT-01",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-FIL-01",
+    "a": "R-AUT-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-FIL-01",
+    "a": "R-AUT-03",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-FIL-02",
+    "a": "R-JUD-01",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-FIL-02",
+    "a": "R-AUT-01",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-FIL-02",
+    "a": "R-AUT-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-FIL-02",
+    "a": "R-AUT-03",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-FIL-04",
+    "a": "R-JUD-01",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-FIL-04",
+    "a": "R-AUT-01",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-FIL-04",
+    "a": "R-AUT-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-FIL-04",
+    "a": "R-AUT-03",
+    "metodo": "expandido"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 1
+  }
+ },
+ {
+  "id": "REL-02",
+  "origen_texto": "R-FIL-03",
+  "destino_texto": "R-JUD-01",
+  "tipo": "Alternativa",
+  "fundamento_v02": "Ley 28457 modificada",
+  "estado_v02": "VT",
+  "automatica_v02": "—",
+  "estado_v021": "VT, con nodos nuevos de la Ley 28457 (H23)",
+  "cambios_cv": "CV-023",
+  "relacion_t319": "R-FIL-03 → R-JUD-01",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-FIL-03",
+    "a": "R-JUD-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 2
+  }
+ },
+ {
+  "id": "REL-03",
+  "origen_texto": "R-FIL-05",
+  "destino_texto": "R-FIL-01 a 04",
+  "tipo": "Presupuesto",
+  "fundamento_v02": "Paternidad registral previa",
+  "estado_v02": "NC",
+  "automatica_v02": "No",
+  "estado_v021": "VT en la regla de remover la filiación previa; plazos sin calcular (Fase 1, 4.3)",
+  "cambios_cv": "CV-065",
+  "relacion_t319": "R-FIL-05 → R-FIL-01 a 04",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-FIL-05",
+    "a": "R-FIL-01",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-FIL-05",
+    "a": "R-FIL-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-FIL-05",
+    "a": "R-FIL-03",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-FIL-05",
+    "a": "R-FIL-04",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 3
+  }
+ },
+ {
+  "id": "REL-04",
+  "origen_texto": "R-FIL-07",
+  "destino_texto": "R-FIL-03, R-JUD-01",
+  "tipo": "Alternativa",
+  "fundamento_v02": "CC art. 415",
+  "estado_v02": "NC",
+  "automatica_v02": "—",
+  "estado_v021": "Existencia VT (H16); vía y juez en CC (FI-1)",
+  "cambios_cv": "CV-016",
+  "relacion_t319": "R-FIL-07 → R-FIL-03, R-JUD-01",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-FIL-07",
+    "a": "R-FIL-03",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-FIL-07",
+    "a": "R-JUD-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 4
+  }
+ },
+ {
+  "id": "REL-05",
+  "origen_texto": "R-AUT-02, 03",
+  "destino_texto": "R-JUD-01",
+  "tipo": "Alternativa o requisito",
+  "fundamento_v02": "Ley 26872",
+  "estado_v02": "NC (B03)",
+  "automatica_v02": "No",
+  "estado_v021": "VT: la conciliación es facultativa; demandar nunca exige conciliar antes (H30, H141)",
+  "cambios_cv": "CV-030, CV-161",
+  "relacion_t319": "R-AUT-02, 03 → R-JUD-01",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-AUT-02",
+    "a": "R-JUD-01",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-AUT-03",
+    "a": "R-JUD-01",
+    "metodo": "expandido"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 5
+  }
+ },
+ {
+  "id": "REL-06",
+  "origen_texto": "R-AUT-02 (parcial)",
+  "destino_texto": "R-JUD-01",
+  "tipo": "Complemento",
+  "fundamento_v02": "Por lo no acordado",
+  "estado_v02": "NC",
+  "automatica_v02": "No",
+  "estado_v021": "Sin cambio registrado",
+  "cambios_cv": "—",
+  "relacion_t319": "R-AUT-02 (parcial) → R-JUD-01",
+  "condicion_origen": "parcial",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-AUT-02",
+    "a": "R-JUD-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 6
+  }
+ },
+ {
+  "id": "REL-07",
+  "origen_texto": "R-JUD-01, R-FIL-03",
+  "destino_texto": "R-CAU-01",
+  "tipo": "Incidente",
+  "fundamento_v02": "CNA art. 167-A lit. f",
+  "estado_v02": "VT (inclusión en el auto admisorio)",
+  "automatica_v02": "Por investigar si se concede de oficio",
+  "estado_v021": "VT: de oficio para hijos menores con vínculo indubitable; CC con filiación en curso (H8, H68)",
+  "cambios_cv": "CV-008, CV-088",
+  "relacion_t319": "R-JUD-01, R-FIL-03 → R-CAU-01",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-JUD-01",
+    "a": "R-CAU-01",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-FIL-03",
+    "a": "R-CAU-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 7
+  }
+ },
+ {
+  "id": "REL-08",
+  "origen_texto": "R-JUD-01",
+  "destino_texto": "R-IMP-01",
+  "tipo": "Incidente",
+  "fundamento_v02": "CNA art. 178; CPC art. 556",
+  "estado_v02": "VT",
+  "automatica_v02": "No",
+  "estado_v021": "VT; R-IMP-01 desdoblada en apelación oral y escrita (H4)",
+  "cambios_cv": "CV-004",
+  "relacion_t319": "R-JUD-01 → R-IMP-01",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-JUD-01",
+    "a": "R-IMP-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 8
+  }
+ },
+ {
+  "id": "REL-09",
+  "origen_texto": "R-IMP-01",
+  "destino_texto": "R-EJE-01",
+  "tipo": "Paralela",
+  "fundamento_v02": "Apelación sin efecto suspensivo",
+  "estado_v02": "VT",
+  "automatica_v02": "No: requiere pedido o impulso [NC]",
+  "estado_v021": "VT: la sentencia se ejecuta aunque haya apelación (CPC 566)",
+  "cambios_cv": "—",
+  "relacion_t319": "R-IMP-01 → R-EJE-01",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-IMP-01",
+    "a": "R-EJE-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 9
+  }
+ },
+ {
+  "id": "REL-10",
+  "origen_texto": "R-JUD-01",
+  "destino_texto": "R-EJE-03",
+  "tipo": "Secuencia",
+  "fundamento_v02": "CNA art. 173-A: el juez ordena la liquidación tras la sentencia",
+  "estado_v02": "VT",
+  "automatica_v02": "Sí, por mandato legal al juez",
+  "estado_v021": "VT; procedimiento de liquidación detallado (H82, H83)",
+  "cambios_cv": "CV-102, CV-103",
+  "relacion_t319": "R-JUD-01 → R-EJE-03",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-JUD-01",
+    "a": "R-EJE-03",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 10
+  }
+ },
+ {
+  "id": "REL-11",
+  "origen_texto": "R-EJE-03",
+  "destino_texto": "R-PEN-01",
+  "tipo": "Presupuesto",
+  "fundamento_v02": "CPC art. 566-A",
+  "estado_v02": "VT",
+  "automatica_v02": "No: requiere sentencia firme, requerimiento y consentimiento expreso",
+  "estado_v021": "VT; CC en el consentimiento y en mayores de edad (H94, B17)",
+  "cambios_cv": "CV-114",
+  "relacion_t319": "R-EJE-03 → R-PEN-01",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-EJE-03",
+    "a": "R-PEN-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 11
+  }
+ },
+ {
+  "id": "REL-12",
+  "origen_texto": "R-PEN-01",
+  "destino_texto": "R-PEN-02",
+  "tipo": "Presupuesto",
+  "fundamento_v02": "NCPP art. 446.1.d",
+  "estado_v02": "VT",
+  "automatica_v02": "El fiscal debe solicitar el proceso inmediato; el resultado no es automático",
+  "estado_v021": "VT; proceso inmediato también en la denuncia directa si concurren sus supuestos (H46a)",
+  "cambios_cv": "CV-082",
+  "relacion_t319": "R-PEN-01 → R-PEN-02",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-PEN-01",
+    "a": "R-PEN-02",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 12
+  }
+ },
+ {
+  "id": "REL-13",
+  "origen_texto": "R-EJE-02",
+  "destino_texto": "R-PEN-01",
+  "tipo": "Presupuesto discutido",
+  "fundamento_v02": "Literal «sentencia firme»",
+  "estado_v02": "CC",
+  "automatica_v02": "No",
+  "estado_v021": "CC crítico (H52, TI-1, P-002)",
+  "cambios_cv": "—",
+  "relacion_t319": "R-EJE-02 → R-PEN-01",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-EJE-02",
+    "a": "R-PEN-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 13
+  }
+ },
+ {
+  "id": "REL-14",
+  "origen_texto": "R-EJE-01, 02",
+  "destino_texto": "R-EJE-05",
+  "tipo": "Presupuesto",
+  "fundamento_v02": "Ley 28970",
+  "estado_v02": "NC",
+  "automatica_v02": "No",
+  "estado_v021": "VT: títulos habilitantes y trámite (H90, H91); CC para el acta de DEMUNA (TI-2)",
+  "cambios_cv": "CV-110, CV-111",
+  "relacion_t319": "R-EJE-01, 02 → R-EJE-05",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-EJE-01",
+    "a": "R-EJE-05",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-EJE-02",
+    "a": "R-EJE-05",
+    "metodo": "expandido"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 14
+  }
+ },
+ {
+  "id": "REL-15",
+  "origen_texto": "R-PEN-02",
+  "destino_texto": "R-EJE-03",
+  "tipo": "Retroalimentación",
+  "fundamento_v02": "Imputación de pagos",
+  "estado_v02": "CC",
+  "automatica_v02": "No",
+  "estado_v021": "CC crítico (B13, P-003)",
+  "cambios_cv": "—",
+  "relacion_t319": "R-PEN-02 → R-EJE-03",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-PEN-02",
+    "a": "R-EJE-03",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 15
+  }
+ },
+ {
+  "id": "REL-16",
+  "origen_texto": "R-VIO-01",
+  "destino_texto": "R-AUT-02, 03",
+  "tipo": "Restricción",
+  "fundamento_v02": "Ley 30364",
+  "estado_v02": "NC",
+  "automatica_v02": "—",
+  "estado_v021": "VT dentro del proceso de violencia (TUO 40); CC fuera (H58, P-001)",
+  "cambios_cv": "CV-159",
+  "relacion_t319": "R-VIO-01 → R-AUT-02, 03",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-VIO-01",
+    "a": "R-AUT-02",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-VIO-01",
+    "a": "R-AUT-03",
+    "metodo": "expandido"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 16
+  }
+ },
+ {
+  "id": "REL-17",
+  "origen_texto": "R-VIO-01",
+  "destino_texto": "R-JUD-01",
+  "tipo": "Paralela",
+  "fundamento_v02": "Ley 30364",
+  "estado_v02": "NC",
+  "automatica_v02": "No",
+  "estado_v021": "VT: protección y alimentos en paralelo (R4-01, H116)",
+  "cambios_cv": "CV-136",
+  "relacion_t319": "R-VIO-01 → R-JUD-01",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-VIO-01",
+    "a": "R-JUD-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 17
+  }
+ },
+ {
+  "id": "REL-18",
+  "origen_texto": "Título previo (T01–T05, T11)",
+  "destino_texto": "R-MOD-01 a 05",
+  "tipo": "Presupuesto",
+  "fundamento_v02": "CC; CPC",
+  "estado_v02": "NC",
+  "automatica_v02": "No",
+  "estado_v021": "VT (CC 482, CPC 571, F-120 a F-122); mismo juzgado PEND",
+  "cambios_cv": "CV-217 a CV-220",
+  "relacion_t319": "Título previo → R-MOD-01 a 05",
+  "condicion_origen": "T01–T05, T11",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "EV-TITULO",
+    "a": "R-MOD-01",
+    "metodo": "expandido"
+   },
+   {
+    "de": "EV-TITULO",
+    "a": "R-MOD-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "EV-TITULO",
+    "a": "R-MOD-03",
+    "metodo": "expandido"
+   },
+   {
+    "de": "EV-TITULO",
+    "a": "R-MOD-04",
+    "metodo": "expandido"
+   },
+   {
+    "de": "EV-TITULO",
+    "a": "R-MOD-05",
+    "metodo": "expandido"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 18
+  }
+ },
+ {
+  "id": "REL-19",
+  "origen_texto": "R-MOD-01 a 06",
+  "destino_texto": "R-EJE-01 a 05",
+  "tipo": "Retroalimentación",
+  "fundamento_v02": "Nuevo monto o cese",
+  "estado_v02": "NC",
+  "automatica_v02": "No",
+  "estado_v021": "VT en la exigibilidad hasta la modificación (RU-02); PEND desde cuándo rige el cambio (F-132)",
+  "cambios_cv": "CV-231, CV-252",
+  "relacion_t319": "R-MOD-01 a 06 → R-EJE-01 a 05",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-MOD-01",
+    "a": "R-EJE-01",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-MOD-01",
+    "a": "R-EJE-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-01",
+    "a": "R-EJE-03",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-01",
+    "a": "R-EJE-04",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-01",
+    "a": "R-EJE-05",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-MOD-02",
+    "a": "R-EJE-01",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-02",
+    "a": "R-EJE-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-02",
+    "a": "R-EJE-03",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-02",
+    "a": "R-EJE-04",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-02",
+    "a": "R-EJE-05",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-03",
+    "a": "R-EJE-01",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-03",
+    "a": "R-EJE-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-03",
+    "a": "R-EJE-03",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-03",
+    "a": "R-EJE-04",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-03",
+    "a": "R-EJE-05",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-04",
+    "a": "R-EJE-01",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-04",
+    "a": "R-EJE-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-04",
+    "a": "R-EJE-03",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-04",
+    "a": "R-EJE-04",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-04",
+    "a": "R-EJE-05",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-05",
+    "a": "R-EJE-01",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-05",
+    "a": "R-EJE-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-05",
+    "a": "R-EJE-03",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-05",
+    "a": "R-EJE-04",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-05",
+    "a": "R-EJE-05",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-06",
+    "a": "R-EJE-01",
+    "metodo": "explicito"
+   },
+   {
+    "de": "R-MOD-06",
+    "a": "R-EJE-02",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-06",
+    "a": "R-EJE-03",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-06",
+    "a": "R-EJE-04",
+    "metodo": "expandido"
+   },
+   {
+    "de": "R-MOD-06",
+    "a": "R-EJE-05",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 19
+  }
+ },
+ {
+  "id": "REL-20",
+  "origen_texto": "R-FIL-05 (fundada)",
+  "destino_texto": "R-MOD-06",
+  "tipo": "Condicionada",
+  "fundamento_v02": "Efecto sobre la obligación del padre registral",
+  "estado_v02": "NC",
+  "automatica_v02": "No",
+  "estado_v021": "CC (FI-2)",
+  "cambios_cv": "—",
+  "relacion_t319": "R-FIL-05 (fundada) → R-MOD-06",
+  "condicion_origen": "fundada",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "R-FIL-05",
+    "a": "R-MOD-06",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 20
+  }
+ },
+ {
+  "id": "REL-21",
+  "origen_texto": "Pago",
+  "destino_texto": "R-FIN-01 y R-PEN-04",
+  "tipo": "Evento",
+  "fundamento_v02": "Cumplimiento",
+  "estado_v02": "NC",
+  "automatica_v02": "No: requiere acreditación",
+  "estado_v021": "VT: cancelación del REDAM por pago (RU-01); el pago no extingue por sí solo la acción penal (Fase 2, 19.1); imputación en CC",
+  "cambios_cv": "CV-253",
+  "relacion_t319": "Pago → R-FIN-01 y R-PEN-04",
+  "condicion_origen": "",
+  "codigo_es_del_prototipo": true,
+  "aristas": [
+   {
+    "de": "EV-PAGO",
+    "a": "R-FIN-01",
+    "metodo": "expandido"
+   },
+   {
+    "de": "EV-PAGO",
+    "a": "R-PEN-04",
+    "metodo": "expandido"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T447 (v0.2 §5.2) + T319 (C6 §3)",
+   "fila": 21
+  }
+ }
+]
