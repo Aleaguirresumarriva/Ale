@@ -114,7 +114,8 @@
             `<button type="button" class="etapa-cab" data-etapa="${esc(s.id)}" aria-expanded="${!plegadas.has(s.id)}"><span><span class="id">${esc(s.id.replace(/^R3\.C:/, 'R3 · '))}</span> <b>${esc(s.nombre)}</b></span><span class="muted">${dd.length}</span></button>` +
             `<div class="etapa-desc">${esc(s.contenido || '')}${s.sin_submodulo ? '<div class="metodo">Sin submódulo R3.x en la fuente.</div>' : ''}${met ? `<div class="metodo">${esc(met)}</div>` : ''}` +
             (() => { const pe = M.plazosEtapa(s.id), np = dd.filter((d) => (d.plazos || []).some((x) => x.metodo !== 'via_fila_citada')).length;
-              return (pe.length ? `<div class="plazos-etapa"><b>Plazos de la etapa</b> (${esc(pe[0].origen.tabla)}): ${pe.map((p) => `<a href="#" data-ir="${p.id}">${M.plazoChip(p)}</a>`).join(' ')}</div>` : '') +
+              const ese = M.esEtapa(s.id), nE = new Set(ese.filter((e) => e.rol.startsWith('entrada')).map((e) => e.doc)).size, nS = new Set(ese.filter((e) => e.rol === 'salida').map((e) => e.doc)).size;
+              return ((nE || nS) ? `<div class="es-resumen"><a href="#" data-ir="${esc(s.id)}">Entradas ${nE} · Salidas ${nS}</a></div>` : '') + (pe.length ? `<div class="plazos-etapa"><b>Plazos de la etapa</b> (${esc(pe[0].origen.tabla)}): ${pe.map((p) => `<a href="#" data-ir="${p.id}">${M.plazoChip(p)}</a>`).join(' ')}</div>` : '') +
                 (np ? `<div class="muted" style="font-size:11.5px">⏱ ${np} decisión(es) con plazo propio</div>` : ''); })() +
             (cands.length ? `<div class="cands">Rutas candidatas <span class="etq inferido">propuesta</span> ${cands.map((x) => `<a href="#" data-ir="${x.id}" class="id" title="${x.n_evidencias} evidencia(s)">${esc(x.ruta)}</a>`).join(' ')}</div>` : '') +
             `<div><a href="#" data-ir="${esc(s.id)}">Ficha de la etapa</a></div></div>` +

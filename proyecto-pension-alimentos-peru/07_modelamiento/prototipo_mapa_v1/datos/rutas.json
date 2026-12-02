@@ -52,6 +52,9 @@
   "etapas_candidatas": [
    "RE-032",
    "RE-033"
+  ],
+  "entradas_salidas": [
+   "ES-0288"
   ]
  },
  {
@@ -93,6 +96,9 @@
   },
   "etapas_candidatas": [
    "RE-036"
+  ],
+  "entradas_salidas": [
+   "ES-0289"
   ]
  },
  {
@@ -202,6 +208,10 @@
   "etapas_candidatas": [
    "RE-002",
    "RE-003"
+  ],
+  "entradas_salidas": [
+   "ES-0290",
+   "ES-0291"
   ]
  },
  {
@@ -222,6 +232,9 @@
   },
   "etapas_candidatas": [
    "RE-004"
+  ],
+  "entradas_salidas": [
+   "ES-0292"
   ]
  },
  {
@@ -239,7 +252,10 @@
    "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
    "id": "R-AUT-04",
    "resultados": "T446 (v0.2 §5.1)"
-  }
+  },
+  "entradas_salidas": [
+   "ES-0293"
+  ]
  },
  {
   "id": "R-AUT-05",
@@ -286,6 +302,13 @@
    "RE-050",
    "RE-051",
    "RE-052"
+  ],
+  "entradas_salidas": [
+   "ES-0294",
+   "ES-0295",
+   "ES-0296",
+   "ES-0297",
+   "ES-0298"
   ]
  },
  {
@@ -326,6 +349,9 @@
   },
   "etapas_candidatas": [
    "RE-054"
+  ],
+  "entradas_salidas": [
+   "ES-0299"
   ]
  },
  {
@@ -368,6 +394,10 @@
    "RE-005",
    "RE-006",
    "RE-007"
+  ],
+  "entradas_salidas": [
+   "ES-0300",
+   "ES-0301"
   ]
  },
  {
@@ -415,6 +445,9 @@
   "etapas_candidatas": [
    "RE-076",
    "RE-077"
+  ],
+  "entradas_salidas": [
+   "ES-0302"
   ]
  },
  {
@@ -476,6 +509,9 @@
    "RE-012",
    "RE-013",
    "RE-014"
+  ],
+  "entradas_salidas": [
+   "ES-0303"
   ]
  },
  {
@@ -497,6 +533,10 @@
   "etapas_candidatas": [
    "RE-015",
    "RE-016"
+  ],
+  "entradas_salidas": [
+   "ES-0304",
+   "ES-0305"
   ]
  },
  {
@@ -521,6 +561,11 @@
    "RE-019",
    "RE-020",
    "RE-021"
+  ],
+  "entradas_salidas": [
+   "ES-0306",
+   "ES-0307",
+   "ES-0308"
   ]
  },
  {
@@ -544,6 +589,9 @@
    "RE-023",
    "RE-024",
    "RE-025"
+  ],
+  "entradas_salidas": [
+   "ES-0309"
   ]
  },
  {
@@ -597,6 +645,11 @@
    "RE-062",
    "RE-063",
    "RE-064"
+  ],
+  "entradas_salidas": [
+   "ES-0310",
+   "ES-0311",
+   "ES-0312"
   ]
  },
  {
@@ -626,6 +679,9 @@
    "RE-072",
    "RE-073",
    "RE-074"
+  ],
+  "entradas_salidas": [
+   "ES-0313"
   ]
  },
  {
@@ -667,7 +723,10 @@
    "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
    "id": "R-PEN-04",
    "resultados": "T446 (v0.2 §5.1)"
-  }
+  },
+  "entradas_salidas": [
+   "ES-0314"
+  ]
  },
  {
   "id": "R-PEN-05",
@@ -701,7 +760,10 @@
    "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
    "id": "R-MOD-01",
    "resultados": "T446 (v0.2 §5.1)"
-  }
+  },
+  "entradas_salidas": [
+   "ES-0315"
+  ]
  },
  {
   "id": "R-MOD-02",
@@ -718,7 +780,10 @@
    "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
    "id": "R-MOD-02",
    "resultados": "T446 (v0.2 §5.1)"
-  }
+  },
+  "entradas_salidas": [
+   "ES-0316"
+  ]
  },
  {
   "id": "R-MOD-03",
@@ -769,7 +834,10 @@
    "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
    "id": "R-MOD-05",
    "resultados": "T446 (v0.2 §5.1)"
-  }
+  },
+  "entradas_salidas": [
+   "ES-0317"
+  ]
  },
  {
   "id": "R-MOD-06",
@@ -825,6 +893,9 @@
    "RE-037",
    "RE-038",
    "RE-039"
+  ],
+  "entradas_salidas": [
+   "ES-0318"
   ]
  },
  {

@@ -11,7 +11,7 @@
     modruta: por(D.modulos_ruta), etapa: por(D.submodulos), restriccion: por(D.restricciones),
     cambio: por(D.cambios), dusuaria: por(D.decisiones_usuaria), dg: por(D.diagnostico), propuesta: por(D.propuestas_c7),
     bloqueante: por(D.bloqueantes), criterio: por(D.criterios), regla: por(D.reglas_unificadas), derivacion: por(D.derivacion),
-    arbol: por(D.arboles), rutaetapa: por(D.rutas_etapas), plazo: por(D.plazos), recnodo: por(D.recorrido.nodos), recarista: por(D.recorrido.aristas),
+    arbol: por(D.arboles), rutaetapa: por(D.rutas_etapas), plazo: por(D.plazos), documento: por(D.documentos), titulo: por(D.titulos), recnodo: por(D.recorrido.nodos), recarista: por(D.recorrido.aristas),
   };
   const TIPOS = Object.keys(idx);
   const ORDEN_NIVEL = ['A_juridica', 'A_diseno', 'B', 'C', 'D', 'sin_nivel'];
@@ -53,7 +53,7 @@
   function limpio(s) { return String(s == null ? '' : s).replace(/\*\*/g, ''); }
 
   /** Texto con IDs convertidos en enlaces navegables (solo si el ID existe). */
-  const RE_ID = /\b(R[1-7]-\d{2}(?:\.\d)?|CO-\d[AB]?|TI-\d[AB]?|FI-\d|OP-\d|[A-GI]-\d{3}|P-\d{3}|AH-\d{3}|X-\d{3}|R-[A-Z]{3}-\d{2}|M\d{2}|D\d{1,3}|CV-\d{3}|DG-\d{3}|PR-\d|B\d{2}|K\d|RU-\d{2}|ARB-R\d|PUE-R4|RE-\d{3}|DER-\d{2}|RC-\d{2}|PZ-\d{3}|SEC-R4)\b/g;
+  const RE_ID = /\b(R[1-7]-\d{2}(?:\.\d)?|CO-\d[AB]?|TI-\d[AB]?|FI-\d|OP-\d|[A-GI]-\d{3}|P-\d{3}|AH-\d{3}|X-\d{3}|R-[A-Z]{3}-\d{2}|M\d{2}|D\d{1,3}|CV-\d{3}|DG-\d{3}|PR-\d|B\d{2}|K\d|RU-\d{2}|ARB-R\d|PUE-R4|RE-\d{3}|DER-\d{2}|RC-\d{2}|PZ-\d{3}|SEC-R4|DOC-[A-Z0-9]+|T(?:0[1-9]|1[0-4]))\b/g;
   function enlazar(s) {
     return esc(limpio(s)).replace(RE_ID, (m) => (tipoDe(m) ? `<a href="#" class="id" data-ir="${m}">${m}</a>` : m));
   }
@@ -96,6 +96,16 @@
   function plazosDe(d) { return (d.plazos || []).map((x) => ({ ...x, reg: idx.plazo[x.id] })).filter((x) => x.reg); }
   function plazosEtapa(etapaId) { return D.plazos.filter((p) => p.etapa === etapaId && !p.decisiones.length); }
 
-  window.MAPA = { plazosDe, plazosEtapa, TIPOS, revision, ETQ_REV, FILAS_ORIG: window.MAPA_FILAS_ORIG || {}, D, idx, tipoDe, obtener, sellosDecision, claseEstado, esc, limpio, enlazar, decisionesDe, etapasDe, distribucion,
+  /** Registros de entradas y salidas de un destino (decisión, ruta, etapa o módulo). */
+  const ES_POR = {};
+  D.entradas_salidas.forEach((e) => { (ES_POR[e.tipo_destino + ':' + e.destino] = ES_POR[e.tipo_destino + ':' + e.destino] || []).push(e); });
+  function esDe(tipo, id) { return ES_POR[tipo + ':' + id] || []; }
+  /** Entradas y salidas agregadas de una etapa: las de sus decisiones y las registradas en la etapa. */
+  function esEtapa(etapaId) {
+    const ds = D.decisiones.filter((d) => d.etapa === etapaId).map((d) => d.id);
+    return D.entradas_salidas.filter((e) => (e.tipo_destino === 'decision' && ds.includes(e.destino)) || (e.tipo_destino === 'etapa' && e.destino === etapaId));
+  }
+
+  window.MAPA = { esDe, esEtapa, plazosDe, plazosEtapa, TIPOS, revision, ETQ_REV, FILAS_ORIG: window.MAPA_FILAS_ORIG || {}, D, idx, tipoDe, obtener, sellosDecision, claseEstado, esc, limpio, enlazar, decisionesDe, etapasDe, distribucion,
     ORDEN_NIVEL, ETQ_NIVEL, NOMBRE_NIVEL, ACTORES, actorDe };
 })();

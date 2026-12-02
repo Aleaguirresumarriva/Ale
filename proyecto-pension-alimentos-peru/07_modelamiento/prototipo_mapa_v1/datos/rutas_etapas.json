@@ -660,6 +660,12 @@
   "evidencias": [
    {
     "tipo": "submodulo_comun",
+    "submodulo_v02": "M04.4",
+    "fila": "A-056",
+    "mod_fila": "M02.5, M04.4 / R-FIL-03, R-JUD-03"
+   },
+   {
+    "tipo": "submodulo_comun",
     "submodulo_v02": "M02.5",
     "fila": "A-045",
     "mod_fila": "M02.4, M02.5 / R-FIL-03"
@@ -679,12 +685,6 @@
    {
     "tipo": "submodulo_comun",
     "submodulo_v02": "M02.5",
-    "fila": "A-056",
-    "mod_fila": "M02.5, M04.4 / R-FIL-03, R-JUD-03"
-   },
-   {
-    "tipo": "submodulo_comun",
-    "submodulo_v02": "M04.4",
     "fila": "A-056",
     "mod_fila": "M02.5, M04.4 / R-FIL-03, R-JUD-03"
    }
@@ -824,6 +824,12 @@
   "evidencias": [
    {
     "tipo": "submodulo_comun",
+    "submodulo_v02": "M13.3",
+    "fila": "B-006",
+    "mod_fila": "M13.3 / R-JUD-01"
+   },
+   {
+    "tipo": "submodulo_comun",
     "submodulo_v02": "M13.2",
     "fila": "B-004",
     "mod_fila": "M13.2 / R-JUD-01"
@@ -839,12 +845,6 @@
     "submodulo_v02": "M13.2",
     "fila": "B-031",
     "mod_fila": "M13.2, M27 / R-JUD-01"
-   },
-   {
-    "tipo": "submodulo_comun",
-    "submodulo_v02": "M13.3",
-    "fila": "B-006",
-    "mod_fila": "M13.3 / R-JUD-01"
    }
   ],
   "n_evidencias": 4,
@@ -1046,12 +1046,6 @@
   "evidencias": [
    {
     "tipo": "submodulo_comun",
-    "submodulo_v02": "M02.5",
-    "fila": "A-056",
-    "mod_fila": "M02.5, M04.4 / R-FIL-03, R-JUD-03"
-   },
-   {
-    "tipo": "submodulo_comun",
     "submodulo_v02": "M04.4",
     "fila": "A-056",
     "mod_fila": "M02.5, M04.4 / R-FIL-03, R-JUD-03"
@@ -1061,6 +1055,12 @@
     "submodulo_v02": "M04.4",
     "fila": "A-057",
     "mod_fila": "M04.4 / R-JUD-03"
+   },
+   {
+    "tipo": "submodulo_comun",
+    "submodulo_v02": "M02.5",
+    "fila": "A-056",
+    "mod_fila": "M02.5, M04.4 / R-FIL-03, R-JUD-03"
    }
   ],
   "n_evidencias": 3,

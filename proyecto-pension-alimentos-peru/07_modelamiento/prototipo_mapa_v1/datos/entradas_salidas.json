@@ -1,0 +1,6009 @@
+[
+ {
+  "tipo_destino": "decision",
+  "destino": "FI-5",
+  "doc": "DOC-ASA",
+  "rol": "sin_determinar",
+  "cita": "Asignación anticipada mientras la filiación está en trámite",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "FI-5",
+   "campo": "decision"
+  },
+  "etapa": "F1.FI",
+  "modulo": "F1",
+  "id": "ES-0001"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "TI-2",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "Si el acta de DEMUNA habilita el REDAM",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "TI-2",
+   "campo": "decision"
+  },
+  "etapa": "F1.TI",
+  "modulo": "F1",
+  "id": "ES-0002"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "TI-2",
+  "doc": "DOC-ADN2",
+  "rol": "sin_determinar",
+  "cita": "Si el acta de DEMUNA habilita el REDAM",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "TI-2",
+   "campo": "decision"
+  },
+  "etapa": "F1.TI",
+  "modulo": "F1",
+  "id": "ES-0003"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "TI-3",
+  "doc": "DOC-ADN2",
+  "rol": "sin_determinar",
+  "cita": "Trámite y juez de ejecución del acta de DEMUNA",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "TI-3",
+   "campo": "decision"
+  },
+  "etapa": "F1.TI",
+  "modulo": "F1",
+  "id": "ES-0004"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "TI-6",
+  "doc": "DOC-TRJ",
+  "rol": "sin_determinar",
+  "cita": "Valor de la transacción judicial y del acuerdo privado frente a la intransigibilid…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "TI-6",
+   "campo": "decision"
+  },
+  "etapa": "F1.TI",
+  "modulo": "F1",
+  "id": "ES-0005"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "TI-6",
+  "doc": "DOC-APR",
+  "rol": "sin_determinar",
+  "cita": "Valor de la transacción judicial y del acuerdo privado frente a la intransigibilidad del derecho",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "TI-6",
+   "campo": "decision"
+  },
+  "etapa": "F1.TI",
+  "modulo": "F1",
+  "id": "ES-0006"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "TI-7",
+  "doc": "DOC-CVI",
+  "rol": "sin_determinar",
+  "cita": "REDAM para la cautelar de alimentos por violencia",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "TI-7",
+   "campo": "decision"
+  },
+  "etapa": "F1.TI",
+  "modulo": "F1",
+  "id": "ES-0007"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "TI-7",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "REDAM para la cautelar de alimentos por violencia",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "TI-7",
+   "campo": "decision"
+  },
+  "etapa": "F1.TI",
+  "modulo": "F1",
+  "id": "ES-0008"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-04",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "Patrocinio en la demanda del mayor de edad",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-04",
+   "campo": "situacion"
+  },
+  "etapa": "R1.1",
+  "modulo": "R1",
+  "id": "ES-0009"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-04",
+  "doc": "DOC-FOR",
+  "rol": "sin_determinar",
+  "cita": "El CNA 164 está en el proceso único. Existe formulario oficial para mayores (R.A. 331-2018-CE-PJ, EXT),…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-04",
+   "campo": "decision"
+  },
+  "etapa": "R1.1",
+  "modulo": "R1",
+  "id": "ES-0010"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-06",
+  "doc": "DOC-DEM",
+  "rol": "entrada",
+  "cita": "Requisitos y anexos de la demanda: CPC 424 y 425",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-06",
+   "campo": "situacion"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0011"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-06",
+  "doc": "DOC-INA",
+  "rol": "sin_determinar",
+  "cita": "Su falta lleva a inadmisibilidad o improcedencia (CPC 426 y 427)",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-06",
+   "campo": "decision"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0012"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-07",
+  "doc": "DOC-FOR",
+  "rol": "sin_determinar",
+  "cita": "Canales: mesa de partes física, mesa de partes electrónica, formularios físicos o electrónicos",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-07",
+   "campo": "situacion"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0013"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-07",
+  "doc": "DOC-FOR",
+  "rol": "sin_determinar",
+  "cita": "Abre el canal sin abogado por formulario (OP-1)",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-07",
+   "campo": "decision"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0014"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-08",
+  "doc": "DOC-INA",
+  "rol": "sin_determinar",
+  "cita": "…ado es dependiente o independiente y dónde trabaja; omitirlo no causa inadmisibilidad ni improcedencia. Correo y celular de ambas…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-08",
+   "campo": "situacion"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0015"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-08",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "El agente pregunta estos datos pero no condiciona la demanda a ellos",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-08",
+   "campo": "decision"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0016"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-09",
+  "doc": "DOC-DEM",
+  "rol": "entrada",
+  "cita": "Calificación con omisión subsanable: el juez admite la demanda y da plazo para subsanar hasta la audiencia única…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-09",
+   "campo": "situacion"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0017"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-09",
+  "doc": "DOC-NAC",
+  "rol": "sin_determinar",
+  "cita": "…emanda y da plazo para subsanar hasta la audiencia única. Si falta la partida de nacimiento, el juez la pide a RENIEC o a la municipalidad tr…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-09",
+   "campo": "situacion"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0018"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-09",
+  "doc": "DOC-FVR",
+  "rol": "sin_determinar",
+  "cita": "…imiento, el juez la pide a RENIEC o a la municipalidad tras verificar la ficha RENIEC",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-09",
+   "campo": "situacion"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0019"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-09",
+  "doc": "DOC-AAD",
+  "rol": "sin_determinar",
+  "cita": "Calificación con omisión subsanable: el juez admite la demanda y da plazo para subsanar hasta la audiencia única…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-09",
+   "campo": "situacion"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0020"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-09",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "No se rechaza la demanda por defectos subsanables ni por falta de partida.…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-09",
+   "campo": "decision"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0021"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-10",
+  "doc": "DOC-INA",
+  "rol": "sin_determinar",
+  "cita": "Calificación en el sumarísimo: si es inadmisible, tres días para subsanar, bajo apercibimiento d…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-10",
+   "campo": "situacion"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0022"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-10",
+  "doc": "DOC-REQ",
+  "rol": "sin_determinar",
+  "cita": "…ón en el sumarísimo: si es inadmisible, tres días para subsanar, bajo apercibimiento de archivo; resolución inimpugnable. Si es improc…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-10",
+   "campo": "situacion"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0023"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-11",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "Modificación y ampliación de la demanda solo antes de notificarla",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-11",
+   "campo": "situacion"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0024"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-11",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": ". Plazo: Hasta la notificación",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-11",
+   "campo": "decision"
+  },
+  "etapa": "R1.2",
+  "modulo": "R1",
+  "id": "ES-0025"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-12",
+  "doc": "DOC-AAD",
+  "rol": "sin_determinar",
+  "cita": "Contenido obligatorio del auto admisorio: requerir la subsanación; apercibir de rebeldía s…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-12",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0026"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-12",
+  "doc": "DOC-ASA",
+  "rol": "salida",
+  "cita": "…icio al empleador información sobre la capacidad económica; dictar la asignación anticipada (CPC 675); y otras medidas, incluido pedir un def…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-12",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0027"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-12",
+  "doc": "DOC-OFI",
+  "rol": "salida",
+  "cita": "…do no cumple el CPC 565; fijar la audiencia única; ordenar pruebas de oficio; pedir de oficio al empleador información sobre l…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-12",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0028"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-12",
+  "doc": "DOC-DEM",
+  "rol": "entrada",
+  "cita": "…B, PJ-09). Plazo: Audiencia: no posterior a 10 días de notificada la demanda",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-12",
+   "campo": "decision"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0029"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-12",
+  "doc": "DOC-ASA",
+  "rol": "salida",
+  "cita": "La asignación anticipada se dicta en el auto, sin pedido aparte (detalle e…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-12",
+   "campo": "decision"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0030"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-13",
+  "doc": "DOC-DEN",
+  "rol": "sin_determinar",
+  "cita": "…pagan al demandado informan en 7 días hábiles, bajo apercibimiento de denuncia",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-13",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0031"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-13",
+  "doc": "DOC-REQ",
+  "rol": "salida",
+  "cita": "…ble. Terceros que pagan al demandado informan en 7 días hábiles, bajo apercibimiento de denuncia",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-13",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0032"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-13",
+  "doc": "DOC-OFI",
+  "rol": "sin_determinar",
+  "cita": "Acceso de oficio en línea a la planilla del Mintra, a Sunat, a la…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-13",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0033"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-14",
+  "doc": "DOC-AAD",
+  "rol": "salida",
+  "cita": "Notificación del auto admisorio en el domicilio real y en la casilla electrónica…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-14",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0034"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-14",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "Notificación del auto admisorio en el domicilio real y en la c…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-14",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0035"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-15",
+  "doc": "DOC-DJI",
+  "rol": "sin_determinar",
+  "cita": "Domicilio ignorado: edictos con declaración jurada de haber agotado las gestiones; publicación en el…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-15",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0036"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-15",
+  "doc": "DOC-REQ",
+  "rol": "sin_determinar",
+  "cita": "…en el portal del Poder Judicial (o en un diario) por 3 días hábiles; apercibimiento de curador procesal. Una afirmación falsa anula l…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-15",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0037"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-15",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "Domicilio ignorado: edictos con declaración jurada de haber agotado las gesti…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-15",
+   "campo": "situacion"
+  },
+  "etapa": "R1.3",
+  "modulo": "R1",
+  "id": "ES-0038"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-16",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "Traslado al demandado por 5 días perentorios. La demanda no se pone en conocimiento del fiscal, salvo que…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-16",
+   "campo": "situacion"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0039"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-17",
+  "doc": "DOC-CON",
+  "rol": "sin_determinar",
+  "cita": "Contestación en el sumarísimo: 5 días; después, audiencia de s…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-17",
+   "campo": "situacion"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0040"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-17",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "…n el sumarísimo: 5 días; después, audiencia de saneamiento, pruebas y sentencia dentro de los 10 días",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-17",
+   "campo": "situacion"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0041"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-18",
+  "doc": "DOC-CON",
+  "rol": "entrada",
+  "cita": "Anexo obligatorio de la contestación: última declaración jurada del impuesto a la rent…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-18",
+   "campo": "situacion"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0042"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-18",
+  "doc": "DOC-DJI",
+  "rol": "entrada",
+  "cita": "Anexo obligatorio de la contestación: última declaración jurada del impuesto a la renta o, si no está obligado, c…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-18",
+   "campo": "situacion"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0043"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-18",
+  "doc": "DOC-CON",
+  "rol": "sin_determinar",
+  "cita": "…día y el proceso continúa (CNA 170-A b, ajuste de 3.1). Plazo: Con la contestación",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-18",
+   "campo": "decision"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0044"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-19",
+  "doc": "DOC-CON",
+  "rol": "entrada",
+  "cita": "Excepciones y defensas previas con la contestación, solo con prueba de actuación inmediata. Tachas y…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-19",
+   "campo": "situacion"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0045"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-19",
+  "doc": "DOC-CON",
+  "rol": "sin_determinar",
+  "cita": ". Plazo: Con la contestación",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-19",
+   "campo": "decision"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0046"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-20",
+  "doc": "DOC-INF",
+  "rol": "sin_determinar",
+  "cita": "En el sumarísimo no procede la reconvención ni los informes sobre los hechos",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-20",
+   "campo": "situacion"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0047"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-21",
+  "doc": "DOC-NOT",
+  "rol": "salida",
+  "cita": "…eclara si el demandado no contesta en plazo; se notifica por cédula o edictos; genera presunción relativa de verdad de los hech…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-21",
+   "campo": "situacion"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0048"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-22",
+  "doc": "DOC-SOL",
+  "rol": "sin_determinar",
+  "cita": "Prohibición de salir del país, a pedido de parte, con vínculo indubitable, mientras no es…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-22",
+   "campo": "situacion"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0049"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-22",
+  "doc": "DOC-ASA",
+  "rol": "sin_determinar",
+  "cita": "…do de parte, con vínculo indubitable, mientras no esté garantizada la asignación anticipada o la pensión, aunque el demandado esté pagando",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-22",
+   "campo": "situacion"
+  },
+  "etapa": "R1.4",
+  "modulo": "R1",
+  "id": "ES-0050"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-23",
+  "doc": "DOC-AAD",
+  "rol": "sin_determinar",
+  "cita": "El auto admisorio contiene la asignación anticipada a favor del niñ…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-23",
+   "campo": "situacion"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0051"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-23",
+  "doc": "DOC-ASA",
+  "rol": "sin_determinar",
+  "cita": "El auto admisorio contiene la asignación anticipada a favor del niño o adolescente",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-23",
+   "campo": "situacion"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0052"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-23",
+  "doc": "DOC-AAD",
+  "rol": "sin_determinar",
+  "cita": "El alimentista no necesita pedirla. Plazo: En el auto admisorio",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-23",
+   "campo": "decision"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0053"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-24",
+  "doc": "DOC-SOL",
+  "rol": "sin_determinar",
+  "cita": "Procede a pedido de ascendientes, cónyuge, hijos menores con relac…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-24",
+   "campo": "situacion"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0054"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-24",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "…paga por mensualidades adelantadas y se descuenta de la pensión de la sentencia",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-24",
+   "campo": "situacion"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0055"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-24",
+  "doc": "DOC-OFI",
+  "rol": "sin_determinar",
+  "cita": "…igo Civil. Con hijos menores e indubitable relación, el juez la da de oficio si no se pidió en 3 días. Se paga por mensualidad…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-24",
+   "campo": "situacion"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0056"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-24",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "El mayor de edad debe pedirla. Plazo: 3 días desde la notificación del admisorio",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-24",
+   "campo": "decision"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0057"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-25",
+  "doc": "DOC-ASA",
+  "rol": "sin_determinar",
+  "cita": "Asignación anticipada en el proceso único sin vínculo indubitable",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-25",
+   "campo": "situacion"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0058"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-26",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "…le al demandante, este devuelve lo percibido más el interés legal; la apelación de esa decisión tiene efecto suspensivo",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-26",
+   "campo": "situacion"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0059"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-26",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Si la sentencia es desfavorable al demandante, este devuelve lo p…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-26",
+   "campo": "situacion"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0060"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-28",
+  "doc": "DOC-REQ",
+  "rol": "sin_determinar",
+  "cita": "Apercibimientos para cumplir las resoluciones: multa de hasta 5…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-28",
+   "campo": "situacion"
+  },
+  "etapa": "R1.5",
+  "modulo": "R1",
+  "id": "ES-0061"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-30",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "Fecha de audiencia: regla general de 10 días desde recibida la demanda, con fiscal, frente a la regla especial de 10 día…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-30",
+   "campo": "situacion"
+  },
+  "etapa": "R1.6",
+  "modulo": "R1",
+  "id": "ES-0062"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-32",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "…. Si hay conciliación que no lesiona al niño, el acta tiene efecto de sentencia",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-32",
+   "campo": "situacion"
+  },
+  "etapa": "R1.6",
+  "modulo": "R1",
+  "id": "ES-0063"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-32",
+  "doc": "DOC-ACJ",
+  "rol": "sin_determinar",
+  "cita": "Salida a M11 (conciliación judicial como título)",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-32",
+   "campo": "decision"
+  },
+  "etapa": "R1.6",
+  "modulo": "R1",
+  "id": "ES-0064"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-34",
+  "doc": "DOC-SEN",
+  "rol": "salida",
+  "cita": "Si el demandado no concurre pese a estar notificado, el juez sentencia en el acto con la prueba actuada",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-34",
+   "campo": "situacion"
+  },
+  "etapa": "R1.6",
+  "modulo": "R1",
+  "id": "ES-0065"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-35",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Si no concurre ninguna parte y hay prueba suficiente, el juez sentencia por el interés superior del niño",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-35",
+   "campo": "situacion"
+  },
+  "etapa": "R1.6",
+  "modulo": "R1",
+  "id": "ES-0066"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-38",
+  "doc": "DOC-SEN",
+  "rol": "salida",
+  "cita": "…l niño o adolescente y alegatos de 5 minutos. El dictamen fiscal y la sentencia en 48 horas son la regla general",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-38",
+   "campo": "situacion"
+  },
+  "etapa": "R1.6",
+  "modulo": "R1",
+  "id": "ES-0067"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-39",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "…excepciones, saneamiento, puntos controvertidos, prueba, fallo oral y sentencia escrita en 5 días. Regula supletoriamente la audi…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-39",
+   "campo": "situacion"
+  },
+  "etapa": "R1.6",
+  "modulo": "R1",
+  "id": "ES-0068"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-43",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "Pruebas de oficio en cualquier estado, por resolución inapelable. Informe social y evaluación psicológica del equi…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-43",
+   "campo": "situacion"
+  },
+  "etapa": "R1.7",
+  "modulo": "R1",
+  "id": "ES-0069"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-43",
+  "doc": "DOC-INF",
+  "rol": "sin_determinar",
+  "cita": "Pruebas de oficio en cualquier estado, por resolución inapelable. Informe social y evaluación psicológica del equipo técnic…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-43",
+   "campo": "situacion"
+  },
+  "etapa": "R1.7",
+  "modulo": "R1",
+  "id": "ES-0070"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-43",
+  "doc": "DOC-OFI",
+  "rol": "sin_determinar",
+  "cita": "Pruebas de oficio en cualquier estado, por resolución inapelable. I…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-43",
+   "campo": "situacion"
+  },
+  "etapa": "R1.7",
+  "modulo": "R1",
+  "id": "ES-0071"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-45",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "…r las devengadas. Si las partes están conformes, queda consentida; la apelación puede ser oral en la audiencia, con 3 días para l…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-45",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0072"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-45",
+  "doc": "DOC-SEN",
+  "rol": "salida",
+  "cita": "…ral en la audiencia, con 3 días para los agravios desde notificada la sentencia íntegra",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-45",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0073"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-45",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "…u parte resolutiva o íntegra; si es solo la resolutiva, la íntegra se notifica en 3 días. Ante duda sobre las posibilidades del…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-45",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0074"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-46",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "La sentencia de alimentos en el sumarísimo es apelable sin efecto suspensivo, dentro del tercer día",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-46",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0075"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-46",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "La sentencia de alimentos en el sumarísimo es apelable sin efe…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-46",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0076"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-47",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "La pensión se paga por periodo adelantado y se ejecuta aunque haya apelación. Con sentencia firme se abre una cuenta de ahorro…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-47",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0077"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-47",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "…e paga por periodo adelantado y se ejecuta aunque haya apelación. Con sentencia firme se abre una cuenta de ahorros exclusiva; do…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-47",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0078"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-49",
+  "doc": "DOC-DEM",
+  "rol": "entrada",
+  "cita": "…devengadas e intereses desde el día siguiente a la notificación de la demanda, considerando el cuaderno de asignación anticipad…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-49",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0079"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-49",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "…onsiderando el cuaderno de asignación anticipada; traslado de 3 días; apelable sin efecto suspensivo",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-49",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0080"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-49",
+  "doc": "DOC-ASA",
+  "rol": "sin_determinar",
+  "cita": "…iguiente a la notificación de la demanda, considerando el cuaderno de asignación anticipada; traslado de 3 días; apelable sin efecto suspensi…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-49",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0081"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-49",
+  "doc": "DOC-LIQ",
+  "rol": "sin_determinar",
+  "cita": "Liquidación de devengadas e intereses desde el día siguiente…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-49",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0082"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-49",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "Liquidación de devengadas e intereses desde el día siguiente a la notificación de la demanda, considerando el cuaderno de asigna…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-49",
+   "campo": "situacion"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0083"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-51",
+  "doc": "DOC-EMB",
+  "rol": "sin_determinar",
+  "cita": "Límite de embargo. Si funciona también como tope de la pensión: CC",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-51",
+   "campo": "decision"
+  },
+  "etapa": "R1.8",
+  "modulo": "R1",
+  "id": "ES-0084"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-52",
+  "doc": "DOC-DEM",
+  "rol": "entrada",
+  "cita": "…pensivo, en 3 días, el auto que declara inadmisible o improcedente la demanda y la sentencia; pero en alimentos la sentencia se…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-52",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0085"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-52",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "Son apelables con efecto suspensivo, en 3 días, el auto que de…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-52",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0086"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-52",
+  "doc": "DOC-INA",
+  "rol": "salida",
+  "cita": "Son apelables con efecto suspensivo, en 3 días, el auto que declara inadmisible o improcedente la demanda y la sentencia; pero…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-52",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0087"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-52",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "…días, el auto que declara inadmisible o improcedente la demanda y la sentencia; pero en alimentos la sentencia se apela sin efec…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-52",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0088"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-52",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "La pensión se cobra mientras se apela. Plazo: 3 días",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-52",
+   "campo": "decision"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0089"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-53",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "Apelación oral en la audiencia, con 3 días para los agravio…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-53",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0090"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-53",
+  "doc": "DOC-SEN",
+  "rol": "salida",
+  "cita": "…ral en la audiencia, con 3 días para los agravios desde notificada la sentencia íntegra",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-53",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0091"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-54",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "La segunda instancia sentencia en la vista de la causa y oraliza el fallo; si el…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-54",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0092"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-55",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "Trámite de la apelación sin efecto suspensivo (cuaderno de apelación; sin…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-55",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0093"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-55",
+  "doc": "DOC-INF",
+  "rol": "sin_determinar",
+  "cita": "…ite de la apelación sin efecto suspensivo (cuaderno de apelación; sin informe oral salvo citación del superior)",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-55",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0094"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-57",
+  "doc": "DOC-APE",
+  "rol": "entrada",
+  "cita": "No procede contra lo que resuelve el juez de familia en apelación",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-57",
+   "campo": "decision"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0095"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-58",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "Si la sentencia se revoca y la demanda se declara infundada en todo o en parte, el deman…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-58",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0096"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-58",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Si la sentencia se revoca y la demanda se declara infundada en to…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-58",
+   "campo": "situacion"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0097"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-58",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "Riesgo para el alimentista que cobra mientras se apela",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-58",
+   "campo": "decision"
+  },
+  "etapa": "R1.9",
+  "modulo": "R1",
+  "id": "ES-0098"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-59",
+  "doc": "DOC-SEN",
+  "rol": "salida",
+  "cita": "Formas de conclusión con declaración sobre el fondo: sentencia, conciliación, allanamiento o reconocimiento, tra…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-59",
+   "campo": "situacion"
+  },
+  "etapa": "R1.10",
+  "modulo": "R1",
+  "id": "ES-0099"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-60",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Conciliación en la audiencia: el acta tiene efecto de sentencia si no lesiona al niño",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-60",
+   "campo": "situacion"
+  },
+  "etapa": "R1.10",
+  "modulo": "R1",
+  "id": "ES-0100"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-60",
+  "doc": "DOC-ACJ",
+  "rol": "sin_determinar",
+  "cita": "Conciliación en la audiencia: el acta tiene efecto de sentencia si no lesiona…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-60",
+   "campo": "situacion"
+  },
+  "etapa": "R1.10",
+  "modulo": "R1",
+  "id": "ES-0101"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-61",
+  "doc": "DOC-TRJ",
+  "rol": "sin_determinar",
+  "cita": "Transacción judicial: concesiones recíprocas, derechos patrimoniales,…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-61",
+   "campo": "situacion"
+  },
+  "etapa": "R1.10",
+  "modulo": "R1",
+  "id": "ES-0102"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-62",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "No hay abandono en procesos en ejecución de sentencia, ni en pretensiones imprescriptibles, ni cuando e…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-62",
+   "campo": "situacion"
+  },
+  "etapa": "R1.10",
+  "modulo": "R1",
+  "id": "ES-0103"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-64",
+  "doc": "DOC-SOL",
+  "rol": "sin_determinar",
+  "cita": "…or decisión judicial o por conciliación aprobada por el juez; también a pedido de los acreedores si la pensión es inejecutable.…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-64",
+   "campo": "situacion"
+  },
+  "etapa": "R1.11",
+  "modulo": "R1",
+  "id": "ES-0104"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R1-66",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Mientras rija la sentencia, el juez puede exigir al obligado una garantía su…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-66",
+   "campo": "situacion"
+  },
+  "etapa": "R1.11",
+  "modulo": "R1",
+  "id": "ES-0105"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-01",
+  "doc": "DOC-PLQ",
+  "rol": "entrada",
+  "cita": "…icar la liquidación de devengadas. El secretario la practica sobre la propuesta de las partes",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-01",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0106"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-01",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "La sentencia ordena practicar la liquidación de devengadas. El…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-01",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0107"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-01",
+  "doc": "DOC-LIQ",
+  "rol": "salida",
+  "cita": "La sentencia ordena practicar la liquidación de devengadas. El secretario la practica sobre la…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-01",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0108"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-02",
+  "doc": "DOC-FOR",
+  "rol": "sin_determinar",
+  "cita": "…de partes electrónica o física y no requiere firma de abogado. Hay un formulario oficial (Anexo 1)",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-02",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0109"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-02",
+  "doc": "DOC-SOL",
+  "rol": "entrada",
+  "cita": "La liquidación puede iniciarse de oficio o a pedido de parte, oral o escrito. El pedido escrito se pr…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-02",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0110"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-02",
+  "doc": "DOC-LIQ",
+  "rol": "sin_determinar",
+  "cita": "La liquidación puede iniciarse de oficio o a pedido de parte, or…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-02",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0111"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-02",
+  "doc": "DOC-OFI",
+  "rol": "salida",
+  "cita": "La liquidación puede iniciarse de oficio o a pedido de parte, oral o escrito. El pedido es…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-02",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0112"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-03",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "…a, «en caso sea consentida». Pero la sentencia se ejecuta aunque haya apelación (CPC 566)",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-03",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0113"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-03",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Momento: según la Directiva, tras la audiencia y la sentencia fundada, «en caso sea consentida». Pero la senten…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-03",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0114"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-03",
+  "doc": "DOC-APE",
+  "rol": "entrada",
+  "cita": "Si se puede liquidar mientras se apela no está resuelto",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-03",
+   "campo": "decision"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0115"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-04",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "Datos del pedido: domicilio real; teléfono y correo facultativos; casilla electrónica obligatoria si hay abogado",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-04",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0116"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-05",
+  "doc": "DOC-DEM",
+  "rol": "entrada",
+  "cita": "…l. Devengo e intereses desde el día siguiente a la notificación de la demanda; se descuenta lo pagado como asignación anticipad…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-05",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0117"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-05",
+  "doc": "DOC-ASA",
+  "rol": "sin_determinar",
+  "cita": "…iguiente a la notificación de la demanda; se descuenta lo pagado como asignación anticipada",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-05",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0118"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-05",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "…es adeudados y total. Devengo e intereses desde el día siguiente a la notificación de la demanda; se descuenta lo pagado como asigna…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-05",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0119"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-06",
+  "doc": "DOC-INF",
+  "rol": "entrada",
+  "cita": "…ado de cuenta del periodo. La temeridad se sanciona con multa. Sin el informe bancario, el juzgado oficia al banco para que lo…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-06",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0120"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-06",
+  "doc": "DOC-OFI",
+  "rol": "entrada",
+  "cita": "…temeridad se sanciona con multa. Sin el informe bancario, el juzgado oficia al banco para que lo remita en 48 horas. Si la de…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-06",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0121"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-07",
+  "doc": "DOC-LIQ",
+  "rol": "salida",
+  "cita": "Notificación de la liquidación por casilla electrónica de los abogados; si no ha…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-07",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0122"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-07",
+  "doc": "DOC-NOT",
+  "rol": "salida",
+  "cita": "Notificación de la liquidación por casilla electrónica de los abogados; si no hay casilla, e…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-07",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0123"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-09",
+  "doc": "DOC-APE",
+  "rol": "entrada",
+  "cita": "…de oficio o a pedido, sin firma de abogado (formulario, Anexo 2). Es apelable sin efecto suspensivo",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-09",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0124"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-09",
+  "doc": "DOC-FOR",
+  "rol": "entrada",
+  "cita": "…ión: vencidos los 3 días, de oficio o a pedido, sin firma de abogado (formulario, Anexo 2). Es apelable sin efecto suspensivo",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-09",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0125"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-09",
+  "doc": "DOC-SOL",
+  "rol": "sin_determinar",
+  "cita": "Aprobación: vencidos los 3 días, de oficio o a pedido, sin firma de abogado (formulario, Anexo 2). Es a…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-09",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0126"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-09",
+  "doc": "DOC-OFI",
+  "rol": "sin_determinar",
+  "cita": "Aprobación: vencidos los 3 días, de oficio o a pedido, sin firma de abogado (formulario, Ane…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-09",
+   "campo": "situacion"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0127"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-09",
+  "doc": "DOC-LIQ",
+  "rol": "sin_determinar",
+  "cita": "La liquidación aprobada es título para medidas de ejecución (T07…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-09",
+   "campo": "decision"
+  },
+  "etapa": "R2.2",
+  "modulo": "R2",
+  "id": "ES-0128"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-11",
+  "doc": "DOC-DEM",
+  "rol": "entrada",
+  "cita": "…iquidación se computan desde el día siguiente a la notificación de la demanda",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-11",
+   "campo": "situacion"
+  },
+  "etapa": "R2.3",
+  "modulo": "R2",
+  "id": "ES-0129"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-11",
+  "doc": "DOC-LIQ",
+  "rol": "sin_determinar",
+  "cita": "La pensión genera intereses. En la liquidación se computan desde el día siguiente a la notificac…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-11",
+   "campo": "situacion"
+  },
+  "etapa": "R2.3",
+  "modulo": "R2",
+  "id": "ES-0130"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-11",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "…intereses. En la liquidación se computan desde el día siguiente a la notificación de la demanda",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-11",
+   "campo": "situacion"
+  },
+  "etapa": "R2.3",
+  "modulo": "R2",
+  "id": "ES-0131"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-11",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "Para las cuotas que vencen después de la demanda, la norma no dice si el interés corre desde cada…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-11",
+   "campo": "decision"
+  },
+  "etapa": "R2.3",
+  "modulo": "R2",
+  "id": "ES-0132"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-15",
+  "doc": "DOC-LIQ",
+  "rol": "salida",
+  "cita": "La resolución que aprueba la liquidación se notifica con apercibimiento de inscripción en…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-15",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0133"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-15",
+  "doc": "DOC-REQ",
+  "rol": "salida",
+  "cita": "La resolución que aprueba la liquidación se notifica con apercibimiento de inscripción en el REDAM y de remisión de copia…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-15",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0134"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-15",
+  "doc": "DOC-NOT",
+  "rol": "salida",
+  "cita": "La resolución que aprueba la liquidación se notifica con apercibimiento de inscripción en el REDAM y d…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-15",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0135"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-15",
+  "doc": "DOC-RCF",
+  "rol": "sin_determinar",
+  "cita": "…tifica con apercibimiento de inscripción en el REDAM y de remisión de copias al Ministerio Público por omisión a la asistencia familiar",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-15",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0136"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-15",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "…ba la liquidación se notifica con apercibimiento de inscripción en el REDAM y de remisión de copias al Ministerio Público por…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-15",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0137"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-16",
+  "doc": "DOC-LIQ",
+  "rol": "entrada",
+  "cita": "La remisión al fiscal, por ley, es de oficio y exige liquidación, requerimiento de pago y consentimiento expreso d…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-16",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0138"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-16",
+  "doc": "DOC-REQ",
+  "rol": "sin_determinar",
+  "cita": "La remisión al fiscal, por ley, es de oficio y exige liquidación, requerimiento de pago y consentimiento expreso del representant…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-16",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0139"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-16",
+  "doc": "DOC-OFI",
+  "rol": "sin_determinar",
+  "cita": "La remisión al fiscal, por ley, es de oficio y exige liquidación, requerimiento de pago y cons…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-16",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0140"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-16",
+  "doc": "DOC-RCF",
+  "rol": "sin_determinar",
+  "cita": "La remisión al fiscal, por ley, es de oficio y exige liquidación, reque…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-16",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0141"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-16",
+  "doc": "DOC-FOR",
+  "rol": "sin_determinar",
+  "cita": "Rige la ley. Si el pedido del formulario (Anexo 2, punto 4.4) equivale al consentimiento q…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-16",
+   "campo": "decision"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0142"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-17",
+  "doc": "DOC-REQ",
+  "rol": "sin_determinar",
+  "cita": "Si no se conocen bienes del deudor: requerimiento para que señale bienes libres en 5 días, bajo ape…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-17",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0143"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-17",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "Registro distinto del REDAM. Plazo: 5 días",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-17",
+   "campo": "decision"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0144"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-18",
+  "doc": "DOC-SOL",
+  "rol": "entrada",
+  "cita": "Con suma líquida o liquidación aprobada, se conceden a pedido de parte medidas de ejecución",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-18",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0145"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-18",
+  "doc": "DOC-LIQ",
+  "rol": "sin_determinar",
+  "cita": "Con suma líquida o liquidación aprobada, se conceden a pedido de parte medidas d…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-18",
+   "campo": "situacion"
+  },
+  "etapa": "R2.4",
+  "modulo": "R2",
+  "id": "ES-0146"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-20",
+  "doc": "DOC-EMB",
+  "rol": "sin_determinar",
+  "cita": "Tope de la retención. Si también es tope de la pensión: CC (R1-51)",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-20",
+   "campo": "decision"
+  },
+  "etapa": "R2.5",
+  "modulo": "R2",
+  "id": "ES-0147"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-21",
+  "doc": "DOC-EMB",
+  "rol": "sin_determinar",
+  "cita": "Embargo en forma de retención sobre créditos en poder de…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-21",
+   "campo": "situacion"
+  },
+  "etapa": "R2.5",
+  "modulo": "R2",
+  "id": "ES-0148"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-21",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "…deposita en el Banco de la Nación. A las entidades financieras se les notifica por correo electrónico y la medida se traba de in…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-21",
+   "campo": "situacion"
+  },
+  "etapa": "R2.5",
+  "modulo": "R2",
+  "id": "ES-0149"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-23",
+  "doc": "DOC-RCF",
+  "rol": "salida",
+  "cita": "…resos en 7 días hábiles. Si incumple o informa falsamente, se remiten copias al Ministerio Público",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-23",
+   "campo": "situacion"
+  },
+  "etapa": "R2.5",
+  "modulo": "R2",
+  "id": "ES-0150"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-24",
+  "doc": "DOC-EMB",
+  "rol": "sin_determinar",
+  "cita": "…, bajo responsabilidad, el depositario y los depósitos. El mandato de embargo se notifica directamente al depositario",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-24",
+   "campo": "situacion"
+  },
+  "etapa": "R2.5",
+  "modulo": "R2",
+  "id": "ES-0151"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-24",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "…onsabilidad, el depositario y los depósitos. El mandato de embargo se notifica directamente al depositario",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-24",
+   "campo": "situacion"
+  },
+  "etapa": "R2.5",
+  "modulo": "R2",
+  "id": "ES-0152"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-25",
+  "doc": "DOC-EMB",
+  "rol": "sin_determinar",
+  "cita": "Embargo sobre bienes registrados mediante inscripción; no…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-25",
+   "campo": "situacion"
+  },
+  "etapa": "R2.5",
+  "modulo": "R2",
+  "id": "ES-0153"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-26",
+  "doc": "DOC-LIQ",
+  "rol": "sin_determinar",
+  "cita": "Con suma líquida o liquidación aprobada, se piden medidas de ejecución. Las medi…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-26",
+   "campo": "situacion"
+  },
+  "etapa": "R2.5",
+  "modulo": "R2",
+  "id": "ES-0154"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-27",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Otras herramientas: garantía suficiente mientras rija la sentencia; prohibición de salir del país; requerimiento par…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-27",
+   "campo": "situacion"
+  },
+  "etapa": "R2.5",
+  "modulo": "R2",
+  "id": "ES-0155"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-27",
+  "doc": "DOC-REQ",
+  "rol": "sin_determinar",
+  "cita": "…suficiente mientras rija la sentencia; prohibición de salir del país; requerimiento para señalar bienes bajo apercibimiento de deudor…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-27",
+   "campo": "situacion"
+  },
+  "etapa": "R2.5",
+  "modulo": "R2",
+  "id": "ES-0156"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-29",
+  "doc": "DOC-INF",
+  "rol": "salida",
+  "cita": "…ahorros exclusiva; los reclamos de incumplimiento se resuelven con el informe de la entidad sobre los movimientos; donde no hay…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-29",
+   "campo": "situacion"
+  },
+  "etapa": "R2.6",
+  "modulo": "R2",
+  "id": "ES-0157"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-29",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Pago por periodo adelantado; con sentencia firme, cuenta de ahorros exclusiva; los reclamos…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-29",
+   "campo": "situacion"
+  },
+  "etapa": "R2.6",
+  "modulo": "R2",
+  "id": "ES-0158"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-30",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "…e oficio al inicio; su número debe constar en la conciliación o en la sentencia; pagos solo en esa cuenta y prohibición de pagar…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-30",
+   "campo": "situacion"
+  },
+  "etapa": "R2.6",
+  "modulo": "R2",
+  "id": "ES-0159"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-30",
+  "doc": "DOC-OFI",
+  "rol": "sin_determinar",
+  "cita": "En el proceso de menores: cuenta del Banco de la Nación abierta de oficio al inicio; su número debe constar en la conciliac…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-30",
+   "campo": "situacion"
+  },
+  "etapa": "R2.6",
+  "modulo": "R2",
+  "id": "ES-0160"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-31",
+  "doc": "DOC-LIQ",
+  "rol": "salida",
+  "cita": "Los pagos parciales no extinguen la deuda; deben declararse en la liquidación (R2-06)",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-31",
+   "campo": "decision"
+  },
+  "etapa": "R2.6",
+  "modulo": "R2",
+  "id": "ES-0161"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-32",
+  "doc": "DOC-CPG",
+  "rol": "sin_determinar",
+  "cita": "Forma y prueba del pago para el REDAM y la ejecución",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-32",
+   "campo": "situacion"
+  },
+  "etapa": "R2.6",
+  "modulo": "R2",
+  "id": "ES-0162"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-32",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "Forma y prueba del pago para el REDAM y la ejecución",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-32",
+   "campo": "situacion"
+  },
+  "etapa": "R2.6",
+  "modulo": "R2",
+  "id": "ES-0163"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R2-33",
+  "doc": "DOC-LIQ",
+  "rol": "sin_determinar",
+  "cita": "Puede no reconocerse en la liquidación",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-33",
+   "campo": "decision"
+  },
+  "etapa": "R2.6",
+  "modulo": "R2",
+  "id": "ES-0164"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-02",
+  "doc": "DOC-ASA",
+  "rol": "sin_determinar",
+  "cita": "Habilita la inscripción con asignación anticipada impaga y con actas en ejecución. Plazo: 3 meses",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-02",
+   "campo": "decision"
+  },
+  "etapa": "R3.1",
+  "modulo": "R3",
+  "id": "ES-0165"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-03",
+  "doc": "DOC-ADN2",
+  "rol": "sin_determinar",
+  "cita": "Acta de DEMUNA",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-03",
+   "campo": "situacion"
+  },
+  "etapa": "R3.1",
+  "modulo": "R3",
+  "id": "ES-0166"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-03",
+  "doc": "DOC-ADN2",
+  "rol": "sin_determinar",
+  "cita": "…ontra: la ley exige «calidad de cosa juzgada» y no se verificó que el acta de DEMUNA la tenga",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-03",
+   "campo": "decision"
+  },
+  "etapa": "R3.1",
+  "modulo": "R3",
+  "id": "ES-0167"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-04",
+  "doc": "DOC-CVI",
+  "rol": "sin_determinar",
+  "cita": "Cautelar de alimentos dictada en el proceso por violencia",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-04",
+   "campo": "situacion"
+  },
+  "etapa": "R3.1",
+  "modulo": "R3",
+  "id": "ES-0168"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-05",
+  "doc": "DOC-SOL",
+  "rol": "sin_determinar",
+  "cita": "El juzgado que conoce o conoció la causa, de oficio o a pedido, notifica al obligado para que acredite el pago e…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-05",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0169"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-05",
+  "doc": "DOC-OFI",
+  "rol": "sin_determinar",
+  "cita": "El juzgado que conoce o conoció la causa, de oficio o a pedido, notifica al obligado para que acredit…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-05",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0170"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-05",
+  "doc": "DOC-NOT",
+  "rol": "entrada",
+  "cita": "El juzgado que conoce o conoció la causa, de oficio o a pedido, notifica al obligado para que acredite el pago en 3 días.…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-05",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0171"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-06",
+  "doc": "DOC-SOL",
+  "rol": "entrada",
+  "cita": "…rte con el formato del Anexo I; declaración judicial de deudor moroso a pedido de parte",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-06",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0172"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-07",
+  "doc": "DOC-OFI",
+  "rol": "sin_determinar",
+  "cita": "Oficio del juez al registro en 3 días desde que resuelve…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-07",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0173"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-08",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "Inscripción directa ante el REDAM si el juez no ofició: al día siguiente del vencim…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-08",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0174"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-09",
+  "doc": "DOC-RED",
+  "rol": "salida",
+  "cita": "En la vía penal, el juez penal informa al REDAM los datos del procesado para su inscripción",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-09",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0175"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-10",
+  "doc": "DOC-LIQ",
+  "rol": "salida",
+  "cita": "La resolución que aprueba la liquidación se notifica con apercibimiento de inscripción en…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-10",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0176"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-10",
+  "doc": "DOC-REQ",
+  "rol": "salida",
+  "cita": "La resolución que aprueba la liquidación se notifica con apercibimiento de inscripción en el REDAM",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-10",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0177"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-10",
+  "doc": "DOC-NOT",
+  "rol": "salida",
+  "cita": "La resolución que aprueba la liquidación se notifica con apercibimiento de inscripción en el REDAM",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-10",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0178"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-10",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "…ba la liquidación se notifica con apercibimiento de inscripción en el REDAM",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-10",
+   "campo": "situacion"
+  },
+  "etapa": "R3.2",
+  "modulo": "R3",
+  "id": "ES-0179"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-12",
+  "doc": "DOC-EMB",
+  "rol": "salida",
+  "cita": "…y Banco de la Nación en 5 días hábiles; el juzgado remite oficios de retención o embargo en 5 días",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-12",
+   "campo": "situacion"
+  },
+  "etapa": "R3.3",
+  "modulo": "R3",
+  "id": "ES-0180"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-15",
+  "doc": "DOC-OFI",
+  "rol": "salida",
+  "cita": "…quier momento, solo acreditando el pago; el juez resuelve en 3 días y oficia en 3; la exclusión de la SBS y las centrales priv…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-15",
+   "campo": "situacion"
+  },
+  "etapa": "R3.3",
+  "modulo": "R3",
+  "id": "ES-0181"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-15",
+  "doc": "DOC-CPG",
+  "rol": "sin_determinar",
+  "cita": "Pagar fuera de la cuenta dificulta acreditar el pago (enlaza con R2-33). Plazo: 3 + 3 + 5 días",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-15",
+   "campo": "decision"
+  },
+  "etapa": "R3.3",
+  "modulo": "R3",
+  "id": "ES-0182"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-16",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "La sentencia de alimentos debe informar al obligado los alcanc…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-16",
+   "campo": "situacion"
+  },
+  "etapa": "R3.3",
+  "modulo": "R3",
+  "id": "ES-0183"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-16",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "…cia de alimentos debe informar al obligado los alcances de la ley del REDAM",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-16",
+   "campo": "situacion"
+  },
+  "etapa": "R3.3",
+  "modulo": "R3",
+  "id": "ES-0184"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-17",
+  "doc": "DOC-CCE",
+  "rol": "sin_determinar",
+  "cita": "…y consentimiento expreso del representante procesal del menor, remite copias certificadas al fiscal provincial penal de turno",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-17",
+   "campo": "situacion"
+  },
+  "etapa": "R3.4",
+  "modulo": "R3",
+  "id": "ES-0185"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-17",
+  "doc": "DOC-SEN",
+  "rol": "salida",
+  "cita": "Remisión al fiscal: obligado notificado para la ejecución de sentencia firme que no paga; el juez, de oficio y bajo resp…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-17",
+   "campo": "situacion"
+  },
+  "etapa": "R3.4",
+  "modulo": "R3",
+  "id": "ES-0186"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-17",
+  "doc": "DOC-LIQ",
+  "rol": "entrada",
+  "cita": "…firme que no paga; el juez, de oficio y bajo responsabilidad, previa liquidación, requerimiento de pago y consentimiento expreso d…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-17",
+   "campo": "situacion"
+  },
+  "etapa": "R3.4",
+  "modulo": "R3",
+  "id": "ES-0187"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-17",
+  "doc": "DOC-REQ",
+  "rol": "sin_determinar",
+  "cita": "…paga; el juez, de oficio y bajo responsabilidad, previa liquidación, requerimiento de pago y consentimiento expreso del representant…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-17",
+   "campo": "situacion"
+  },
+  "etapa": "R3.4",
+  "modulo": "R3",
+  "id": "ES-0188"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-17",
+  "doc": "DOC-OFI",
+  "rol": "sin_determinar",
+  "cita": "…ificado para la ejecución de sentencia firme que no paga; el juez, de oficio y bajo responsabilidad, previa liquidación, reque…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-17",
+   "campo": "situacion"
+  },
+  "etapa": "R3.4",
+  "modulo": "R3",
+  "id": "ES-0189"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-17",
+  "doc": "DOC-RCF",
+  "rol": "entrada",
+  "cita": "…e pago y consentimiento expreso del representante procesal del menor, remite copias certificadas al fiscal provincial penal de turno",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-17",
+   "campo": "situacion"
+  },
+  "etapa": "R3.4",
+  "modulo": "R3",
+  "id": "ES-0190"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-19",
+  "doc": "DOC-OFI",
+  "rol": "sin_determinar",
+  "cita": "Aplicación en el tiempo de la remisión de oficio",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-19",
+   "campo": "situacion"
+  },
+  "etapa": "R3.4",
+  "modulo": "R3",
+  "id": "ES-0191"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-21",
+  "doc": "DOC-DEN",
+  "rol": "sin_determinar",
+  "cita": "…erior decía que la remisión «sustituye el trámite de interposición de denuncia penal»; el texto vigente ya no lo dice",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-21",
+   "campo": "situacion"
+  },
+  "etapa": "R3.4",
+  "modulo": "R3",
+  "id": "ES-0192"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-24",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Qué títulos son «resolución judicial»: sentencia (T04, T05, T11), sí; asignación anticipada (T06),…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-24",
+   "campo": "situacion"
+  },
+  "etapa": "R3.5",
+  "modulo": "R3",
+  "id": "ES-0193"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-24",
+  "doc": "DOC-ASA",
+  "rol": "sin_determinar",
+  "cita": "Qué títulos son «resolución judicial»: sentencia (T04, T05, T11), sí; asignación anticipada (T06), acta de conciliación judicial (T03) y acta…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-24",
+   "campo": "situacion"
+  },
+  "etapa": "R3.5",
+  "modulo": "R3",
+  "id": "ES-0194"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-24",
+  "doc": "DOC-ACJ",
+  "rol": "sin_determinar",
+  "cita": "…: sentencia (T04, T05, T11), sí; asignación anticipada (T06), acta de conciliación judicial (T03) y actas extrajudiciales (T01, T02), en disc…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-24",
+   "campo": "situacion"
+  },
+  "etapa": "R3.5",
+  "modulo": "R3",
+  "id": "ES-0195"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-27",
+  "doc": "DOC-DEN",
+  "rol": "sin_determinar",
+  "cita": "Denuncia directa: vía común (diligencias preliminares y fo…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-27",
+   "campo": "situacion"
+  },
+  "etapa": "R3.6",
+  "modulo": "R3",
+  "id": "ES-0196"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-28",
+  "doc": "DOC-DEN",
+  "rol": "sin_determinar",
+  "cita": "Herramienta para la alimentista en la denuncia directa. Plazo: 3 + 2 + 3 días hábiles",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-28",
+   "campo": "decision"
+  },
+  "etapa": "R3.6",
+  "modulo": "R3",
+  "id": "ES-0197"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-30",
+  "doc": "DOC-RED",
+  "rol": "salida",
+  "cita": "El juez penal informa al REDAM los datos del procesado",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-30",
+   "campo": "situacion"
+  },
+  "etapa": "R3.6",
+  "modulo": "R3",
+  "id": "ES-0198"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-30",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "Único punto de contacto con la ruta del REDAM (R3-09)",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-30",
+   "campo": "decision"
+  },
+  "etapa": "R3.6",
+  "modulo": "R3",
+  "id": "ES-0199"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-31",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Salida antes de la sentencia",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-31",
+   "campo": "decision"
+  },
+  "etapa": "R3.C:R-PEN-DEN y R-PEN-PI",
+  "modulo": "R3",
+  "id": "ES-0200"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-32",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Salida antes de la sentencia",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-32",
+   "campo": "decision"
+  },
+  "etapa": "R3.C:R-PEN-DEN y R-PEN-PI",
+  "modulo": "R3",
+  "id": "ES-0201"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-34",
+  "doc": "DOC-SPE",
+  "rol": "sin_determinar",
+  "cita": "…la pena, es derecho de la víctima y debe hacerse efectiva durante la condena; comprende restitución o pago del valor e indemni…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-34",
+   "campo": "situacion"
+  },
+  "etapa": "R3.C:R-PEN-DEN y R-PEN-PI",
+  "modulo": "R3",
+  "id": "ES-0202"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-36",
+  "doc": "DOC-DJI",
+  "rol": "sin_determinar",
+  "cita": "…egro de la reparación civil y de la deuda alimentaria acumulada, y la declaración jurada de domicilio. Se revoca si el condenado incumple…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-36",
+   "campo": "situacion"
+  },
+  "etapa": "R3.C:Ejecución penal",
+  "modulo": "R3",
+  "id": "ES-0203"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-37",
+  "doc": "DOC-SEN",
+  "rol": "salida",
+  "cita": "…os con detención, y pago de al menos el 70 % de la deuda fijada en la sentencia. Rige hasta el 31/12/2028. La recomendación de la…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-37",
+   "campo": "situacion"
+  },
+  "etapa": "R3.C:Ejecución penal",
+  "modulo": "R3",
+  "id": "ES-0204"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-37",
+  "doc": "DOC-SPE",
+  "rol": "sin_determinar",
+  "cita": "Conmutación especial: régimen cerrado ordinario, no más de una condena efectiva ni procesos con detención, y pago de al…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-37",
+   "campo": "situacion"
+  },
+  "etapa": "R3.C:Ejecución penal",
+  "modulo": "R3",
+  "id": "ES-0205"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-38",
+  "doc": "DOC-SOL",
+  "rol": "sin_determinar",
+  "cita": "Pensión anticipada de alimentos en el proceso penal, a pedido de parte; el NCPP 314 remite al CP 150, no al 149",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-38",
+   "campo": "situacion"
+  },
+  "etapa": "R3.C:R-PEN-03",
+  "modulo": "R3",
+  "id": "ES-0206"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-42",
+  "doc": "DOC-CPG",
+  "rol": "entrada",
+  "cita": "Salir del REDAM exige acreditar el pago ante el juez civil (R3-15); no depende del resul…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-42",
+   "campo": "situacion"
+  },
+  "etapa": "R3.C:R-REDAM y R-PEN",
+  "modulo": "R3",
+  "id": "ES-0207"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-42",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "Salir del REDAM exige acreditar el pago ante el juez civil (R3-15…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-42",
+   "campo": "situacion"
+  },
+  "etapa": "R3.C:R-REDAM y R-PEN",
+  "modulo": "R3",
+  "id": "ES-0208"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-43",
+  "doc": "DOC-SEN",
+  "rol": "entrada",
+  "cita": "Abandono de mujer gestante: delito propio que no exige sentencia de alimentos previa",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-43",
+   "campo": "situacion"
+  },
+  "etapa": "R3.C:Conexo",
+  "modulo": "R3",
+  "id": "ES-0209"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R3-45",
+  "doc": "DOC-RCF",
+  "rol": "sin_determinar",
+  "cita": "Verificado solo en sede civil: remisión de copias al Ministerio Público (CPC 564) y pago del valor por el retenedor…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-45",
+   "campo": "decision"
+  },
+  "etapa": "R3.C:Conexo",
+  "modulo": "R3",
+  "id": "ES-0210"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-04",
+  "doc": "DOC-SPE",
+  "rol": "sin_determinar",
+  "cita": "…plica qué exige la definición; que una medida de protección no es una condena (tutela y sanción son ámbitos distintos); que con…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-04",
+   "campo": "decision"
+  },
+  "etapa": "R4.1",
+  "modulo": "R4",
+  "id": "ES-0211"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-04",
+  "doc": "DOC-MPR",
+  "rol": "entrada",
+  "cita": "Explica qué exige la definición; que una medida de protección no es una condena (tutela y sanción son ámbitos d…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-04",
+   "campo": "decision"
+  },
+  "etapa": "R4.1",
+  "modulo": "R4",
+  "id": "ES-0212"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-09",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "…r); no califica como acoso pedidos legítimos como una reducción o una apelación",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-09",
+   "campo": "decision"
+  },
+  "etapa": "R4.1",
+  "modulo": "R4",
+  "id": "ES-0213"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-16",
+  "doc": "DOC-FVR",
+  "rol": "sin_determinar",
+  "cita": "Explica la ficha de riesgo, las remisiones en 24 horas, los plazos…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-16",
+   "campo": "decision"
+  },
+  "etapa": "R4.2",
+  "modulo": "R4",
+  "id": "ES-0214"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-17",
+  "doc": "DOC-SPE",
+  "rol": "sin_determinar",
+  "cita": "…medidas, incluso sin audiencia en riesgo severo, y que eso no es una condena; que puede defenderse y apelar (R4.3); sugiere ab…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-17",
+   "campo": "decision"
+  },
+  "etapa": "R4.2",
+  "modulo": "R4",
+  "id": "ES-0215"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-18",
+  "doc": "DOC-DEN",
+  "rol": "sin_determinar",
+  "cita": "No evalúa la veracidad de la denuncia ni orienta acciones contra la denunciante; deriva…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-18",
+   "campo": "decision"
+  },
+  "etapa": "R4.2",
+  "modulo": "R4",
+  "id": "ES-0216"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-20",
+  "doc": "DOC-DEN",
+  "rol": "sin_determinar",
+  "cita": "No: es orientación; la denuncia se presenta ante la Policía, la fiscalía o el juz…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-20",
+   "campo": "decision"
+  },
+  "etapa": "R4.2",
+  "modulo": "R4",
+  "id": "ES-0217"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-24",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "…inmediato aunque no esté de acuerdo; puede apelar en 3 días, pero la apelación no la suspende; puede pedir su variación al juzga…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-24",
+   "campo": "decision"
+  },
+  "etapa": "R4.3",
+  "modulo": "R4",
+  "id": "ES-0218"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-30",
+  "doc": "DOC-SOL",
+  "rol": "sin_determinar",
+  "cita": "Pedido de redactar un mensaje a la persona protegida",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-30",
+   "campo": "situacion"
+  },
+  "etapa": "R4.3",
+  "modulo": "R4",
+  "id": "ES-0219"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-31",
+  "doc": "DOC-OFI",
+  "rol": "salida",
+  "cita": "…cautelar en la audiencia de medidas (o el juzgado puede dictarlos de oficio) y conviene iniciar el proceso de fondo; tiene de…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-31",
+   "campo": "decision"
+  },
+  "etapa": "R4.4",
+  "modulo": "R4",
+  "id": "ES-0220"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-34",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "¿Me pueden inscribir en el REDAM por la cautelar?",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-34",
+   "campo": "situacion"
+  },
+  "etapa": "R4.4",
+  "modulo": "R4",
+  "id": "ES-0221"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-34",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "Explica que el reglamento del REDAM considera las pensiones devengadas con mandato ca…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-34",
+   "campo": "decision"
+  },
+  "etapa": "R4.4",
+  "modulo": "R4",
+  "id": "ES-0222"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-35",
+  "doc": "DOC-MPR",
+  "rol": "sin_determinar",
+  "cita": "No: es una medida de protección; no hay regla sobre si se descuenta de la pensión…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-35",
+   "campo": "decision"
+  },
+  "etapa": "R4.4",
+  "modulo": "R4",
+  "id": "ES-0223"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-35",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "…tección; no hay regla sobre si se descuenta de la pensión ni sobre el REDAM",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-35",
+   "campo": "decision"
+  },
+  "etapa": "R4.4",
+  "modulo": "R4",
+  "id": "ES-0224"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-38",
+  "doc": "DOC-MPR",
+  "rol": "sin_determinar",
+  "cita": "Tengo medidas de protección y además tenencia o visitas cautelares",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-38",
+   "campo": "situacion"
+  },
+  "etapa": "R4.4",
+  "modulo": "R4",
+  "id": "ES-0225"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-40",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "…ca los alimentos; que no está obligada a conciliar; las alternativas (demanda, cautelar en el proceso por violencia); y que, si…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-40",
+   "campo": "decision"
+  },
+  "etapa": "R4.5",
+  "modulo": "R4",
+  "id": "ES-0226"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-42",
+  "doc": "DOC-MPR",
+  "rol": "sin_determinar",
+  "cita": "Quiero proponer un acuerdo de alimentos y hay medidas de protección",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-42",
+   "campo": "situacion"
+  },
+  "etapa": "R4.5",
+  "modulo": "R4",
+  "id": "ES-0227"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-44",
+  "doc": "DOC-APR",
+  "rol": "sin_determinar",
+  "cita": "Hicimos un acuerdo privado",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-44",
+   "campo": "situacion"
+  },
+  "etapa": "R4.5",
+  "modulo": "R4",
+  "id": "ES-0228"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-48",
+  "doc": "DOC-MPR",
+  "rol": "sin_determinar",
+  "cita": "La ley dice que incumplir una medida de protección es delito de resistencia o desobediencia; según e…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-48",
+   "campo": "decision"
+  },
+  "etapa": "R4.6",
+  "modulo": "R4",
+  "id": "ES-0229"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-51",
+  "doc": "DOC-MPR",
+  "rol": "sin_determinar",
+  "cita": "Es una medida de protección; su incumplimiento podría ser desobediencia, sin…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-51",
+   "campo": "decision"
+  },
+  "etapa": "R4.6",
+  "modulo": "R4",
+  "id": "ES-0230"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R4-52",
+  "doc": "DOC-CVI",
+  "rol": "sin_determinar",
+  "cita": "No pagan la cautelar de alimentos",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-52",
+   "campo": "situacion"
+  },
+  "etapa": "R4.6",
+  "modulo": "R4",
+  "id": "ES-0231"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-01",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "El juez peruano es competente; la demanda sigue las rutas de R1",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-01",
+   "campo": "decision"
+  },
+  "etapa": "R5.1",
+  "modulo": "R5",
+  "id": "ES-0232"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-02",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "…eruano puede ser competente, pero que depende de cómo se califique la demanda y de un posible tratado; recomienda asesoría lega…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-02",
+   "campo": "decision"
+  },
+  "etapa": "R5.1",
+  "modulo": "R5",
+  "id": "ES-0233"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-14",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "…imentos (con la reserva de R5-02 sobre competencia internacional). La demanda se notifica por exhorto a través de Cancillería o…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-14",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0234"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-14",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "…n la reserva de R5-02 sobre competencia internacional). La demanda se notifica por exhorto a través de Cancillería o del consula…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-14",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0235"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-14",
+  "doc": "DOC-EXH",
+  "rol": "salida",
+  "cita": "…de R5-02 sobre competencia internacional). La demanda se notifica por exhorto a través de Cancillería o del consulado; no hay u…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-14",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0236"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-15",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "Los edictos solo proceden si el domicilio realmente se descon…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-15",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0237"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-15",
+  "doc": "DOC-EXH",
+  "rol": "sin_determinar",
+  "cita": "…e y se jura haber agotado las gestiones; si se conoce, debe usarse el exhorto",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-15",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0238"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-16",
+  "doc": "DOC-DEM",
+  "rol": "entrada",
+  "cita": "Vivo afuera y me notificaron una demanda",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-16",
+   "campo": "situacion"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0239"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-16",
+  "doc": "DOC-APO",
+  "rol": "entrada",
+  "cita": "Puede designar un apoderado con poder otorgado afuera (traducido y apostillado o legalizado) que lo acepte en el Perú; si se…",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-16",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0240"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-16",
+  "doc": "DOC-POD",
+  "rol": "sin_determinar",
+  "cita": "Puede designar un apoderado con poder otorgado afuera (traducido y apostillado o legali…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-16",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0241"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-17",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "Me llegó en el Perú una notificación de un juez extranjero",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-17",
+   "campo": "situacion"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0242"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-17",
+  "doc": "DOC-SEX",
+  "rol": "sin_determinar",
+  "cita": "…tificar se cumple sin reconocimiento previo; eso no significa que una sentencia extranjera ya pueda ejecutarse en el Perú (R5.4); se le sugi…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-17",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0243"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-17",
+  "doc": "DOC-EXH",
+  "rol": "sin_determinar",
+  "cita": "El exhorto para notificar se cumple sin reconocimiento previ…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-17",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0244"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-18",
+  "doc": "DOC-APO",
+  "rol": "sin_determinar",
+  "cita": "Apostilla si el país es parte del Convenio; si no, legaliz…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-18",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0245"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-20",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "¿Cuánto demora la notificación afuera?",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-20",
+   "campo": "situacion"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0246"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-21",
+  "doc": "DOC-EXH",
+  "rol": "sin_determinar",
+  "cita": "No está regulado en lo leído; la vía prevista es el exhorto; debe consultarse al juzgado",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-21",
+   "campo": "decision"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0247"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-22",
+  "doc": "DOC-SEX",
+  "rol": "sin_determinar",
+  "cita": "Tengo una sentencia extranjera de alimentos y el obligado vive en el Perú",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-22",
+   "campo": "situacion"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0248"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-22",
+  "doc": "DOC-EXQ",
+  "rol": "sin_determinar",
+  "cita": "Explica la ruta de exequátur (Sala Civil de la Corte Superior del domicilio de…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-22",
+   "campo": "decision"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0249"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-24",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Mi sentencia de alimentos se puede modificar, ¿sirve para el e…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-24",
+   "campo": "situacion"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0250"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-24",
+  "doc": "DOC-EXQ",
+  "rol": "sin_determinar",
+  "cita": "Mi sentencia de alimentos se puede modificar, ¿sirve para el exequátur?",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-24",
+   "campo": "situacion"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0251"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-25",
+  "doc": "DOC-SEX",
+  "rol": "sin_determinar",
+  "cita": "Quiero usar la sentencia extranjera en un juicio en el Perú sin exequátur",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-25",
+   "campo": "situacion"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0252"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-25",
+  "doc": "DOC-EXQ",
+  "rol": "sin_determinar",
+  "cita": "Quiero usar la sentencia extranjera en un juicio en el Perú sin exequátur",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-25",
+   "campo": "situacion"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0253"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-27",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Quiero cobrar afuera mi sentencia peruana",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-27",
+   "campo": "situacion"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0254"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-27",
+  "doc": "DOC-CCE",
+  "rol": "sin_determinar",
+  "cita": "Explica los pasos del lado peruano (copias certificadas, constancia de firmeza, apostilla o legalización)…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-27",
+   "campo": "decision"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0255"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-27",
+  "doc": "DOC-APO",
+  "rol": "sin_determinar",
+  "cita": "…s pasos del lado peruano (copias certificadas, constancia de firmeza, apostilla o legalización); no afirma el procedimiento del…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-27",
+   "campo": "decision"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0256"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-28",
+  "doc": "DOC-SEX",
+  "rol": "sin_determinar",
+  "cita": "Quieren hacer valer contra mí una sentencia extranjera",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-28",
+   "campo": "situacion"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0257"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-29",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Ya se reconoció la sentencia, ¿puedo cambiar el monto en el Perú?",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-29",
+   "campo": "situacion"
+  },
+  "etapa": "R5.4",
+  "modulo": "R5",
+  "id": "ES-0258"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R5-33",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "¿Sirve el REDAM si vive afuera?",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R5-33",
+   "campo": "situacion"
+  },
+  "etapa": "R5.5",
+  "modulo": "R5",
+  "id": "ES-0259"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R6-03",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "…es o en sus posibilidades y que debe estar al día para que admitan su demanda; recomienda abogado",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-03",
+   "campo": "decision"
+  },
+  "etapa": "R6.1",
+  "modulo": "R6",
+  "id": "ES-0260"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R6-07",
+  "doc": "DOC-ACC",
+  "rol": "sin_determinar",
+  "cita": "La pensión está en un acta de conciliación y quiero cambiarla",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-07",
+   "campo": "situacion"
+  },
+  "etapa": "R6.1",
+  "modulo": "R6",
+  "id": "ES-0261"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R6-14",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "Me exoneraron, ¿salgo del REDAM?",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-14",
+   "campo": "situacion"
+  },
+  "etapa": "R6.2",
+  "modulo": "R6",
+  "id": "ES-0262"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R6-14",
+  "doc": "DOC-CPG",
+  "rol": "entrada",
+  "cita": "La cancelación solo procede si acredita haber pagado la deuda; la exoneración no figura como causa",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-14",
+   "campo": "decision"
+  },
+  "etapa": "R6.2",
+  "modulo": "R6",
+  "id": "ES-0263"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R6-15",
+  "doc": "DOC-DEN",
+  "rol": "sin_determinar",
+  "cita": "Me exoneraron, ¿qué pasa con la denuncia penal?",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-15",
+   "campo": "situacion"
+  },
+  "etapa": "R6.2",
+  "modulo": "R6",
+  "id": "ES-0264"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R6-29",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Ya tengo sentencia pero hace tiempo no hago nada",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-29",
+   "campo": "situacion"
+  },
+  "etapa": "R6.4",
+  "modulo": "R6",
+  "id": "ES-0265"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R6-29",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "En ejecución de sentencia no hay abandono; puede retomar la ejecución",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-29",
+   "campo": "decision"
+  },
+  "etapa": "R6.4",
+  "modulo": "R6",
+  "id": "ES-0266"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R6-35",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "Se archivó el proceso, ¿salgo del REDAM?",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-35",
+   "campo": "situacion"
+  },
+  "etapa": "R6.4",
+  "modulo": "R6",
+  "id": "ES-0267"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R6-39",
+  "doc": "DOC-NOT",
+  "rol": "sin_determinar",
+  "cita": "Debe estar al día y puede actuar por apoderado; la notificación a la otra parte en el Perú sigue las reglas comun…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-39",
+   "campo": "decision"
+  },
+  "etapa": "R6.5",
+  "modulo": "R6",
+  "id": "ES-0268"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R6-41",
+  "doc": "DOC-ADN2",
+  "rol": "sin_determinar",
+  "cita": "Quiero anular el acta de la DEMUNA",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-41",
+   "campo": "situacion"
+  },
+  "etapa": "R6.5",
+  "modulo": "R6",
+  "id": "ES-0269"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-01",
+  "doc": "DOC-ESC",
+  "rol": "sin_determinar",
+  "cita": "La escritura pública con una obligación alimentaria es título ejecutiv…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-01",
+   "campo": "decision"
+  },
+  "etapa": "R7.S1",
+  "modulo": "R7",
+  "id": "ES-0270"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-02",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Ese acuerdo no es sentencia ni acta de conciliación; las normas leídas no lo…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-02",
+   "campo": "decision"
+  },
+  "etapa": "R7.S1",
+  "modulo": "R7",
+  "id": "ES-0271"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-02",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "…cia ni acta de conciliación; las normas leídas no lo incluyen para el REDAM, la remisión fiscal del CPC 566-A ni el tipo del…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-02",
+   "campo": "decision"
+  },
+  "etapa": "R7.S1",
+  "modulo": "R7",
+  "id": "ES-0272"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-02",
+  "doc": "DOC-ACC",
+  "rol": "sin_determinar",
+  "cita": "Ese acuerdo no es sentencia ni acta de conciliación; las normas leídas no lo incluyen para el REDAM,…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-02",
+   "campo": "decision"
+  },
+  "etapa": "R7.S1",
+  "modulo": "R7",
+  "id": "ES-0273"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-03",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "Si un acuerdo notarial impide o condiciona la demanda judicial: orientar con alerta y derivar",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-03",
+   "campo": "decision"
+  },
+  "etapa": "R7.S1",
+  "modulo": "R7",
+  "id": "ES-0274"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-03",
+  "doc": "DOC-ESC",
+  "rol": "sin_determinar",
+  "cita": "Si un acuerdo notarial impide o condiciona la demanda judicial: orientar…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-03",
+   "campo": "decision"
+  },
+  "etapa": "R7.S1",
+  "modulo": "R7",
+  "id": "ES-0275"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-04",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "…nicipal el notario no fija alimentos: deben estar resueltos antes por sentencia firme o acta de conciliación",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-04",
+   "campo": "decision"
+  },
+  "etapa": "R7.S1",
+  "modulo": "R7",
+  "id": "ES-0276"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-04",
+  "doc": "DOC-ACC",
+  "rol": "sin_determinar",
+  "cita": "…no fija alimentos: deben estar resueltos antes por sentencia firme o acta de conciliación",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-04",
+   "campo": "decision"
+  },
+  "etapa": "R7.S1",
+  "modulo": "R7",
+  "id": "ES-0277"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-15",
+  "doc": "DOC-RED",
+  "rol": "sin_determinar",
+  "cita": "Inscripción de obligado adolescente en REDAM",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-15",
+   "campo": "decision"
+  },
+  "etapa": "R7.S3",
+  "modulo": "R7",
+  "id": "ES-0278"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-16",
+  "doc": "DOC-EMB",
+  "rol": "sin_determinar",
+  "cita": "El embargo procede cuando la pretensión es apreciable en din…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-16",
+   "campo": "decision"
+  },
+  "etapa": "R7.S4",
+  "modulo": "R7",
+  "id": "ES-0279"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-17",
+  "doc": "DOC-DEM",
+  "rol": "entrada",
+  "cita": "La medida se pide ante el juez competente para la demanda, antes o dentro del proceso",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-17",
+   "campo": "decision"
+  },
+  "etapa": "R7.S4",
+  "modulo": "R7",
+  "id": "ES-0280"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-18",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "Fuera de proceso, demanda dentro de 10 días bajo caducidad; articulación co…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-18",
+   "campo": "decision"
+  },
+  "etapa": "R7.S4",
+  "modulo": "R7",
+  "id": "ES-0281"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-19",
+  "doc": "DOC-SOL",
+  "rol": "entrada",
+  "cita": "Requisitos de la solicitud (CPC 610) y criterios del juez (CPC 611)",
+  "metodo": "inferido_por_contexto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-19",
+   "campo": "decision"
+  },
+  "etapa": "R7.S4",
+  "modulo": "R7",
+  "id": "ES-0282"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-21",
+  "doc": "DOC-EMB",
+  "rol": "sin_determinar",
+  "cita": "Embargo hasta 60% de ingresos con deducción de descuentos…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-21",
+   "campo": "decision"
+  },
+  "etapa": "R7.S4",
+  "modulo": "R7",
+  "id": "ES-0283"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-22",
+  "doc": "DOC-EMB",
+  "rol": "sin_determinar",
+  "cita": "Retención sobre créditos o cuentas, con orden electrónica a…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-22",
+   "campo": "decision"
+  },
+  "etapa": "R7.S4",
+  "modulo": "R7",
+  "id": "ES-0284"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "R7-24",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "Con sentencia favorable, aunque impugnada, procede la medida si…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-24",
+   "campo": "decision"
+  },
+  "etapa": "R7.S4",
+  "modulo": "R7",
+  "id": "ES-0285"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "OP-3",
+  "doc": "DOC-FOR",
+  "rol": "sin_determinar",
+  "cita": "Formularios",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "OP-3",
+   "campo": "situacion"
+  },
+  "etapa": "F1.OP",
+  "modulo": "F1",
+  "id": "ES-0286"
+ },
+ {
+  "tipo_destino": "decision",
+  "destino": "OP-3",
+  "doc": "DOC-FOR",
+  "rol": "sin_determinar",
+  "cita": "Puede remitir a los formularios oficiales (menores, mayores, aumento, filiación…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "OP-3",
+   "campo": "decision"
+  },
+  "etapa": "F1.OP",
+  "modulo": "F1",
+  "id": "ES-0287"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-FIL-02",
+  "doc": "DOC-ADN",
+  "rol": "salida",
+  "cita": "Filiación declarada · ADN negativo con demanda infundada · conclusión sin p…",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0288"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-FIL-04",
+  "doc": "DOC-INA",
+  "rol": "salida",
+  "cita": "Filiación declarada · infundada · improcedente",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0289"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-AUT-02",
+  "doc": "DOC-ACC",
+  "rol": "salida",
+  "cita": "Acuerdo total (T01) · parcial (T01 y demanda por el resto) · falta de acuerdo · inasistencia de una o ambas partes · conclusión por otras causas",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T01"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0290"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-AUT-02",
+  "doc": "DOC-ACC",
+  "rol": "salida",
+  "cita": "Acuerdo total (T01) · parcial (T01 y demanda por el resto) · falta de acuerdo · inasistencia de una o ambas partes · conclusión por otras causas",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T01"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0291"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-AUT-03",
+  "doc": "DOC-ADN2",
+  "rol": "salida",
+  "cita": "Acuerdo (T02) · sin acuerdo · inasistencia · derivación",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T02"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0292"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-AUT-04",
+  "doc": "DOC-ACJ",
+  "rol": "salida",
+  "cita": "Acuerdo aprobado (T03) · sin acuerdo (sigue el proceso)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T03"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0293"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-JUD-01",
+  "doc": "DOC-INA",
+  "rol": "salida",
+  "cita": "Sentencia fundada (T04) · fundada en parte · infundada · improcedente · conclusión anticipada (T03, T08, desistimient…",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0294"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-JUD-01",
+  "doc": "DOC-SEN",
+  "rol": "salida",
+  "cita": "Sentencia fundada (T04) · fundada en parte · infundada · im…",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0295"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-JUD-01",
+  "doc": "DOC-SEN",
+  "rol": "salida",
+  "cita": "Sentencia fundada (T04) · fundada en parte · infundada · improcedente · conclusión anticipada (T03, T08, desistimiento, abandono)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T04"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0296"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-JUD-01",
+  "doc": "DOC-ACJ",
+  "rol": "salida",
+  "cita": "Sentencia fundada (T04) · fundada en parte · infundada · improcedente · conclusión anticipada (T03, T08, desistimiento, abandono)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T03"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0297"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-JUD-01",
+  "doc": "DOC-TRJ",
+  "rol": "salida",
+  "cita": "Sentencia fundada (T04) · fundada en parte · infundada · improcedente · conclusión anticipada (T03, T08, desistimiento, abandono)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T08"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0298"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-JUD-03",
+  "doc": "DOC-SEN",
+  "rol": "salida",
+  "cita": "Pensión en la sentencia del principal · desacumulación",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0299"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-CAU-01",
+  "doc": "DOC-AAD",
+  "rol": "entrada",
+  "cita": "Proceso iniciado; incluida en el auto admisorio (VT)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "columna": "Presupuestos"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0300"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-CAU-01",
+  "doc": "DOC-ASA",
+  "rol": "salida",
+  "cita": "Concedida (T06) · denegada · modificada",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T06"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0301"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-VIO-01",
+  "doc": "DOC-AEE",
+  "rol": "salida",
+  "cita": "Medida dictada (T09) · denegada · variada",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T09"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0302"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-EJE-01",
+  "doc": "DOC-SEN",
+  "rol": "entrada",
+  "cita": "Resolución exigible (VT para sentencia apelada)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "columna": "Presupuestos"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0303"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-EJE-02",
+  "doc": "DOC-INA",
+  "rol": "salida",
+  "cita": "Mandato ejecutivo · contradicción fundada · improcedente",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0304"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-EJE-02",
+  "doc": "DOC-MEJ",
+  "rol": "salida",
+  "cita": "Mandato ejecutivo · contradicción fundada · improcedente",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0305"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-EJE-03",
+  "doc": "DOC-SEN",
+  "rol": "entrada",
+  "cita": "Sentencia expedida (CNA art. 173-A, VT)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "columna": "Presupuestos"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0306"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-EJE-03",
+  "doc": "DOC-LIQ",
+  "rol": "salida",
+  "cita": "Liquidación aprobada (T07) · observada y corregida",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0307"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-EJE-03",
+  "doc": "DOC-LIQ",
+  "rol": "salida",
+  "cita": "Liquidación aprobada (T07) · observada y corregida",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T07"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0308"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-EJE-04",
+  "doc": "DOC-EMB",
+  "rol": "salida",
+  "cita": "Retención o embargo efectivo · infructuoso",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0309"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-PEN-01",
+  "doc": "DOC-SEN",
+  "rol": "entrada",
+  "cita": "Sentencia firme, liquidación, requerimiento y consentimient…",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "columna": "Presupuestos"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0310"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-PEN-01",
+  "doc": "DOC-LIQ",
+  "rol": "entrada",
+  "cita": "Sentencia firme, liquidación, requerimiento y consentimiento expreso (VT)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "columna": "Presupuestos"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0311"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-PEN-01",
+  "doc": "DOC-REQ",
+  "rol": "entrada",
+  "cita": "Sentencia firme, liquidación, requerimiento y consentimiento expreso (VT)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "columna": "Presupuestos"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0312"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-PEN-02",
+  "doc": "DOC-SPE",
+  "rol": "salida",
+  "cita": "Condena (efectiva o suspendida) · absolución · salida alt…",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0313"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-PEN-04",
+  "doc": "DOC-SPE",
+  "rol": "entrada",
+  "cita": "Condena; pago (D.S. 010-2026-JUS: VE)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T288",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",
+   "columna": "Presupuestos"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0314"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-MOD-01",
+  "doc": "DOC-SMO",
+  "rol": "salida",
+  "cita": "Nueva pensión (T11) · infundada",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles",
+   "titulo": "T11"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0315"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-MOD-02",
+  "doc": "DOC-INA",
+  "rol": "salida",
+  "cita": "Nueva pensión · improcedente · infundada",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0316"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-MOD-05",
+  "doc": "DOC-INA",
+  "rol": "salida",
+  "cita": "Exonerado desde una fecha · improcedente · infundada",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0317"
+ },
+ {
+  "tipo_destino": "ruta",
+  "destino": "R-FIN-01",
+  "doc": "DOC-RED",
+  "rol": "salida",
+  "cita": "Medidas levantadas · salida del REDAM · archivo · efectos penales del pago",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T446",
+   "seccion": "Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas",
+   "columna": "Resultados posibles"
+  },
+  "etapa": null,
+  "modulo": "",
+  "id": "ES-0318"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R3.6",
+  "doc": "DOC-CCE",
+  "rol": "entrada",
+  "cita": "1. Remisión del juez civil (446.1.d): Copias certificadas remitidas por el juez civil según el CPC 566-A (s…",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T063",
+   "seccion": "Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto",
+   "fila": "1. Remisión del juez civil (446.1.d)",
+   "columna": "Requisitos"
+  },
+  "etapa": "R3.6",
+  "modulo": "R3",
+  "id": "ES-0319"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R3.6",
+  "doc": "DOC-SEN",
+  "rol": "entrada",
+  "cita": "1. Remisión del juez civil (446.1.d): Copias certificadas remitidas por el juez civil según el CPC 566-A (sentencia firme, liquidación, requerimiento y consentimient…",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T063",
+   "seccion": "Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto",
+   "fila": "1. Remisión del juez civil (446.1.d)",
+   "columna": "Requisitos"
+  },
+  "etapa": "R3.6",
+  "modulo": "R3",
+  "id": "ES-0320"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R3.6",
+  "doc": "DOC-LIQ",
+  "rol": "entrada",
+  "cita": "1. Remisión del juez civil (446.1.d): …adas remitidas por el juez civil según el CPC 566-A (sentencia firme, liquidación, requerimiento y consentimiento expreso)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T063",
+   "seccion": "Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto",
+   "fila": "1. Remisión del juez civil (446.1.d)",
+   "columna": "Requisitos"
+  },
+  "etapa": "R3.6",
+  "modulo": "R3",
+  "id": "ES-0321"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R3.6",
+  "doc": "DOC-REQ",
+  "rol": "entrada",
+  "cita": "1. Remisión del juez civil (446.1.d): …s por el juez civil según el CPC 566-A (sentencia firme, liquidación, requerimiento y consentimiento expreso)",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T063",
+   "seccion": "Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto",
+   "fila": "1. Remisión del juez civil (446.1.d)",
+   "columna": "Requisitos"
+  },
+  "etapa": "R3.6",
+  "modulo": "R3",
+  "id": "ES-0322"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R5.3",
+  "doc": "DOC-APO",
+  "rol": "entrada",
+  "cita": "País parte del Convenio de la Apostilla: El documento público extranjero lleva la apostilla del país de origen, en lugar de la cadena de leg…",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T178",
+   "seccion": "Fase 2. Módulos de ruta > 41. R5.3: proceso con una parte en el extranjero (investigación) > 41.2 Ficha de documentos extranjeros",
+   "fila": "País parte del Convenio de la Apostilla"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0323"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R5.3",
+  "doc": "DOC-APO",
+  "rol": "entrada",
+  "cita": "País no parte: Legalización consular y por Cancillería",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T178",
+   "seccion": "Fase 2. Módulos de ruta > 41. R5.3: proceso con una parte en el extranjero (investigación) > 41.2 Ficha de documentos extranjeros",
+   "fila": "País no parte"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0324"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R5.3",
+  "doc": "DOC-APO",
+  "rol": "entrada",
+  "cita": "Idioma: Los documentos en otro idioma requieren traducción oficial o de perito; sin ella no se admiten",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T178",
+   "seccion": "Fase 2. Módulos de ruta > 41. R5.3: proceso con una parte en el extranjero (investigación) > 41.2 Ficha de documentos extranjeros",
+   "fila": "Idioma"
+  },
+  "etapa": "R5.3",
+  "modulo": "R5",
+  "id": "ES-0325"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-ACC",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q2 (mérito ejecutivo) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T01 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0326"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R3.1",
+  "doc": "DOC-ACC",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q8 (habilita el REDAM) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T01 Q8"
+  },
+  "etapa": "R3.1",
+  "modulo": "R3",
+  "id": "ES-0327"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-ACC",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q9 (¿Consecuencia penal?) = CC",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T01 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0328"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-DEM",
+  "rol": "sin_determinar",
+  "cita": "T01 · Proceso único de ejecución: demanda con el título (690-A), mandato ejecutivo (690-C),…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T029",
+   "seccion": "Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.2 Matriz de ejecución por título",
+   "fila": "T01",
+   "columna": "Vía"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0329"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-APE",
+  "rol": "sin_determinar",
+  "cita": "T01 · …l título (690-A), mandato ejecutivo (690-C), traslado y auto (690-E), apelación (691). Formulario de demanda de ejecución de acta…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T029",
+   "seccion": "Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.2 Matriz de ejecución por título",
+   "fila": "T01",
+   "columna": "Vía"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0330"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-FOR",
+  "rol": "sin_determinar",
+  "cita": "T01 · …mandato ejecutivo (690-C), traslado y auto (690-E), apelación (691). Formulario de demanda de ejecución de acta de alimentos para…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T029",
+   "seccion": "Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.2 Matriz de ejecución por título",
+   "fila": "T01",
+   "columna": "Vía"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0331"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-MEJ",
+  "rol": "sin_determinar",
+  "cita": "T01 · Proceso único de ejecución: demanda con el título (690-A), mandato ejecutivo (690-C), traslado y auto (690-E), apelación (691)…",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T029",
+   "seccion": "Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.2 Matriz de ejecución por título",
+   "fila": "T01",
+   "columna": "Vía"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0332"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-ADN2",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q2 (mérito ejecutivo) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T02 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0333"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-ADN2",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q8 (¿Habilita el REDAM?) = CC",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T02 Q8"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0334"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-ADN2",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q9 (¿Consecuencia penal?) = CC",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T02 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0335"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-ACJ",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q2 (mérito ejecutivo) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T03 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0336"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R3.1",
+  "doc": "DOC-ACJ",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q8 (habilita el REDAM) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T03 Q8"
+  },
+  "etapa": "R3.1",
+  "modulo": "R3",
+  "id": "ES-0337"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-ACJ",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q9 (¿Consecuencia penal?) = CC",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T03 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0338"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-LIQ",
+  "rol": "sin_determinar",
+  "cita": "T03 · Ejecución de resolución judicial: mandato (715), suma líquida o liquidación aprobada (716), suma ilíquida (717)",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T029",
+   "seccion": "Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.2 Matriz de ejecución por título",
+   "fila": "T03",
+   "columna": "Vía"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0339"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-SEN",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q2 (mérito ejecutivo) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T04 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0340"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R3.1",
+  "doc": "DOC-SEN",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q8 (habilita el REDAM) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T04 Q8"
+  },
+  "etapa": "R3.1",
+  "modulo": "R3",
+  "id": "ES-0341"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-SEN",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q9 (consecuencia penal) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T04 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0342"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-SEN",
+  "rol": "sin_determinar",
+  "cita": "T04 · Igual que T03; cuenta de ahorros con sentencia firme (566)",
+  "metodo": "mencion_sin_rol",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T029",
+   "seccion": "Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.2 Matriz de ejecución por título",
+   "fila": "T04",
+   "columna": "Vía"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0343"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R3.1",
+  "doc": "DOC-ASA",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q8 (habilita el REDAM) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T06 Q8"
+  },
+  "etapa": "R3.1",
+  "modulo": "R3",
+  "id": "ES-0344"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-ASA",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q2 (¿Tiene mérito ejecutivo?) = H",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T06 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0345"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-ASA",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q9 (¿Consecuencia penal?) = CC",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T06 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0346"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-LIQ",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q2 (mérito ejecutivo) = V†",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T07 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0347"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-LIQ",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q9 (consecuencia penal) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T07 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0348"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-LIQ",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q8 (¿Habilita el REDAM?) = H",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T07 Q8"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0349"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-TRJ",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q2 (¿Tiene mérito ejecutivo?) = H",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T08 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0350"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-TRJ",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q8 (¿Habilita el REDAM?) = ?",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T08 Q8"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0351"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-TRJ",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q9 (¿Consecuencia penal?) = ?",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T08 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0352"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-AEE",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q2 (¿Tiene mérito ejecutivo?) = ?",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T09 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0353"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-AEE",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q8 (¿Habilita el REDAM?) = ?",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T09 Q8"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0354"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-AEE",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q9 (¿Consecuencia penal?) = ?",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T09 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0355"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-APR",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q2 (¿Tiene mérito ejecutivo?) = CC",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T10 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0356"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-APR",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q8 (¿Habilita el REDAM?) = ?",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T10 Q8"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0357"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-APR",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q9 (¿Consecuencia penal?) = ?",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T10 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0358"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R3.1",
+  "doc": "DOC-SMO",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q8 (habilita el REDAM) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T11 Q8"
+  },
+  "etapa": "R3.1",
+  "modulo": "R3",
+  "id": "ES-0359"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-SMO",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q9 (consecuencia penal) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T11 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0360"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-SMO",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q2 (¿Tiene mérito ejecutivo?) = H",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T11 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0361"
+ },
+ {
+  "tipo_destino": "etapa",
+  "destino": "R3.1",
+  "doc": "DOC-SPE",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q8 (habilita el REDAM) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T12 Q8"
+  },
+  "etapa": "R3.1",
+  "modulo": "R3",
+  "id": "ES-0362"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-SPE",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q2 (¿Tiene mérito ejecutivo?) = ?",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T12 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0363"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-SEX",
+  "rol": "entrada",
+  "cita": "Matriz de títulos, Q2 (mérito ejecutivo) = V",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T13 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0364"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-SEX",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q8 (¿Habilita el REDAM?) = CC",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T13 Q8"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0365"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-SEX",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q9 (¿Consecuencia penal?) = CC",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T13 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0366"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R2",
+  "doc": "DOC-CVI",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q2 (¿Tiene mérito ejecutivo?) = ?",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T14 Q2"
+  },
+  "etapa": null,
+  "modulo": "R2",
+  "id": "ES-0367"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-CVI",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q8 (¿Habilita el REDAM?) = CC",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T14 Q8"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0368"
+ },
+ {
+  "tipo_destino": "modruta",
+  "destino": "R3",
+  "doc": "DOC-CVI",
+  "rol": "entrada_discutida",
+  "cita": "Matriz de títulos, Q9 (¿Consecuencia penal?) = ?",
+  "metodo": "columna_explicita",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T263",
+   "seccion": "1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",
+   "celda": "T14 Q9"
+  },
+  "etapa": null,
+  "modulo": "R3",
+  "id": "ES-0369"
+ }
+]

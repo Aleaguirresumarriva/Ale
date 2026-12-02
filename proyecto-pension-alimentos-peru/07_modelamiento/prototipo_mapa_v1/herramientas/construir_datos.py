@@ -557,6 +557,157 @@ for d in decisiones:
                 if not any(x['id'] == pid for x in d.get('plazos', [])):
                     d.setdefault('plazos', []).append({'id': pid, 'metodo': 'via_fila_citada', 'fila': r['id']})
 
+
+# =====================================================================
+# Entradas y salidas: documentos, requisitos y actos (catálogo controlado + roles)
+# =====================================================================
+# Catálogo controlado de documentos y actos. El código DOC-* es del prototipo; los títulos usan el código de la fuente (T01–T14).
+VOCAB = [
+ # (id, nombre, tipo, regex, titulo_fuente)
+ ('DOC-DEM', 'Demanda', 'Escrito de parte', r'\bdemanda\b', ''),
+ ('DOC-CON', 'Contestación de la demanda', 'Escrito de parte', r'contestaci[oó]n', ''),
+ ('DOC-APE', 'Recurso de apelación', 'Escrito de parte', r'apelaci[oó]n|\bapela\b|apelable', ''),
+ ('DOC-FOR', 'Formulario oficial', 'Escrito de parte', r'formulario', ''),
+ ('DOC-PLQ', 'Propuesta de liquidación de las partes', 'Escrito de parte', r'propuesta de (la )?liquidaci|propuesta de las partes', ''),
+ ('DOC-DEN', 'Denuncia', 'Escrito de parte', r'\bdenuncia\b', ''),
+ ('DOC-SOL', 'Solicitud o pedido de parte', 'Escrito de parte', r'\bsolicitud\b|\ba pedido\b|\bpedido de\b', ''),
+ ('DOC-NAC', 'Partida o acta de nacimiento', 'Anexo o medio probatorio', r'partida de nacimiento|acta de nacimiento', ''),
+ ('DOC-DJI', 'Declaración jurada de impuesto a la renta o certificación jurada de ingresos', 'Anexo o medio probatorio', r'declaraci[oó]n jurada|certificaci[oó]n jurada', ''),
+ ('DOC-ADN', 'Prueba de ADN', 'Anexo o medio probatorio', r'\bADN\b', ''),
+ ('DOC-CPG', 'Constancias de pago o de depósito', 'Anexo o medio probatorio', r'constancias? de (pago|dep[oó]sito)|prueba del pago|acreditar? (el|haber) pag', ''),
+ ('DOC-CCE', 'Copias certificadas', 'Anexo o medio probatorio', r'copias? certificadas?|copia certificada', ''),
+ ('DOC-APO', 'Apostilla, legalización o traducción oficial', 'Anexo o medio probatorio', r'apostill|legalizaci[oó]n|traducci[oó]n oficial', ''),
+ ('DOC-POD', 'Poder o representación acreditada', 'Anexo o medio probatorio', r'\bpoder (otorgado|por acta|especial)|\bcon poder\b', ''),
+ ('DOC-FVR', 'Ficha de valoración del riesgo', 'Anexo o medio probatorio', r'ficha de (valoraci[oó]n del )?riesgo|\bla ficha\b', ''),
+ ('DOC-INF', 'Informe (policial, social, del equipo técnico o de entidades)', 'Comunicación o informe', r'\binformes?\b', ''),
+ ('DOC-AAD', 'Auto admisorio', 'Resolución judicial', r'auto admisorio|admite la demanda', ''),
+ ('DOC-INA', 'Resolución de inadmisibilidad o improcedencia', 'Resolución judicial', r'inadmisib|improceden', ''),
+ ('DOC-SEN', 'Sentencia de alimentos', 'Resolución judicial', r'\bsentencia\b(?! (extranjera|penal|modificatoria))', 'T04'),
+ ('DOC-SMO', 'Sentencia modificatoria', 'Resolución judicial', r'sentencia modificatoria|pensi[oó]n modificada', 'T11'),
+ ('DOC-SPE', 'Sentencia penal', 'Resolución judicial', r'sentencia penal|\bcondena\b', 'T12'),
+ ('DOC-SEX', 'Sentencia extranjera', 'Resolución judicial', r'sentencia extranjera', 'T13'),
+ ('DOC-EXQ', 'Resolución de exequátur', 'Resolución judicial', r'exequ[aá]tur', ''),
+ ('DOC-ASA', 'Asignación anticipada', 'Resolución judicial', r'asignaci[oó]n anticipada', 'T06'),
+ ('DOC-LIQ', 'Liquidación de devengados', 'Resolución judicial', r'liquidaci[oó]n', 'T07'),
+ ('DOC-REQ', 'Requerimiento de pago con apercibimiento', 'Resolución judicial', r'requerimiento|requiere el pago|apercibimiento', ''),
+ ('DOC-MEJ', 'Mandato ejecutivo', 'Resolución judicial', r'mandato ejecutivo', ''),
+ ('DOC-EMB', 'Medida de embargo o retención', 'Resolución judicial', r'embargo|retenci[oó]n', ''),
+ ('DOC-MPR', 'Medida de protección', 'Resolución judicial', r'medidas? de protecci[oó]n', ''),
+ ('DOC-CVI', 'Cautelar de alimentos en proceso por violencia', 'Resolución judicial', r'cautelar de alimentos', 'T14'),
+ ('DOC-AEE', 'Asignación económica de emergencia', 'Resolución judicial', r'asignaci[oó]n econ[oó]mica de emergencia', 'T09'),
+ ('DOC-OFI', 'Oficio', 'Comunicación o informe', r'\boficio\b|\boficia\b', ''),
+ ('DOC-NOT', 'Notificación (cédula, casilla electrónica, edictos)', 'Comunicación o informe', r'notificaci[oó]n|\bnotifica\b|edictos?|casilla', ''),
+ ('DOC-EXH', 'Exhorto', 'Comunicación o informe', r'exhorto', ''),
+ ('DOC-RCF', 'Remisión de copias al fiscal', 'Comunicación o informe', r'remisi[oó]n (de copias )?al fiscal|remite copias|copias al (fiscal|Ministerio P)', ''),
+ ('DOC-RED', 'Inscripción o cancelación en el REDAM', 'Registro', r'\bREDAM\b', ''),
+ ('DOC-ACC', 'Acta de conciliación extrajudicial', 'Acta o acuerdo', r'acta de (un )?(centro de )?conciliaci[oó]n(?! judicial)|acta de un centro', 'T01'),
+ ('DOC-ADN2', 'Acta de DEMUNA', 'Acta o acuerdo', r'acta de (la )?DEMUNA', 'T02'),
+ ('DOC-ACJ', 'Acta de conciliación judicial', 'Acta o acuerdo', r'conciliaci[oó]n judicial|conciliaci[oó]n en la audiencia', 'T03'),
+ ('DOC-TRJ', 'Transacción judicial', 'Acta o acuerdo', r'transacci[oó]n judicial', 'T08'),
+ ('DOC-APR', 'Acuerdo privado o transacción extrajudicial', 'Acta o acuerdo', r'acuerdo privado|transacci[oó]n extrajudicial', 'T10'),
+ ('DOC-ESC', 'Escritura pública (acuerdo notarial)', 'Acta o acuerdo', r'escritura p[uú]blica|acuerdo notarial', ''),
+ ('DOC-AAU', 'Acta de audiencia', 'Acta o acuerdo', r'acta de (la )?audiencia', ''),
+]
+RX_ENT = re.compile(r'anex|adjunt|acompañ|requisit|presenta|exig|previa|sobre la propuesta|a pedido|\bpide\b|solicit|aporta|acredit|con el mandato|con la copia|debe (indicar|presentar|acreditar)|sin (ese|el|la) ', re.I)
+RX_SAL = re.compile(r'dicta|expide|emite|ordena|notific|oficia|aprueba|declara|admite|resuelve|se inscribe|inscribe|remite|fija|otorga|concede|efecto de sentencia|surte|cancela|practica|liquida|informa', re.I)
+RX_DOC = [(v[0], re.compile(v[3], re.I)) for v in VOCAB]
+DOCS = {v[0]: {'id': v[0], 'nombre': v[1], 'tipo': v[2], 'titulo_fuente': v[4], 'codigo_es_del_prototipo': True,
+               'origen': {'archivo': 'Catálogo controlado del prototipo (herramientas/construir_datos.py)', 'nota': 'vocabulario para detectar menciones; no es contenido de la fuente'}} for v in VOCAB}
+
+def rol_por_contexto(texto, ini, fin):
+    antes = texto[max(0, ini - 45):ini]; despues = texto[fin:fin + 30]
+    e = bool(RX_ENT.search(antes)); sal = bool(RX_SAL.search(antes)) or bool(re.match(r'\s*(que )?se (dicta|expide|aprueba|emite|fija)', despues, re.I))
+    if e and not sal: return 'entrada'
+    if sal and not e: return 'salida'
+    return 'sin_determinar'
+
+def detectar(texto):
+    out = {}
+    for did, rx in RX_DOC:
+        for m in rx.finditer(texto or ''):
+            rol = rol_por_contexto(texto, m.start(), m.end())
+            a0 = max(0, m.start() - 70); b0 = min(len(texto), m.end() + 50)
+            cita = ('…' if a0 else '') + texto[a0:b0].strip() + ('…' if b0 < len(texto) else '')
+            # Los escritos de parte y los anexos los aporta una parte: si el juez actúa sobre ellos («admite la demanda»), son entrada del acto.
+            if rol == 'salida' and DOCS[did]['tipo'] in ('Escrito de parte', 'Anexo o medio probatorio'): rol = 'entrada'
+            prev = out.get(did)
+            if not prev or (prev['rol'] == 'sin_determinar' and rol != 'sin_determinar'):
+                out[did] = {'doc': did, 'rol': rol, 'cita': cita}
+    return list(out.values())
+
+es_registros = []
+def reg_es(destino_tipo, destino_id, doc, rol, cita, metodo, origen):
+    es_registros.append({'tipo_destino': destino_tipo, 'destino': destino_id, 'doc': doc, 'rol': rol, 'cita': cita, 'metodo': metodo, 'origen': origen})
+
+# 1) Decisiones: situación (acto) y decisión (consecuencia); en R1–R3 la columna «Consecuencia» de la matriz de ruta es salida explícita.
+for d in decisiones:
+    for campo in ('situacion', 'decision'):
+        for x in detectar(limpio_md(d.get(campo, ''))):
+            reg_es('decision', d['id'], x['doc'], x['rol'], x['cita'], 'inferido_por_contexto' if x['rol'] != 'sin_determinar' else 'mencion_sin_rol', {'archivo': 'ZIP datos/decisiones.csv (F-008)', 'id': d['id'], 'campo': campo})
+# 2) Rutas v0.2: presupuestos = entradas; resultados posibles = salidas (columnas explícitas).
+for r in rutas:
+    if r.get('es_evento'): continue
+    for x in detectar(r['presupuestos']): reg_es('ruta', r['id'], x['doc'], 'entrada', x['cita'], 'columna_explicita', org_t('T288', {'columna': 'Presupuestos'}))
+    for x in detectar(r['resultados_posibles']):
+        if x['doc'] in ('DOC-DEM', 'DOC-SOL', 'DOC-APE'): continue   # «demanda infundada», «a pedido»: no son productos de la ruta
+        reg_es('ruta', r['id'], x['doc'], 'salida', x['cita'], 'columna_explicita', org_t('T446', {'columna': 'Resultados posibles'}))
+    for t in re.findall(r'\bT(\d{2})\b', r['resultados_posibles']):
+        did = next((k for k, v in DOCS.items() if v['titulo_fuente'] == 'T' + t), None)
+        if did: reg_es('ruta', r['id'], did, 'salida', r['resultados_posibles'], 'columna_explicita', org_t('T446', {'columna': 'Resultados posibles', 'titulo': 'T' + t}))
+# 3) Proceso inmediato (T063): «Requisitos» = entradas.
+h, rows = filas_tabla('T063')
+for rr in rows:
+    for x in detectar(rr[1]): reg_es('etapa', 'R3.6', x['doc'], 'entrada', rr[0] + ': ' + x['cita'], 'columna_explicita', org_t('T063', {'fila': rr[0], 'columna': 'Requisitos'}))
+# 4) Documentos extranjeros (T178): entradas del proceso con una parte afuera (R5.3).
+h, rows = filas_tabla('T178')
+for rr in rows:
+    for x in detectar(rr[1]): reg_es('etapa', 'R5.3', x['doc'], 'entrada', rr[0] + ': ' + x['cita'], 'columna_explicita', org_t('T178', {'fila': rr[0]}))
+
+# 5) Títulos T01–T14: matriz de las 10 preguntas (T263) y matriz de ejecución por título (T029).
+PREG = {'Q1': '¿Puede establecer una obligación?', 'Q2': '¿Tiene mérito ejecutivo?', 'Q3': '¿Cuándo es exigible?', 'Q4': '¿Qué autoridad interviene?', 'Q5': '¿Cómo se ejecuta?',
+        'Q6': '¿Qué defensas caben?', 'Q7': '¿Consecuencias del incumplimiento?', 'Q8': '¿Habilita el REDAM?', 'Q9': '¿Consecuencia penal?', 'Q10': '¿Cómo se modifica o extingue?'}
+h, rows = filas_tabla('T263')
+titulos = []
+eje = {re.match(r'(T\d{2})', r[0]).group(1): dict(zip(filas_tabla('T029')[0], r)) for r in filas_tabla('T029')[1] if re.match(r'T\d{2}\b', r[0])}
+for rr in rows:
+    tid = rr[0][:3]
+    titulos.append({'id': tid, 'nombre': rr[0][4:], 'preguntas': {q: v for q, v in zip(h[1:], rr[1:])}, 'ejecucion': eje.get(tid, {}),
+                    'doc': next((k for k, v in DOCS.items() if v['titulo_fuente'] == tid), ''), 'origen': org_t('T263', {'fila': tid, 'ejecucion': 'T029'})})
+    did = titulos[-1]['doc']
+    if did:
+        DOCS[did]['titulo'] = tid
+        q = titulos[-1]['preguntas']
+        # Relaciones explícitas de la matriz de títulos: el título como entrada de la ejecución, del REDAM y de la vía penal.
+        if q.get('Q2', '').startswith('V'): reg_es('modruta', 'R2', did, 'entrada', 'Matriz de títulos, Q2 (mérito ejecutivo) = ' + q['Q2'], 'columna_explicita', org_t('T263', {'celda': tid + ' Q2'}))
+        if q.get('Q8', '').startswith('V'): reg_es('etapa', 'R3.1', did, 'entrada', 'Matriz de títulos, Q8 (habilita el REDAM) = ' + q['Q8'], 'columna_explicita', org_t('T263', {'celda': tid + ' Q8'}))
+        if q.get('Q9', '').startswith('V'): reg_es('modruta', 'R3', did, 'entrada', 'Matriz de títulos, Q9 (consecuencia penal) = ' + q['Q9'], 'columna_explicita', org_t('T263', {'celda': tid + ' Q9'}))
+        for q_, v in q.items():
+            if q_ in ('Q2', 'Q8', 'Q9') and (v.startswith('CC') or v == '?' or v.startswith('H')):
+                reg_es('modruta', {'Q2': 'R2', 'Q8': 'R3', 'Q9': 'R3'}[q_], did, 'entrada_discutida', 'Matriz de títulos, %s (%s) = %s' % (q_, PREG[q_], v), 'columna_explicita', org_t('T263', {'celda': tid + ' ' + q_}))
+        via = eje.get(tid, {}).get('Vía', '')
+        for x in detectar(via): reg_es('modruta', 'R2', x['doc'], x['rol'] if x['rol'] != 'sin_determinar' else 'sin_determinar', tid + ' · ' + x['cita'], 'columna_explicita' if x['rol'] != 'sin_determinar' else 'mencion_sin_rol', org_t('T029', {'fila': tid, 'columna': 'Vía'}))
+
+# Agregación por destino y puentes (documento que sale en un lugar y entra en otro).
+def etapa_de(tipo, i):
+    if tipo == 'decision': return DEC[i]['etapa']
+    if tipo == 'etapa': return i
+    return None
+for e in es_registros:
+    e['etapa'] = etapa_de(e['tipo_destino'], e['destino'])
+    e['modulo'] = DEC[e['destino']]['modulo'] if e['tipo_destino'] == 'decision' else (e['destino'] if e['tipo_destino'] == 'modruta' else (e['destino'].split('.')[0] if e['tipo_destino'] == 'etapa' else ''))
+for k, e in enumerate(es_registros): e['id'] = 'ES-%04d' % (k + 1)
+for e in es_registros:
+    DOCS[e['doc']].setdefault('apariciones', []).append(e['id'])
+    if e['tipo_destino'] == 'decision': DEC[e['destino']].setdefault('entradas_salidas', []).append(e['id'])
+    if e['tipo_destino'] == 'ruta': RUTAS[e['destino']].setdefault('entradas_salidas', []).append(e['id'])
+documentos = list(DOCS.values())
+for dd in documentos:
+    aps = [es_registros[int(i[3:]) - 1] for i in dd.get('apariciones', [])]
+    lugar = lambda x: x['etapa'] or x['modulo'] or x['destino']
+    dd['se_produce_en'] = sorted({lugar(x) for x in aps if x['rol'] == 'salida'})
+    dd['se_exige_en'] = sorted({lugar(x) for x in aps if x['rol'] in ('entrada', 'entrada_discutida')})
+    dd['n_apariciones'] = len(aps)
+
 # --- recorrido (propuesta curada) ---
 recorrido = json.load(open(os.path.join(CURA, 'recorrido.json'), encoding='utf-8'))
 
@@ -581,12 +732,12 @@ meta = {'generado': datetime.date.today().isoformat(), 'corte_normativo': '01/12
 datos = {'meta': meta, 'leyenda': leyenda, 'restricciones': restricciones, 'modulos_estructurales': mod_est, 'modulos_ruta': mod_ruta, 'submodulos': submodulos,
          'decisiones': decisiones, 'rutas': rutas, 'relaciones': relaciones, 'dependencias': dependencias, 'matriz': matriz, 'pendientes': pendientes, 'hallazgos': hallazgos,
          'cambios': cambios, 'decisiones_usuaria': decisiones_usuaria, 'diagnostico': diagnostico, 'propuestas_c7': propuestas_c7, 'bloqueantes': bloqueantes,
-         'criterios': criterios, 'reglas_unificadas': reglas_unificadas, 'derivacion': derivacion, 'arboles': arboles, 'rutas_etapas': rutas_etapas, 'recorrido': recorrido, 'plazos': plazos}
+         'criterios': criterios, 'reglas_unificadas': reglas_unificadas, 'derivacion': derivacion, 'arboles': arboles, 'rutas_etapas': rutas_etapas, 'recorrido': recorrido, 'plazos': plazos, 'documentos': documentos, 'entradas_salidas': es_registros, 'titulos': titulos}
 
 # ---------- controles de integridad: detienen la construcción si fallan ----------
 TODOS = set()
 for k in ('decisiones', 'rutas', 'relaciones', 'dependencias', 'matriz', 'pendientes', 'hallazgos', 'modulos_estructurales', 'modulos_ruta', 'submodulos', 'restricciones',
-          'cambios', 'decisiones_usuaria', 'diagnostico', 'propuestas_c7', 'bloqueantes', 'criterios', 'reglas_unificadas', 'derivacion', 'arboles', 'rutas_etapas', 'plazos'):
+          'cambios', 'decisiones_usuaria', 'diagnostico', 'propuestas_c7', 'bloqueantes', 'criterios', 'reglas_unificadas', 'derivacion', 'arboles', 'rutas_etapas', 'plazos', 'documentos', 'entradas_salidas', 'titulos'):
     ids = [x['id'] for x in datos[k]]
     dup = [i for i, n in collections.Counter(ids).items() if n > 1]
     if dup: PROBLEMAS.append(('error', 'IDs duplicados en %s: %s' % (k, dup)))

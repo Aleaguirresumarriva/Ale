@@ -64,10 +64,10 @@
     h += sec(`Plazos (${pzs.length})`,
       (pzs.length ? listaPz(pzs) : NO(d.matriz_ruta ? `Sin plazo en la matriz de ruta (${d.matriz_ruta.tabla}) ni en el texto de la decisión o de las filas que cita.` : 'La fuente no registra plazo para esta decisión ni en las filas que cita.')) +
       '<div class="muted" style="font-size:12px;margin-top:6px">Plazos legales según la fuente; no describen la duración real. El cómputo (hábiles o calendario) solo se indica cuando la fuente lo dice.</div>', pzs.length > 0);
-    h += sec('Condiciones y documentos',
-      campo('Condiciones de entrada', NO('La fuente no registra condiciones de entrada como campo propio de las decisiones. Pueden estar dentro del texto de la situación.')) +
-      campo('Documentos y requisitos', NO('La fuente no registra documentos y requisitos como campo propio. Pueden estar dentro del texto de la situación.')) +
-      (d.matriz_ruta && d.matriz_ruta.via ? campo('Vía', enlazar(d.matriz_ruta.via)) : ''), false);
+    const esd = M.esDe('decision', d.id);
+    h += sec(`Entradas y salidas (${esd.length})`, M.avisoES + M.bloqueES(esd, { puentes: true, lugar: d.etapa }) +
+      `<div class="muted" style="font-size:12px;margin-top:6px">Las entradas y salidas de toda la etapa están en la <a href="#" data-ir="${esc(d.etapa)}">ficha de la etapa ${esc((d.etapa || '').replace(/^R3\.C:/, 'R3 · '))}</a>.</div>` +
+      (d.matriz_ruta && d.matriz_ruta.via ? campo('Vía', enlazar(d.matriz_ruta.via)) : ''), esd.length > 0);
     h += sec('Fundamento jurídico',
       campoV('Base o fuente (texto literal)', d.fuente, 'Sin fuente registrada en la entrada.') +
       campoV('Estado en la tabla de origen', d.estado) +
@@ -106,7 +106,7 @@
     const re = (r.etapas_candidatas || []).map((i) => idx.rutaetapa[i]);
     h += sec('Etapas candidatas (propuesta)', re.length ? `<div class="banda-propuesta"><b>Propuesta pendiente de aprobación.</b> Correspondencia derivada de cadenas documentales; no consta como tabla en la fuente.</div><div class="lista-rel">${re.map((x) => enlaceRel(x.id, x.evidencias.slice(0, 3).map((e) => (e.tipo === 'decision_cita_fila' ? `${e.decision} cita ${e.fila}` : `${e.submodulo_v02} en ${e.fila}`) + ` («${e.mod_fila}»)`).map(enlazar).join('<br>') + (x.evidencias.length > 3 ? `<br>… y ${x.evidencias.length - 3} más` : ''), `etapa <b>${esc(x.etapa.replace(/^R3\.C:/, 'R3 · '))}</b> · ${x.n_evidencias} evidencia(s)`)).join('')}</div>` : NO('No se encontró ninguna cadena documental que la vincule con una etapa.'));
     h += sec('Decisiones que la citan', (r.decisiones_que_la_citan || []).length ? `<div class="lista-rel">${r.decisiones_que_la_citan.map((i) => enlaceRel(i, esc(limpio(idx.decision[i].decision)).slice(0, 140), sellosDecision(idx.decision[i]).map((s) => `<span class="sello ${s.clase}">${s.txt}</span>`).join(' '))).join('')}</div>` : NO('Ninguna decisión cita este código de ruta. No existe una tabla de correspondencia entre rutas v0.2 y decisiones R1–R7.'));
-    h += campo('Documentos, plazos y actores', NO('El catálogo de rutas no registra documentos, plazos ni actores.'));
+    h += sec('Entradas y salidas', M.avisoES + M.bloqueES(M.esDe('ruta', r.id), { puentes: true, lugar: r.id }));
     return h + origen(r.origen);
   }
 
@@ -118,7 +118,7 @@
   }
 
   function fichaSimple(tipo, x) {
-    const titulos = { plazo: 'Plazo', cambio: 'Registro de cambios', dusuaria: 'Decisión de la usuaria', dg: 'Diagnóstico C7', propuesta: 'Propuesta C7', bloqueante: 'Pregunta bloqueante', criterio: 'Criterio de cierre', regla: 'Regla unificada', derivacion: 'Derivación por dominio', arbol: 'Árbol de decisión', rutaetapa: 'Correspondencia ruta ↔ etapa', recnodo: 'Recorrido del caso', recarista: 'Conexión del recorrido', fila: 'Disposición de la matriz', pendiente: 'Pendiente', hallazgo: 'Hallazgo de auditoría', dependencia: 'Dependencia (C6)', modulo: 'Módulo estructural', modruta: 'Módulo de ruta', etapa: 'Etapa (submódulo)', restriccion: 'Restricción del agente' };
+    const titulos = { documento: 'Documento o acto', titulo: 'Título de la obligación alimentaria', plazo: 'Plazo', cambio: 'Registro de cambios', dusuaria: 'Decisión de la usuaria', dg: 'Diagnóstico C7', propuesta: 'Propuesta C7', bloqueante: 'Pregunta bloqueante', criterio: 'Criterio de cierre', regla: 'Regla unificada', derivacion: 'Derivación por dominio', arbol: 'Árbol de decisión', rutaetapa: 'Correspondencia ruta ↔ etapa', recnodo: 'Recorrido del caso', recarista: 'Conexión del recorrido', fila: 'Disposición de la matriz', pendiente: 'Pendiente', hallazgo: 'Hallazgo de auditoría', dependencia: 'Dependencia (C6)', modulo: 'Módulo estructural', modruta: 'Módulo de ruta', etapa: 'Etapa (submódulo)', restriccion: 'Restricción del agente' };
     let h = `<div class="ficha-tipo">${titulos[tipo]}</div>`;
     if (tipo === 'fila') {
       h += `<h2>${esc(x.disposicion)}</h2><div class="sellos"><span class="id"><b>${x.id}</b></span><span class="etq estado-${esc(x.clase_estado)}">${esc(x.clase_estado)}</span>${x.reserva ? '<span class="etq warn">VT con reserva</span>' : ''}${x.cuenta ? '' : '<span class="etq warn">no cuenta: solo trazabilidad</span>'}</div>`;
@@ -146,10 +146,15 @@
         campo('Etapas y decisiones', NO('Las etapas de este prototipo están en los módulos de ruta; los submódulos de la v0.2 no tienen decisiones asignadas por ID.'));
     } else if (tipo === 'modruta') {
       h += `<h2>${esc(x.nombre)}</h2><div class="sellos"><span class="id"><b>${x.id}</b></span></div>` + campoV('Cubre', x.cubre_v021) + campoV('Decisiones (tabla)', x.n_decisiones_tabla) + campoV('Cierre', x.cierre) + campoV('Nota', x.nota, 'Ninguna.') +
-        `<button type="button" class="btn" data-mod="${x.id}">Abrir el módulo</button>`;
+        `<button type="button" class="btn" data-mod="${x.id}">Abrir el módulo</button>` +
+        (M.esDe('modruta', x.id).length ? sec('Entradas del módulo según la matriz de títulos y la vía de ejecución', M.bloqueES(M.esDe('modruta', x.id), { puentes: true, lugar: x.id })) : '');
     } else if (tipo === 'etapa') {
       h += `<h2>${esc(x.nombre)}</h2><div class="sellos"><span class="id"><b>${esc(x.id)}</b></span>${x.codigo_es_del_prototipo ? '<span class="etq inferido">código del prototipo</span>' : ''}</div>` + campoV('Contenido', x.contenido) + campoV('Módulos de la v0.2.1', x.cubre_v021) +
         `<button type="button" class="btn" data-mod="${x.modulo}">Abrir ${esc(x.modulo)}</button>`;
+      const ese = M.esEtapa(x.id);
+      h += sec(`Entradas y salidas de la etapa (${ese.length} registros)`, M.avisoES + M.bloqueES(ese, { puentes: true, lugar: x.id, mostrarDecision: true }));
+      const pzE = D.plazos.filter((p) => p.etapa === x.id);
+      if (pzE.length) h += sec(`Plazos de la etapa (${pzE.length})`, `<div class="lista-rel">${pzE.map((p) => enlaceRel(p.id, enlazar(limpio(p.acto)).slice(0, 200), M.plazoChip(p))).join('')}</div>`, false);
     } else if (tipo === 'cambio') {
       h += `<h2>${esc(x.campos['Cambio'] || x.campos['Qué cambia'] || x.campos['Qué se corrige'] || x.id)}</h2><div class="sellos"><span class="id"><b>${x.id}</b></span>${x.aprobado_en.map((a) => `<a href="#" data-ir="${a}" class="etq id">${a}</a>`).join('')}</div>`;
       h += Object.entries(x.campos).map(([k, v]) => campoV(k, v)).join('');
@@ -183,6 +188,17 @@
         (rc ? campoV('Qué es', x.texto) : '') +
         campo('Fundamento', `<div class="lista-rel">${x.fundamento.map((f) => `<div class="rel"><span class="id">${esc(f.ref)}</span><span>${enlazar(f.cita)}</span></div>`).join('')}</div>`) +
         (rc ? campo('Abrir', `<div class="conexiones">${x.enlaces.map((e) => (idx.modruta[e] ? `<button type="button" data-mod="${e}">Módulo ${e}</button>` : idx.arbol[e] ? `<button type="button" data-vista-ir="arboles-${e}">${esc(idx.arbol[e].titulo)}</button>` : `<button type="button" data-ir="${e}">${e}</button>`)).join('')}</div>`) : '');
+    } else if (tipo === 'documento') {
+      h += `<h2>${esc(x.nombre)}</h2><div class="sellos"><span class="id">${x.id}</span><span class="etq inferido">catálogo del prototipo</span><span class="etq">${esc(x.tipo)}</span>${x.titulo ? `<a href="#" data-ir="${x.titulo}" class="etq id">${x.titulo}</a>` : ''}</div>` + M.avisoES +
+        campo('Se produce en', x.se_produce_en.map((l) => `<a href="#" data-ir="${esc(l)}" class="id">${esc(l)}</a>`).join(', ') || NO('No se detectó dónde se produce.')) +
+        campo('Se exige en', x.se_exige_en.map((l) => `<a href="#" data-ir="${esc(l)}" class="id">${esc(l)}</a>`).join(', ') || NO('No se detectó dónde se exige.'));
+      const aps = (x.apariciones || []).map((i) => D.entradas_salidas[parseInt(i.slice(3), 10) - 1]);
+      h += sec(`Menciones (${aps.length})`, `<div class="lista-rel">${aps.map((e) => `<div class="rel"><span class="id">${enlazar(e.destino)}</span><span><span class="etq">${esc({ entrada: 'entrada', salida: 'salida', entrada_discutida: 'entrada discutida', sin_determinar: 'sin rol' }[e.rol])}</span> <span class="muted">${esc(e.metodo.replace(/_/g, ' '))}</span></span><span class="det">${enlazar(limpio(e.cita))}</span></div>`).join('')}</div>`, false);
+    } else if (tipo === 'titulo') {
+      h += `<h2>${x.id} · ${esc(x.nombre)}</h2><div class="sellos"><span class="id"><b>${x.id}</b></span><span class="etq">título (matriz de títulos)</span>${x.doc ? `<a href="#" data-ir="${x.doc}" class="etq">documento: ${esc(idx.documento[x.doc].nombre)}</a>` : ''}</div>`;
+      const PQ = { Q1: '¿Puede establecer una obligación?', Q2: '¿Tiene mérito ejecutivo?', Q3: '¿Cuándo es exigible?', Q4: '¿Qué autoridad interviene?', Q5: '¿Cómo se ejecuta?', Q6: '¿Qué defensas caben?', Q7: '¿Consecuencias del incumplimiento?', Q8: '¿Habilita el REDAM?', Q9: '¿Consecuencia penal?', Q10: '¿Cómo se modifica o extingue?' };
+      h += sec('Matriz de las 10 preguntas (T263)', `<table class="tabla-mini">${Object.entries(x.preguntas).map(([q, v]) => `<tr><th>${q}</th><td>${esc(PQ[q])}</td><td><b>${esc(v)}</b></td></tr>`).join('')}</table><div class="muted" style="font-size:12px">V verificado · H hipótesis · CC controvertido · ? sin dato · — no aplica (valores literales).</div>`);
+      if (Object.keys(x.ejecucion || {}).length) h += sec('Ejecución del título (T029)', Object.entries(x.ejecucion).filter(([k]) => k !== 'Título').map(([k, v]) => campoV(k, v)).join(''));
     } else if (tipo === 'plazo') {
       h += `<h2>${esc(x.literal)}</h2><div class="sellos"><span class="id"><b>${x.id}</b></span><span class="etq inferido">código del prototipo</span>${(x.caracter || []).map((c) => `<span class="etq">${esc(c)}</span>`).join('')}${x.metodo !== 'explicito' ? '<span class="etq inferido">extraído del texto</span>' : ''}</div>` +
         `<div class="alertas"><div class="alerta nivel-B"><b>Plazo legal según la fuente.</b> No describe la duración real del trámite. El agente no estima plazos de un caso (RU-02, OP-5).</div></div>` +

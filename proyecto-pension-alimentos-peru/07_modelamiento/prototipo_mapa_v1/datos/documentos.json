@@ -1,0 +1,1244 @@
+[
+ {
+  "id": "DOC-DEM",
+  "nombre": "Demanda",
+  "tipo": "Escrito de parte",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0009",
+   "ES-0011",
+   "ES-0016",
+   "ES-0017",
+   "ES-0021",
+   "ES-0024",
+   "ES-0029",
+   "ES-0039",
+   "ES-0062",
+   "ES-0079",
+   "ES-0085",
+   "ES-0096",
+   "ES-0117",
+   "ES-0129",
+   "ES-0132",
+   "ES-0226",
+   "ES-0232",
+   "ES-0233",
+   "ES-0234",
+   "ES-0239",
+   "ES-0260",
+   "ES-0274",
+   "ES-0280",
+   "ES-0281",
+   "ES-0329"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R1.2",
+   "R1.3",
+   "R1.8",
+   "R1.9",
+   "R2.2",
+   "R2.3",
+   "R5.3",
+   "R7.S4"
+  ],
+  "n_apariciones": 25
+ },
+ {
+  "id": "DOC-CON",
+  "nombre": "Contestación de la demanda",
+  "tipo": "Escrito de parte",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0040",
+   "ES-0042",
+   "ES-0044",
+   "ES-0045",
+   "ES-0046"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R1.4"
+  ],
+  "n_apariciones": 5
+ },
+ {
+  "id": "DOC-APE",
+  "nombre": "Recurso de apelación",
+  "tipo": "Escrito de parte",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0059",
+   "ES-0069",
+   "ES-0072",
+   "ES-0075",
+   "ES-0077",
+   "ES-0080",
+   "ES-0086",
+   "ES-0089",
+   "ES-0090",
+   "ES-0093",
+   "ES-0095",
+   "ES-0098",
+   "ES-0113",
+   "ES-0115",
+   "ES-0124",
+   "ES-0213",
+   "ES-0218",
+   "ES-0330"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R1.9",
+   "R2.2"
+  ],
+  "n_apariciones": 18
+ },
+ {
+  "id": "DOC-FOR",
+  "nombre": "Formulario oficial",
+  "tipo": "Escrito de parte",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0010",
+   "ES-0013",
+   "ES-0014",
+   "ES-0109",
+   "ES-0125",
+   "ES-0142",
+   "ES-0286",
+   "ES-0287",
+   "ES-0331"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R2.2"
+  ],
+  "n_apariciones": 9
+ },
+ {
+  "id": "DOC-PLQ",
+  "nombre": "Propuesta de liquidación de las partes",
+  "tipo": "Escrito de parte",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0106"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R2.2"
+  ],
+  "n_apariciones": 1
+ },
+ {
+  "id": "DOC-DEN",
+  "nombre": "Denuncia",
+  "tipo": "Escrito de parte",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0031",
+   "ES-0192",
+   "ES-0196",
+   "ES-0197",
+   "ES-0216",
+   "ES-0217",
+   "ES-0264"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [],
+  "n_apariciones": 7
+ },
+ {
+  "id": "DOC-SOL",
+  "nombre": "Solicitud o pedido de parte",
+  "tipo": "Escrito de parte",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0049",
+   "ES-0054",
+   "ES-0104",
+   "ES-0110",
+   "ES-0126",
+   "ES-0145",
+   "ES-0169",
+   "ES-0172",
+   "ES-0206",
+   "ES-0219",
+   "ES-0282"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R2.2",
+   "R2.4",
+   "R3.2",
+   "R7.S4"
+  ],
+  "n_apariciones": 11
+ },
+ {
+  "id": "DOC-NAC",
+  "nombre": "Partida o acta de nacimiento",
+  "tipo": "Anexo o medio probatorio",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0018"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [],
+  "n_apariciones": 1
+ },
+ {
+  "id": "DOC-DJI",
+  "nombre": "Declaración jurada de impuesto a la renta o certificación jurada de ingresos",
+  "tipo": "Anexo o medio probatorio",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0036",
+   "ES-0043",
+   "ES-0203"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R1.4"
+  ],
+  "n_apariciones": 3
+ },
+ {
+  "id": "DOC-ADN",
+  "nombre": "Prueba de ADN",
+  "tipo": "Anexo o medio probatorio",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0288"
+  ],
+  "se_produce_en": [
+   "R-FIL-02"
+  ],
+  "se_exige_en": [],
+  "n_apariciones": 1
+ },
+ {
+  "id": "DOC-CPG",
+  "nombre": "Constancias de pago o de depósito",
+  "tipo": "Anexo o medio probatorio",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0162",
+   "ES-0182",
+   "ES-0207",
+   "ES-0263"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R3.C:R-REDAM y R-PEN",
+   "R6.2"
+  ],
+  "n_apariciones": 4
+ },
+ {
+  "id": "DOC-CCE",
+  "nombre": "Copias certificadas",
+  "tipo": "Anexo o medio probatorio",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0185",
+   "ES-0255",
+   "ES-0319"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R3.6"
+  ],
+  "n_apariciones": 3
+ },
+ {
+  "id": "DOC-APO",
+  "nombre": "Apostilla, legalización o traducción oficial",
+  "tipo": "Anexo o medio probatorio",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0240",
+   "ES-0245",
+   "ES-0256",
+   "ES-0323",
+   "ES-0324",
+   "ES-0325"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R5.3"
+  ],
+  "n_apariciones": 6
+ },
+ {
+  "id": "DOC-POD",
+  "nombre": "Poder o representación acreditada",
+  "tipo": "Anexo o medio probatorio",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0241"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [],
+  "n_apariciones": 1
+ },
+ {
+  "id": "DOC-FVR",
+  "nombre": "Ficha de valoración del riesgo",
+  "tipo": "Anexo o medio probatorio",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0019",
+   "ES-0214"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [],
+  "n_apariciones": 2
+ },
+ {
+  "id": "DOC-INF",
+  "nombre": "Informe (policial, social, del equipo técnico o de entidades)",
+  "tipo": "Comunicación o informe",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0047",
+   "ES-0070",
+   "ES-0094",
+   "ES-0120",
+   "ES-0157"
+  ],
+  "se_produce_en": [
+   "R2.6"
+  ],
+  "se_exige_en": [
+   "R2.2"
+  ],
+  "n_apariciones": 5
+ },
+ {
+  "id": "DOC-AAD",
+  "nombre": "Auto admisorio",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0020",
+   "ES-0026",
+   "ES-0034",
+   "ES-0051",
+   "ES-0053",
+   "ES-0300"
+  ],
+  "se_produce_en": [
+   "R1.3"
+  ],
+  "se_exige_en": [
+   "R-CAU-01"
+  ],
+  "n_apariciones": 6
+ },
+ {
+  "id": "DOC-INA",
+  "nombre": "Resolución de inadmisibilidad o improcedencia",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0012",
+   "ES-0015",
+   "ES-0022",
+   "ES-0087",
+   "ES-0289",
+   "ES-0294",
+   "ES-0304",
+   "ES-0316",
+   "ES-0317"
+  ],
+  "se_produce_en": [
+   "R-EJE-02",
+   "R-FIL-04",
+   "R-JUD-01",
+   "R-MOD-02",
+   "R-MOD-05",
+   "R1.9"
+  ],
+  "se_exige_en": [],
+  "n_apariciones": 9
+ },
+ {
+  "id": "DOC-SEN",
+  "nombre": "Sentencia de alimentos",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "T04",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T04",
+  "apariciones": [
+   "ES-0041",
+   "ES-0055",
+   "ES-0060",
+   "ES-0063",
+   "ES-0065",
+   "ES-0066",
+   "ES-0067",
+   "ES-0068",
+   "ES-0073",
+   "ES-0076",
+   "ES-0078",
+   "ES-0088",
+   "ES-0091",
+   "ES-0092",
+   "ES-0097",
+   "ES-0099",
+   "ES-0100",
+   "ES-0103",
+   "ES-0105",
+   "ES-0107",
+   "ES-0114",
+   "ES-0155",
+   "ES-0158",
+   "ES-0159",
+   "ES-0183",
+   "ES-0186",
+   "ES-0193",
+   "ES-0200",
+   "ES-0201",
+   "ES-0204",
+   "ES-0209",
+   "ES-0250",
+   "ES-0254",
+   "ES-0258",
+   "ES-0265",
+   "ES-0266",
+   "ES-0271",
+   "ES-0276",
+   "ES-0285",
+   "ES-0295",
+   "ES-0296",
+   "ES-0299",
+   "ES-0303",
+   "ES-0306",
+   "ES-0310",
+   "ES-0320",
+   "ES-0340",
+   "ES-0341",
+   "ES-0342",
+   "ES-0343"
+  ],
+  "se_produce_en": [
+   "R-JUD-01",
+   "R-JUD-03",
+   "R1.10",
+   "R1.6",
+   "R1.8",
+   "R1.9",
+   "R3.4",
+   "R3.C:Ejecución penal"
+  ],
+  "se_exige_en": [
+   "R-EJE-01",
+   "R-EJE-03",
+   "R-PEN-01",
+   "R2",
+   "R3",
+   "R3.1",
+   "R3.6",
+   "R3.C:Conexo"
+  ],
+  "n_apariciones": 50
+ },
+ {
+  "id": "DOC-SMO",
+  "nombre": "Sentencia modificatoria",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "T11",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T11",
+  "apariciones": [
+   "ES-0315",
+   "ES-0359",
+   "ES-0360",
+   "ES-0361"
+  ],
+  "se_produce_en": [
+   "R-MOD-01"
+  ],
+  "se_exige_en": [
+   "R2",
+   "R3",
+   "R3.1"
+  ],
+  "n_apariciones": 4
+ },
+ {
+  "id": "DOC-SPE",
+  "nombre": "Sentencia penal",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "T12",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T12",
+  "apariciones": [
+   "ES-0202",
+   "ES-0205",
+   "ES-0211",
+   "ES-0215",
+   "ES-0313",
+   "ES-0314",
+   "ES-0362",
+   "ES-0363"
+  ],
+  "se_produce_en": [
+   "R-PEN-02"
+  ],
+  "se_exige_en": [
+   "R-PEN-04",
+   "R2",
+   "R3.1"
+  ],
+  "n_apariciones": 8
+ },
+ {
+  "id": "DOC-SEX",
+  "nombre": "Sentencia extranjera",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "T13",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T13",
+  "apariciones": [
+   "ES-0243",
+   "ES-0248",
+   "ES-0252",
+   "ES-0257",
+   "ES-0364",
+   "ES-0365",
+   "ES-0366"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R2",
+   "R3"
+  ],
+  "n_apariciones": 7
+ },
+ {
+  "id": "DOC-EXQ",
+  "nombre": "Resolución de exequátur",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0249",
+   "ES-0251",
+   "ES-0253"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [],
+  "n_apariciones": 3
+ },
+ {
+  "id": "DOC-ASA",
+  "nombre": "Asignación anticipada",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "T06",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T06",
+  "apariciones": [
+   "ES-0001",
+   "ES-0027",
+   "ES-0030",
+   "ES-0050",
+   "ES-0052",
+   "ES-0058",
+   "ES-0081",
+   "ES-0118",
+   "ES-0165",
+   "ES-0194",
+   "ES-0301",
+   "ES-0344",
+   "ES-0345",
+   "ES-0346"
+  ],
+  "se_produce_en": [
+   "R-CAU-01",
+   "R1.3"
+  ],
+  "se_exige_en": [
+   "R2",
+   "R3",
+   "R3.1"
+  ],
+  "n_apariciones": 14
+ },
+ {
+  "id": "DOC-LIQ",
+  "nombre": "Liquidación de devengados",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "T07",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T07",
+  "apariciones": [
+   "ES-0082",
+   "ES-0108",
+   "ES-0111",
+   "ES-0122",
+   "ES-0128",
+   "ES-0130",
+   "ES-0133",
+   "ES-0138",
+   "ES-0146",
+   "ES-0154",
+   "ES-0161",
+   "ES-0164",
+   "ES-0176",
+   "ES-0187",
+   "ES-0307",
+   "ES-0308",
+   "ES-0311",
+   "ES-0321",
+   "ES-0339",
+   "ES-0347",
+   "ES-0348",
+   "ES-0349"
+  ],
+  "se_produce_en": [
+   "R-EJE-03",
+   "R2.2",
+   "R2.4",
+   "R2.6",
+   "R3.2"
+  ],
+  "se_exige_en": [
+   "R-PEN-01",
+   "R2",
+   "R2.4",
+   "R3",
+   "R3.4",
+   "R3.6"
+  ],
+  "n_apariciones": 22
+ },
+ {
+  "id": "DOC-REQ",
+  "nombre": "Requerimiento de pago con apercibimiento",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0023",
+   "ES-0032",
+   "ES-0037",
+   "ES-0061",
+   "ES-0134",
+   "ES-0139",
+   "ES-0143",
+   "ES-0156",
+   "ES-0177",
+   "ES-0188",
+   "ES-0312",
+   "ES-0322"
+  ],
+  "se_produce_en": [
+   "R1.3",
+   "R2.4",
+   "R3.2"
+  ],
+  "se_exige_en": [
+   "R-PEN-01",
+   "R3.6"
+  ],
+  "n_apariciones": 12
+ },
+ {
+  "id": "DOC-MEJ",
+  "nombre": "Mandato ejecutivo",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0305",
+   "ES-0332"
+  ],
+  "se_produce_en": [
+   "R-EJE-02"
+  ],
+  "se_exige_en": [],
+  "n_apariciones": 2
+ },
+ {
+  "id": "DOC-EMB",
+  "nombre": "Medida de embargo o retención",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0084",
+   "ES-0147",
+   "ES-0148",
+   "ES-0151",
+   "ES-0153",
+   "ES-0180",
+   "ES-0279",
+   "ES-0283",
+   "ES-0284",
+   "ES-0309"
+  ],
+  "se_produce_en": [
+   "R-EJE-04",
+   "R3.3"
+  ],
+  "se_exige_en": [],
+  "n_apariciones": 10
+ },
+ {
+  "id": "DOC-MPR",
+  "nombre": "Medida de protección",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0212",
+   "ES-0223",
+   "ES-0225",
+   "ES-0227",
+   "ES-0229",
+   "ES-0230"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R4.1"
+  ],
+  "n_apariciones": 6
+ },
+ {
+  "id": "DOC-CVI",
+  "nombre": "Cautelar de alimentos en proceso por violencia",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "T14",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T14",
+  "apariciones": [
+   "ES-0007",
+   "ES-0168",
+   "ES-0231",
+   "ES-0367",
+   "ES-0368",
+   "ES-0369"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R2",
+   "R3"
+  ],
+  "n_apariciones": 6
+ },
+ {
+  "id": "DOC-AEE",
+  "nombre": "Asignación económica de emergencia",
+  "tipo": "Resolución judicial",
+  "titulo_fuente": "T09",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T09",
+  "apariciones": [
+   "ES-0302",
+   "ES-0353",
+   "ES-0354",
+   "ES-0355"
+  ],
+  "se_produce_en": [
+   "R-VIO-01"
+  ],
+  "se_exige_en": [
+   "R2",
+   "R3"
+  ],
+  "n_apariciones": 4
+ },
+ {
+  "id": "DOC-OFI",
+  "nombre": "Oficio",
+  "tipo": "Comunicación o informe",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0028",
+   "ES-0033",
+   "ES-0056",
+   "ES-0071",
+   "ES-0112",
+   "ES-0121",
+   "ES-0127",
+   "ES-0140",
+   "ES-0160",
+   "ES-0170",
+   "ES-0173",
+   "ES-0181",
+   "ES-0189",
+   "ES-0191",
+   "ES-0220"
+  ],
+  "se_produce_en": [
+   "R1.3",
+   "R2.2",
+   "R3.3",
+   "R4.4"
+  ],
+  "se_exige_en": [
+   "R2.2"
+  ],
+  "n_apariciones": 15
+ },
+ {
+  "id": "DOC-NOT",
+  "nombre": "Notificación (cédula, casilla electrónica, edictos)",
+  "tipo": "Comunicación o informe",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0025",
+   "ES-0035",
+   "ES-0038",
+   "ES-0048",
+   "ES-0057",
+   "ES-0074",
+   "ES-0083",
+   "ES-0116",
+   "ES-0119",
+   "ES-0123",
+   "ES-0131",
+   "ES-0135",
+   "ES-0149",
+   "ES-0152",
+   "ES-0171",
+   "ES-0178",
+   "ES-0235",
+   "ES-0237",
+   "ES-0242",
+   "ES-0246",
+   "ES-0268"
+  ],
+  "se_produce_en": [
+   "R1.4",
+   "R2.2",
+   "R2.4",
+   "R3.2"
+  ],
+  "se_exige_en": [
+   "R3.2"
+  ],
+  "n_apariciones": 21
+ },
+ {
+  "id": "DOC-EXH",
+  "nombre": "Exhorto",
+  "tipo": "Comunicación o informe",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0236",
+   "ES-0238",
+   "ES-0244",
+   "ES-0247"
+  ],
+  "se_produce_en": [
+   "R5.3"
+  ],
+  "se_exige_en": [],
+  "n_apariciones": 4
+ },
+ {
+  "id": "DOC-RCF",
+  "nombre": "Remisión de copias al fiscal",
+  "tipo": "Comunicación o informe",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0136",
+   "ES-0141",
+   "ES-0150",
+   "ES-0190",
+   "ES-0210"
+  ],
+  "se_produce_en": [
+   "R2.5"
+  ],
+  "se_exige_en": [
+   "R3.4"
+  ],
+  "n_apariciones": 5
+ },
+ {
+  "id": "DOC-RED",
+  "nombre": "Inscripción o cancelación en el REDAM",
+  "tipo": "Registro",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0002",
+   "ES-0008",
+   "ES-0137",
+   "ES-0144",
+   "ES-0163",
+   "ES-0174",
+   "ES-0175",
+   "ES-0179",
+   "ES-0184",
+   "ES-0198",
+   "ES-0199",
+   "ES-0208",
+   "ES-0221",
+   "ES-0222",
+   "ES-0224",
+   "ES-0259",
+   "ES-0262",
+   "ES-0267",
+   "ES-0272",
+   "ES-0278",
+   "ES-0318"
+  ],
+  "se_produce_en": [
+   "R-FIN-01",
+   "R3.2",
+   "R3.6"
+  ],
+  "se_exige_en": [],
+  "n_apariciones": 21
+ },
+ {
+  "id": "DOC-ACC",
+  "nombre": "Acta de conciliación extrajudicial",
+  "tipo": "Acta o acuerdo",
+  "titulo_fuente": "T01",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T01",
+  "apariciones": [
+   "ES-0261",
+   "ES-0273",
+   "ES-0277",
+   "ES-0290",
+   "ES-0291",
+   "ES-0326",
+   "ES-0327",
+   "ES-0328"
+  ],
+  "se_produce_en": [
+   "R-AUT-02"
+  ],
+  "se_exige_en": [
+   "R2",
+   "R3",
+   "R3.1"
+  ],
+  "n_apariciones": 8
+ },
+ {
+  "id": "DOC-ADN2",
+  "nombre": "Acta de DEMUNA",
+  "tipo": "Acta o acuerdo",
+  "titulo_fuente": "T02",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T02",
+  "apariciones": [
+   "ES-0003",
+   "ES-0004",
+   "ES-0166",
+   "ES-0167",
+   "ES-0269",
+   "ES-0292",
+   "ES-0333",
+   "ES-0334",
+   "ES-0335"
+  ],
+  "se_produce_en": [
+   "R-AUT-03"
+  ],
+  "se_exige_en": [
+   "R2",
+   "R3"
+  ],
+  "n_apariciones": 9
+ },
+ {
+  "id": "DOC-ACJ",
+  "nombre": "Acta de conciliación judicial",
+  "tipo": "Acta o acuerdo",
+  "titulo_fuente": "T03",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T03",
+  "apariciones": [
+   "ES-0064",
+   "ES-0101",
+   "ES-0195",
+   "ES-0293",
+   "ES-0297",
+   "ES-0336",
+   "ES-0337",
+   "ES-0338"
+  ],
+  "se_produce_en": [
+   "R-AUT-04",
+   "R-JUD-01"
+  ],
+  "se_exige_en": [
+   "R2",
+   "R3",
+   "R3.1"
+  ],
+  "n_apariciones": 8
+ },
+ {
+  "id": "DOC-TRJ",
+  "nombre": "Transacción judicial",
+  "tipo": "Acta o acuerdo",
+  "titulo_fuente": "T08",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T08",
+  "apariciones": [
+   "ES-0005",
+   "ES-0102",
+   "ES-0298",
+   "ES-0350",
+   "ES-0351",
+   "ES-0352"
+  ],
+  "se_produce_en": [
+   "R-JUD-01"
+  ],
+  "se_exige_en": [
+   "R2",
+   "R3"
+  ],
+  "n_apariciones": 6
+ },
+ {
+  "id": "DOC-APR",
+  "nombre": "Acuerdo privado o transacción extrajudicial",
+  "tipo": "Acta o acuerdo",
+  "titulo_fuente": "T10",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "titulo": "T10",
+  "apariciones": [
+   "ES-0006",
+   "ES-0228",
+   "ES-0356",
+   "ES-0357",
+   "ES-0358"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [
+   "R2",
+   "R3"
+  ],
+  "n_apariciones": 5
+ },
+ {
+  "id": "DOC-ESC",
+  "nombre": "Escritura pública (acuerdo notarial)",
+  "tipo": "Acta o acuerdo",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "apariciones": [
+   "ES-0270",
+   "ES-0275"
+  ],
+  "se_produce_en": [],
+  "se_exige_en": [],
+  "n_apariciones": 2
+ },
+ {
+  "id": "DOC-AAU",
+  "nombre": "Acta de audiencia",
+  "tipo": "Acta o acuerdo",
+  "titulo_fuente": "",
+  "codigo_es_del_prototipo": true,
+  "origen": {
+   "archivo": "Catálogo controlado del prototipo (herramientas/construir_datos.py)",
+   "nota": "vocabulario para detectar menciones; no es contenido de la fuente"
+  },
+  "se_produce_en": [],
+  "se_exige_en": [],
+  "n_apariciones": 0
+ }
+]
