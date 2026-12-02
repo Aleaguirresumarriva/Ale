@@ -1,0 +1,24 @@
+Bloque,Código,Módulo,Submódulos
+Entrada,M00,Diagnóstico y clasificación de la situación,00.1 Perfil del usuario · 00.2 Estado del caso · 00.3 Señales de riesgo
+Fundamentos,M01,Derecho sustantivo de alimentos,01.1 Titularidad y contenido · 01.2 Criterios de cuantía · 01.3 Orden de obligados · 01.4 Límites y pensión mínima [PV] · 01.5 Prescripción
+Fundamentos,M02,Filiación y reconocimiento,02.1 Presunción matrimonial · 02.2 Reconocimiento voluntario · 02.3 Proceso Ley 28457 · 02.4 Impugnación y negación · 02.5 Prueba de ADN
+Fundamentos,M03,"Legitimación, representación y capacidad",03.1 Representante legal · 03.2 Adolescente · 03.3 Tutor y curador · 03.4 Ministerio Público y DEMUNA
+Fundamentos,M04,Competencia y organización judicial,04.1 Por materia y cuantía · 04.2 Territorial · 04.3 Por acumulación · 04.4 Justicia de paz · 04.5 Internacional
+Inicio,M05,Vías autocompositivas y prejudiciales,05.1 Acuerdo privado · 05.2 Conciliación extrajudicial · 05.3 DEMUNA · 05.4 Juez de paz y notario · 05.5 Efectos del acta · 05.6 Defectos y nulidad del acta
+Proceso,M06,Proceso judicial declarativo,06.1 Vía aplicable · 06.2 Demanda y calificación · 06.3 Contestación y rebeldía · 06.4 Audiencia única · 06.5 Sentencia · 06.6 Conclusión anticipada
+Proceso,M07,Tutela urgente y cautelar,07.1 Asignación anticipada · 07.2 Embargo y retención · 07.3 Impedimento de salida · 07.4 Cautelares fuera de proceso
+Proceso,M08,Notificación y emplazamiento,08.1 Domicilio conocido · 08.2 Medios digitales · 08.3 Edictos y curador · 08.4 No habido · 08.5 Extranjero
+Proceso,M09,Prueba y capacidad económica,09.1 Necesidades del alimentista · 09.2 Ingresos formales · 09.3 Ingresos informales y presunciones · 09.4 Acceso judicial a información (Ley 32006) · 09.5 Otras cargas del obligado
+Proceso,M10,Impugnación y medios de defensa,"10.1 Apelación · 10.2 Queja, reposición, nulidad · 10.3 Casación · 10.4 Amparo contra resoluciones"
+Post-sentencia,M11,Ejecución de títulos,11.1 Sentencia y autos · 11.2 Actas de conciliación · 11.3 Ejecución anticipada · 11.4 Forma de pago y depósitos
+Post-sentencia,M12,Liquidación de devengados e intereses,12.1 Cómputo · 12.2 Traslado y observación · 12.3 Aprobación · 12.4 Intereses · 12.5 Prescripción de devengados
+Post-sentencia,M13,Coerción civil,13.1 Retención por planilla · 13.2 Embargo de bienes y cuentas · 13.3 CTS y beneficios · 13.4 Responsabilidad del empleador · 13.5 Impedimento de salida
+Post-sentencia,M14,REDAM,14.1 Presupuestos · 14.2 Procedimiento · 14.3 Efectos · 14.4 Cancelación
+Penal,M15,Omisión a la asistencia familiar,15.1 Remisión al fiscal · 15.2 Investigación y proceso inmediato · 15.3 Salidas alternativas · 15.4 Sentencia y reparación civil · 15.5 Conversión y conmutación
+Penal,M16,Violencia y otros delitos conexos,16.1 Ley 30364 y medidas económicas · 16.2 Violencia económica · 16.3 Falsedad en declaración de ingresos · 16.4 Abandono de gestante
+Dinámica,M17,Modificación de la obligación,17.1 Aumento · 17.2 Reducción · 17.3 Prorrateo · 17.4 Cambio de forma · 17.5 Requisito de estar al día
+Dinámica,M18,Exoneración y extinción,18.1 Mayoría de edad · 18.2 Estudios y edad límite · 18.3 Muerte · 18.4 Cese de necesidad · 18.5 Suerte de los devengados
+Dinámica,M19,"Cumplimiento, satisfacción y cierre",19.1 Prueba del pago · 19.2 Levantamiento de medidas · 19.3 Salida del REDAM · 19.4 Archivo
+Transversal,M20,Escenarios especiales,"20.1 Pluralidad de alimentistas · 20.2 Pluralidad de obligados · 20.3 Obligados subsidiarios · 20.4 Concebido y gestante · 20.5 Obligado sin ingresos formales, preso, adolescente o fallecido · 20.6 Internacional"
+Transversal,M21,Capa operativa AS-IS,21.1 Duración real · 21.2 Formularios y canales · 21.3 Costos · 21.4 Variación por distrito · 21.5 Defensa pública
+Transversal,M22,Monitor normativo y jurisprudencial,22.1 Vigencia y versiones · 22.2 Proyectos de ley · 22.3 Nueva jurisprudencia

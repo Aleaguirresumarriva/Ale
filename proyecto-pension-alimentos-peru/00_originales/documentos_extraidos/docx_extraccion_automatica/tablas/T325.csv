@@ -1,0 +1,9 @@
+ID,Vacío,Efecto,Tratamiento
+DG-020,"M08 (acuerdo privado), M27 (capa operativa) y M28 (monitor normativo) no tuvieron módulo de ruta propio",M08 depende de TI-6 (P-025); M27 y M28 dependen de insumos complementarios,Pasa a C8: decidir si bloquean el cierre
+DG-031,La relación R-AUT-02 (acuerdo parcial) → R-JUD-01 de la v0.2 no tuvo cambio registrado,Sin efecto en decisiones actuales,Propuesta PR-7
+DG-034,"M16.2 (queja, reposición y nulidad) y M16.4 (amparo) no se investigaron; R1 cubrió apelación y casación",El agente no tiene reglas sobre esos recursos,Pasa a C8
+DG-035,M12.3 (acuerdo notarial) no se investigó,Sin reglas; no se encontró norma citada en la fase 0 ni en la fase 2,Pasa a C8
+DG-036,"M26.5 (obligado preso o adolescente) no se investigó; solo el obligado fallecido (R6.2) y sin ingresos formales (R1, M07.3)",Sin reglas para esos supuestos,Pasa a C8
+DG-037,"M14.2 (embargo preventivo durante el proceso) quedó remitido al catálogo cautelar general (R1, PJ-10) sin una ficha propia","R2 cubre el embargo en ejecución, no el preventivo",Pasa a C8
+DG-038,"El diagnóstico de entrada M00 no tiene un árbol único: hay árboles de triaje en R4.7, R5.6 y R6.6, pero no uno que ordene R1 a R3",Se aplica RU-03 y el orden general de la v0.2.1 (sección 1),Propuesta PR-9
+DG-025,"La tabla de atributos de los mecanismos autocompositivos (v0.2, 3.2) quedó con celdas «por investigar» que luego se respondieron en parte",La v0.2.1 resume el resultado en prosa,Pasa a C8 (opcional)

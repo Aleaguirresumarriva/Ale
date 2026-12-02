@@ -1,0 +1,7 @@
+Tipo,Significado,Traducción BPMN prevista
+Presupuesto,B no puede iniciar sin el output de A,Flujo de secuencia con evento de inicio condicionado
+Alternativa,"A o B, excluyentes para el mismo objeto",Compuerta exclusiva
+Incidente,B se tramita dentro de A,Subproceso o evento adjunto
+Paralelo,A y B pueden correr a la vez,Compuerta paralela o pools distintos
+Retroalimentación,El output de B reabre o modifica A,Flujo de mensaje o evento intermedio
+Restricción,A limita las opciones de B,Condición en compuerta

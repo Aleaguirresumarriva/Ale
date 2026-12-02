@@ -1,0 +1,9 @@
+ID,Pregunta,Situación
+PI-01a,¿Es competente el juez peruano cuando el demandado (obligado) vive en el Perú y el alimentista vive afuera?,I2
+PI-01b,"¿Es competente el juez peruano cuando el obligado vive afuera y el alimentista en el Perú? ¿La demanda de alimentos es una acción «de contenido patrimonial» (CC 2058) o una acción relativa a «las relaciones familiares» (CC 2062), y en qué casos se admite cada una?",I1
+PI-01c,"¿Puede el juez peruano dictar medidas provisionales (por ejemplo, una asignación anticipada) aunque no sea competente para el fondo (CC 2063)?","I1, I4"
+PI-01d,"¿Qué pasa si ya hay un proceso de alimentos en otro país (litispendencia, CC 2066) o si las partes se someten tácitamente al juez peruano (CC 2059)?","I3, I4"
+PI-01e,¿Cómo se articulan estas reglas con la competencia interna del CPC y del CNA (juez del domicilio del demandante en alimentos)?,"I1, I2"
+PI-02a,"¿Qué ley rige la obligación alimentaria con elementos extranjeros? El Libro X no tiene una norma específica sobre alimentos: ¿se aplica la regla de las obligaciones legales (CC 2098), la de las relaciones entre cónyuges (CC 2077) o la de la filiación y sus efectos (CC 2083 a 2085)?",I4
+PI-02b,"¿Qué límites tiene la aplicación de una ley extranjera (orden público internacional, CC 2049) y cómo se prueba esa ley (CC 2051 a 2053)?",I4
+PI-02c,¿Prevalece un tratado sobre estas reglas cuando existe uno vigente para el Perú (CC 2047)?,I1 a I4 (enlace con R5.2)

@@ -1,0 +1,23 @@
+P,Pendiente,Tipo,Qué afecta,Dónde buscarlo,Origen
+P-041,Trámite de Migraciones para ejecutar el impedimento de salida,PEND,R5-31; I-051,gob.pe de Migraciones,H186
+P-042,Suspensión de la prescripción penal con el imputado ausente,PEND,R5-34,NCPP y CP,R5.5
+P-043,Manual de cartas rogatorias de Cancillería y estado de la Convención Interamericana sobre Exhortos,VE,R5-14; I-020,Cancillería; OEA,R5.3
+P-044,Convenio aprobado por la R.L. 24813 y sus Estados parte,PEND,I-019; árbol 47.3,Archivo Nacional de Tratados,H169
+P-045,Fecha de vigencia del Convenio de la Apostilla para el Perú,EXT,R5-18; I-034,Archivo Nacional de Tratados,H177
+P-046,"Instrumentos de la OEA y convenios bilaterales (Uruguay, España, Argentina); Tratados de Montevideo de 1889",PEND / DEP,Bloque G; T-03 a T-14,Archivo Nacional de Tratados; OEA,"Fase 0, 15"
+P-047,"Texto oficial completo del Código Penal (arts. 208, 368, 407 y 411)",EXT,"E-028, E-029, F-112, F-118; H153",Exportación del SPIJ o El Peruano,"R3, R4.6"
+P-048,Anexo del Protocolo del Poder Judicial (R.A. 483-2025-CE-PJ) y Directivas 003-2025-CE-PJ y 009-2023-CE-PJ,PEND,"F-084, F-085, F-086",El Peruano o PJ,H130
+P-049,Versión vigente de las fichas de valoración del riesgo,CC vigencia,F-057,MIMP,D51
+P-050,Dirección y disponibilidad de la plataforma de denuncias de violencia,PEND,"H110, H118",gob.pe,R4.2
+P-051,Texto oficial de la Ley 29990,EXT,H145; apoya P-001,El Peruano,R4.5
+P-052,"Directiva 016-2020-CE-PJ (anexo), versiones posteriores de las Directivas 018 y 022-2022 y R.A. 404-2021-CE-PJ",VE,"B-088; R2, R3",El Peruano o PJ,"D40, D45"
+P-053,Efectos del REDAM en leyes especiales (LI-REDAM-01),PEND,H92,Leyes especiales,R3
+P-054,Entrada en vigencia del D. Leg. 1735,PEND,R3 (NCPP),El Peruano,R3
+P-055,"Filas de la matriz en VE, NC o PL sin efecto directo en una decisión",VE / NC / PL,Anexo A,Fuente oficial de cada norma,C2
+P-056,Correspondencia entre la numeración del TUO y la Ley 30364,Verificación,F-012,SPIJ,Fase 0
+P-057,Si Juztina debe designar oficial de datos personales,Validación legal interna,F-011; H56,Equipo legal de Juztina,Fase 0
+P-058,Estado de los PL-02 y PL-03 y revisión del monitor legislativo,PL,B08 (TI-5); M28,Portal del Congreso,"Fase 0, D22"
+P-059,Alertas de calendario: vencimiento de la conmutación especial (31/12/2028) y fechas del D.S. 025-2025-JUS,Monitor,H50; R3,—,Fase 0
+P-060,"Capa operativa: cuadros de órganos, R.A. del EJE de alimentos en Loreto, formularios, directivas y estadística oficial; D26 (Loreto)",PEND,M27; OP-1 a OP-6,"Insumos de la fase 1, 7.5",Fase 1
+P-061,Juzgado que conoce la modificación (si debe ser el mismo que fijó la pensión),PEND,R6-06 (nivel B); F-123,Norma o jurisprudencia,H200
+P-062,Corroboración en fuente oficial de las casaciones consultadas en copias no oficiales,JUR-SEC,"TI-1, FI-2 (apoya P-002 y P-027)",Fuente oficial del Poder Judicial,D32

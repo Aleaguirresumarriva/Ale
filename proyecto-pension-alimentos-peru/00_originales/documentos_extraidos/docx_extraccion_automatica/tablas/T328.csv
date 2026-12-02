@@ -1,0 +1,14 @@
+ID,Inconsistencia,Tratamiento
+DG-005,"H226, R6-14, R6-35 y la alerta de 60.2 simplificaban la cancelación del REDAM",Resuelto: regla unificada RU-01
+DG-010,Conteo acumulado de 391 VT frente a la reconstrucción (371 VT y 40 VT con reserva),Resuelto: la v0.2.1 usa la reconstrucción con dos categorías
+DG-015,"Estados fuera de la lista acordada: «Ídem / CC» (B-025) y «VE+» (B-027). Corrección a lo dicho en C2: NC sí es un estado de la lista acordada, así que C-029 y C-030 no requieren cambio",Propuesta PR-4
+DG-017,45 decisiones de R1 a R3 sin nivel asignado,Propuesta PR-3
+DG-022 y DG-030,Celdas de la matriz de títulos que la fase 2 contradice o completa (T09 Q1 frente a H136; T13 Q6 tras R5.4),Propuesta PR-1
+DG-023,La tabla 2.1 de la fase 1 seguía en «por determinar» para mayores de edad,Resuelto en la matriz de competencia v0.2.1
+DG-024,TI-4 en nivel D frente a Q6 en V para ocho títulos,Propuesta PR-2
+DG-029,"Decisiones de nivel A apoyadas en filas con reserva (R1-03, R2-30, R3-15, R3-35, R5-18)",Propuesta PR-8
+DG-032,CPC 690-B frente a CNA 96 en actas de más de 100 URP,Resuelto en el registro: se mantiene como P-022 (nivel C)
+DG-004,Los 20 cambios de celdas de D38 no se habían pasado a la tabla 3.1 de la fase 1,Resuelto en la matriz de títulos v0.2.1
+DG-008,Ajustes de la fase 0 precisados después,Resuelto: columna «Precisado por» en C1
+DG-012,El prefijo F mezcla violencia y dinámica de la pensión,Se conserva; la columna «Módulo / ruta» distingue la materia
+DG-019,Decisiones que remiten a cuestiones abiertas,Resuelto: registradas en C5

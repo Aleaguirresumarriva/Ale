@@ -1,0 +1,9 @@
+Bloque,Qué se hace,Por qué en este orden
+C1,"Registro de cambios: reúne los ajustes H de Fase 1 y R1 a R6, los 20 cambios pendientes de la matriz de títulos (tabla 3.1 de la Fase 1), las filas marcadas para corregir (F-026, F-038, F-043, F-057, R5-19), la precisión de R1-31 (H140) y H231 a H234",Es la base de todo lo demás
+C2,"Matriz maestra, con depuración de duplicados (A-035/A-036 frente a F-136/F-137; F-142)",La necesitan el inventario y las dependencias
+C3,"Inventario maestro de módulos, rutas y decisiones, con R5-19 corregida y la regla REDAM unificada",Usa C1 y C2
+C4,"Arquitectura integrada v0.2.1 sobre la estructura de la v0.2 (29 módulos, rutas y entidades)",Aplica C1 a C3
+C5,Registro único de controvertidos y pendientes,Se arma con C1 a C4
+C6,Matriz de dependencias y referencias cruzadas,Revisa coherencia entre módulos
+C7,"Diagnóstico de vacíos, duplicidades e inconsistencias (se alimenta durante C1 a C6)",Cierra lo encontrado
+C8,Propuesta de auditoría transversal y criterios de cierre,Último paso

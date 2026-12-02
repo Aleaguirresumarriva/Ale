@@ -1,0 +1,9 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R5-22,Tengo una sentencia extranjera de alimentos y el obligado vive en el Perú,Quien reclama alimentos,"Explica la ruta de exequátur (Sala Civil de la Corte Superior del domicilio del obligado), los requisitos y los documentos; recomienda abogado",B,43.1
+R5-23,¿Tengo que probar la reciprocidad?,Ambas,"El CPC la presume y pone la prueba en quien la niega, aunque el CC pide probarla; no está resuelto",C,"I-038, I-045"
+R5-24,"Mi sentencia de alimentos se puede modificar, ¿sirve para el exequátur?",Quien reclama alimentos,El requisito de cosa juzgada frente a una pensión variable no está resuelto; deriva a abogado,C,H181
+R5-25,Quiero usar la sentencia extranjera en un juicio en el Perú sin exequátur,Quien reclama alimentos,"Legalizada, vale como prueba; su cosa juzgada puede invocarse si cumple los requisitos",B,"I-040, I-041"
+R5-26,Ya había un juicio de alimentos en el Perú antes del proceso extranjero,Ambas,Eso puede impedir el reconocimiento; hay que informarlo,C,I-038 (inc. 5)
+R5-27,Quiero cobrar afuera mi sentencia peruana,Quien reclama alimentos,"Explica los pasos del lado peruano (copias certificadas, constancia de firmeza, apostilla o legalización); no afirma el procedimiento del otro país",B (Perú); D (extranjero),43.3
+R5-28,Quieren hacer valer contra mí una sentencia extranjera,Quien paga,"Puede oponerse si falta algún requisito (competencia, citación y defensa, orden público, juicio anterior en el Perú); se le sugiere abogado",B,I-038
+R5-29,"Ya se reconoció la sentencia, ¿puedo cambiar el monto en el Perú?",Ambas,No está regulado en este título; se verá en R6,C,43.1 (paso 7)

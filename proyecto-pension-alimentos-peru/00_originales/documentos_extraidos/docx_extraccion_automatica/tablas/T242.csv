@@ -1,0 +1,7 @@
+ID,Hallazgo,Ajuste propuesto
+H222,"El reglamento de la DEMUNA permite modificar un acta con una nueva conciliación, que reemplaza a la anterior",R6-40; precisa R6-07 para actas de la DEMUNA
+H223,El acuerdo de un acta de la DEMUNA solo se anula por sentencia,R6-41
+H224,"La DEMUNA puede conciliar alimentos aunque haya conocido un delito o falta, si ambas partes quieren y es lo más favorable al niño: refuerza la tensión de H58",R6-36 en nivel B con validación humana
+H225,"El CPC 675 incluye a ascendientes e hijos mayores en los supuestos de los CC 424, 473 y 483; si alcanza al aumento no está resuelto",R6-43 en nivel C
+H226,"La reducción, la exoneración y el archivo no cancelan el REDAM: es la misma regla en los tres casos",Consolidar R6-14 y R6-35 en una sola regla en v0.2.1
+H227,No hay regla leída para pedidos de modificación usados para hostigar,R6-38; ruta de violencia si hay riesgo

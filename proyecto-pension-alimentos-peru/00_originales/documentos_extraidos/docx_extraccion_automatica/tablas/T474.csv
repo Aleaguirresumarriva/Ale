@@ -1,0 +1,33 @@
+Código,Pregunta,Módulo,Prioridad
+P01,"Tras la Ley 31464, ¿qué vía rige los alimentos de menores (proceso único del CNA) y cuál la de mayores o de otros alimentistas (sumarísimo del CPC)? ¿Qué reglas del art. 164-A aplican a cada uno?",M06,Bloqueante
+P02,¿Qué contenido tenía el párrafo del art. 481 del CC derogado por la Ley 32006 y qué criterios de cuantificación quedan vigentes?,M01,Alta
+P03,¿Existe una pensión mínima legal o jurisprudencial y un tope?,M01,Alta
+P04,"¿Cuál es el plazo de prescripción de las pensiones devengadas, desde cuándo corre y si se suspende durante la minoría de edad?","M01, M12",Bloqueante
+P05,"En la vía de la Ley 28457: plazos, efecto de la no oposición, costo y obligación de pago del ADN, desde cuándo rige la pensión acumulada",M02,Bloqueante
+P06,¿Qué vía corresponde si el hijo está inscrito con otro padre? ¿Quién está legitimado para impugnar?,M02,Alta
+P07,¿Puede el adolescente demandar o cobrar por sí mismo? ¿Quién cobra cuando el alimentista cumple 18 años en pleno proceso?,M03,Alta
+P08,"Matriz de competencia: juez de paz letrado, juez de familia, juez de paz no letrado; competencia territorial facultativa; juez que ejecuta actas de conciliación y de DEMUNA",M04,Bloqueante
+P09,¿La conciliación extrajudicial es obligatoria o facultativa para alimentos (texto vigente de los arts. 7 y 9 de la Ley 26872)?,M05,Bloqueante
+P10,"¿Qué requisitos formales dan mérito ejecutivo a un acta de centro de conciliación, de DEMUNA y de juez de paz? ¿Puede DEMUNA conciliar si la paternidad no está reconocida?",M05,Bloqueante
+P11,Efectos jurídicos de la inasistencia de una o ambas partes a la conciliación,M05,Media
+P12,¿Puede revisarse o dejarse sin efecto un acta de conciliación lesiva para el niño? ¿Vía y plazo?,M05,Media
+P13,"Plazos vigentes del proceso único de alimentos: calificación, contestación, audiencia, sentencia (DL) y su duración real (DR)","M06, M21",Alta
+P14,"Requisitos de admisibilidad para el demandado (declaración jurada de ingresos, otros) y consecuencias de no cumplirlos",M06,Alta
+P15,¿Desde cuándo se devenga la pensión (art. 568 CPC): notificación de la demanda u otro momento? Estado del PL 13903/2025-CR,"M06, M12",Bloqueante
+P16,"Asignación anticipada: ¿de oficio o a pedido?, monto, prueba exigida, procedencia en filiación, destino de lo pagado si se desestima",M07,Alta
+P17,Medios de notificación digital válidos y su acreditación; requisitos de edictos y curador procesal,M08,Alta
+P18,"Ley 32006: sistemas a los que accede el juez, procedimiento, plazos, uso en la práctica",M09,Alta
+P19,Plazo y efectos de la apelación de la sentencia; alcance de la ejecución anticipada; procedencia de la casación,M10,Bloqueante
+P20,"Vía, juez y defensas en la ejecución de actas de conciliación (proceso único de ejecución) frente a la ejecución de sentencia",M11,Bloqueante
+P21,"Reglas de liquidación: imputación de pagos, tasa de interés, periodicidad, tratamiento de pensiones porcentuales",M12,Alta
+P22,"Límites de embargo en alimentos (remuneración, CTS, gratificaciones, utilidades) y responsabilidad del empleador",M13,Alta
+P23,"REDAM: títulos habilitantes, número de cuotas, inscripción de oficio o a pedido, plazos, efectos actuales y cancelación",M14,Alta
+P24,"Remisión al fiscal (art. 566-A tras Ley 31960): presupuestos, ¿aplica a actas de conciliación?, obligatoriedad del proceso inmediato",M15,Bloqueante
+P25,Criterio jurisprudencial actual sobre capacidad económica y dolo en la omisión a la asistencia familiar,M15,Alta
+P26,Requisitos y alcance del D.S. 010-2026-JUS y de la conversión de penas (D. Leg. 1459),M15,Media
+P27,"Ley 30364: ¿puede fijarse una asignación económica como medida de protección?, duración, relación con el proceso de alimentos; límites a la conciliación en contexto de violencia",M16,Bloqueante
+P28,"Requisito de estar al día (art. 565-A CPC) para reducción y exoneración: alcance, excepciones, estado del PL 10055/2024-CR",M17,Alta
+P29,"Prorrateo: vía, juez competente cuando hay procesos en distintos juzgados, efectos sobre pensiones vigentes",M17,Alta
+P30,Mayoría de edad: ¿cese automático o exoneración judicial?; prueba de «estudios exitosos»; edad límite,M18,Alta
+P31,Obligados subsidiarios (abuelos y otros): presupuestos y vía,M20,Media
+P32,"Cobro internacional: convenios ratificados por el Perú, autoridad central, exhortos, reconocimiento de sentencias",M20,Media

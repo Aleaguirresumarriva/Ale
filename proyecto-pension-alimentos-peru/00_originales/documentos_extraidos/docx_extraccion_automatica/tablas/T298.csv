@@ -1,0 +1,13 @@
+Estado,Filas,Qué significa en esta tabla
+VT,371,"Texto y vigencia verificados, sin reserva anotada"
+VT con reserva,40,"Texto verificado, con CC, PEND, EXT o VE en el alcance, la aplicación o versiones posteriores"
+VE,10,Vigencia por confirmar (incluye una fila VE+)
+VE+,1,Vigencia por confirmar con artículos clave leídos
+EXT,8,Leída por extractos o fuente no oficial; falta lectura literal completa
+PEND,8,No leída
+CC,6,Cuestión controvertida
+NC,2,No consultada (insumo pendiente)
+Ídem,1,Remite al estado de B-024 (VT al corte / CC con el CNA 96)
+PL,1,"Proyecto de ley, no vigente"
+No cuenta,4,Fila conservada por trazabilidad
+Total,452,

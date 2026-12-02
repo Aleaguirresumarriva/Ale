@@ -1,0 +1,4 @@
+ID,Hallazgo,Ajuste propuesto a v0.2
+H60,El Libro X no tiene una regla de conflicto propia para alimentos. La ley aplicable sale de un tratado o de una elección interpretativa,"En casos con elemento extranjero, el agente no debe afirmar qué ley se aplica sin validación humana"
+H61,"Contra un obligado que vive en el extranjero, la competencia peruana depende del art. 2062 (derecho peruano aplicable, o sumisión con vinculación efectiva); el art. 2063 permite medidas provisionales para quien esté en el Perú",Añadir a R-ESP-01 un nodo de competencia con estas dos condiciones
+H62,"Una sentencia extranjera de alimentos necesita exequátur ante la Sala Civil, salvo lo que diga un tratado. Va legalizada y con traducción oficial, y la reciprocidad se presume. Las notificaciones al extranjero pueden ir por exhorto, incluso a cónsules",Modelar dos subrutas en R-ESP-01: ejecutar en el Perú una sentencia extranjera y cobrar desde el Perú a un obligado en el extranjero

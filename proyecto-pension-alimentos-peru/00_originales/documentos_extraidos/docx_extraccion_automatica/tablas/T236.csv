@@ -1,0 +1,9 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R6-28,Demandé y nadie mueve el proceso,Quien cobra,"Alerta de que un proceso sin impulso puede declararse en abandono, con sus efectos; si eso aplica a alimentos no está resuelto; recomienda impulsar el proceso",C,F-133
+R6-29,Ya tengo sentencia pero hace tiempo no hago nada,Quien cobra,En ejecución de sentencia no hay abandono; puede retomar la ejecución,A,CPC 350.1
+R6-30,Quiero desistirme,Quien cobra,El desistimiento del proceso no afecta el derecho y permite volver a demandar; renunciar al derecho choca con su carácter irrenunciable; recomienda asesoría,C,"F-135, F-138"
+R6-31,Quiero llegar a un arreglo con el obligado,Ambas,Puede conciliarse (con los límites de R4.5 si hay violencia); el derecho no se puede transigir; si se puede transigir sobre pensiones ya devengadas no está resuelto,C,"F-135, F-139"
+R6-32,Firmó que renuncia a la pensión,Quien paga,El derecho de pedir alimentos es irrenunciable; el agente no evalúa el documento; recomienda abogado,B,F-135
+R6-33,¿Hasta cuándo puedo cobrar lo que me deben?,Quien cobra,La acción prescribe a los quince años y puede suspenderse mientras el hijo es menor; el agente no calcula el plazo de un caso,B,"F-136, F-137"
+R6-34,Archivaron el expediente,Ambas,El efecto del archivo administrativo no está verificado; recomienda consultar en el juzgado,C,56.2
+R6-35,"Se archivó el proceso, ¿salgo del REDAM?",Quien paga,Solo se cancela acreditando el pago de la deuda,A (texto),F-128

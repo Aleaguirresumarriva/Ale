@@ -1,0 +1,42 @@
+Código,Ruta,Clase,Presupuestos (estado),Resultados posibles
+R-INI-01,Diagnóstico,Entrada,Ninguno,Ruta o rutas candidatas · derivación humana · información insuficiente (repreguntar)
+R-FIL-01,Reconocimiento voluntario,Autónoma,Voluntad del padre (NC),Filiación determinada · negativa del padre (pasa a R-FIL-02 o R-FIL-03)
+R-FIL-02,Proceso especial de filiación sin alimentos,Autónoma,Legitimidad; competencia del JPL (VT),Filiación declarada · ADN negativo con demanda infundada · conclusión sin pronunciamiento de fondo
+R-FIL-03,Proceso especial con alimentos acumulados,"Autónoma, alternativa a R-FIL-01 seguida de R-JUD-01",Ídem (VT),Filiación y pensión · filiación sin pensión · demanda infundada
+R-FIL-04,Declaración de paternidad por la vía general,Autónoma,Supuestos por determinar (NC),Filiación declarada · infundada · improcedente
+R-FIL-05,Impugnación de paternidad registrada,"Autónoma, condicionante",Legitimación y plazos (NC),Paternidad registral anulada (habilita R-FIL-01 a 04) · infundada
+R-FIL-06,Corrección de inscripción controvertida,Autónoma,Según vía (NC),Inscripción corregida o anulada · desestimación
+R-FIL-07,Pretensión alimentaria sin filiación,Alternativa,CC art. 415 (NC),Pensión · infundada · vía inexistente si no se corrobora
+R-FIL-08,Alimentos del concebido o de la gestante,Autónoma,Embarazo; vínculo (NC),Pensión o gastos fijados · infundada
+R-AUT-01,Acuerdo privado,Alternativa,Capacidad (NC),Acuerdo cumplido · incumplido sin título ejecutivo (por investigar) · sin acuerdo
+R-AUT-02,Conciliación extrajudicial,Alternativa o requisito (B03),Materia conciliable (NC),Acuerdo total (T01) · parcial (T01 y demanda por el resto) · falta de acuerdo · inasistencia de una o ambas partes · conclusión por otras causas
+R-AUT-03,Conciliación ante DEMUNA,Alternativa,Competencia (NC),Acuerdo (T02) · sin acuerdo · inasistencia · derivación
+R-AUT-04,Conciliación judicial,Incidente de R-JUD-01 y R-FIL-03,Proceso en curso,Acuerdo aprobado (T03) · sin acuerdo (sigue el proceso)
+R-AUT-05,Otros mecanismos,Alternativa,NC,"Por investigar; si no se corroboran, la ruta se elimina"
+R-JUD-01,Alimentos autónomos (menor),Autónoma,Filiación determinada; competencia (NC),"Sentencia fundada (T04) · fundada en parte · infundada · improcedente · conclusión anticipada (T03, T08, desistimiento, abandono)"
+R-JUD-02,Alimentos de mayor de edad,Autónoma,Vía por determinar (B01),Ídem
+R-JUD-03,"Alimentos acumulados a divorcio, separación o tenencia",Acumulable,Reglas de acumulación (NC),Pensión en la sentencia del principal · desacumulación
+R-JUD-04,Alimentos contra obligados subsidiarios,Alternativa,Imposibilidad del progenitor (NC),Pensión · infundada
+R-CAU-01,Asignación anticipada,Incidente,Proceso iniciado; incluida en el auto admisorio (VT),Concedida (T06) · denegada · modificada
+R-CAU-02,Embargo preventivo e impedimento de salida,Incidente,Requisitos cautelares (NC),Concedida · denegada · levantada
+R-VIO-01,Medidas de protección con contenido económico,Paralela,Hecho de violencia (NC),Medida dictada (T09) · denegada · variada
+R-IMP-01,Apelación de la sentencia,Incidente,Plazo de 3 días; sin efecto suspensivo en alimentos (VT),Confirmada · revocada · reformada · nula
+R-IMP-02,"Otros recursos (queja, nulidad, casación, amparo)",Incidente o autónoma,Procedencia (NC),Admitido · rechazado · fundado · infundado
+R-EJE-01,Ejecución de sentencia o auto,Condicionada,Resolución exigible (VT para sentencia apelada),Pago · pago parcial · impago (habilita R-EJE-03 a 05)
+R-EJE-02,Ejecución de acta,Condicionada,Carácter de título (B04),Mandato ejecutivo · contradicción fundada · improcedente
+R-EJE-03,Liquidación de devengados,Incidente,"Sentencia expedida (CNA art. 173-A, VT)",Liquidación aprobada (T07) · observada y corregida
+R-EJE-04,Coerción posterior al título,Incidente,Bienes o ingresos (NC),Retención o embargo efectivo · infructuoso
+R-EJE-05,Inscripción en el REDAM,Condicionada,Títulos y cuotas (NC),Inscrito · denegado · cancelado
+R-PEN-01,Remisión de copias al fiscal,Condicionada,"Sentencia firme, liquidación, requerimiento y consentimiento expreso (VT)",Remitido · no remitido (falta de consentimiento o de presupuestos) · pago que lo evita
+R-PEN-02,Proceso penal por omisión,"Autónoma, paralela a R-EJE",Copias recibidas; proceso inmediato obligatorio para el fiscal (VT),Condena (efectiva o suspendida) · absolución · salida alternativa · archivo
+R-PEN-03,Inicio penal por otras vías,Por determinar,B06 (NC),"Por investigar; si no se corrobora, la ruta se elimina"
+R-PEN-04,Beneficios en ejecución penal,Condicionada,Condena; pago (D.S. 010-2026-JUS: VE),Conmutación recomendada · denegada · conversión (NC)
+R-PEN-05,Otros delitos conexos,Autónoma,Tipicidad propia (NC),Según el delito
+R-MOD-01,Aumento,Autónoma,Título previo; variación (NC),Nueva pensión (T11) · infundada
+R-MOD-02,Reducción,Autónoma,"Estar al día (CPC art. 565-A, NC)",Nueva pensión · improcedente · infundada
+R-MOD-03,Prorrateo,Autónoma,Pluralidad de alimentistas u obligados (NC),Distribución · infundada
+R-MOD-04,Cambio de forma de prestar,Autónoma,Motivo (NC),Forma cambiada · infundada
+R-MOD-05,Exoneración,Autónoma,Causal; estar al día (NC),Exonerado desde una fecha · improcedente · infundada
+R-MOD-06,Extinción por evento,Condicionada,Muerte u otro evento (NC),Extinción de la obligación futura · devengados subsistentes o no (por investigar)
+R-ESP-01,Alimentos con elemento internacional,Autónoma o condicionada,Tratados (NC),"Por investigar; si no hay vía, derivación humana"
+R-FIN-01,Satisfacción y cierre,Terminal,Pago total o extinción,Medidas levantadas · salida del REDAM · archivo · efectos penales del pago

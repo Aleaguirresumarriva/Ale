@@ -1,0 +1,13 @@
+Atributo,M08 Acuerdo privado,M09 Conciliación extrajudicial en centro,M10 Conciliación ante DEMUNA,M11 Conciliación judicial,M12 Otros mecanismos
+Naturaleza jurídica,Negocio jurídico privado [NC],Mecanismo extrajudicial regulado por la Ley 26872 [NC],Servicio administrativo municipal con facultad conciliadora [NC],Acto procesal dentro del proceso,"Por determinar: conciliación ante juez de paz, transacción judicial, acuerdo notarial [NC]"
+Autoridad o interviniente,Ninguno,Conciliador acreditado; abogado verificador de legalidad [NC],Defensor o conciliador de DEMUNA [NC],Juez del proceso,Según mecanismo
+Requisitos,Capacidad y representación,"Solicitud, partes, materia conciliable [NC]",Competencia de la DEMUNA y de su conciliador [NC],Proceso en curso; audiencia,Por investigar
+Competencia,No aplica,Territorial y por materia [NC],Municipal [NC],La del juez del proceso,Por investigar
+Procedimiento,Libre,"Invitaciones, audiencia, acta [NC]",Por investigar,Audiencia única (CNA art. 170-A [VE]),Por investigar
+Documentos,Documento privado,"Solicitud, acta",Acta,Acta de audiencia y resolución que la aprueba [NC],Por investigar
+Resultado,Acuerdo o nada,"Acuerdo total, parcial, falta de acuerdo, inasistencia",Por investigar,Acuerdo aprobado o continuación del proceso,Por investigar
+Efectos jurídicos,Por investigar,"Por investigar (cosa juzgada, CC)",Por investigar,Por investigar,Por investigar
+Mérito ejecutivo,Pregunta abierta,Pregunta abierta (CPC art. 688 y Ley 26872 art. 18 [NC]),Pregunta abierta,Pregunta abierta,Pregunta abierta
+Impugnación o cuestionamiento,Nulidad o anulabilidad civil [NC],"Por investigar (nulidad del acta, contradicción en la ejecución)",Por investigar,Por investigar,Por investigar
+Ejecución,Exige proceso previo si no es título [NC],Proceso de ejecución [NC],Por investigar,En el mismo expediente [NC],Por investigar
+¿Procedibilidad o facultativa?,No aplica,Bloqueante B03,Bloqueante B03,No aplica,No aplica

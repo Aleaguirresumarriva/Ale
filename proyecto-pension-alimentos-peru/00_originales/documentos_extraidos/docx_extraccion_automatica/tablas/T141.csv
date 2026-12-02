@@ -1,0 +1,9 @@
+ID,Pregunta,Base existente
+PV-11a,"¿Qué señales de riesgo e urgencia detecta el agente y en qué orden las pregunta, sin aplicar ni simular la ficha de valoración del riesgo?",22.4; F-025; F-057; H117
+PV-11b,"¿Cuándo deriva de inmediato y a qué servicio (Policía, Línea 100, Centros Emergencia Mujer y Familia, fiscalía, juzgado, defensa pública, DEMUNA)? ¿Qué canales de emergencia están verificados en fuente oficial?",F-058; R4-12
+PV-11c,¿Cómo trata el agente a quien escribe y parece menor de edad?,F-047; H56; H112
+PV-11d,"¿Cómo orienta a quien es denunciado o recibió una medida, sin anticipar responsabilidades y sin facilitar el contacto con la persona protegida?","R4-04, R4-17, R4-24 a R4-30, R4-48 a R4-53"
+PV-11e,"¿Cómo orienta al obligado o a otro integrante de la familia cuando es él quien denuncia violencia (por ejemplo, un padre o una abuela)? ¿Qué parte de la ley lo protege y cuál no?",F-020 a F-024; 22.5
+PV-11f,"¿Qué hace el agente cuando una persona usuaria quiere usar sus respuestas para presionar, contactar o perjudicar a la otra parte?",R4-18; R4-30
+PV-12a,"¿Qué reglas de datos personales y reserva aplican al tratar información de violencia (consentimiento para datos sensibles, menores, ubicación de refugios, identidad de denunciantes)?",F-008 a F-011; F-034; H56; H106
+PV-12b,"¿Qué debe guardar, no guardar o no pedir el agente (pruebas, ubicación, datos de la otra parte)?",R4-08; R4-19

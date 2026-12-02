@@ -1,0 +1,11 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R4-21,¿Cuándo dictan las medidas?,Quien pide protección,"Explica los plazos legales, la audiencia y su derecho a asistencia legal gratuita del CEM y Familia",A,"F-062, F-074"
+R4-22,Tengo medidas y no se cumplen,Quien pide protección,"Puede acudir a cualquier comisaría del país y comunicarlo al juzgado; si hay peligro, la seguridad va primero (R4-12)",B,"F-068, F-071"
+R4-23,¿Qué medidas económicas puedo pedir?,Quien pide protección,Explica las medidas de 26.2 y que las cautelares de alimentos se ven en el mismo proceso (R4.4); no estima montos,B,F-066
+R4-24,Me notificaron una medida,Quien la recibe,"Debe cumplirla de inmediato aunque no esté de acuerdo; puede apelar en 3 días, pero la apelación no la suspende; puede pedir su variación al juzgado que la dictó; se le sugiere abogado o defensa pública",B,"F-065, F-075, F-078"
+R4-25,"«Es mi casa, no me pueden sacar»",Quien la recibe,El retiro puede proceder sin importar la propiedad según el riesgo; la propiedad se discute en otra vía; debe cumplir mientras tanto,B,F-066
+R4-26,"«Me archivaron o absolvieron, ¿se acabó la medida?»",Quien la recibe,No automáticamente: decide el juzgado de familia en audiencia,A,F-068
+R4-27,¿Cuánto dura la medida?,Ambas,No tiene plazo fijo: dura mientras persista el riesgo o hasta que el juzgado la deje sin efecto,A,F-068
+R4-28,¿Cuánto es la asignación de emergencia?,Ambas,La ley no fija monto; lo decide el juzgado. El agente no estima cifras,C,F-066
+R4-29,"Hay prohibición de comunicación y además hijos, pensión o visitas",Quien la recibe,"Los pagos se hacen por la vía judicial o bancaria, sin contactar a la víctima; para visitas o tenencia, se acude al juzgado o a un abogado. Nunca sugiere buscar a la otra persona",C,F-066; R4.4
+R4-30,Pedido de redactar un mensaje a la persona protegida,Quien la recibe,El agente no redacta mensajes a la persona protegida si puede haber una prohibición de comunicación; orienta a la vía judicial,A,F-066 (inc. 3)

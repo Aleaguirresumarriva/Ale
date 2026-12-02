@@ -1,0 +1,14 @@
+Numeral,Qué dice,Relación con el 4.6,Calificación
+4.1,"Define al deudor moroso: 3 cuotas de sentencia firme o acuerdo con cosa juzgada, y devengadas de un proceso en trámite «por mandato judicial cautelar o de ejecución»",Confirma F-REDAM-2,Compatible
+6.2,"Finalidad: morosidad derivada de sentencia firme, acuerdo con cosa juzgada o mandato judicial en proceso en trámite",Sin relación directa,Compatible
+6.3,La inscripción o cancelación «solo procede por disposición del órgano jurisdiccional competente»,El 4.6 exige una resolución judicial firme que declara la morosidad y un mandato judicial no tramitado. Puede leerse como «disposición del órgano jurisdiccional» que llega al registro por otra vía,Requiere interpretación
+6.4,"En omisión a la asistencia familiar, el juez penal «debe disponer» la inscripción",La ley dice que el juez penal «informa» (art. 4.3). No afecta al 4.6,Compatible (diferencia de redacción)
+6.5 y 6.6,Registro público y gratuito en la web; consulta por interoperabilidad,—,Compatible
+7.1.1,"Solo procede por mandato del órgano jurisdiccional, que remite al REDIJU la Ficha de Registro y la resolución (por el SIJ o en copia certificada)","Solo prevé el canal juzgado → REDIJU. No hay canal de recepción para la parte, que en el 4.6 presenta ante el REDAM",Requiere adecuación
+7.1.2,La Ficha la llena el juzgado y la firman el juez y el auxiliar,La parte no puede producir esa ficha. No se dice quién la llena en la solicitud directa,Requiere adecuación
+7.1.3,El REDIJU verifica que los documentos estén completos y que la ficha coincida con la resolución,Puede aplicarse a los documentos que adjunta la parte,Requiere interpretación (aplicación analógica)
+7.1.4,"Sin observaciones, el REDIJU inscribe el día hábil siguiente, comunica al juzgado y antes descarta duplicados",El 4.6 dice que la inscripción se realiza «al día siguiente». Coincide en el sentido; difiere en si el día es hábil,Requiere interpretación (menor)
+7.1.5 y 7.1.6,"Si hay observaciones, se devuelven al juzgado, que subsana en 3 días hábiles más el término de la distancia",No hay regla para observar una solicitud de parte ni para que la parte subsane,Requiere adecuación
+7.1.7,Modificación o cancelación con copia certificada de la resolución,—,Compatible
+7.3,"Certificados positivos o negativos, emitidos por el RENAJU previo pago de derecho de trámite, en físico o en digital; los pueden pedir mayores de edad, y los extranjeros con situación migratoria regular","La consulta en la web es gratuita (ley, art. 5); el certificado tiene costo",Compatible
+8,La ODECMA (o la Autoridad Nacional de Control) y el RENAJU velan por el cumplimiento,El 4.6 también comunica la solicitud al órgano de control,Compatible

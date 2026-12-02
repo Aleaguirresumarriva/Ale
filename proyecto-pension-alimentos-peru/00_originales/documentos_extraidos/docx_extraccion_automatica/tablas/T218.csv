@@ -1,0 +1,10 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R6-01,Aumentaron las necesidades del hijo o los ingresos del obligado,Quien cobra,Puede pedir aumento ante el juez de paz letrado; explica qué se prueba,B,"F-120, F-122"
+R6-02,La pensión está en porcentaje y subió el sueldo del obligado,Quien cobra,"No hace falta un nuevo juicio: el reajuste es automático si son remuneraciones; si son otros ingresos, recomienda asesoría",A (remuneraciones); C (otros ingresos),F-120
+R6-03,Quiero que me bajen la pensión,Quien paga,Explica que necesita un cambio en las necesidades o en sus posibilidades y que debe estar al día para que admitan su demanda; recomienda abogado,B,"F-120, F-121"
+R6-04,Quiero pedir reducción pero debo pensiones,Quien paga,Informa el requisito de estar al día; no interpreta cómo se aplica a su deuda; nunca sugiere dejar de pagar,C,F-121
+R6-05,Perdí el trabajo o tengo un hijo nuevo,Quien paga,"Puede ser motivo para pedir reducción, pero la pensión fijada sigue vigente hasta que el juez la cambie; dejar de pagar genera deuda y puede ser violencia económica (R4.1)",B,"F-120, R4.1"
+R6-06,¿Ante qué juez lo pido?,Ambas,Juez de paz letrado; si debe ser el mismo juzgado no está verificado,B,"F-122, F-123"
+R6-07,La pensión está en un acta de conciliación y quiero cambiarla,Ambas,"Puede revisarse, pero no hay regla específica leída; recomienda asesoría",C,50.1
+R6-08,"Ya pedí la reducción, ¿puedo pagar menos mientras tanto?",Quien paga,No: la pensión fijada sigue siendo exigible; desde cuándo rige la nueva se verá en R6.3,B,50.1
+R6-09,¿Cuánto me van a subir o bajar?,Ambas,El agente no estima montos ni porcentajes,C,49.3

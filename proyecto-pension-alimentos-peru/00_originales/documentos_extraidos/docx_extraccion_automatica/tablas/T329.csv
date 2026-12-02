@@ -1,0 +1,11 @@
+ID,Hallazgo,Estado
+DG-002,H196 registrado en un párrafo,Resuelto (CV-216)
+DG-003,Fase 1 sin identificadores H,Resuelto (CV-063 a CV-069)
+DG-006,Estados «Propuesto» en R1 a R3 ya aprobados,Resuelto: la decisión consta en C1
+DG-007,Hallazgos de R4 a R6 sin columna de estado,Resuelto: el estado se toma de la matriz maestra
+DG-009,Seis cambios retirados en D37,Resuelto: conservados y marcados
+DG-014,"F-119, E-028 y E-029 definidas en párrafos",Resuelto: incorporadas a la matriz
+DG-016,Filas de la fase 0 precisadas en la fase 2,Resuelto: precisión en «Observaciones»
+DG-026,Pendientes repartidos en ocho listas,Resuelto: registro único C5
+DG-028,Reservas sin pendiente propio (77 filas y 91 decisiones),Pasa a C8
+—,"Durante C1, una marca de estado se confundió con citas del Código Civil («CC 482»); se corrigió antes de publicar",Resuelto

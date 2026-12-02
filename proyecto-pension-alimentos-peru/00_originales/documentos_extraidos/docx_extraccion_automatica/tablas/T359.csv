@@ -1,0 +1,9 @@
+ID,Cuestión,Celdas,Estado
+TI-1,Si un acta o auto impago habilita la vía penal,Q9 de T01 a T03 y T06,"CC (crítico, AC-1)"
+TI-2,Si el acta de DEMUNA habilita el REDAM,Q8 de T02,CC (AC-3)
+TI-3,Trámite y juez de ejecución del acta de DEMUNA,Q4 y Q5 de T02,H
+TI-4,Defensas del ejecutado frente a cada título,Q6,Abierta (B05)
+TI-5,Exigibilidad y cómputo de las pensiones devengadas,Q3 de T04 y T07,CC (B08); hay un proyecto de ley en seguimiento (PL-03)
+TI-6,Valor de la transacción judicial y del acuerdo privado frente a la intransigibilidad del derecho,T08 y T10,"CC (H10, H25)"
+TI-7,REDAM para la cautelar de alimentos por violencia,Q8 de T14,CC
+TI-8,Imputación de pagos,Transversal,"CC (crítico, AC-2, B13)"

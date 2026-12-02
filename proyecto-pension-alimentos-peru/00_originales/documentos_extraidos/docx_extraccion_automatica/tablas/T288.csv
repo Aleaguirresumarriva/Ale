@@ -1,0 +1,42 @@
+Código,Ruta,Clase,Presupuestos (estado en la v0.2),Cambios (CV)
+R-INI-01,Diagnóstico,Entrada,Ninguno,—
+R-FIL-01,Reconocimiento voluntario,Autónoma,Voluntad del padre (NC),—
+R-FIL-02,Proceso especial de filiación sin alimentos,Autónoma,Legitimidad; competencia del JPL (VT),—
+R-FIL-03,Proceso especial con alimentos acumulados,"Autónoma, alternativa a R-FIL-01 seguida de R-JUD-01",Ídem (VT),CV-023
+R-FIL-04,Declaración de paternidad por la vía general,Autónoma,Supuestos por determinar (NC),—
+R-FIL-05,Impugnación de paternidad registrada,"Autónoma, condicionante",Legitimación y plazos (NC),—
+R-FIL-06,Corrección de inscripción controvertida,Autónoma,Según vía (NC),—
+R-FIL-07,Pretensión alimentaria sin filiación,Alternativa,CC art. 415 (NC),—
+R-FIL-08,Alimentos del concebido o de la gestante,Autónoma,Embarazo; vínculo (NC),CV-022
+R-AUT-01,Acuerdo privado,Alternativa,Capacidad (NC),—
+R-AUT-02,Conciliación extrajudicial,Alternativa o requisito (B03),Materia conciliable (NC),—
+R-AUT-03,Conciliación ante DEMUNA,Alternativa,Competencia (NC),—
+R-AUT-04,Conciliación judicial,Incidente de R-JUD-01 y R-FIL-03,Proceso en curso,—
+R-AUT-05,Otros mecanismos,Alternativa,NC,—
+R-JUD-01,Alimentos autónomos (menor),Autónoma,Filiación determinada; competencia (NC),CV-008
+R-JUD-02,Alimentos de mayor de edad,Autónoma,Vía por determinar (B01),—
+R-JUD-03,"Alimentos acumulados a divorcio, separación o tenencia",Acumulable,Reglas de acumulación (NC),—
+R-JUD-04,Alimentos contra obligados subsidiarios,Alternativa,Imposibilidad del progenitor (NC),CV-021
+R-CAU-01,Asignación anticipada,Incidente,Proceso iniciado; incluida en el auto admisorio (VT),CV-008
+R-CAU-02,Embargo preventivo e impedimento de salida,Incidente,Requisitos cautelares (NC),—
+R-VIO-01,Medidas de protección con contenido económico,Paralela,Hecho de violencia (NC),"CV-054, CV-059, CV-119"
+R-IMP-01,Apelación de la sentencia,Incidente,Plazo de 3 días; sin efecto suspensivo en alimentos (VT),CV-004
+R-IMP-02,"Otros recursos (queja, nulidad, casación, amparo)",Incidente o autónoma,Procedencia (NC),—
+R-EJE-01,Ejecución de sentencia o auto,Condicionada,Resolución exigible (VT para sentencia apelada),—
+R-EJE-02,Ejecución de acta,Condicionada,Carácter de título (B04),—
+R-EJE-03,Liquidación de devengados,Incidente,"Sentencia expedida (CNA art. 173-A, VT)",—
+R-EJE-04,Coerción posterior al título,Incidente,Bienes o ingresos (NC),—
+R-EJE-05,Inscripción en el REDAM,Condicionada,Títulos y cuotas (NC),—
+R-PEN-01,Remisión de copias al fiscal,Condicionada,"Sentencia firme, liquidación, requerimiento y consentimiento expreso (VT)",—
+R-PEN-02,Proceso penal por omisión,"Autónoma, paralela a R-EJE",Copias recibidas; proceso inmediato obligatorio para el fiscal (VT),—
+R-PEN-03,Inicio penal por otras vías,Por determinar,B06 (NC),CV-051
+R-PEN-04,Beneficios en ejecución penal,Condicionada,Condena; pago (D.S. 010-2026-JUS: VE),—
+R-PEN-05,Otros delitos conexos,Autónoma,Tipicidad propia (NC),—
+R-MOD-01,Aumento,Autónoma,Título previo; variación (NC),—
+R-MOD-02,Reducción,Autónoma,"Estar al día (CPC art. 565-A, NC)",—
+R-MOD-03,Prorrateo,Autónoma,Pluralidad de alimentistas u obligados (NC),—
+R-MOD-04,Cambio de forma de prestar,Autónoma,Motivo (NC),—
+R-MOD-05,Exoneración,Autónoma,Causal; estar al día (NC),—
+R-MOD-06,Extinción por evento,Condicionada,Muerte u otro evento (NC),—
+R-ESP-01,Alimentos con elemento internacional,Autónoma o condicionada,Tratados (NC),—
+R-FIN-01,Satisfacción y cierre,Terminal,Pago total o extinción,—

@@ -1,0 +1,12 @@
+ID,Pregunta,Etapa
+PV-04a,"¿En qué plazos resuelve el juzgado según el nivel de riesgo, cuándo puede prescindir de la audiencia y quién participa en ella (incluida la asistencia legal de la víctima y la presencia de la persona denunciada)?",Emisión
+PV-04b,"¿Qué medidas de protección existen y cuáles tienen contenido económico o patrimonial (asignación económica de emergencia, inventario de bienes, prohibición de disponer bienes comunes, retiro del domicilio)?",Emisión
+PV-04c,"¿Con qué criterios se dictan, y cuándo se extienden a hijos u otros dependientes?",Emisión
+PV-04d,"¿Cómo y a quién se comunica la medida (entidades de ejecución, víctima, persona denunciada) y qué efectos tiene la notificación?",Notificación
+PV-04e,"¿Cuánto dura la medida, dónde vale y qué le pasa si el proceso penal se archiva o termina en absolución?",Vigencia
+PV-04f,"¿Quién puede pedir variar, ampliar, sustituir o dejar sin efecto una medida, y ante quién?",Variación
+PV-04g,"¿Quién puede apelar, en qué plazo, con qué efecto y en cuánto tiempo resuelve la sala?",Apelación
+PV-04h,"¿Quién ejecuta cada medida (Policía, otras entidades), qué registros y herramientas existen (mapa de víctimas, botón de pánico) y cómo se informa su cumplimiento?",Ejecución
+PV-04i,"¿Cómo se fija, paga y ejecuta la asignación económica de emergencia y cómo se relaciona con una pensión de alimentos?",Ejecución
+PV-04j,¿Qué pasa con las medidas cuando el expediente se remite a la fiscalía o al juzgado de paz letrado (cuaderno de medidas)?,Todas
+PV-04k,"¿Qué consecuencias tiene incumplir una medida, para enlazar con R4.6?",Incumplimiento (solo enlace)

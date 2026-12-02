@@ -1,0 +1,5 @@
+Código,Estado,Criterio
+VT,Verificado en texto,Se leyó el texto pertinente en El Peruano o en el texto consolidado oficial del Congreso
+VE,Existencia verificada,Fuente oficial confirma que la norma existe y su fecha; no se revisó el contenido citado
+NC,No corroborada,Solo hay mención secundaria o conocimiento previo; no se consultó fuente oficial
+PL,Proyecto,Iniciativa legislativa; nunca sustenta un nodo del mapa

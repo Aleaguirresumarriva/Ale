@@ -1,0 +1,11 @@
+Requisito,Entidades que lo resuelven
+Varios procedimientos en un mismo caso,"Caso, Expediente, Procedimiento tipo"
+Vías paralelas,Relación entre procedimientos (tipo «paralela»); Evento procesal compartido
+Actuaciones en distintos expedientes,Expediente; Pago con expediente de acreditación; Imputación de pago
+Títulos de distinta naturaleza,Título (T01–T13) con la matriz de 3.3
+Estados de exigibilidad y cumplimiento,"Estado de exigibilidad, Cuota, Pago"
+Recursos e impugnaciones,Recurso (v0.1) vinculado a Documento y Evento procesal
+Plazos legales y reales,Plazo (DL y DR) con Ficha de evidencia y Ámbito territorial
+Variantes territoriales,"Ámbito territorial vinculado a Práctica, Plazo y Procedimiento tipo"
+Versiones normativas,Artículo versionado (v0.1) y Referencia normativa
+Decisiones con intervención humana,Punto de revisión humana vinculado a Decisión

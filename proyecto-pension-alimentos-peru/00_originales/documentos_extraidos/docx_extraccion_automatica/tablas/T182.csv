@@ -1,0 +1,9 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R5-14,Quiero demandar a quien vive afuera,Quien reclama alimentos,"Puede demandar donde vive, por la regla de alimentos (con la reserva de R5-02 sobre competencia internacional). La demanda se notifica por exhorto a través de Cancillería o del consulado; no hay un plazo legal de duración",B,"I-025, I-028; R5-02"
+R5-15,No sé dónde vive afuera,Quien reclama alimentos,"Los edictos solo proceden si el domicilio realmente se desconoce y se jura haber agotado las gestiones; si se conoce, debe usarse el exhorto",B,I-029
+R5-16,Vivo afuera y me notificaron una demanda,Quien paga,Puede designar un apoderado con poder otorgado afuera (traducido y apostillado o legalizado) que lo acepte en el Perú; si se apersona sin reserva acepta la jurisdicción peruana (R5-08); se le sugiere abogado,B,"I-031, I-034"
+R5-17,Me llegó en el Perú una notificación de un juez extranjero,Quien paga,El exhorto para notificar se cumple sin reconocimiento previo; eso no significa que una sentencia extranjera ya pueda ejecutarse en el Perú (R5.4); se le sugiere abogado,B,I-033
+R5-18,¿Qué necesitan mis documentos extranjeros?,Ambas,"Apostilla si el país es parte del Convenio; si no, legalización; traducción oficial o de perito si no están en castellano",A,"I-032, I-034"
+R5-19,¿Cómo pruebo cuánto gana quien vive afuera?,Quien reclama alimentos,El juez no necesita una investigación rigurosa de los ingresos; puede aportar los documentos de que disponga legítimamente; el acceso en línea del juez solo alcanza registros peruanos. El agente no sugiere vigilar ni obtener datos de forma indebida,C,41.3
+R5-20,¿Cuánto demora la notificación afuera?,Ambas,No hay plazo legal; el agente no estima duraciones,C,41.1
+R5-21,¿Puedo declarar por videollamada desde afuera?,Ambas,No está regulado en lo leído; la vía prevista es el exhorto; debe consultarse al juzgado,C,I-030

@@ -1,0 +1,14 @@
+Código,Título o acto,Emisor,Base a verificar
+T01,Acta de conciliación extrajudicial,Centro de conciliación,Ley 26872; CPC art. 688 [NC]
+T02,Acta de conciliación de DEMUNA,DEMUNA,CNA (funciones de la DEMUNA); normas del MIMP [NC]
+T03,Acta de conciliación judicial,Juez del proceso,CNA art. 170-A; CPC [NC]
+T04,Sentencia de alimentos,Juzgado de paz letrado o de familia,"CNA art. 178 [VT]; CPC arts. 556, 566, 568"
+T05,Resolución de filiación con alimentos acumulados (incluida la dictada por falta de oposición o por allanamiento),Juzgado de paz letrado,Ley 28457 (mod. Ley 30628) [VT]
+T06,Auto de asignación anticipada,Juez del proceso,CNA art. 167-A lit. f [VT]; CPC art. 675 [NC]
+T07,Auto que aprueba la liquidación de devengados,Juez de ejecución,CNA art. 173-A [VT]; CPC arts. 567–568 [NC]
+T08,Transacción judicial aprobada,Juez,CPC [NC]
+T09,Medida de protección con contenido económico,Juez de familia,Ley 30364 [NC]
+T10,Acuerdo privado,Las partes,CC [NC]
+T11,"Sentencia modificatoria (aumento, reducción, prorrateo, exoneración)",Juez,CC arts. 482–483; CPC art. 571 [NC]
+T12,Sentencia penal (reparación civil y reglas de conducta de pago),Juez penal,CP art. 149; NCPP [NC]
+T13,Sentencia extranjera reconocida,Juez peruano competente,CPC (reconocimiento) y tratados [NC]

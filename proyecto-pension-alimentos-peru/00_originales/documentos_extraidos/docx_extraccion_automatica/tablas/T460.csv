@@ -1,0 +1,33 @@
+Código,Ruta,Tipo,Presupuestos mínimos (a verificar),Resultado posible,Paralela con
+R00,Diagnóstico de la situación,Entrada del agente,Ninguno,Clasificación del caso y ruta sugerida,—
+R01,Acuerdo privado no formalizado,Autocompositiva informal,Voluntad de ambas partes,Pago voluntario; sin mérito ejecutivo [PV],Cualquier ruta
+R02,Conciliación extrajudicial en centro autorizado,Autocompositiva,Filiación determinada; materia conciliable; partes capaces o representadas,"Acta con acuerdo total, parcial, sin acuerdo o por inasistencia",R12
+R03,Conciliación ante DEMUNA,Autocompositiva administrativa,Competencia de la DEMUNA; filiación reconocida [PV],Acta con mérito ejecutivo [PV],R12
+R04,Conciliación ante juez de paz o notario,Autocompositiva,Competencia y requisitos [PV],Acta; efectos [PV],R12
+R05,Reconocimiento voluntario de paternidad,Registral,Voluntad del padre; vía registral o escritura,Filiación determinada; habilita R02 y R06,R12
+R06,Proceso judicial de alimentos,Declarativa,Filiación determinada; competencia; requisitos de demanda,Sentencia con pensión,"R10, R11, R12"
+R07,Filiación extramatrimonial con alimentos acumulados (Ley 28457),Declarativa especial,Filiación no determinada; vía especial,Declaración de paternidad y pensión; o archivo si el ADN es negativo,"R10, R12"
+R08,"Otras vías de filiación (impugnación de paternidad registrada, filiación matrimonial controvertida)",Declarativa previa,Hijo inscrito con otro padre o presunción matrimonial,Habilita R06 o R07,R12
+R09,"Alimentos acumulados a divorcio, separación o tenencia",Declarativa acumulada,Proceso principal en curso o a iniciar; reglas de acumulación,Pensión fijada por el juez de familia,"R10, R11"
+R10,Asignación anticipada,Cautelar,Proceso de alimentos o filiación iniciado; verosimilitud del vínculo,Pensión provisional,"R06, R07, R09"
+R11,Medidas cautelares de aseguramiento,Cautelar,Peligro en la demora; contracautela [PV: exoneración en alimentos],"Embargo, retención, impedimento de salida","R06–R09, R14"
+R12,Tutela por violencia (Ley 30364),Paralela especial,Hecho de violencia denunciado,"Medidas de protección, asignación económica de emergencia [PV]",Todas
+R13,Impugnación,Recursiva,Resolución impugnable; plazo; agravio,"Confirmación, revocación, nulidad",R14 (ejecución anticipada)
+R14,Ejecución de sentencia o auto,Ejecución,Título exigible (aunque esté apelado),"Pago, embargo, liquidación","R13, R16, R17, R18"
+R15,Ejecución de acta de conciliación,Ejecución,Acta con acuerdo y requisitos formales,"Mandato ejecutivo, embargo","R16, R17"
+R16,Liquidación de devengados e intereses,Incidente de ejecución,Título; periodo impago; no prescripción,Auto aprobatorio de liquidación,"R17, R18"
+R17,Inscripción en REDAM,Registral condicionada,Cuotas impagas en el número legal [PV]; título admitido por la ley,Inscripción y restricciones,"R14, R15, R18"
+R18,Remisión al fiscal y proceso penal por omisión,Penal,Liquidación aprobada; requerimiento bajo apercibimiento; incumplimiento,"Acusación, proceso inmediato, salida alternativa, condena","R14, R17"
+R19,Penal por violencia económica u otros delitos conexos,Penal,Tipicidad propia [CC],Según el delito,"R12, R18"
+R20,Conversión o conmutación de pena,Post-penal,Condena; pago total o parcial según norma,Egreso penitenciario,R14
+R21,Aumento de pensión,Modificación,Título previo; variación de necesidades o capacidad,Nueva pensión,R14
+R22,Reducción de pensión,Modificación (obligado),Título previo; estar al día (art. 565-A),Nueva pensión,R14
+R23,Prorrateo,Modificación,Pluralidad de alimentistas u obligados,Distribución del monto,R14
+R24,Exoneración,Extinción judicial,Causal legal; estar al día,Cese de la obligación futura,—
+R25,Extinción por muerte u otra causa,Extinción,Evento extintivo,Fin de la obligación; devengados subsisten [PV],—
+R26,Cambio en la forma de prestar,Modificación,Motivo justificado (CC art. 484),Pensión en especie o mixta,—
+R27,Alimentista mayor de edad,Continuidad o nueva pretensión,Estudios exitosos o incapacidad,Continuidad o exoneración [CJ],R24
+R28,Alimentos contra obligados subsidiarios,Declarativa alternativa,Imposibilidad o ausencia del progenitor,Pensión a cargo de abuelos u otros,R10
+R29,Alimentos con elemento internacional,Especial,Obligado o alimentista en el extranjero,"Exhorto, reconocimiento de sentencia [PV]",—
+R30,Alimentos del concebido y de la gestante,Anticipada,Embarazo acreditado; presunta paternidad,Pensión o gastos de embarazo,R12
+R31,Satisfacción y cierre,Terminal,Pago total de lo exigible,"Levantamiento de medidas, salida del REDAM, archivo",—

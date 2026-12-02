@@ -1,0 +1,7 @@
+ID,Pregunta,Insumos
+PI-11a,"¿Qué preguntas iniciales ubican el caso en una de las situaciones I1 a I4 (dónde vive cada parte, si ya hay sentencia y dónde se dictó)?",Secciones 35 a 45
+PI-11b,"¿En qué orden se aplican competencia, notificación, reconocimiento y cobro para cada situación?","R5.1, R5.3, R5.4, R5.5"
+PI-11c,"¿Qué puntos del árbol dependen del estado de los tratados (Convención Interamericana, RL 24813) y cómo se muestran mientras sigan VE o PEND?",R5.2
+PI-12a,¿Cómo se cruza el triaje internacional con el de violencia (R4.7) cuando hay riesgo y una de las partes está afuera?,"R4.7, R5"
+PI-12b,"¿Qué datos puede pedir el agente en casos internacionales (domicilio en el extranjero, datos del menor, documentos) y cuáles no?",Reglas de datos de R4.7
+PI-12c,¿Cuántas decisiones de R5 quedan en cada nivel (A a D) y qué pendientes se consolidan para v0.2.1?,R5-01 a R5-36; H161 a H190

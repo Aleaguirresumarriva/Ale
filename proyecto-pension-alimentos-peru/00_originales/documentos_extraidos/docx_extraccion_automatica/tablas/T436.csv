@@ -1,0 +1,10 @@
+Dimensión,Fortaleza en v0.1,Debilidad detectada,Gravedad
+Filiación,Identificó la Ley 28457 y la acumulación,"La filiación determinada figuraba como presupuesto de casi todas las rutas; no distinguía reconocimiento, declaración judicial, impugnación ni inscripción controvertida",Alta: bloquearía rutas válidas en el agente
+Autocomposición,"Separó centro, DEMUNA y juez de paz como submódulos",Un solo módulo con efectos presumidos iguales; la conciliación judicial no existía como mecanismo propio,Alta
+Títulos,Reconoció el «título» como nodo central,"No había un módulo que clasificara títulos ni sus efectos; se atribuían efectos (REDAM, vía penal) de forma genérica",Alta
+Vía penal,Incluía salidas alternativas y conmutación,Estaba modelada como continuación del cobro civil; no recogía el consentimiento expreso del representante exigido por el art. 566-A CPC,Alta
+Competencia,Tenía un módulo de competencia,"Reglas dispersas en fichas; sin matriz por pretensión, instancia y actuación",Media
+Capa operativa,Separaba la duración legal (DL) de la real (DR),"Sin requisitos de evidencia (fuente, fecha, distrito, metodología, muestra)",Media
+Normativa,Advertía que las referencias eran de partida,"Errores de artículo (asignación anticipada en CNA 165), omisión de artículos incorporados por la Ley 31464 y de la Ley 32266",Media
+Modelo de datos,Entidad Fundamento y versionado de artículos,"Sin Caso, Expediente, Título, Pago ni estados de exigibilidad",Alta para el agente
+Integridad,Rutas con presupuestos,"Duplicaciones (cautelares y coerción), rutas con resultado incompleto, relaciones presentadas como automáticas",Media

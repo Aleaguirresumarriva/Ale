@@ -1,0 +1,15 @@
+Título,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10
+T01 Acta de centro de conciliación,V,V,V†,V,V,V†,V,V,CC,?
+T02 Acta de DEMUNA,V,V,V†,V†,V†,V†,H,CC,CC,V
+T03 Acta de conciliación judicial,V,V,V†,V,V,V†,V,V,CC,?
+T04 Sentencia de alimentos,V,V,V,V,V,V†,V,V,V,V
+T05 Filiación con alimentos (Ley 28457),V,V,?,V,V,V†,V,V,V,H
+T06 Asignación anticipada,V,H,V†,V,V†,V†,V,V,CC,?
+T07 Liquidación aprobada,—,V†,H,V,V†,V,?,H,V,V
+T08 Transacción judicial,CC,H,?,V*†,V*†,V†,?,?,?,?
+T09 Asignación económica de emergencia (violencia),CC‡,?,?,V,H,?,?,?,?,V
+T10 Acuerdo privado o transacción extrajudicial,CC,CC,?,—,?,?,?,?,?,?
+T11 Sentencia modificatoria,V,H,?,V,V†,V†,?,V,V,H
+T12 Sentencia penal,—,?,?,V,?,?,V,V,—,V
+T13 Sentencia extranjera,—,V,?,V,V,V‡,?,CC,CC,?
+T14 Cautelar de alimentos en proceso por violencia (nuevo),V,?,?,V,?,?,?,CC,?,V

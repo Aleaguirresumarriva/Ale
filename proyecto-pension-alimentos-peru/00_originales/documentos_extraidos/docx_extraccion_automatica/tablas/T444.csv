@@ -1,0 +1,9 @@
+Campo,Contenido obligatorio
+Fuente,"Documento, base de datos o informante (anonimizado si es entrevista)"
+Fecha,Fecha del dato y fecha de consulta
+Ámbito,"Distrito judicial, provincia u órgano específico"
+Metodología,"Estadística oficial, revisión de expedientes, entrevista, observación"
+Muestra,"Tamaño y criterio de selección, cuando corresponda"
+Limitaciones,"Sesgos, periodo, representatividad"
+Nivel de evidencia,A: estadística oficial sistemática · B: estudio con muestra declarada · C: entrevistas o casos aislados · D: anécdota (no se usa para reglas del agente)
+Alcance de la inferencia,Solo el ámbito registrado; prohibido extrapolar a otro distrito o al país

@@ -1,0 +1,23 @@
+Código,Decisión,Situación que la activa,Pregunta que resuelve,Información a pedir,Documentos a verificar,Módulo de reglas
+D01,Perfil y legitimación,Inicio,¿Quién consulta y en nombre de quién?,"Rol, edad del alimentista, tenencia","DNI, partida",M03
+D02,Seguridad,Cualquier mención de violencia o amenaza,¿Hay riesgo que exija derivación inmediata?,"Hechos de violencia, medidas vigentes","Medidas de protección, denuncias",M16
+D03,Filiación,Antes de cualquier ruta,¿Está determinada la paternidad?,Si el padre figura en la partida,Partida de nacimiento,M02
+D04,Título previo,Antes de cualquier ruta,"¿Ya existe acta, sentencia o proceso en curso?",Procesos y acuerdos anteriores,"Actas, sentencias, número de expediente","M05, M06, M11"
+D05,Vía de inicio,Sin título previo,¿Conciliar o demandar?,"Disposición del obligado, violencia, urgencia",—,"M05, M06"
+D06,Urgencia,Necesidad inmediata,¿Pedir asignación anticipada o medida de protección?,"Gastos urgentes, salud","Comprobantes, informes médicos","M07, M16"
+D07,Competencia,Antes de presentar,¿Ante qué órgano y dónde?,"Domicilios, pretensiones acumuladas",—,M04
+D08,Emplazamiento,Al demandar,¿Cómo ubicar y notificar al obligado?,"Domicilio, teléfono, correo, país",Ficha RENIEC [PV],M08
+D09,Estrategia probatoria,Al demandar o modificar,"¿Qué probar y cómo, si se desconocen los ingresos?","Empleo, actividad, bienes del obligado","Boletas, recibos, constancias",M09
+D10,Monto,"Al demandar, conciliar o modificar",¿Cuánto pedir y en qué forma?,"Gastos del alimentista, ingresos del obligado, otros alimentistas",Comprobantes,"M01, M09"
+D11,Resultado de conciliación,Tras audiencia de conciliación,"¿Qué hacer con acuerdo total, parcial, falta de acuerdo o inasistencia?",Tipo de acta,Acta,M05
+D12,Impugnación,Tras resolución notificada,¿Impugnar y en qué plazo?,"Fecha de notificación, agravio",Resolución y cargo,M10
+D13,Incumplimiento,Pago no realizado o parcial,¿Qué ejecución corresponde según el título?,"Tipo de título, periodos impagos","Título, constancias de pago",M11
+D14,Liquidación,Deuda acumulada,¿Qué periodos son cobrables y no prescritos?,"Fechas, pagos","Título, depósitos",M12
+D15,Coerción,Deuda exigible,¿Qué medida pedir?,"Empleo, bienes, viajes",Información patrimonial,M13
+D16,REDAM,Cuotas impagas,¿Se cumplen los presupuestos de inscripción?,Número de cuotas,Liquidación,M14
+D17,Vía penal,Liquidación aprobada e impaga,¿Procede pedir remisión al fiscal?,Estado del requerimiento,"Auto de requerimiento, cargo",M15
+D18,Modificación,Cambio de circunstancias,"¿Aumento, reducción, prorrateo o cambio de forma?",Cambios en necesidades o capacidad,"Título anterior, pruebas",M17
+D19,Exoneración o extinción,"Mayoría de edad, muerte, otra causal",¿Cesa la obligación y qué pasa con la deuda?,"Edad, estudios, hechos","Partida, constancias",M18
+D20,Variante especial,Detectada en D01–D04,"¿La ruta se modifica por pluralidad, subsidiarios, internacional, etc.?",Datos de la variante,Según variante,M20
+D21,Plazo crítico,Cualquier actuación con plazo,¿Cuánto queda y qué pasa si vence?,Fecha de notificación,Cargo,Entidad Plazo
+D22,Cierre,Pago o extinción,¿Qué levantar y cómo cerrar?,Estado de medidas,Constancias,M19

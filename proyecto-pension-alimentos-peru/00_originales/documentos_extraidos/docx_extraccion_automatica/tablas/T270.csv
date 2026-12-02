@@ -1,0 +1,8 @@
+Origen,Entradas,Vigentes,Dónde está el detalle
+Fase 0: H1 a H62,62 (CV-001 a CV-062),"62, algunas precisadas después","Cierre fase 0 y v0.2.1, sección 10"
+Fase 1: decisiones D27 a D32 y D36,7 (CV-063 a CV-069),7,"Fase 1, secciones 2 a 8"
+Fase 1: celdas de la matriz de títulos (D38),"10 filas, 20 celdas (CV-070 a CV-079)",10,"Fase 2, 7.3"
+"Fase 2 y consolidación: H63 a H234, más H42a, H42b y H46a",175 (CV-080 a CV-254),169; 6 retirados o reclasificados en D37,"Fase 2 y Fase 2 (continuación), por sección"
+Cambios de estado de filas de la matriz (D51),4 (CV-255 a CV-258),4,"Fase 2, 24.8"
+Correcciones y precisiones a aplicar,6 (CV-259 a CV-264),6,"Fase 2, secciones 30, 49, 54, 56, 58 y 61"
+Total,264,258,

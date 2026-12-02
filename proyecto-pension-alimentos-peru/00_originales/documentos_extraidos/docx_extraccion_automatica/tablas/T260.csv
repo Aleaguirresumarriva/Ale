@@ -1,0 +1,9 @@
+N.º,Subpestaña,Bloque,Estado
+1,Arquitectura integrada,C4,"Aprobado (D92, ajustes D95)"
+2,Registro de cambios,C1,"Aprobado (D89, ajustes D95)"
+3,"Inventario maestro de módulos, rutas y decisiones",C3,"Aprobado (D91, ajustes D95)"
+4,Matriz maestra de disposiciones y fuentes,C2,"Aprobado (D90, ajustes D95)"
+5,Controvertidos y pendientes,C5,"Aprobado (D93, ajustes D95)"
+6,Dependencias y referencias cruzadas,C6,Aprobado (D94)
+7,"Diagnóstico de vacíos, duplicidades e inconsistencias",C7,Aprobado (D95)
+8,Auditoría transversal y criterios de cierre,C8,En revisión (D96)

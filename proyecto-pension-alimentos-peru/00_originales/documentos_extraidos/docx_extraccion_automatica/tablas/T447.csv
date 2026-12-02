@@ -1,0 +1,22 @@
+Origen,Destino,Tipo,Fundamento,Estado,¿Automática?
+"R-FIL-01, 02, 04","R-JUD-01, R-AUT-01 a 03",Presupuesto,Filiación establecida,NC,No: requiere decisión de parte
+R-FIL-03,R-JUD-01,Alternativa,Ley 28457 modificada,VT,—
+R-FIL-05,R-FIL-01 a 04,Presupuesto,Paternidad registral previa,NC,No
+R-FIL-07,"R-FIL-03, R-JUD-01",Alternativa,CC art. 415,NC,—
+"R-AUT-02, 03",R-JUD-01,Alternativa o requisito,Ley 26872,NC (B03),No
+R-AUT-02 (parcial),R-JUD-01,Complemento,Por lo no acordado,NC,No
+"R-JUD-01, R-FIL-03",R-CAU-01,Incidente,CNA art. 167-A lit. f,VT (inclusión en el auto admisorio),Por investigar si se concede de oficio
+R-JUD-01,R-IMP-01,Incidente,CNA art. 178; CPC art. 556,VT,No
+R-IMP-01,R-EJE-01,Paralela,Apelación sin efecto suspensivo,VT,No: requiere pedido o impulso [NC]
+R-JUD-01,R-EJE-03,Secuencia,CNA art. 173-A: el juez ordena la liquidación tras la sentencia,VT,"Sí, por mandato legal al juez"
+R-EJE-03,R-PEN-01,Presupuesto,CPC art. 566-A,VT,"No: requiere sentencia firme, requerimiento y consentimiento expreso"
+R-PEN-01,R-PEN-02,Presupuesto,NCPP art. 446.1.d,VT,El fiscal debe solicitar el proceso inmediato; el resultado no es automático
+R-EJE-02,R-PEN-01,Presupuesto discutido,Literal «sentencia firme»,CC,No
+"R-EJE-01, 02",R-EJE-05,Presupuesto,Ley 28970,NC,No
+R-PEN-02,R-EJE-03,Retroalimentación,Imputación de pagos,CC,No
+R-VIO-01,"R-AUT-02, 03",Restricción,Ley 30364,NC,—
+R-VIO-01,R-JUD-01,Paralela,Ley 30364,NC,No
+"Título previo (T01–T05, T11)",R-MOD-01 a 05,Presupuesto,CC; CPC,NC,No
+R-MOD-01 a 06,R-EJE-01 a 05,Retroalimentación,Nuevo monto o cese,NC,No
+R-FIL-05 (fundada),R-MOD-06,Condicionada,Efecto sobre la obligación del padre registral,NC,No
+Pago,R-FIN-01 y R-PEN-04,Evento,Cumplimiento,NC,No: requiere acreditación

@@ -1,0 +1,8 @@
+ID,Hallazgo,Tratamiento propuesto
+DG-010,Los cierres de módulo llevaban un conteo acumulado de 391 VT sobre 448. La reconstrucción fila por fila da 371 VT sin reserva y 40 VT con reserva (411). La diferencia viene de cómo se contaron en cada cierre las filas con «VT texto / CC» o con versiones posteriores pendientes,La v0.2.1 usa la reconstrucción y separa las dos categorías; los conteos de las secciones de origen no se editan
+DG-011,"51 grupos de filas citan el mismo artículo (sección 3). Muchos son reverificaciones en un módulo posterior (por ejemplo, G-001 a G-013 frente a I-002 a I-043, o A-025 a A-033 frente a F-120 a F-131) y otros tratan párrafos distintos","No se borra ninguna fila. En C7 se designa la fila principal de cada grupo; hasta entonces, el conteo de 448 es de filas, no de artículos distintos"
+DG-012,El prefijo F mezcla dos materias: violencia (F-001 a F-119) y dinámica de la pensión de R6 (F-120 a F-143),Se conserva la numeración; la columna «Módulo / ruta» distingue la materia
+DG-013,"Las filas B-049 a B-051 (Fase 1, 6.1) se superponen con B-028 a B-030; B-051 ya estaba anulada. B-049 y B-050 (CPC 546 y 547) también se cruzan con F-122",Revisar en C7 si B-049 y B-050 quedan como cruce
+DG-014,"F-119, E-028 y E-029 se definieron en párrafos, no en tablas","Incorporadas a la matriz con su estado (VT, EXT, EXT)"
+DG-015,"Hay estados fuera de la lista acordada: «Ídem / CC» (B-025), «VE+» (B-027) y «NC» (C-029, C-030)",Se conservan como están; en C7 se propone normalizarlos (B-025 → VT con reserva; B-027 → VE; C-029 y C-030 → PEND)
+DG-016,"Cinco filas de la fase 0 fueron precisadas en la fase 2 (C-039, D-021, F-005, F-007 y F-014)",La precisión figura en «Observaciones»; el texto original de la fase 0 se conserva

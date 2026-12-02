@@ -1,0 +1,16 @@
+Nivel,Entidad,Para qué,Atributos clave
+Caso,Caso,Agrupa todo lo relativo a un alimentista y un obligado,"id, alimentista, obligados, representante, perspectiva del usuario, estado jurídico actual"
+Caso,Expediente,"Cada proceso o trámite real (civil, penal, conciliatorio, registral)","id, caso, procedimiento tipo, órgano, número, fecha de inicio, estado"
+Caso,Título,"Documento que crea, modifica o cuantifica la obligación","id, tipo (T01–T13), expediente de origen, fecha, firmeza, monto o porcentaje, forma, vigente desde/hasta"
+Caso,Obligación alimentaria,Contenido obligacional vigente en un periodo,"id, título, obligado, alimentista, monto, periodicidad, inicio del devengo"
+Caso,Cuota,Cada periodo exigible,"id, obligación, periodo, monto, vencimiento, estado (pendiente, pagada, parcial, prescrita)"
+Caso,Pago,Abono acreditado,"id, monto, fecha, medio, expediente donde se acredita"
+Caso,Imputación de pago,"A qué cuota, interés o reparación civil se aplica un pago","pago, destino, regla aplicada, fundamento, estado (CC por defecto)"
+Caso,Estado de exigibilidad,Situación de la obligación en un momento (ver 6.3),"id, título, estado, desde, evento que lo produjo"
+Caso,Evento procesal,Hecho fechado en un expediente,"id, expediente, tipo, fecha, documento, plazos que dispara"
+Modelo,Procedimiento tipo,Distingue el procedimiento abstracto de su instancia real (Expediente),Reemplaza a «Procedimiento» de la v0.1
+Modelo,Relación entre procedimientos,Relación tipada con fundamento,"origen, destino, tipo, fundamento, estado (VT/VE/NC/CC), ¿automática? (sí o no y por qué)"
+Modelo,Ámbito territorial,Variante por distrito judicial u órgano,"id, distrito, órgano, vigencia"
+Modelo,Referencia normativa,Registro de verificación de cada norma citada,"norma, clasificación de vigencia, fuente oficial, estado de verificación, fecha, revisor"
+Modelo,Ficha de evidencia,Soporte de todo dato operativo,campos de 3.6
+Modelo,Punto de revisión humana,Decisión o situación que obliga a derivar,"id, disparador, motivo, urgencia, destino de la derivación"

@@ -1,0 +1,17 @@
+Código,Pregunta,Bloquea,Lo ya verificado
+B01,¿Qué vía rige cada pretensión alimentaria (proceso único del CNA para menores; ¿sumarísimo del CPC para mayores?) y qué reglas incorporadas por la Ley 31464 aplican a cada una?,"M13, M23, M24",Los arts. 164-A a 178-A del CNA rigen los alimentos de menores
+B02,"¿Está vigente y cómo opera la pretensión alimentaria sin filiación del art. 415 CC (alcance, vía, relación con la Ley 28457)?","M02, rutas R-FIL-07",—
+B03,"¿La conciliación es requisito de procedibilidad o alternativa facultativa, por mecanismo (centro, DEMUNA) y por supuesto (alimentos, aumento, reducción, exoneración, violencia, mayor de edad)?","M09, M10, M13, M23",—
+B04,"¿Qué requisitos dan mérito ejecutivo a las actas de centro, de DEMUNA y de conciliación judicial?","M05, M10, M17",—
+B05,"¿Por qué vía, ante qué juez y con qué defensas se ejecuta un acta de conciliación de alimentos?","M04, M17",—
+B06,"¿Puede activarse la vía penal con base en un acta, o mediante denuncia directa sin la remisión del art. 566-A? ¿Qué forma tiene el consentimiento expreso del representante y puede retirarse?",M21,"El art. 566-A exige sentencia firme, liquidación, requerimiento y consentimiento expreso"
+B07,¿Ante quién se apela lo resuelto por el JPL? ¿Procede la casación en alimentos y en filiación especial? ¿Qué alimentos conoce el JPNL?,"M04, M16",Primera instancia de la filiación especial: JPL
+B08,¿Desde cuándo se devenga la pensión (art. 568 CPC) y cómo se integra la asignación anticipada en la liquidación?,"M13, M14, M18",La liquidación se ordena después de la sentencia (CNA art. 173-A)
+B09,"¿Cuál es el plazo de prescripción de los devengados, desde cuándo corre y si se suspende durante la minoría de edad?","M01, M18, M21",—
+B10,Asignación anticipada: ¿se concede de oficio al incluirse en el auto admisorio? ¿Con qué monto? ¿Qué pasa con lo pagado si la demanda se desestima? ¿Procede en la filiación especial?,M14,Integra el auto admisorio (CNA art. 167-A lit. f)
+B11,Ley 30364: ¿las medidas de protección pueden tener contenido económico alimentario? ¿Cómo coexisten con el proceso de alimentos? ¿Hay límites a la conciliación en contexto de violencia?,"M15, M09, M10",—
+B12,"REDAM: ¿qué títulos habilitan la inscripción, con cuántas cuotas, de oficio o a pedido?",M20,—
+B13,"¿Cómo se imputan los pagos entre devengados civiles, intereses y reparación civil penal? ¿Quién acredita el pago y en qué expediente?","M18, M21, M25",—
+B14,¿Qué efecto tiene una impugnación de paternidad fundada sobre la pensión vigente y los devengados?,"M02, M24",—
+B15,"Al cumplir 18 años el alimentista, ¿la obligación cesa sola o se requiere exoneración judicial? ¿Quién pasa a estar legitimado?","M03, M24",—
+B16,"Texto vigente del art. 561 inc. 9 (Ley 32266), del art. 564 (Ley 32006) y contenido del párrafo derogado del art. 481 CC","M01, M03, M07",Existencia y fechas de ambas leyes; derogación del tercer párrafo

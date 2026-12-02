@@ -1,0 +1,5 @@
+ID,Hallazgo,Ajuste propuesto a v0.2
+H53,"Tres normas impiden conciliar cuando hay violencia: reglamento de conciliación art. 14, TUO 30364 art. 40 y reglamento de justicia de paz art. 35.3","Añadir un control de triaje antes de cualquier ruta conciliatoria. No cambia la regla de la DEMUNA ya verificada en el bloque C, que permite conciliar alimentos si es lo más favorable"
+H54,"En el proceso por violencia, el juzgado de familia puede dictar de oficio cautelares de alimentos y una asignación económica de emergencia",Añadir una ruta de alimentos provisionales desde la protección por violencia (D13)
+H55,El juez de paz concilia alimentos por reglamento expreso,Completar la matriz de competencia con la conciliación ante juez de paz
+H56,"El reglamento de datos personales exige consentimiento escrito para datos sensibles, regula el consentimiento de adolescentes y prohíbe obtener de ellos datos económicos de su familia","Requisitos de diseño del agente: flujo de consentimiento, regla para usuarios de 14 a 17 años y bloqueo de preguntas sobre ingresos de los padres cuando quien escribe es menor"

@@ -1,0 +1,5 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R5-37,Cualquier consulta internacional,Ambas,Recorre el árbol de 47.1 empezando por el paso 0,A (orden del triaje),47.1
+R5-38,Hay riesgo y una parte vive afuera,Ambas,"Aplica 47.2; si la víctima está afuera, no da rutas de otro país",B; D (rutas extranjeras),47.2
+R5-39,La respuesta depende de un tratado VE o PEND,Ambas,Muestra el estado según 47.3 y nunca lo presenta como vía segura,C,47.3
+R5-40,El usuario ofrece datos sensibles del caso internacional,Ambas,Aplica 47.4 y no los registra ni los repite,A (regla de diseño),47.4

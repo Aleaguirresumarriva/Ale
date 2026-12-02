@@ -1,0 +1,6 @@
+Paso,Trabajo,Insumos,Salida,Punto de revisión
+1,Delimitación operativa de los ámbitos,"R.A. del CE-PJ vigentes; cuadros de competencia territorial de cada corte; órganos con competencia en alimentos, familia y filiación","Ficha por corte: territorio, órganos (JPL, juzgados de familia, salas), sedes de justicia itinerante y de paz",D25 (cortes de Lima)
+2,Módulo de competencia (M04),"Matriz de la fase 0 (bloques B, C, F y G); jurisprudencia (casaciones y plenos jurisdiccionales); R.A. de competencia","Matriz pretensión × órgano × corte; tratamiento de B01, B07, H2 y el conflicto CNA art. 96 frente a LOPJ art. 57",Revisión antes de pasar a títulos
+3,Módulo de títulos jurídicos (M05 y M17),Matriz de títulos (Q1 a Q10); bloques C y D; jurisprudencia sobre ejecución de actas,"Matriz título × requisito × vía de ejecución; tratamiento de B04, B05, B12 y B13; alertas AC-1 a AC-3",Revisión antes de pasar a filiación
+4,Módulo de filiación (M02),Bloque A; Ley 28457; reglamento de la DEMUNA,"Las seis vías a la pensión sin filiación previa, con presupuestos y efectos; tratamiento de B02 y B14",Revisión de cierre de módulos estructurales
+5,Datos operativos de los tres ámbitos,Fuentes oficiales del Poder Judicial (órganos y estadísticas publicadas),Ficha operativa por corte para los tres módulos; sin cifras inferidas,Revisión final de la fase 1

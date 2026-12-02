@@ -1,0 +1,5 @@
+Comprobación,Resultado
+Decisiones R1 a R7,"318 IDs únicos, todos con nivel y origen"
+Filas de la matriz,"472 registradas y 468 que cuentan. No cuentan F-136, F-137 y F-142, ni B-051, cuyo motivo quedó registrado en C2"
+"Referencias colgantes (decisión → fila, decisión → decisión, pendiente → decisión o fila)",0
+Registro de cambios,"CV-001 a CV-264 sin huecos ni duplicados, todos con decisión de aprobación. CV-265 a CV-293 aprobados por D95, D96, D98 y D99"

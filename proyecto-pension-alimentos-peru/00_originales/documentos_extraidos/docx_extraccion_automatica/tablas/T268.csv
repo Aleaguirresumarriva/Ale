@@ -1,0 +1,5 @@
+ID,Hallazgo,Tratamiento propuesto
+DG-022,"Varias celdas de la matriz de títulos podrían cambiar con lo verificado en R4 a R6 (T09 Q1, T11 Q3, T13 Q3/Q6/Q8/Q9, T14 Q8), pero ninguna se aprobó como cambio de celda",Quedan listadas en 4; se deciden en C7
+DG-023,"La tabla 2.1 de la fase 1 seguía diciendo «por determinar» para los alimentos de mayores de edad, aunque D30 pasó CO-3 a VT",Actualizada en la matriz v0.2.1 (sección 6)
+DG-024,"TI-4 (defensas del ejecutado) sigue en nivel D en el registro 8.1, mientras D38 puso Q6 en V para ocho títulos y H80 ordenó las defensas por tipo de título","Revisar en C7 si TI-4 pasa a C o se divide (TI-4A resuelta, TI-4B abierta)"
+DG-025,"La sección 3.2 de la v0.2 (atributos de cada mecanismo) quedó con muchas celdas «por investigar» que la fase 0, R4.5 y R6.5 respondieron en parte",La v0.2.1 resume el resultado en la sección 3; una tabla de atributos actualizada puede armarse en C7 si la necesitas

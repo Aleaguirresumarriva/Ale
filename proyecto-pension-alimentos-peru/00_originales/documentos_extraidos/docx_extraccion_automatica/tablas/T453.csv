@@ -1,0 +1,17 @@
+#,Tipo,Hallazgo en v0.1,Resolución en v0.2
+I01,Duplicación,Embargo e impedimento de salida en M07 (cautelar) y en M13 (coerción),"Antes del título en M14, después en M19; catálogo común de medidas"
+I02,Duplicación,«Tutela por violencia» en M07 y en M16,Solo en M15
+I03,Duplicación,Conciliación intraprocesal en M06.6 y en M05,Solo en M11
+I04,Duplicación,Prescripción en M01.5 y en M12.5,Regla en M01.5; aplicación en M18 por referencia
+I05,Separación,M05 reunía cinco mecanismos con efectos distintos,M08–M12
+I06,Separación,M16 mezclaba la tutela de familia con delitos,M15 y M22
+I07,Separación,M02 no distinguía las figuras filiatorias,M02.1–M02.8
+I08,Separación,M12 no distinguía la liquidación de la imputación de pagos,M18.5
+I09,Relación,"«Filiación antes de R02, R03 y R06» como presupuesto estricto",Presupuesto solo de las rutas autónomas; alternativas en 3.1
+I10,Relación,"«Liquidación aprobada antes de R18», sin los demás presupuestos",Cuatro presupuestos verificados (art. 566-A)
+I11,Relación,«Acta → REDAM y vía penal» insinuado como efecto,"Preguntas abiertas en M05 (T01–T03, Q8 y Q9)"
+I12,Relación,«M16 restringe M05» sin fundamento,Restricción con estado NC y pregunta B11
+I13,Relación,«R14 paralela con R18» sin precisar los eventos compartidos,Pagos como eventos notificados a ambos expedientes; imputación CC
+I14,Ruta sin resultado,R00 sin salida definida,R-INI-01 con tres salidas
+I15,Ruta sin resultado,"R01, R04 y R29 con resultado «[PV]»","Resultados enumerados; si la ruta no se corrobora, se elimina (R-AUT-05, R-PEN-03, R-ESP-01)"
+I16,Ruta sin resultado,Varias rutas solo con el resultado favorable,Todas incluyen resultados negativos o improcedencias

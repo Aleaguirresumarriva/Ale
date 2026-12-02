@@ -1,0 +1,13 @@
+ID,Pregunta,Capa,Situación
+PV-01a,"¿Cuál es el texto vigente de la definición de violencia económica o patrimonial, con sus modificaciones y fechas?",Texto legal,"S2, S3"
+PV-01b,¿La definición menciona expresamente alguna conducta relacionada con las obligaciones alimentarias? ¿Cuál y con qué palabras?,Texto legal,S2
+PV-01c,"¿Qué otros comportamientos relacionados con los alimentos podrían subsumirse en la definición, y con qué elementos? (por ejemplo, condicionar el pago, retener documentos o recursos, usar el impago para controlar)",Subsunción,"S1, S2"
+PV-01d,"¿Qué criterios jurisprudenciales (plenos, acuerdos plenarios, casaciones) y administrativos (protocolos, guías del MIMP, del Ministerio Público o del Poder Judicial) existen sobre la violencia económica y su relación con los alimentos?",Criterios,"S2, S3"
+PV-01e,"¿En qué supuestos no hay fundamento suficiente para afirmar violencia? (por ejemplo, el mero impago, la deuda sin otros elementos, o la imposibilidad real de pagar)",Falta de fundamento,S2
+PV-02a,"¿Qué sujetos protege la ley (mujeres e integrantes del grupo familiar), con qué vínculos y con qué requisitos (convivencia, hijos en común)?",Ámbito subjetivo,Todas
+PV-02b,"¿Qué elementos relacionales exige cada definición (por ejemplo, «por su condición de tal» o una relación de responsabilidad, confianza o poder) y cómo los define el reglamento?",Elementos,"S2, S3"
+PV-02c,"Cuando el impago afecta al hijo, ¿quién es la víctima a efectos de la ley: el hijo, la madre o el padre que lo cuida, o ambos?",Elementos,"S2, S4"
+PV-13,"¿Qué modalidades y definiciones del reglamento (por ejemplo, riesgo, vulnerabilidad, relación de poder) se aplican a la violencia económica?",Reglamento,Todas
+PV-14,"¿Qué supuestos de violencia económica o patrimonial existen sin proceso de alimentos? (control de ingresos, despojo o daño de bienes, retención de documentos)",Texto y subsunción,S3
+PV-15,"¿Qué principios y enfoques de la ley (por ejemplo, interés superior del niño, debida diligencia, intervención inmediata) orientan su interpretación?",Texto legal,Todas
+PV-16,"¿Qué dice la ley sobre la norma aplicable cuando concurre con otras leyes (CNA, Ley 30466)?",Texto legal,S4

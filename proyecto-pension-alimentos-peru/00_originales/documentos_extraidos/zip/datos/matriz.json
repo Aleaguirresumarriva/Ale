@@ -1,0 +1,7303 @@
+[
+ {
+  "id": "A-001",
+  "disp": "CC art. 361",
+  "texto": "El hijo nacido durante el matrimonio o dentro de los 300 días siguientes a su disolución tiene como padre al marido, «salvo que la madre declare expresamente lo contrario»",
+  "estado": "VT",
+  "mod": "M02.1 / R-FIL-01, R-FIL-05",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "La declaración de la madre es una variable nueva del diagnóstico (D03)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-002",
+  "disp": "CC art. 362",
+  "texto": "Se presume matrimonial, salvo que la madre declare expresamente que no es del marido",
+  "estado": "VT",
+  "mod": "M02.1 / R-FIL-05",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-003",
+  "disp": "CC art. 363",
+  "texto": "Causales del marido, incluida la prueba de ADN que descarte el vínculo; el juez desestima las presunciones si hay prueba genética",
+  "estado": "VT",
+  "mod": "M02.6 / R-FIL-05",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-004",
+  "disp": "CC art. 364",
+  "texto": "90 días desde el día siguiente del parto, o desde el regreso si el marido estuvo ausente",
+  "estado": "VT",
+  "mod": "M02.6 / R-FIL-05",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Plazo de caducidad relevante para el agente (D21)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-005",
+  "disp": "CC art. 367",
+  "texto": "Corresponde al marido; sus herederos y ascendientes, si murió antes del vencimiento",
+  "estado": "VT",
+  "mod": "M02.6 / R-FIL-05",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "La madre y el hijo no aparecen como titulares en este artículo"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-006",
+  "disp": "CC art. 386",
+  "texto": "Concebidos y nacidos fuera del matrimonio",
+  "estado": "VT",
+  "mod": "M02 / R-FIL",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-007",
+  "disp": "CC art. 387",
+  "texto": "«El reconocimiento y la sentencia declaratoria de la paternidad o la maternidad son los únicos medios de prueba de la filiación extramatrimonial»; obligan a asentar una nueva partida",
+  "estado": "VT",
+  "mod": "M02 / R-FIL-01 a 04",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Fundamenta D03"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-008",
+  "disp": "CC arts. 388 y 390",
+  "texto": "Por el padre y la madre conjuntamente o por uno; en el registro de nacimientos, en escritura pública o en testamento",
+  "estado": "VT",
+  "mod": "M02.2 / R-FIL-01",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigentes"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-009",
+  "disp": "CC art. 395",
+  "texto": "«El reconocimiento no admite modalidad y es irrevocable»",
+  "estado": "VT",
+  "mod": "M02.2 / R-FIL-01",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-010",
+  "disp": "CC art. 396",
+  "texto": "Procede cuando la madre declara expresamente que no es del marido (en la inscripción o después, si ella identificó al progenitor), o cuando el marido lo negó con sentencia favorable",
+  "estado": "VT",
+  "mod": "M02.2, M02.7 / R-FIL-01, R-FIL-05",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Desde 2018 ya no exige siempre la negación judicial previa"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-011",
+  "disp": "CC arts. 399 y 400",
+  "texto": "Pueden negarlo el progenitor que no intervino, el hijo, sus descendientes y quien tenga interés legítimo; plazo de 90 días desde que se conoció el acto",
+  "estado": "VT",
+  "mod": "M02.7 / R-FIL-06",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigentes",
+   "Vía para la inscripción controvertida"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-012",
+  "disp": "CC art. 402",
+  "texto": "Seis supuestos. Inc. 6: vínculo acreditado por ADN u otra prueba de igual certeza; ante la negativa a la prueba tras doble apercibimiento, el juez evalúa y declara «la paternidad o al hijo como alimentista, correspondiéndole los derechos contemplados en el Artículo 415»; no aplica al hijo de mujer casada cuyo marido no negó la paternidad",
+  "estado": "VT",
+  "mod": "M02.3, M02.8 / R-FIL-02 a 04, R-FIL-07",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Conecta expresamente la filiación con la vía del hijo alimentista"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-013",
+  "disp": "CC art. 404",
+  "texto": "Derogado por el D. Leg. 1377 (1.ª disp. compl. derogatoria, 2018)",
+  "estado": "VT",
+  "mod": "M02.7",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Derogado",
+   "Elimina una barrera para R-FIL-02 a 04"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-014",
+  "disp": "CC arts. 406, 407 y 408",
+  "texto": "Se dirige contra el padre o sus herederos; corresponde al hijo, pero «la madre, aunque sea menor de edad, puede ejercerla en nombre del hijo, durante la minoría de éste»; juez del domicilio del demandado o del demandante",
+  "estado": "VT",
+  "mod": "M02.3, M03 / R-FIL-02 a 04",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigentes",
+   "Coherente con el CPC art. 561 inc. 2"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-015",
+  "disp": "CC art. 412",
+  "texto": "Los mismos que el reconocimiento; «En ningún caso confiere al padre o a la madre derecho alimentario ni sucesorio»",
+  "estado": "VT",
+  "mod": "M02 / R-FIL-02 a 04",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Efecto asimétrico relevante para la perspectiva del obligado"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-016",
+  "disp": "CC art. 413",
+  "texto": "Admite pruebas genéticas; si hay varios demandados (art. 402 inc. 4), la obligación alimentaria es solidaria entre quienes se nieguen a la prueba",
+  "estado": "VT",
+  "mod": "M02.5 / R-FIL-04",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-017",
+  "disp": "CC art. 414",
+  "texto": "En los casos del art. 402 o si el padre reconoció: alimentos durante los 60 días anteriores y los 60 posteriores al parto, y gastos del embarazo y del parto; acción personal, antes del nacimiento o dentro del año siguiente; contra el padre o sus herederos",
+  "estado": "VT",
+  "mod": "M26.4 / R-FIL-08",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Plazo de caducidad para el agente; la titular es la madre, no el hijo"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-018",
+  "disp": "CC art. 415",
+  "texto": "Fuera de los casos del art. 402, el hijo extramatrimonial puede reclamar pensión hasta los 18 años a quien tuvo relaciones con la madre en la época de la concepción; continúa si hay incapacidad física o mental; el demandado puede pedir prueba genética y, si es negativa, queda exento; también puede pedir después el cese ante el mismo juzgado",
+  "estado": "VT texto / CC aplicación",
+  "mod": "M02.8 / R-FIL-07",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Confirma que la filiación no es presupuesto universal. CC: relación práctica con la Ley 28457 y vía procesal (B02)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "A-019",
+  "disp": "CC art. 417",
+  "texto": "Personal; se ejerce por el representante legal; contra el presunto padre o sus herederos, que no pagan más de lo que el hijo habría recibido como heredero",
+  "estado": "VT",
+  "mod": "M02.8, M03 / R-FIL-07",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-020",
+  "disp": "CC art. 480",
+  "texto": "La obligación del art. 415 no se extiende a descendientes ni ascendientes de la línea paterna",
+  "estado": "VT",
+  "mod": "M26.3 / R-FIL-07, R-JUD-04",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Excluye a los abuelos paternos como obligados subsidiarios en esta vía"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-021",
+  "disp": "CC art. 472",
+  "texto": "Sustento, habitación, vestido, educación, instrucción y capacitación para el trabajo, asistencia médica y psicológica, recreación; también los gastos del embarazo desde la concepción hasta el posparto",
+  "estado": "VT",
+  "mod": "M01.1 / Todas",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-022",
+  "disp": "CC art. 473",
+  "texto": "Solo si no puede atender su subsistencia por incapacidad física o mental comprobada; si la causa es su inmoralidad, solo lo estrictamente necesario",
+  "estado": "VT",
+  "mod": "M24, M03.4 / R-JUD-02",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Se complementa con el art. 424 (estudios)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-023",
+  "disp": "CC art. 424",
+  "texto": "Subsiste la obligación con hijos solteros mayores que siguen con éxito estudios de una profesión u oficio «hasta los 28 años de edad», y con los que no pueden subsistir por incapacidad comprobada",
+  "estado": "VT",
+  "mod": "M24.2 / R-JUD-02, R-MOD-05",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-024",
+  "disp": "CC arts. 474, 475 y 476",
+  "texto": "Se deben alimentos cónyuges, ascendientes y descendientes, y hermanos; orden: cónyuge, descendientes, ascendientes, hermanos",
+  "estado": "VT",
+  "mod": "M01.3, M26.2 / R-JUD-04",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigentes",
+   "Para menores rige con preferencia el CNA art. 93 (A-039): relación de especialidad a registrar"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-025",
+  "disp": "CC art. 477",
+  "texto": "Si hay dos o más obligados, se divide en proporción a sus posibilidades; en urgencia, el juez puede obligar a uno solo, con derecho a repetir",
+  "estado": "VT",
+  "mod": "M23.3 / R-MOD-03",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-026",
+  "disp": "CC arts. 478 y 479",
+  "texto": "Los parientes antes que el cónyuge sin capacidad; entre ascendientes y descendientes la obligación pasa al siguiente por pobreza del obligado",
+  "estado": "VT",
+  "mod": "M26.3 / R-JUD-04",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigentes"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-027",
+  "disp": "CC art. 481",
+  "texto": "Proporción entre las necesidades del alimentista y las posibilidades del obligado, atendiendo a sus circunstancias y obligaciones; el trabajo doméstico no remunerado de uno de los obligados cuenta como aporte económico",
+  "estado": "VT",
+  "mod": "M01.2 / R-JUD-01, R-MOD",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Ya no rige la regla de «no investigar rigurosamente» los ingresos (B-021)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-028",
+  "disp": "CC art. 482",
+  "texto": "La pensión se incrementa o reduce según cambien necesidades y posibilidades; si se fijó en porcentaje de remuneraciones, el reajuste es automático, sin nuevo juicio",
+  "estado": "VT",
+  "mod": "M23.1, M23.2 / R-MOD-01, R-MOD-02",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "La pensión porcentual no requiere R-MOD para seguir las remuneraciones"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-029",
+  "disp": "CC art. 483",
+  "texto": "El obligado puede pedir exoneración si sus ingresos bajan al punto de poner en peligro su subsistencia o si desaparece la necesidad. La pensión judicial a hijos menores «deja de regir al llegar aquéllos a la mayoría de edad», pero el hijo puede pedir que continúe si subsiste la necesidad por incapacidad comprobada o si estudia con éxito",
+  "estado": "VT texto / CC",
+  "mod": "M24.1 / R-MOD-05, R-MOD-06",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: si el cese es automático o requiere resolución, y quién debe actuar (B15)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "A-030",
+  "disp": "CC art. 484",
+  "texto": "El obligado puede pedir prestar los alimentos de otra forma por motivos especiales",
+  "estado": "VT",
+  "mod": "M23.4 / R-MOD-04",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-031",
+  "disp": "CC art. 485",
+  "texto": "Solo lo estrictamente necesario si es indigno de suceder o desheredable",
+  "estado": "VT",
+  "mod": "M01.4",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-032",
+  "disp": "CC art. 486",
+  "texto": "Se extingue por muerte del obligado o del alimentista, sin perjuicio del art. 728; los herederos del alimentista pagan los gastos funerarios",
+  "estado": "VT",
+  "mod": "M24.3 / R-MOD-06",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "La suerte de los devengados no está en el texto (M24.6)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-033",
+  "disp": "CC art. 487",
+  "texto": "«El derecho de pedir alimentos es intrasmisible, irrenunciable, intransigible e incompensable»",
+  "estado": "VT texto / CC",
+  "mod": "M01.1, M08 / R-AUT-01",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: tensión con la hipótesis H10 (transacción extrajudicial como título, CPC art. 688 inc. 8) y con los acuerdos sobre devengados"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "A-034",
+  "disp": "CC art. 423",
+  "texto": "Incluye proveer al sostenimiento y educación de los hijos (inc. 1) y representarlos en los actos de la vida civil (inc. 6)",
+  "estado": "VT",
+  "mod": "M01, M03",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-035",
+  "disp": "CC art. 2001 inc. 5",
+  "texto": "«A los quince años, la acción que proviene de pensión alimenticia»",
+  "estado": "VT texto / CC",
+  "mod": "M01.5, M18 / R-EJE-03",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: cómputo para cada cuota devengada y transitoriedad para cuotas anteriores a 2014 (B09)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "A-036",
+  "disp": "CC art. 1994 inc. 4",
+  "texto": "Se suspende «entre los menores y sus padres o tutores durante la patria potestad o la tutela»",
+  "estado": "VT texto / CC",
+  "mod": "M01.5 / R-EJE-03",
+  "orig": [
+   "Fase 0 §8.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: si alcanza a la deuda del progenitor obligado que no ejerce la tenencia (B09)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "A-037",
+  "disp": "CNA art. 74",
+  "texto": "Incluye proveer al sostenimiento y la educación (lit. b) y representar a los hijos (lit. f)",
+  "estado": "VT",
+  "mod": "M01, M03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-038",
+  "disp": "CNA art. 92",
+  "texto": "Lo necesario para sustento, habitación, vestido, educación, instrucción y capacitación para el trabajo, asistencia médica y psicológica y recreación; también los gastos del embarazo desde la concepción hasta el posparto",
+  "estado": "VT",
+  "mod": "M01.1 / Todas",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Coincide con el CC art. 472"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-039",
+  "disp": "CNA art. 93",
+  "texto": "Los padres. «Por ausencia de los padres o desconocimiento de su paradero»: 1) hermanos mayores de edad; 2) abuelos; 3) parientes colaterales hasta el tercer grado; 4) otros responsables del niño o adolescente",
+  "estado": "VT",
+  "mod": "M26.3 / R-JUD-04",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Presupuesto de los subsidiarios: ausencia o paradero desconocido de los padres"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-040",
+  "disp": "CNA art. 94",
+  "texto": "La obligación de los padres continúa aunque se suspenda o pierda la patria potestad",
+  "estado": "VT",
+  "mod": "M01",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-041",
+  "disp": "CNA art. 95",
+  "texto": "Prorrateo entre obligados si están materialmente impedidos de cumplir individualmente; pueden acordarlo por conciliación convocada por el responsable, que se somete a aprobación del juez; los acreedores pueden iniciarlo si la pensión es inejecutable",
+  "estado": "VT",
+  "mod": "M23.3, M09 / R-MOD-03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Mecanismo autocompositivo con aprobación judicial: nuevo nodo en M12"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-042",
+  "disp": "CNA art. 96 (texto íntegro)",
+  "texto": "JPL competente para fijación, aumento, reducción, extinción o prorrateo «sin perjuicio de la cuantía de la pensión, la edad o la prueba sobre el vínculo familiar, salvo que la pretensión alimentaria se proponga accesoriamente a otras pretensiones». Juez de paz, a elección del demandante, si el entroncamiento es indubitable; si no lo es, puede promover una conciliación si ambas partes se allanan. Segundo grado: juez de familia para lo resuelto por el JPL; JPL para lo resuelto por el juez de paz",
+  "estado": "VT",
+  "mod": "M04 / R-JUD-01, R-JUD-03, R-MOD",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Precisa B-001: la competencia del JPL cede cuando los alimentos son accesorios a otra pretensión"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-043",
+  "disp": "CNA art. 97",
+  "texto": "El demandado por alimentos no puede iniciar después un proceso de tenencia, salvo causa justificada",
+  "estado": "VT",
+  "mod": "M26",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Consecuencia relevante para el obligado"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-044",
+  "disp": "CNA art. 9",
+  "texto": "Derecho a expresar su opinión libremente, sin discriminación, y a que se tenga en cuenta según su edad y madurez",
+  "estado": "VT",
+  "mod": "M03.3 / Todas las judiciales",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Prioridad P2"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-045",
+  "disp": "Ley 28457, art. 1",
+  "texto": "Ante el JPL; puede acumularse como pretensión accesoria la fijación de pensión «de conformidad con lo establecido en el último párrafo del artículo 85 del Código Procesal Civil»; 10 días para oponerse y absolver los alimentos conforme al CPC art. 565; sin oposición, el juzgado declara la paternidad y sentencia los alimentos",
+  "estado": "VT texto / CC",
+  "mod": "M02.4, M02.5 / R-FIL-03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: el «último párrafo del art. 85» cambió con la Ley 30293 (hoy remite al juez de mayor grado si las pretensiones son de jueces distintos): remisión desfasada"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "A-046",
+  "disp": "Ley 28457, art. 2",
+  "texto": "La oposición no genera declaración si el emplazado se obliga a la prueba; audiencia única en 10 días, con toma de muestras (padre, madre e hijo; o, si el padre no tiene domicilio conocido, es inubicable o murió, sus padres u otros hijos); el demandado paga el laboratorio acreditado en la audiencia; si no paga, se reprograma en 10 días y, vencido el plazo, se declara la paternidad; el demandante puede asumir el costo",
+  "estado": "VT",
+  "mod": "M02.4, M02.5 / R-FIL-02, R-FIL-03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Variante «padre inubicable o fallecido» verificada"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-047",
+  "disp": "Ley 28457, art. 2-A",
+  "texto": "El demandado puede allanarse desde la notificación hasta antes de la prueba de ADN",
+  "estado": "VT",
+  "mod": "M02.4 / R-FIL-02, R-FIL-03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-048",
+  "disp": "Ley 28457, art. 3",
+  "texto": "Con ADN negativo: oposición fundada, alimentos infundados, costas y costos al demandante",
+  "estado": "VT",
+  "mod": "M02.4 / R-FIL-03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Resultado negativo de la ruta"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-049",
+  "disp": "Ley 28457, art. 4",
+  "texto": "Con ADN positivo: se declara la paternidad y, en la misma resolución, se sentencian los alimentos con costas y costos",
+  "estado": "VT",
+  "mod": "M02.4 / R-FIL-03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-050",
+  "disp": "Ley 28457, art. 5",
+  "texto": "La declaración de paternidad, la resolución que ampara la oposición o el fallo de alimentos son apelables en 3 días; vista de la causa en 10 días y sentencia en no más de 10",
+  "estado": "VT",
+  "mod": "M16.1 / R-IMP-01 (variante filiación)",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El órgano superior no se nombra en el texto (CNA art. 96 y LOPJ art. 57: juez de familia)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-051",
+  "disp": "Ley 28457, art. 6",
+  "texto": "Si el demandante pagó la prueba y el resultado es positivo, el demandado le reintegra el costo",
+  "estado": "VT",
+  "mod": "M02.5 / R-FIL-03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-052",
+  "disp": "Ley 28457, disposiciones complementarias",
+  "texto": "1.ª modificó el art. 402 inc. 6 (luego cambiado por el D. Leg. 1377); 2.ª modificó la LOPJ; 4.ª: los procesos en trámite se adecúan; 5.ª: el demandante está exonerado de tasas judiciales",
+  "estado": "VT",
+  "mod": "M02.4, M04, M13.2 / R-FIL-02, R-FIL-03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigentes",
+   "Exoneración de tasas sin el tope de 20 URP del CPC art. 562"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-053",
+  "disp": "Ley 30466, arts. 1 a 5",
+  "texto": "Es derecho, principio y norma de procedimiento; ocho garantías procesales, entre ellas la opinión del niño, la percepción del tiempo y la representación letrada; deber de fundamentar las decisiones",
+  "estado": "VT",
+  "mod": "Transversal / Todas",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-054",
+  "disp": "D.S. 002-2018-MIMP (reglamento de la Ley 30466), art. 26",
+  "texto": "26.1: el niño debe ser informado y oído; si su opinión choca con la del representante, otra fórmula de representación. 26.7: «necesita representación procesal ... mediante un/a abogado/a» y, si hace falta, curador procesal. 26.8: los jueces especializados pueden flexibilizar la iniciativa de parte, la congruencia, la preclusión y la acumulación de pretensiones",
+  "estado": "VT texto / CC",
+  "mod": "M03, M13 / Todas las judiciales",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: el 26.7 frente al CNA art. 164 (no se exige abogado en alimentos); el 26.8 da base normativa a decisiones de oficio que el agente no puede anticipar"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "A-055",
+  "disp": "Directivas 007-2020-CE-PJ (proceso simplificado y virtual de pensión de alimentos) y 010-2020-CE-PJ (proceso único simplificado y virtual)",
+  "texto": "Solo títulos (concordancias del SPIJ a la Ley 30466)",
+  "estado": "VE",
+  "mod": "M13, M27 / R-JUD-01",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigencia NC",
+   "Pedir el texto para la capa operativa; no fijan reglas de efectos"
+  ],
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "A-056",
+  "disp": "CPC art. 85",
+  "texto": "Requisitos: mismo juez, no contrarias, misma vía; excepciones del Código y de leyes especiales; si las vías difieren, rige la más larga; si los jueces difieren, el de mayor grado",
+  "estado": "VT texto / CC",
+  "mod": "M02.5, M04.4 / R-FIL-03, R-JUD-03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC con A-045 y con el CNA art. 96"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "A-057",
+  "disp": "CPC art. 483",
+  "texto": "Salvo decisión judicial firme, «deben acumularse» a la separación o divorcio las pretensiones de alimentos, tenencia y otras; no rigen los incs. 1 y 3 del art. 85; las accesorias ya decididas pueden acumularse proponiendo su variación",
+  "estado": "VT",
+  "mod": "M04.4 / R-JUD-03",
+  "orig": [
+   "Fase 0 §8.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "La acumulación es obligatoria si se demanda separación o divorcio y no hay decisión firme sobre alimentos"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-058",
+  "disp": "CC 1236 (Ley 26598, 1996)",
+  "texto": "",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §8.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-059",
+  "disp": "CC 1242, 1244, 1245 y 1246",
+  "texto": "",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §8.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-060",
+  "disp": "CC 1333 y 1334 (mora)",
+  "texto": "",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §8.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "A-061",
+  "disp": "CC 1220 y 1221",
+  "texto": "",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §9.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-001",
+  "disp": "CNA (Ley 27337), Art. 96",
+  "texto": "El juez de paz letrado conoce los procesos de fijación, aumento, reducción, extinción o prorrateo; el juez de paz puede conocer opcionalmente si el parentesco está indubitablemente acreditado; el juez de familia conoce en segunda instancia",
+  "estado": "VT",
+  "mod": "M04 / R-JUD-01, R-MOD-01 a 05",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente al 29/05/2026",
+   "Concurre con B-002, B-025 y B-029: CC sobre cuándo conoce el juez de familia en primera instancia"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-002",
+  "disp": "CNA, Art. 160",
+  "texto": "«Corresponde al Juez especializado el conocimiento de los procesos siguientes»: entre ellos, alimentos",
+  "estado": "VT texto / CC alcance",
+  "mod": "M04 / R-JUD-03",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente al 29/05/2026",
+   "La relación con B-001 no se resuelve con la sola lectura"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "B-003",
+  "disp": "CNA, Art. 161",
+  "texto": "El juez especializado aplica el proceso único y, supletoriamente, el CPC; no enumera expresamente qué procesos siguen esa vía",
+  "estado": "VT texto / CC alcance",
+  "mod": "M13 / R-JUD-01, R-JUD-02",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente al 29/05/2026",
+   "Insumo de B01; concurre con CPC art. 546 inc. 1 (B-028)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "B-004",
+  "disp": "CNA, Art. 164",
+  "texto": "Requisitos y anexos de los arts. 424 y 425 CPC; «No es exigible el concurso de abogados para los casos de alimentos»",
+  "estado": "VT",
+  "mod": "M13.2 / R-JUD-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente; modificación publicada el 04/05/2022"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-005",
+  "disp": "CNA, Art. 164-A",
+  "texto": "Por escrito, en mesa de partes física o electrónica, o en formularios; omitir los datos laborales del demandado no causa inadmisibilidad; correo y celular, facultativos",
+  "estado": "VT",
+  "mod": "M13.2 / R-JUD-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente desde 2022",
+   "Los formularios del PJ son práctica institucional (M27)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-006",
+  "disp": "CNA, Art. 165",
+  "texto": "Si el defecto es subsanable, se admite la demanda y se otorga plazo que no exceda la fecha de la audiencia; sin partida, el juez puede pedirla a RENIEC o a la municipalidad. **No regula la asignación anticipada**",
+  "estado": "VT",
+  "mod": "M13.3 / R-JUD-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente desde 2022",
+   "El art. 165 no regula la asignación anticipada"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-007",
+  "disp": "CNA, Art. 167-A",
+  "texto": "a) subsanación; b) apercibimiento de rebeldía si se incumple el art. 565 CPC; c) audiencia única en no más de 10 días de notificada la demanda; d) prueba de oficio; e) informe del empleador; f) «la medida cautelar de asignación anticipada de alimentos a favor del niño o adolescente alimentista» (CPC art. 675); g) otras medidas, incluido el defensor público",
+  "estado": "VT texto / CC sobre su articulación con el CPC art. 675",
+  "mod": "M13.4, M14.1 / R-JUD-01, R-CAU-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente desde 2022",
+   "Ver punto 8.2"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "B-008",
+  "disp": "CNA, Art. 168",
+  "texto": "Plazo perentorio de 5 días; no se admite la contestación si se incumple el art. 167-A lit. b; en alimentos la demanda no se pone en conocimiento del fiscal, salvo que él haya promovido la acción",
+  "estado": "VT",
+  "mod": "M13.5, M03.5 / R-JUD-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente desde 2022",
+   "Requisito crítico para el obligado; remite al CPC art. 565 (B-033)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-009",
+  "disp": "CNA, Art. 170-A",
+  "texto": "Presencial o virtual; si nadie concurre y hay prueba suficiente, el juez sentencia; si no concurre el demandado, sentencia en el acto; una reprogramación de hasta 10 días",
+  "estado": "VT",
+  "mod": "M13.6 / R-JUD-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente desde 2022",
+   "Eventos de inconcurrencia para el BPMN"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-010",
+  "disp": "CNA, Art. 173-A",
+  "texto": "Sentencia oral; en duda sobre la capacidad económica, principio pro alimentado; el juez ordena la liquidación de devengados; apelación oral en la audiencia, con 3 días para exponer agravios",
+  "estado": "VT",
+  "mod": "M13.7, M16.1, M18.1 / R-JUD-01, R-IMP-01, R-EJE-03",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente desde 2022",
+   "Apelación oral (173-A) frente a escrita (178): CC sobre cómo se articulan"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-011",
+  "disp": "CNA, Art. 178",
+  "texto": "La inadmisibilidad, la improcedencia y la sentencia son apelables con efecto suspensivo dentro de los 3 días de notificadas; «En el proceso de alimentos, la sentencia es apelable sin efecto suspensivo»",
+  "estado": "VT",
+  "mod": "M16.1, M17.2 / R-IMP-01, R-EJE-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente desde 2022",
+   "Funda el estado «exigible no firme», junto con el CPC art. 566"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-012",
+  "disp": "CNA, Art. 178-A",
+  "texto": "El órgano de apelación expide sentencia en el acto de la vista de la causa",
+  "estado": "VT",
+  "mod": "M16.1 / R-IMP-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente desde 2022"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-013",
+  "disp": "CNA, Art. 182",
+  "texto": "Supletoriamente rigen el CC y el CPC",
+  "estado": "VT",
+  "mod": "M13 / Todas las judiciales",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente al 29/05/2026"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-014",
+  "disp": "CPC, Art. 555",
+  "texto": "El juez resuelve excepciones, fija puntos controvertidos y admite pruebas; sentencia oral, con la sentencia escrita íntegra en 5 días",
+  "estado": "VT",
+  "mod": "M13 / R-JUD-02",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente; sin modificaciones posteriores a 2022 en el SPIJ"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-015",
+  "disp": "CPC, Art. 556",
+  "texto": "Regla general con efecto suspensivo en 3 días; «Se exceptúa de esta regla a la sentencia en el proceso de alimentos, la cual es apelable sin efecto suspensivo»",
+  "estado": "VT",
+  "mod": "M16.1 / R-IMP-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Ídem"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-016",
+  "disp": "CPC, Art. 558",
+  "texto": "Remite a los arts. 376 (con efecto suspensivo) y 377 (sin efecto suspensivo)",
+  "estado": "VT",
+  "mod": "M16.1 / R-IMP-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Ídem"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-017",
+  "disp": "CPC, Art. 561",
+  "texto": "Representan: 1) apoderado del demandante capaz; 2) «El padre o la madre del menor alimentista, aunque ellos mismos sean menores de edad»; 3) tutor; 4) curador; 5) defensores de menores del CNA; 6) MP «en su caso»; 7) directores de establecimientos de menores; 8) los demás que señale la ley; 9) «Los abuelos, los tíos o hermanos mayores que tienen la responsabilidad del cuidado del menor alimentista, en ausencia del padre o la madre que ejerce la tenencia»",
+  "estado": "VT",
+  "mod": "M03 / Todas las de inicio",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Publicada el 22/03/2025; sin cláusula de vigencia (rige la regla general)",
+   "Ver punto 8.1"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-018",
+  "disp": "CPC, Art. 564",
+  "texto": "El juez accede de oficio y en línea a la planilla electrónica del MTPE o a SUNAT; también a SBS, SUNARP y RENIEC (otros hijos menores); la resolución que ordena el acceso es inimpugnable; en otros casos, información en 7 días hábiles bajo apercibimiento; copias al MP si hay incumplimiento o falsedad",
+  "estado": "VT",
+  "mod": "M07.2 / R-JUD-01, R-MOD",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Publicada el 24/04/2024; entró en vigor a los 30 días hábiles",
+   "Complementa el CNA art. 167-A lit. e; el art. 565 remite a un «segundo párrafo» del 564 que cambió de contenido (ver B-033)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-019",
+  "disp": "Ley 32006, 1.ª y 2.ª disposiciones complementarias finales",
+  "texto": "Autoriza a las entidades a implementar el acceso en línea; el PJ debe asegurar el uso adecuado de la información",
+  "estado": "VT",
+  "mod": "M07.2, M27",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Su implementación real es dato operativo"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-020",
+  "disp": "Ley 32006, 3.ª disposición complementaria final",
+  "texto": "«La presente ley entra en vigor a los 30 días hábiles de su publicación»; los procesos en trámite se adecúan en el estado en que se encuentren",
+  "estado": "VT",
+  "mod": "M28.2",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Regla de entrada en vigor diferida, ya cumplida",
+   "Regla transitoria expresa"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-021",
+  "disp": "Ley 32006, Disposición complementaria derogatoria única",
+  "texto": "Deroga el tercer párrafo del art. 481 del CC",
+  "estado": "VT",
+  "mod": "M01.2",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Derogación vigente. El párrafo derogado (introducido por la Ley 30550, 2017) decía: «No es necesario investigar rigurosamente el monto de los ingresos del que debe prestar los alimentos». Sigue vigente el párrafo sobre el trabajo doméstico no remunerado como aporte económico",
+   "Pasa al bloque A como criterio de cuantificación"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-022",
+  "disp": "CPC, Art. 566-A",
+  "texto": "Si el obligado, notificado para la ejecución de sentencia firme, no paga, el juez, de oficio y bajo responsabilidad, previa liquidación, requerimiento y «consentimiento expreso» del representante procesal del menor, remite copias certificadas al fiscal provincial penal de turno, conforme al NCPP art. 446.1.d",
+  "estado": "VT",
+  "mod": "M21 (E01–E04) / R-PEN-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Publicada el 18/12/2023; sin disposiciones transitorias",
+   "Ver punto 8.3"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-023",
+  "disp": "NCPP, Art. 446.1.d (conexo; bloque E)",
+  "texto": "El fiscal «debe solicitar» la incoación del proceso inmediato, bajo responsabilidad, al recibir las copias del juez",
+  "estado": "VT (cerrada en 11.1)",
+  "mod": "M21 (E05) / R-PEN-02",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Ídem",
+   "Cerrada en 11.1: el 446.1.d sigue con el texto de la Ley 31960; el D. Leg. 1735 (12/02/2026) modificó otros literales del 446"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-024",
+  "disp": "LOPJ (TUO, D.S. 017-93-JUS), Art. 57",
+  "texto": "Conoce las acciones relativas al derecho alimentario y el ofrecimiento de pago y consignación de alimentos; filiación extramatrimonial del art. 402.6 CC; «Las sentencias de los Juzgados de Paz Letrados son apelables ante los Juzgados de Familia»",
+  "estado": "VT al corte (SPIJ-LOPJ) / CC con el CNA art. 96 (ver 9.0)",
+  "mod": "M04 / R-JUD-01, R-FIL-02, R-FIL-03, R-IMP-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente al corte (SPIJ)",
+   "Requiere la LOPJ del SPIJ"
+  ],
+  "nota_auditoria": " | Texto corregido o completado en el paso 3 de la auditoría (CV-289); ver Auditoría y cierre §10.3",
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "B-025",
+  "disp": "LOPJ, Art. 53",
+  "texto": "Conoce las pretensiones sobre el derecho alimentario del CC (Libro III, Sección IV, Título I, Capítulo I) y las relativas a la sociedad paterno-filial, incluida la filiación del art. 402.6",
+  "estado": "Ídem / CC sobre la concurrencia con B-024",
+  "mod": "M04 / R-JUD-03, R-FIL-04",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Vigente al corte (SPIJ)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "B-026",
+  "disp": "LOPJ, Art. 65",
+  "texto": "Sin texto; la LOPJ remite a la ley especial (art. 61)",
+  "estado": "VT (derogación)",
+  "mod": "M04.5 / Variante de justicia de paz de R-JUD-01",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Derogado",
+   "La Ley 29824 se verifica en el bloque F"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-027",
+  "disp": "Ley 31968, Arts. 1, 4, 8.2, 11 y disposiciones complementarias",
+  "texto": "Comprende alimentos, filiación extramatrimonial y ejecución de actas de conciliación extrajudicial sobre alimentos; la prestan jueces de paz letrados y especializados o mixtos; competencia según el CPC; no fija un procedimiento propio para ejecutar actas",
+  "estado": "VE+ (objeto y artículos clave leídos; reglamento NC)",
+  "mod": "M04, M27 / R-JUD-01, R-FIL-03, R-EJE-02",
+  "orig": [
+   "Fase 0 §3.1-a",
+   "Fase 0 §3.1-b"
+  ],
+  "obs": [
+   "Vigencia: Publicada el 29/12/2023; reglamento previsto en 60 días (no verificado)",
+   "No permite inferir el mérito ejecutivo de las actas"
+  ],
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "B-028",
+  "disp": "CPC art. 546",
+  "texto": "Se tramitan en sumarísimo, entre otros: «1. Alimentos»",
+  "estado": "VT",
+  "mod": "M13.1 / R-JUD-02",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Concurre con el proceso único del CNA (B-003): CC sobre qué vía rige a menores (B01)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-029",
+  "disp": "CPC art. 547",
+  "texto": "«Los Jueces de Paz Letrados conocen los asuntos referidos en el inciso 1) del artículo 546»",
+  "estado": "VT",
+  "mod": "M04 / R-JUD-01, R-JUD-02",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente (texto de la Ley 29887)",
+   "Versiones anteriores exigían prueba indubitable del vínculo y que no hubiera acumulación; el texto vigente no lo exige, a diferencia del CNA art. 96 y del CPC art. 675"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-030",
+  "disp": "CPC art. 560",
+  "texto": "Juez del domicilio del demandado o del demandante, a elección de este; se rechaza de plano todo cuestionamiento territorial",
+  "estado": "VT",
+  "mod": "M04.3 / R-JUD-01, R-JUD-02",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Decisión de parte (D07)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-031",
+  "disp": "CPC art. 562",
+  "texto": "El demandante está exonerado de tasas judiciales si la pensión demandada no excede de 20 URP",
+  "estado": "VT",
+  "mod": "M13.2, M27 / R-JUD-01",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Corrige la v0.1, que no fijaba el límite"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-032",
+  "disp": "CPC art. 563",
+  "texto": "A pedido de parte y con vínculo familiar indubitable, el juez puede prohibir al demandado salir del país mientras no esté garantizada la asignación anticipada o la pensión, aunque se esté cumpliendo",
+  "estado": "VT",
+  "mod": "M14.3, M19 / R-CAU-02, R-EJE-04",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Es a pedido de parte, no de oficio"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-033",
+  "disp": "CPC art. 565",
+  "texto": "El juez no admite la contestación si el demandado no acompaña su última declaración jurada del impuesto a la renta o, si no está obligado, una certificación jurada de ingresos con firma legalizada; «En este caso es de aplicación el segundo párrafo del Artículo 564»",
+  "estado": "VT texto / CC",
+  "mod": "M13.5 / R-JUD-01",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "La remisión al «segundo párrafo del 564» quedó desfasada tras la Ley 32006 (hoy ese párrafo trata del acceso a la SBS): CC"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "B-034",
+  "disp": "CPC art. 565-A",
+  "texto": "Para admitir la demanda de reducción, variación, prorrateo o exoneración, el obligado debe acreditar que está al día en el pago",
+  "estado": "VT",
+  "mod": "M23.5 / R-MOD-02, R-MOD-03, R-MOD-05",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Requisito crítico para el obligado. No menciona el aumento ni el cambio de forma"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-035",
+  "disp": "CPC art. 566",
+  "texto": "La pensión se paga por periodo adelantado y se ejecuta aunque haya apelación (cuaderno separado); con sentencia firme, el juez ordena abrir una cuenta de ahorros exclusiva; los reclamos se resuelven con el informe de la entidad; donde no hay entidades, pago en efectivo con acta",
+  "estado": "VT",
+  "mod": "M17.2, M17.3 / R-EJE-01",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Confirma el estado «exigible no firme»"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-036",
+  "disp": "CPC art. 567",
+  "texto": "«La pensión alimenticia genera intereses»; el juez actualiza el monto a su valor real (CC art. 1236), incluso con proceso sentenciado",
+  "estado": "VT",
+  "mod": "M18.4 / R-EJE-03",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-037",
+  "disp": "CPC art. 568",
+  "texto": "Concluido el proceso, sobre la propuesta de las partes, el secretario liquida las pensiones devengadas «y de los intereses computados a partir del día siguiente de la notificación de la demanda», considerando el cuaderno de asignación anticipada; traslado al obligado por 3 días; el auto es apelable sin efecto suspensivo; las pensiones posteriores se pagan por adelantado",
+  "estado": "VT texto / CC",
+  "mod": "M18.1–18.3 / R-EJE-03",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: si la frase «a partir del día siguiente de la notificación» rige también el devengo de las pensiones o solo los intereses (B08). Concurre con el CNA art. 173-A"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "B-038",
+  "disp": "CPC arts. 570, 571, 572",
+  "texto": "570: el prorrateo lo conoce el juez que hizo el primer emplazamiento, que puede fijar porciones provisionales a pedido de parte. 571: estas normas se aplican «en cuanto sean pertinentes» al aumento, reducción, cambio de forma, prorrateo, exoneración y extinción. 572: mientras esté vigente la sentencia, se puede exigir garantía suficiente",
+  "estado": "VT",
+  "mod": "M23, M24, M19 / R-MOD-01 a 06",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigentes",
+   "El 570 da una regla de competencia propia para el prorrateo"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-039",
+  "disp": "CPC art. 648 inc. 6 y 7",
+  "texto": "Inc. 6: remuneraciones y pensiones inembargables hasta 5 URP; «Cuando se trata de garantizar obligaciones alimentarias, el embargado procederá hasta el sesenta por ciento del total de los ingresos, con la sola deducción de los descuentos establecidos por ley». Inc. 7: las pensiones alimentarias son inembargables",
+  "estado": "VT",
+  "mod": "M19 / R-EJE-04, R-CAU-02",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente; la Ley 32413 (12/07/2025) mantiene el límite aplicado a la billetera digital",
+   "La palabra «embargado» (por «embargo») figura así en el texto"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-040",
+  "disp": "CPC art. 675",
+  "texto": "Procede a pedido de ascendientes, cónyuge, hijos menores «con indubitable relación familiar» o hijos mayores (CC arts. 424, 473, 483). «En los casos de hijos menores con indubitable relación familiar, el juez deberá otorgar medida de asignación anticipada, actuando de oficio, de no haber sido requerida dentro de los tres días de notificada la resolución que admite a trámite la demanda». Mensualidades adelantadas, que se descuentan de la pensión de la sentencia",
+  "estado": "VT texto / CC",
+  "mod": "M14.1 / R-CAU-01",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Ver punto 8.2"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "B-041",
+  "disp": "CPC art. 688",
+  "texto": "Son títulos ejecutivos, entre otros: 1) resoluciones judiciales firmes; 3) «Las Actas de Conciliación de acuerdo a ley»; 8) el documento privado que contenga transacción extrajudicial; 11) otros que la ley señale",
+  "estado": "VT texto / CC",
+  "mod": "M05, M17 / R-EJE-01, R-EJE-02, R-AUT-01",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "«De acuerdo a ley» remite a la ley de cada mecanismo: no basta para atribuir mérito ejecutivo a las actas de DEMUNA (B04). El inc. 8 abre una hipótesis para los acuerdos privados (T10) que no se da por resuelta"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "B-042",
+  "disp": "Ley 29279",
+  "texto": "Modificó los arts. 563, 564 y 675 del CPC (publicada el 13/11/2008)",
+  "estado": "VT (historial, por notas del SPIJ)",
+  "mod": "M28.2",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente el 563; el 564 y el 675 fueron sustituidos después",
+   "Texto íntegro de la ley no consultado; no es necesario para el corte"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-043",
+  "disp": "Ley 30293 / CPC art. 559",
+  "texto": "No proceden la reconvención ni los informes sobre los hechos",
+  "estado": "VT",
+  "mod": "M13 / R-JUD-02",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "La Ley 30292, del mismo día, no modifica el CPC: afecta al CC art. 472 y al CNA art. 92 (A-021, A-038)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-044",
+  "disp": "Ley 32377",
+  "texto": "Según el SPIJ, modifica los arts. 759 y 834 y deroga el 835 del CPC (sucesión intestada)",
+  "estado": "VT (no afecta al bloque)",
+  "mod": "",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Se descarta"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-045",
+  "disp": "CPC art. 554",
+  "texto": "5 días para contestar; audiencia de saneamiento, pruebas y sentencia dentro de los 10 días siguientes, bajo responsabilidad",
+  "estado": "VT",
+  "mod": "M13 / R-JUD-02",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "La nota del SPIJ registra el calendario de obligatoriedad de la conciliación del D. Leg. 1070 (pista para el bloque C)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-046",
+  "disp": "CPC art. 569",
+  "texto": "Si la sentencia es revocada y la demanda se declara infundada total o parcialmente, el demandante devuelve lo recibido con intereses legales",
+  "estado": "VT",
+  "mod": "M16.1, M17.2 / R-IMP-01, R-EJE-01",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Insumo para la pregunta sobre los efectos de la desestimación en la asignación anticipada (B10), sin resolverla"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-047",
+  "disp": "CPC arts. 690-A y 690-B",
+  "texto": "690-A: a la demanda se acompaña el título ejecutivo. 690-B: títulos extrajudiciales, juez civil o JPL (este hasta 100 URP); títulos judiciales, el juez de la demanda",
+  "estado": "VT",
+  "mod": "M04, M17 / R-EJE-01, R-EJE-02",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Insumo para B05; la aplicación a actas de alimentos de menores requiere investigación"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-048",
+  "disp": "R.A. 000050-2024-CE-PJ",
+  "texto": "Aprueba el «Formulario de Demanda de Ejecución de Acta de Conciliación Extrajudicial de alimentos para niñas, niños y adolescentes»",
+  "estado": "VE (concordancia del SPIJ al art. 690-A; texto no leído)",
+  "mod": "M17, M27 / R-EJE-02",
+  "orig": [
+   "Fase 0 §3.2"
+  ],
+  "obs": [
+   "Vigencia: Vigencia NC",
+   "Práctica institucional formal; no fija efectos jurídicos"
+  ],
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "B-049",
+  "disp": "CPC art. 546 inc. 1",
+  "texto": "Los alimentos se tramitan en proceso sumarísimo",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 1 §6.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-050",
+  "disp": "CPC art. 547, segundo párrafo",
+  "texto": "Los jueces de paz letrados conocen los asuntos del art. 546 inc. 1 (alimentos), sin exigir prueba del vínculo",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 1 §6.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-051",
+  "disp": "CPC art. 560",
+  "texto": "El proceso de alimentos corresponde al juez del domicilio del demandado o del demandante, a elección de este; el juez rechaza de plano cualquier cuestionamiento a la competencia territorial",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 1 §6.1"
+  ],
+  "obs": [],
+  "cuenta": false,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-052",
+  "disp": "Ley 31464, arts. 1 a 4",
+  "texto": "Publicada el 04/05/2022; sin disposiciones complementarias, transitorias ni derogatorias",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-053",
+  "disp": "CPC 551",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-054",
+  "disp": "CNA 166",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-055",
+  "disp": "CPC 458 a 461",
+  "texto": "Originales",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-056",
+  "disp": "CNA 171",
+  "texto": "Ley 28439 (2004)",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-057",
+  "disp": "CPC 676",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-058",
+  "disp": "CNA 170 (párrafo 1; el párrafo 2 ya está en C-027)",
+  "texto": "Ley 29990 (2013)",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-059",
+  "disp": "CNA 172",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-060",
+  "disp": "CNA 173",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-061",
+  "disp": "CNA 174 y 175",
+  "texto": "Originales",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-062",
+  "disp": "CPC 386 y 387",
+  "texto": "Ley 31591 (26/10/2022)",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-063",
+  "disp": "CPC 322",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-064",
+  "disp": "CPC 337",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-065",
+  "disp": "CPC 350",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-066",
+  "disp": "CNA 169; CPC 552 y 553",
+  "texto": "Originales",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-067",
+  "disp": "CPC 557",
+  "texto": "D. Leg. 1070 (2008)",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-068",
+  "disp": "CPC 165, 167, 435 y 550",
+  "texto": "CPC 167: Ley 30293 (2014)",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-069",
+  "disp": "CNA 176 y 177; CPC 677",
+  "texto": "Originales",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-070",
+  "disp": "CNA 181",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-071",
+  "disp": "CNA 179",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-072",
+  "disp": "CPC 376 y 377",
+  "texto": "Ley 31591 (2022)",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-073",
+  "disp": "CPC 424 a 427",
+  "texto": "CPC 424, 426 y 427: Ley 30293 (2014); CPC 425: Ley 30007 (2013)",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-074",
+  "disp": "CPC 8",
+  "texto": "Original",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-075",
+  "disp": "CPC 346",
+  "texto": "Ley 26691 (1996)",
+  "estado": "VT",
+  "mod": "R1",
+  "orig": [
+   "Fase 2 §5.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-076",
+  "disp": "CPC 689",
+  "texto": "D. Leg. 1069 no lo modificó; texto original vigente",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §7.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-077",
+  "disp": "CPC 690-C",
+  "texto": "D. Leg. 1069 (2008)",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §7.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-078",
+  "disp": "CPC 690-D",
+  "texto": "D. Leg. 1069 (2008)",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §7.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-079",
+  "disp": "CPC 690-E",
+  "texto": "D. Leg. 1069 (2008)",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §7.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-080",
+  "disp": "CPC 691",
+  "texto": "D. Leg. 1069 (2008)",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §7.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-081",
+  "disp": "CPC 692-A",
+  "texto": "Ley 30201 (2014)",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §7.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-082",
+  "disp": "CPC 715 a 717 (713, 714 y 718 derogados)",
+  "texto": "D. Leg. 1069 (2008)",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §7.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-083",
+  "disp": "CPC 719",
+  "texto": "Ley 26572 (1996)",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §7.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-084",
+  "disp": "CPC 637",
+  "texto": "Ley 29384 (2009)",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §7.6"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-085",
+  "disp": "Directiva 022-2022-CE-PJ (R.A. 356-2022-CE-PJ, 29/09/2022)",
+  "texto": "Existencia confirmada en El Peruano; texto no leído",
+  "estado": "VT (texto de la versión 001); versiones posteriores PEND",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §7.6",
+   "Fase 2 §8.6"
+  ],
+  "obs": [
+   "Estado según Fase 2 §8.6: VT (texto); versiones posteriores PEND"
+  ],
+  "nota_auditoria": " | Texto de la versión 001 leído (PDF firmado aportado por la usuaria); versiones posteriores PEND (CV-283, P-071)",
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "B-086",
+  "disp": "CPC 642 y 656 a 659 (embargo; retención en el texto del D. Leg. 1069)",
+  "texto": "",
+  "estado": "VT",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §9.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "B-087",
+  "disp": "TUO de la Ley de CTS, arts. 37 y 38; reglamento, arts. 12 y 14",
+  "texto": "",
+  "estado": "VE",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §9.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "B-088",
+  "disp": "Directiva 016-2020-CE-PJ y R.A. 404-2021-CE-PJ",
+  "texto": "",
+  "estado": "PEND",
+  "mod": "R2",
+  "orig": [
+   "Fase 2 §9.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "C-001",
+  "disp": "Ley 26872, art. 5",
+  "texto": "Mecanismo alternativo ante un Centro de Conciliación Extrajudicial; presencial o por medios electrónicos según el reglamento",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente (Ley 31165 en vigor según nota del SPIJ)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-002",
+  "disp": "Ley 26872, art. 6",
+  "texto": "Si el demandante no solicita ni concurre a la conciliación previa, el juez declara improcedente la demanda por manifiesta falta de interés para obrar",
+  "estado": "VT",
+  "mod": "M09.1 / R-AUT-02, R-JUD-01",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente donde rige la obligatoriedad (calendario)",
+   "No aplica a alimentos por el art. 9 lit. i (C-005)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-003",
+  "disp": "Ley 26872, art. 7",
+  "texto": "En familia son conciliables «aquellas pretensiones que versen sobre pensión de alimentos, régimen de visitas, tenencia» y otras de libre disposición; el conciliador «deberá aplicar el Principio del Interés Superior del Niño»",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-004",
+  "disp": "Ley 26872, art. 7-A",
+  "texto": "No procede: domicilio desconocido del invitado; invitado en el extranjero, salvo apoderado con poder expreso; derechos y bienes de incapaces (CC arts. 43 y 44); procesos cautelares y constitucionales; violencia familiar; pretensiones no disponibles, entre otros",
+  "estado": "VT texto / CC",
+  "mod": "M09.1, M06 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: cómo convive el lit. c (incapaces) con la conciliabilidad expresa de los alimentos del art. 7. Los lits. a y b cierran la vía si el obligado no es ubicable o vive fuera"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "C-005",
+  "disp": "Ley 26872, art. 9 lit. i",
+  "texto": "No es exigible la conciliación «en los procesos judiciales referidos a pensión de alimentos, régimen de visitas, tenencia» y otros de libre disposición; «En estos casos, la conciliación es facultativa»",
+  "estado": "VT",
+  "mod": "M09.1 / R-AUT-02, R-JUD-01, R-MOD",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Resuelve B03 para los centros: facultativa. Si alcanza a aumento, reducción y exoneración («referidos a pensión de alimentos») se registra como interpretación a confirmar"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-006",
+  "disp": "Ley 26872, art. 10",
+  "texto": "Audiencia única en el local autorizado, con una o más sesiones; también por medios electrónicos, con el conciliador en el local autorizado",
+  "estado": "VT",
+  "mod": "M09.2 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-007",
+  "disp": "Ley 26872, art. 12 (parte leída)",
+  "texto": "Si una parte no concurre, el conciliador fija nueva fecha; reglas para la audiencia electrónica y la firma digital",
+  "estado": "VT con reserva (vigencia Ley 31165)",
+  "mod": "M09.2 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "C-008",
+  "disp": "Ley 26872, art. 13",
+  "texto": "Rigen los arts. 14, 15, 16, 17, 18, 24, 25 y 27 del CPC",
+  "estado": "VT",
+  "mod": "M09.2, M04.3 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Incluye el art. 24 CPC (competencia facultativa)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-009",
+  "disp": "Ley 26872, art. 15",
+  "texto": "a) acuerdo total; b) parcial; c) falta de acuerdo; d) inasistencia de una parte a 2 sesiones; e) inasistencia de ambas a 1 sesión; f) decisión motivada del conciliador. En d), e) y f) no se suspende la prescripción para quien causó la conclusión; quien causó d) o f) no puede reconvenir en el proceso",
+  "estado": "VT",
+  "mod": "M09.3 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Resultados de la ruta, con consecuencias procesales para el obligado"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-010",
+  "disp": "Ley 26872, art. 16",
+  "texto": "Requisitos a) a k), incluida la firma del abogado del centro que verifica la legalidad de los acuerdos (lit. k). La omisión de c), d), e), g), h) o i) causa «la nulidad documental del Acta de Conciliación, que en tal caso no es considerada título ejecutivo»; la de a), b), f), j) y k) no la invalida",
+  "estado": "VT",
+  "mod": "M09.4, M05 / R-AUT-02, R-EJE-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Checklist documental para el agente (D11, D13)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-011",
+  "disp": "Ley 26872, art. 16-A",
+  "texto": "El centro, de oficio o a pedido, convoca a las partes y expide una nueva acta; si el invitado no asiste, nueva acta por falta de acuerdo; convalidación tácita del acta sin acuerdo si no se cuestiona a tiempo en el proceso",
+  "estado": "VT",
+  "mod": "M09.4 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Historial de la norma incorporante pendiente (dato menor)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-012",
+  "disp": "Ley 26872, art. 17",
+  "texto": "«Si la Conciliación concluye con acuerdo parcial, sólo puede solicitarse tutela jurisdiccional efectiva por las diferencias no resueltas»",
+  "estado": "VT",
+  "mod": "M09.3 / R-AUT-02, R-JUD-01",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Confirma la relación «complemento» de la v0.2"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-013",
+  "disp": "Ley 26872, art. 18",
+  "texto": "«El Acta con acuerdo conciliatorio constituye título ejecutivo»; las obligaciones ciertas, expresas y exigibles se ejecutan por el Proceso Único de Ejecución",
+  "estado": "VT",
+  "mod": "M05, M17 / R-EJE-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Resuelve Q2 para T01"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-014",
+  "disp": "Ley 26872, art. 19",
+  "texto": "La prescripción se suspende durante el procedimiento conciliatorio, con reglas para el cierre de centros",
+  "estado": "VT",
+  "mod": "M01.5 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Se relaciona con A-035"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-015",
+  "disp": "Ley 26872, arts. 33 a 38",
+  "texto": "Ante el JPL y, a falta de este, el juez de paz; mismo mérito y ejecución que el art. 18 (art. 37)",
+  "estado": "VT texto / CC",
+  "mod": "M12.1 / R-AUT-05",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Texto vigente; aplicación operativa CC",
+   "Se cruza con el CNA art. 96 (conciliación del juez de paz) y con la Ley 29824 (bloque F)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "C-016",
+  "disp": "Ley 31165",
+  "texto": "Entró en vigor 15 días calendario después de la norma que adecuó el reglamento",
+  "estado": "VE (fecha de la adecuación NC)",
+  "mod": "M28.2",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente (según el SPIJ)",
+   "Se cierra con el reglamento"
+  ],
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "C-017",
+  "disp": "D.S. 025-2025-JUS (publicado el 25/12/2025)",
+  "texto": "Obligatoriedad del intento conciliatorio: Sechura y Yauli (29/12/2025), Calca (30/12/2025), Carhuaz (16/10/2026), Castilla (20/11/2026) y Hualgayoc (11/12/2026, posterior al corte)",
+  "estado": "VT",
+  "mod": "M27, M28.2 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente; Hualgayoc diferida",
+   "No cambia el carácter facultativo en alimentos (C-005). Dato territorial para la capa operativa"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-018",
+  "disp": "CNA art. 45.1 lit. c",
+  "texto": "Efectuar «conciliación extrajudicial especializada sin necesidad de constituirse en Centros de Conciliación, emitiendo actas que constituyen título ejecutivo en materia de alimentos, tenencia y régimen de visitas, siempre que las mismas materias no hayan sido resueltas por instancia judicial»",
+  "estado": "VT",
+  "mod": "M10, M05 / R-AUT-03, R-EJE-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Resuelve Q2 para T02 (con la condición de no haber resolución judicial previa)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-019",
+  "disp": "CNA art. 45.1 lit. d",
+  "texto": "La DEMUNA puede disponer la apertura de cuentas de consignación de la pensión derivada de sus acuerdos",
+  "estado": "VT",
+  "mod": "M10, M17.3 / R-AUT-03",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-020",
+  "disp": "CNA art. 45.1 lit. g",
+  "texto": "La DEMUNA promueve el reconocimiento voluntario y puede elaborar «actas de compromisos» cuando un progenitor pide dejar constancia del reconocimiento",
+  "estado": "VT texto / CC",
+  "mod": "M02.2, M10 / R-FIL-01",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: el CC art. 390 solo admite reconocimiento en el registro, por escritura o testamento; el acta de compromiso no es por sí misma reconocimiento"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "C-021",
+  "disp": "CNA art. 45.1 lit. i",
+  "texto": "La DEMUNA puede ejercer la representación procesal en los procesos de alimentos y filiación «según lo establecido en el Código Procesal Civil»",
+  "estado": "VT texto / CC",
+  "mod": "M03 / R-JUD-01, R-FIL-03",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: encaje con el CPC art. 561 (inc. 5, defensores de menores)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "C-022",
+  "disp": "CNA art. 42",
+  "texto": "Servicio gratuito y especializado del Sistema Nacional de Atención Integral, en gobiernos locales e instituciones públicas y privadas",
+  "estado": "VT",
+  "mod": "M10 / R-AUT-03",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "No es un centro de conciliación ni un órgano judicial"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-023",
+  "disp": "CNA art. 95",
+  "texto": "Acuerdo de prorrateo entre obligados, convocado por el responsable y aprobado por el juez",
+  "estado": "VT",
+  "mod": "M12, M23.3 / R-MOD-03",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Ver A-041"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-024",
+  "disp": "CPC art. 323",
+  "texto": "En cualquier estado del proceso, salvo que haya sentencia de segunda instancia",
+  "estado": "VT",
+  "mod": "M11.1 / R-AUT-04",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-025",
+  "disp": "CPC art. 325",
+  "texto": "El juez aprueba la conciliación sobre derechos disponibles si el acuerdo se adecúa a la naturaleza del derecho",
+  "estado": "VT",
+  "mod": "M11.2 / R-AUT-04",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El juez controla el contenido (interés superior)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-026",
+  "disp": "CPC art. 328",
+  "texto": "«La conciliación surte el mismo efecto que la sentencia que tiene la autoridad de la cosa juzgada»",
+  "estado": "VT",
+  "mod": "M11.3, M05 / R-AUT-04, R-EJE-01",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Resuelve Q1 y Q2 para T03 (título judicial; ejecución ante el juez de la demanda, CPC art. 690-B)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-027",
+  "disp": "Ley 26872, art. 7-A lit. h; CNA art. 170",
+  "texto": "No procede la conciliación extrajudicial en casos de violencia familiar; en los procesos de violencia familiar no hay audiencia de conciliación",
+  "estado": "VT",
+  "mod": "M15.3, M09.1 / R-AUT-02, R-VIO-01",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Confirma la restricción R-VIO-01 → R-AUT-02 de la v0.2"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-028",
+  "disp": "Reglamento de la Ley 26872 (TUO, D.S. 017-2021-JUS, según concordancia del SPIJ)",
+  "texto": "Texto del anexo leído (ver 11.1, filas C-038 a C-043)",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: VT",
+   "Cerrada en 11.1 con el anexo del D.S. 017-2021-JUS"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-029",
+  "disp": "Ley 27007",
+  "texto": "Sin texto; puede haber sido sustituida por el D. Leg. 1377 (no verificado)",
+  "estado": "NC",
+  "mod": "M10 / R-AUT-03",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: NC",
+   "Insumo pendiente"
+  ],
+  "cuenta": true,
+  "clase_estado": "NC",
+  "reserva": false
+ },
+ {
+  "id": "C-030",
+  "disp": "Normas del MIMP sobre DEMUNA",
+  "texto": "Sin texto",
+  "estado": "NC",
+  "mod": "M10 / R-AUT-03",
+  "orig": [
+   "Fase 0 §9.1"
+  ],
+  "obs": [
+   "Vigencia: NC",
+   "Insumo pendiente; condiciona los requisitos formales del acta de DEMUNA"
+  ],
+  "cuenta": true,
+  "clase_estado": "NC",
+  "reserva": false
+ },
+ {
+  "id": "C-031",
+  "disp": "Reglamento DEMUNA, art. 37",
+  "texto": "37.1: solo concilia alimentos, tenencia y visitas a favor de niños. 37.2: los padres son obligados y, ante su ausencia o paradero desconocido, otros parientes y responsables. 37.3: «No se requiere el reconocimiento previo del embarazo ni de la niña, niño o adolescente como hija o hijo para celebrar conciliación por alimentos a su favor»",
+  "estado": "VT",
+  "mod": "M10, M02.8; R-AUT-03, R-FIL",
+  "orig": [
+   "Fase 0 §10.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente (texto del D.S. 003-2023-MIMP)",
+   "Sexta vía a una pensión sin filiación previa (complementa 8.3)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-032",
+  "disp": "Reglamento DEMUNA, art. 38",
+  "texto": "Invitación en 3 días hábiles desde la calificación; al menos 3 días hábiles entre invitación y audiencia; segunda invitación si alguien falta; concluye si una parte falta a la segunda o ambas a la primera; audiencia de hasta 30 días calendario, prorrogables; audiencia virtual con requisitos mínimos",
+  "estado": "VT",
+  "mod": "M10.2; R-AUT-03",
+  "orig": [
+   "Fase 0 §10.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Plazos para el motor de plazos del agente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-033",
+  "disp": "Reglamento DEMUNA, art. 39",
+  "texto": "Concurrencia personal; representación solo en supuestos tasados (capacidad restringida, domicilio en el extranjero o en otra ciudad, impedimento); «A partir de los 14 años de edad, el/la adolescente puede celebrar conciliaciones extrajudiciales»",
+  "estado": "VT",
+  "mod": "M03.3, M10; R-AUT-03",
+  "orig": [
+   "Fase 0 §10.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "A diferencia de los centros (C-004), el obligado en el extranjero puede actuar por representante"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-034",
+  "disp": "Reglamento DEMUNA, art. 43",
+  "texto": "Conclusión por acuerdo total o parcial, falta de acuerdo, desistimiento, inasistencias o decisión fundada del Defensor; si se advierte un delito, la audiencia concluye y se comunica a la autoridad, pero se puede conciliar alimentos si es lo más favorable al niño",
+  "estado": "VT",
+  "mod": "M10.3; R-AUT-03, R-VIO-01",
+  "orig": [
+   "Fase 0 §10.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Excepción relevante en contexto de violencia: difiere de la regla de los centros (C-027)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-035",
+  "disp": "Reglamento DEMUNA, art. 44",
+  "texto": "Requisitos del acta a) a m), incluidos la cláusula de seguimiento (l) y la firma del abogado que verifica la legalidad (m)",
+  "estado": "VT",
+  "mod": "M10.3, M05; R-EJE-02",
+  "orig": [
+   "Fase 0 §10.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente (texto del D.S. 003-2023-MIMP)",
+   "Checklist documental del acta de DEMUNA"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-036",
+  "disp": "Reglamento DEMUNA, art. 45",
+  "texto": "La omisión de a), b), g), k), l) o m) no afecta el mérito ejecutivo; la de c), d), e), f), h), i) o j) causa nulidad documental y «la pérdida de su mérito ejecutivo», con acta rectificatoria posible; «El acuerdo contenido en el Acta de Conciliación sólo puede ser declarado nulo mediante sentencia emitida en proceso judicial»",
+  "estado": "VT",
+  "mod": "M10.3, M05; R-EJE-02",
+  "orig": [
+   "Fase 0 §10.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Resuelve Q10 de T02 en el plano normativo"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-037",
+  "disp": "Reglamento DEMUNA, art. 46",
+  "texto": "Las partes pueden celebrar nuevas conciliaciones sobre las mismas materias; «Los nuevos acuerdos suplen a los acuerdos anteriores»; el Defensor vela por que no perjudiquen al niño",
+  "estado": "VT",
+  "mod": "M10, M23; R-AUT-03, R-MOD",
+  "orig": [
+   "Fase 0 §10.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Vía de modificación no judicial de un acta de DEMUNA"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-038",
+  "disp": "Reglamento Ley 26872, art. 13",
+  "texto": "El conciliador en familia busca alternativas privilegiando el interés superior del niño",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02",
+  "orig": [
+   "Fase 0 §11.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Pauta de conducta, no requisito de validez"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-039",
+  "disp": "Reglamento, art. 14",
+  "texto": "La violencia familiar no es conciliable",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02",
+  "orig": [
+   "Fase 0 §11.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Concuerda con TUO 30364 art. 40 y D.S. 007-2013-JUS art. 35.3 (ver H53)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-040",
+  "disp": "Reglamento, art. 18 inc. 7",
+  "texto": "En alimentos, la solicitud debe indicar si hay otras personas con derecho alimentario",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02",
+  "orig": [
+   "Fase 0 §11.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Dato que el agente debe pedir antes de preparar la solicitud"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-041",
+  "disp": "Reglamento, arts. 20 y 21",
+  "texto": "En alimentos, tenencia, visitas y desalojo, la parte puede representarse con poder por acta ante el secretario general del centro, hasta un día hábil antes de la audiencia",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02",
+  "orig": [
+   "Fase 0 §11.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Vía para el obligado ausente o en el extranjero; fecha del D.S. 008-2021-JUS sigue sin leerse (C-016)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-042",
+  "disp": "Reglamento, art. 50",
+  "texto": "Las materias especializadas exigen conciliador con reconocimiento del MINJUSDH",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02",
+  "orig": [
+   "Fase 0 §11.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Control operativo: verificar acreditación en familia"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "C-043",
+  "disp": "Reglamento, art. 68 inc. 7",
+  "texto": "En asuntos de familia la tarifa del centro no puede exceder de 2 URP",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02",
+  "orig": [
+   "Fase 0 §11.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Dato de costo; no se convierte a soles aquí"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-001",
+  "disp": "Ley 28970, art. 1",
+  "texto": "Quienes adeuden «tres (3) cuotas, sucesivas o no» de obligaciones establecidas en «sentencias consentidas o ejecutoriadas, o acuerdos conciliatorios con calidad de cosa juzgada»; también quien no pague pensiones devengadas durante el proceso en 3 meses desde que son exigibles",
+  "estado": "VT",
+  "mod": "M20.1 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Base de Q8 en la matriz de títulos"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-002",
+  "disp": "Ley 28970, art. 2",
+  "texto": "Consolidado de morosos; certificado positivo o negativo con datos, foto, monto y juzgado",
+  "estado": "VT",
+  "mod": "M20 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-003",
+  "disp": "Ley 28970, art. 3",
+  "texto": "Nombre, domicilio, DNI, fotografía, cuotas en mora, monto e intereses, juzgado que ordena",
+  "estado": "VT",
+  "mod": "M20 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-004",
+  "disp": "Ley 28970, art. 4",
+  "texto": "De oficio o a pedido, el juez notifica al obligado para que acredite el pago en 3 días y ordena la inscripción si no lo hace; oposición o cancelación solo acreditando el pago, en cualquier momento; en omisión de asistencia familiar, «el juez penal informa» al registro para la inscripción; oficio al registro en 3 días. 4.6: si el juez no ordena en ese plazo, la parte puede pedir la inscripción directamente al REDAM con el mandato no tramitado y la resolución consentida",
+  "estado": "VT",
+  "mod": "M20.2, M21 / R-EJE-05, R-PEN-02",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "La vía penal activa el REDAM por comunicación del juez penal"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-005",
+  "disp": "Ley 28970, art. 5",
+  "texto": "Acceso gratuito; información pública actualizada mensualmente en la web del PJ",
+  "estado": "VT",
+  "mod": "M20.3 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-006",
+  "disp": "Ley 28970, art. 6",
+  "texto": "Lista mensual a la SBS para la Central de Riesgos; puede enviarse a centrales privadas",
+  "estado": "VT",
+  "mod": "M20.3 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Efecto para el obligado"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-007",
+  "disp": "Ley 28970, art. 7",
+  "texto": "MTPE (planilla), SUNARP (transferencias) y Banco de la Nación (abonos) informan sobre los inscritos, a pedido del PJ, en 5 días hábiles",
+  "estado": "VT",
+  "mod": "M20.3, M19 / R-EJE-04, R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El registro alimenta la coerción civil"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-008",
+  "disp": "Ley 28970, art. 8",
+  "texto": "Las oficinas de personal del Estado verifican el registro; omitir comunicar la inscripción es falta grave sancionable con destitución",
+  "estado": "VT",
+  "mod": "M20.3",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-009",
+  "disp": "Ley 28970, art. 9",
+  "texto": "Recibida la comunicación, el juzgado remite en 5 días el oficio de retención o embargo, exonerado de tasas",
+  "estado": "VT",
+  "mod": "M19 / R-EJE-04",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-010",
+  "disp": "Ley 28970, art. 10",
+  "texto": "El inscrito puede postular, ser designado o contratar con el Estado si cancela el registro o autoriza el descuento por planilla u otro medio; en el sector privado, el descuento se acuerda con el empleador",
+  "estado": "VT",
+  "mod": "M20.3, M25 / R-EJE-05, R-FIN-01",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Efecto y salida para el obligado"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-011",
+  "disp": "Ley 28970, 1.ª disposición final",
+  "texto": "La sentencia de alimentos debe informar al obligado los alcances de la ley",
+  "estado": "VT",
+  "mod": "M13.7 / R-JUD-01",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-012",
+  "disp": "D.U. 012-2020, art. 4 lit. d (nota del SPIJ a la Ley 28970)",
+  "texto": "Retiro por falta de idoneidad del policía inscrito con 3 cuotas impagas, salvo cancelación o autorización de descuento; vigencia de 5 años renovables",
+  "estado": "VE",
+  "mod": "M26.5 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigencia al corte NC (posible vencimiento en 2025)",
+   "Escenario del obligado policía"
+  ],
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "D-013",
+  "disp": "D.S. 008-2019-JUS, art. 2.2",
+  "texto": "Obligado con sentencia consentida o ejecutoriada o con acuerdo conciliatorio con calidad de cosa juzgada que no paga al menos 3 cuotas; en procesos en trámite, quien adeude al menos 3 pensiones «en un proceso cautelar o en un proceso de ejecución de acuerdos conciliatorios extrajudiciales»",
+  "estado": "VT",
+  "mod": "M20.1 / R-EJE-05, R-CAU-01, R-EJE-02",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Amplía los títulos habilitantes a la asignación anticipada y a las actas en ejecución"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-014",
+  "disp": "Reglamento REDAM, art. 4",
+  "texto": "3 cuotas o 3 pensiones devengadas según el caso; formato del Anexo I para el pedido de parte y del Anexo II para la oposición o cancelación",
+  "estado": "VT",
+  "mod": "M20.2 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Los anexos no se leyeron"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-015",
+  "disp": "Reglamento REDAM, art. 5",
+  "texto": "De oficio o a pedido; notificación al obligado en 1 día hábil; 3 días hábiles para acreditar el pago; orden en 3 días hábiles. 5.4: el pago se acredita con los comprobantes de depósito en la cuenta de ahorros o, si no existe, con el acta de pago del CPC art. 566",
+  "estado": "VT",
+  "mod": "M20.2, M25.1 / R-EJE-05, R-FIN-01",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Regla de acreditación del pago (relevante para B13)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-016",
+  "disp": "Reglamento REDAM, art. 6",
+  "texto": "«solo se produce por mandato judicial»; cancelación en cualquier momento acreditando el pago; plazos de 3 días hábiles; exclusión en la SBS y centrales privadas en 5 días hábiles",
+  "estado": "VT texto / CC",
+  "mod": "M20.2, M20.4 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "CC: «solo por mandato judicial» (reglamento de 2019) frente a la inscripción directa a pedido de parte de la Ley 31932 (D-004, ley posterior y de mayor rango)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "D-017",
+  "disp": "Reglamento REDAM, arts. 7 a 11",
+  "texto": "SBS y centrales privadas mensualmente; MTPE, SUNARP y Banco de la Nación en 5 días hábiles",
+  "estado": "VT",
+  "mod": "M20.3 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-018",
+  "disp": "Reglamento REDAM, arts. 12 a 14",
+  "texto": "Condiciones para acceder al servicio civil o contratar con el Estado; verificación semestral; en el sector privado, información y autorización voluntaria de descuento",
+  "estado": "VT",
+  "mod": "M20.3 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-019",
+  "disp": "Reglamento REDAM, art. 15",
+  "texto": "Si llega información sobre un inscrito con medida cautelar o mandato de ejecución vigente, el juzgado oficia su cumplimiento",
+  "estado": "VT",
+  "mod": "M19 / R-EJE-04",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-020",
+  "disp": "Reglamento REDAM, art. 17",
+  "texto": "La parte afectada puede pedir la declaración de deudor alimentario moroso con el formato del Anexo I",
+  "estado": "VT",
+  "mod": "M20.2 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Decisión de parte (D16)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-021",
+  "disp": "R.A. 226-2019-CE-PJ, R.A. 000091-2022-CE-PJ y Directiva 018-2022-CE-PJ (R.A. 000337-2022-CE-PJ)",
+  "texto": "Solo títulos (concordancias del SPIJ)",
+  "estado": "PEND",
+  "mod": "M20, M27 / R-EJE-05",
+  "orig": [
+   "Fase 0 §10.2",
+   "Fase 2 §15.5"
+  ],
+  "obs": [
+   "Vigencia: Vigencia NC",
+   "Práctica institucional formal; pedir el texto para la capa operativa",
+   "Estado según Fase 2 §15.5: VT (texto); versiones posteriores PEND"
+  ],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "D-022",
+  "disp": "CPC art. 566 y Reglamento REDAM art. 5.4",
+  "texto": "Pago por adelantado en cuenta de ahorros exclusiva; los reclamos se resuelven con el informe de la entidad; donde no hay entidades, pago en efectivo con acta",
+  "estado": "VT",
+  "mod": "M17.3, M25.1 / R-EJE-01, R-FIN-01",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El pago directo sin depósito ni acta queda difícil de acreditar: alerta para el obligado"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "D-023",
+  "disp": "CC arts. 1256 a 1259",
+  "texto": "El deudor puede indicar a qué deuda aplica el pago; sin asentimiento del acreedor no se imputa al capital antes que a gastos e intereses; a falta de indicación, a la deuda menos garantizada, la más onerosa o la más antigua, o proporcionalmente",
+  "estado": "VT texto / CC",
+  "mod": "M18.5 / R-EJE-03, R-PEN-02",
+  "orig": [
+   "Fase 0 §10.2"
+  ],
+  "obs": [
+   "Vigencia: Vigentes",
+   "CC: si este régimen general se aplica a la deuda alimentaria (incompensable, CC art. 487) y cómo se cruza con la reparación civil penal (B13)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "D-024",
+  "disp": "R.A. 226-2019-CE-PJ y R.A. 091-2022-CE-PJ",
+  "texto": "",
+  "estado": "PEND",
+  "mod": "R3",
+  "orig": [
+   "Fase 2 §15.5"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "E-001",
+  "disp": "CP art. 149, párr. 1",
+  "texto": "Quien omite cumplir la obligación alimentaria «que establece una resolución judicial»: pena privativa de libertad no mayor de 3 años, o prestación de servicio comunitario de 20 a 52 jornadas, sin perjuicio de cumplir el mandato",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente, texto original de 1991",
+   "Ver H52 sobre actas de conciliación"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-002",
+  "disp": "CP art. 149, párr. 2",
+  "texto": "Simulación de otra obligación alimentaria en connivencia, o renuncia o abandono malicioso del trabajo: 1 a 4 años",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Excluida del acuerdo reparatorio (E-014)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-003",
+  "disp": "CP art. 149, párr. 3",
+  "texto": "Si pudieron preverse: 2 a 4 años (lesión grave), 3 a 6 años (muerte)",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-004",
+  "disp": "CP art. 150",
+  "texto": "Abandonar a la gestante que el agente embarazó y que está en situación crítica: 6 meses a 4 años y 60 a 90 días-multa",
+  "estado": "VT",
+  "mod": "Nueva (ver D13)",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "No exige resolución judicial previa"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-005",
+  "disp": "CP art. 52",
+  "texto": "Si no procede condena condicional ni reserva, la pena no mayor de 2 años se convierte en multa; la no mayor de 5 años, en servicios a la comunidad o limitación de días libres",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El cambio de noviembre de 2026 no toca alimentos"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-006",
+  "disp": "CP art. 57",
+  "texto": "Pena no mayor de 5 años, pronóstico favorable motivado y no reincidente ni habitual; plazo de 1 a 4 años",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El art. 149 no figura entre las exclusiones del último párrafo (lectura literal)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-007",
+  "disp": "CP art. 58",
+  "texto": "Incluye reparar los daños o cumplir su pago fraccionado, salvo imposibilidad",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Ver H48: no menciona la deuda alimentaria"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-008",
+  "disp": "CP art. 59",
+  "texto": "Amonestación, prórroga hasta la mitad del plazo o revocación",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-009",
+  "disp": "CP art. 62",
+  "texto": "Procede, entre otros casos, si el delito tiene pena no mayor de 4 años; plazo de 1 a 3 años",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El tipo base del 149 entra por pena"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-010",
+  "disp": "CP art. 64",
+  "texto": "Igual regla de reparar o pagar fraccionado (inc. 4)",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-011",
+  "disp": "CP art. 68",
+  "texto": "Delitos con pena no mayor de 2 años, limitativa de derechos o multa, si la responsabilidad es mínima",
+  "estado": "CC",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El 149 tiene máximo de 3 años, pero prevé servicio comunitario como pena alternativa; su aplicabilidad es interpretativa"
+  ],
+  "cuenta": true,
+  "clase_estado": "CC",
+  "reserva": false
+ },
+ {
+  "id": "E-012",
+  "disp": "CP art. 92",
+  "texto": "Se fija con la pena, es derecho de la víctima y debe hacerse efectiva durante la condena",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-013",
+  "disp": "CP art. 93",
+  "texto": "Restitución o pago del valor, e indemnización de daños",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-014",
+  "disp": "NCPP art. 2",
+  "texto": "Acuerdo reparatorio en el 149 primer párrafo; oportunidad en supuestos b y c con reparación; no procede para reincidentes, habituales o quien ya se acogió en los casos del num. 9",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Salida alternativa central (H47)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-015",
+  "disp": "NCPP art. 446.4",
+  "texto": "La omisión de asistencia familiar salió de este numeral; ahora solo menciona la conducción en estado de ebriedad",
+  "estado": "VT",
+  "mod": "R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Cambio estructural (H46); el 446.1.d está en B-023"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-016",
+  "disp": "NCPP art. 447.3 y 447.4",
+  "texto": "En la audiencia las partes pueden pedir oportunidad, acuerdo reparatorio o terminación anticipada; el juez se pronuncia en orden fijo",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El D. Leg. 1735 añadió los num. 8 a 12 para otros supuestos"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-017",
+  "disp": "NCPP art. 314",
+  "texto": "En el proceso penal, a pedido de parte, por delitos que incluyen la omisión de asistencia familiar del art. 150 CP",
+  "estado": "CC",
+  "mod": "Nueva (ver D13)",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente, con nota de la Defensoría sobre derogación tácita parcial",
+   "Remite al 150, no al 149; la nota del SPIJ no es fuente oficial de derogación"
+  ],
+  "cuenta": true,
+  "clase_estado": "CC",
+  "reserva": false
+ },
+ {
+  "id": "E-018",
+  "disp": "D. Leg. 1300, art. 3 lit. c (texto del D. Leg. 1585)",
+  "texto": "La pena por omisión de asistencia familiar se convierte en pena alternativa con la sola certificación del pago íntegro de la reparación civil y de la deuda alimentaria acumulada; sin audiencia",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Cerrada en 13.1 con el D. Leg. 1300; el D. Leg. 1585 trasladó la regla al literal c"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-019",
+  "disp": "D. Leg. 1459, art. 3 (modifica D. Leg. 1300, art. 4)",
+  "texto": "Solo la declaración jurada de domicilio y la certificación del pago íntegro",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Cerrada en 13.1: el último párrafo del art. 4 no tiene cambios posteriores"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-020",
+  "disp": "D. Leg. 1459, DCT única",
+  "texto": "Durante la emergencia sanitaria del D.S. 008-2020-SA no se exige la declaración de domicilio",
+  "estado": "CC",
+  "mod": "",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Probablemente sin efecto",
+   "No se verificó la fecha de fin de la emergencia"
+  ],
+  "cuenta": true,
+  "clase_estado": "CC",
+  "reserva": false
+ },
+ {
+  "id": "E-021",
+  "disp": "D.S. 004-2007-JUS, arts. 1 a 5",
+  "texto": "La Comisión recomienda conmutaciones; su informe es «ilustrativo y no vinculante» (5.1); requisitos generales de conmutación en 5.4",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente: el nuevo Reglamento Interno (R.M. 062-2026-JUS, 17/02/2026) ya existe",
+   "Cerrada en 13.1 con la R.M. 062-2026-JUS"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-022",
+  "disp": "D.S. 010-2026-JUS, arts. 1 a 4",
+  "texto": "Requisitos concurrentes: régimen cerrado ordinario, no más de una condena efectiva ni procesos con detención, y pago de al menos el 70 % de la deuda fijada en la sentencia; solicitud ante la Comisión por mesa de partes virtual",
+  "estado": "VT",
+  "mod": "R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente al corte",
+   "Firmado el 04/06/2026; la exportación no trae la fecha de publicación"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-023",
+  "disp": "D.S. 010-2026-JUS, DCF primera",
+  "texto": "Rige hasta el 31/12/2028; alcanza solicitudes previas y pagos hechos antes de su vigencia",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §11.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente al corte",
+   "Alerta de calendario para el monitor"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-024",
+  "disp": "D. Leg. 1300, art. 11, último párrafo",
+  "texto": "La conversión automática se revoca si el condenado, que sigue obligado a pagar, incumple dos pagos mensuales consecutivos según la sentencia civil",
+  "estado": "VT",
+  "mod": "M21 / R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §13.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Alerta para ambas partes: el pago debe continuar después de la conversión"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-025",
+  "disp": "R.M. 062-2026-JUS, Reglamento Interno, art. 2 lit. c, art. 37.2 y art. 67.2",
+  "texto": "La conmutación reduce la pena «a un quantum menor»; la Comisión la recomienda si el solicitante participa en el tratamiento y no tiene procesos con detención ni requisitorias; la excarcelación ocurre en la nueva fecha de vencimiento que fije la Resolución Suprema",
+  "estado": "VT",
+  "mod": "M21 / R-PEN-01, R-PEN-02",
+  "orig": [
+   "Fase 0 §13.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Fecha de publicación no consta en la exportación; firmada el 17/02/2026"
+  ],
+  "nota_auditoria": " | Texto corregido o completado en el paso 3 de la auditoría (CV-289); ver Auditoría y cierre §10.3",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-026",
+  "disp": "CP art. 80, cuarto párrafo",
+  "texto": "En los delitos de omisión de asistencia familiar, el plazo de prescripción se duplica",
+  "estado": "VT",
+  "mod": "M21 / R-PEN-01, R-PEN-02, R-PEN-03",
+  "orig": [
+   "Fase 0 §16.2"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Verificado en la exportación del SPIJ del Código Penal. Afecta el cálculo de plazos de la vía penal; el art. 80 no estaba en la matriz E"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "E-027",
+  "disp": "NCPP 446.1.c y e; 447.7 a 447.11 (D. Leg. 1735, 12/02/2026; no se aplica a formalizaciones en curso)",
+  "texto": "",
+  "estado": "VT",
+  "mod": "R3",
+  "orig": [
+   "Fase 2 §15.5"
+  ],
+  "obs": [],
+  "nota_auditoria": " | Texto corregido o completado en el paso 3 de la auditoría (CV-289); ver Auditoría y cierre §10.3",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "disp": "CP 368 (resistencia o desobediencia a la autoridad)",
+  "texto": "Tipo base modificado por el D. Leg. 1696 (20/01/2026); párrafo específico sobre medidas de protección de la Ley 30364 (Ley 30862)",
+  "estado": "EXT",
+  "mod": "R3 / R4",
+  "orig": [
+   "Fase 2 §19.3"
+  ],
+  "obs": [
+   "Actualizado por H147 y F-112 (R4.6)"
+  ],
+  "id": "E-028",
+  "cuenta": true,
+  "clase_estado": "EXT",
+  "reserva": false
+ },
+ {
+  "disp": "CP 411 (falsa declaración en procedimiento administrativo)",
+  "texto": "Sanciona la falsa declaración en un procedimiento administrativo; el D. Leg. 1744 (08/11/2026) añadió párrafos sobre armas de fuego",
+  "estado": "EXT",
+  "mod": "R3",
+  "orig": [
+   "Fase 2 §19.3"
+  ],
+  "obs": [
+   "La declaración jurada del CPC 565 no encaja literalmente en el tipo (PEND)"
+  ],
+  "id": "E-029",
+  "cuenta": true,
+  "clase_estado": "EXT",
+  "reserva": false
+ },
+ {
+  "id": "F-001",
+  "disp": "TUO Ley 30364, art. 32 (incs. 6 y 8)",
+  "texto": "Asignación económica de emergencia para la víctima y sus dependientes, pagada por depósito judicial; prohibición de retirar a los niños del cuidado del grupo familiar",
+  "estado": "VT",
+  "mod": "Por asignar (D14) / R-VIO-01",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Cerrada en 13.1 con el texto de la Ley 31715"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-002",
+  "disp": "TUO, art. 33, último párrafo",
+  "texto": "El juzgado puede extender las medidas a dependientes de la víctima",
+  "estado": "VT",
+  "mod": "Por asignar / Nueva",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-003",
+  "disp": "TUO, art. 34",
+  "texto": "De oficio o a pedido, el juzgado de familia se pronuncia en la audiencia sobre cautelares de alimentos, tenencia, visitas y otros; informa a la víctima su derecho a iniciar el proceso",
+  "estado": "VT",
+  "mod": "Por asignar / Nueva",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Vía de alimentos provisionales desde la violencia (H54)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-004",
+  "disp": "TUO, art. 35",
+  "texto": "Duran mientras persista el riesgo, aunque termine el proceso penal; validez nacional",
+  "estado": "VT",
+  "mod": "Por asignar / Nueva",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-005",
+  "disp": "TUO, art. 40",
+  "texto": "En procesos por violencia se prohíbe la confrontación y la conciliación entre víctima y agresor",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Control de triaje (H53)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-006",
+  "disp": "CC art. 667 inc. 7",
+  "texto": "Es indigno de suceder al hijo el progenitor que no lo reconoció voluntariamente durante la minoría de edad o no le prestó alimentos según sus posibilidades",
+  "estado": "VT",
+  "mod": "Por asignar",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Consecuencia civil a largo plazo; informativa para el obligado"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-007",
+  "disp": "D.S. 007-2013-JUS, art. 35.2 y 35.3",
+  "texto": "El juez de paz puede conciliar alimentos y visitas; no procede en violencia familiar",
+  "estado": "VT",
+  "mod": "M09 / Por asignar",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Complementa CNA 96 y LOPJ 57"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-008",
+  "disp": "D.S. 016-2024-JUS, art. 8",
+  "texto": "El consentimiento para datos sensibles debe ser escrito (firma manuscrita, digital o electrónica)",
+  "estado": "VT",
+  "mod": "Requisito del agente",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente (120 días tras su publicación)",
+   "Ver H56"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-009",
+  "disp": "D.S. 016-2024-JUS, art. 22",
+  "texto": "Lícito con consentimiento de quien ejerce la patria potestad; de 14 a 17 años pueden consentir según su capacidad, con lenguaje comprensible",
+  "estado": "VT",
+  "mod": "Requisito del agente",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Ver H56"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-010",
+  "disp": "D.S. 016-2024-JUS, art. 23",
+  "texto": "No se puede obtener de niños o adolescentes información económica o profesional de su familia sin consentimiento de los titulares",
+  "estado": "VT",
+  "mod": "Requisito del agente",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Restringe la entrada de datos del agente (H56)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-011",
+  "disp": "D.S. 016-2024-JUS, art. 37 y 1.ª DCF",
+  "texto": "Obligatorio, entre otros, cuando el giro principal incluye tratar datos sensibles; con cronograma progresivo",
+  "estado": "CC",
+  "mod": "Requisito del agente",
+  "orig": [
+   "Fase 0 §12."
+  ],
+  "obs": [
+   "Vigencia: Vigente con cronograma",
+   "Aplicabilidad a Juztina: validación legal interna"
+  ],
+  "cuenta": true,
+  "clase_estado": "CC",
+  "reserva": false
+ },
+ {
+  "id": "F-012",
+  "disp": "Ley 31715, art. 16 de la Ley 30364 (numeración original)",
+  "texto": "El juzgado de familia resuelve medidas de protección o cautelares en 24 horas si hay riesgo identificado y en 48 horas si no puede determinarse; entre la denuncia y las medidas no pueden pasar más de 48 horas",
+  "estado": "VT",
+  "mod": "Por asignar / R-VIO-01",
+  "orig": [
+   "Fase 0 §13.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Plazos legales, no duraciones observadas; la correspondencia con el artículo del TUO no se verificó"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-013",
+  "disp": "D.S. 009-2016-MIMP, art. 4 num. 7 lit. d",
+  "texto": "Condicionar el cumplimiento de la obligación de alimentos como medio de sometimiento es una forma de violencia económica",
+  "estado": "VT",
+  "mod": "Por asignar / R-VIO-01",
+  "orig": [
+   "Fase 0 §13.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Puerta de entrada a R-VIO-01 desde un incumplimiento alimentario (H59)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-014",
+  "disp": "D.S. 009-2016-MIMP, art. 6-B",
+  "texto": "Es improcedente cualquier negociación o conciliación entre víctima y agresor que impida la investigación y sanción de la violencia; la inasistencia de la víctima no archiva el caso",
+  "estado": "VT",
+  "mod": "M09 / R-AUT-02, R-VIO-01",
+  "orig": [
+   "Fase 0 §13.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Matiza H53 (ver H58)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-015",
+  "disp": "D.S. 009-2016-MIMP, art. 40",
+  "texto": "De oficio o a pedido, conforme al CPC 611; duran hasta la sentencia firme del proceso de fondo; el cuaderno cautelar de alimentos se remite al juzgado competente para el proceso principal",
+  "estado": "VT",
+  "mod": "Por asignar / R-VIO-01",
+  "orig": [
+   "Fase 0 §13.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Enlace entre R-VIO-01 y el proceso de alimentos"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-016",
+  "disp": "TUO art. 1",
+  "texto": "Objeto: prevenir, erradicar y sancionar la violencia contra las mujeres por su condición de tales y contra los integrantes del grupo familiar, en especial en situación de vulnerabilidad",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-017",
+  "disp": "TUO art. 2",
+  "texto": "Seis principios: igualdad, interés superior del niño, debida diligencia, intervención inmediata y oportuna, sencillez y oralidad, razonabilidad y proporcionalidad",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "PV-15"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-018",
+  "disp": "TUO art. 3",
+  "texto": "Seis enfoques: género, integralidad, interculturalidad, derechos humanos, interseccionalidad y generacional",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "PV-15"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-019",
+  "disp": "TUO art. 4",
+  "texto": "Se aplica a todos los tipos de violencia de la ley",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-020",
+  "disp": "TUO art. 5",
+  "texto": "Violencia contra las mujeres: acción o conducta que causa muerte, daño o sufrimiento físico, sexual o psicológico por su condición de tales, en el ámbito público o privado",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "Ver H103"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-021",
+  "disp": "TUO art. 6",
+  "texto": "Violencia contra integrantes del grupo familiar: acción o conducta que causa muerte, daño o sufrimiento físico, sexual o psicológico, en una relación de responsabilidad, confianza o poder",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "Ver H103"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-022",
+  "disp": "TUO art. 7",
+  "texto": "Sujetos: las mujeres en todo su ciclo de vida y los integrantes del grupo familiar (lista cerrada; ver 22.5)",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "PV-02a"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-023",
+  "disp": "TUO art. 8.d, incs. 1 a 4",
+  "texto": "Violencia económica o patrimonial: acción u omisión que ocasiona un menoscabo en los recursos de las mujeres por su condición de tales o de un integrante del grupo familiar, en relaciones de poder, responsabilidad o confianza. Ejemplos: perturbar la posesión de bienes; sustraer o retener documentos, bienes o instrumentos de trabajo; limitar recursos o privar de medios indispensables, «así como la evasión del cumplimiento de sus obligaciones alimentarias»; controlar ingresos",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "La lista es ejemplificativa («por ejemplo»)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-024",
+  "disp": "TUO art. 8, último párrafo",
+  "texto": "Si la mujer víctima tiene hijos que viven con ella, limitar recursos, privar de medios o evadir obligaciones alimentarias «por parte de la pareja» es violencia económica contra la mujer y los hijos",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "Ver H100"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-025",
+  "disp": "TUO art. 8.a y 8.b",
+  "texto": "Física incluye el maltrato por negligencia o por privación de necesidades básicas que causa o puede causar daño físico; psicológica incluye la acción u omisión que tiende a controlar o aislar",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "Ver H104"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-026",
+  "disp": "TUO arts. 9 y 10",
+  "texto": "Derecho a una vida libre de violencia; derechos a información, asistencia jurídica y defensa pública, salud y atención social",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "Modificatorias de 2025 y 2026 sin texto consolidado (H107)",
+   "Estado cambiado en Fase 2 §24.8 (D51): CC → VT"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-027",
+  "disp": "TUO art. 13",
+  "texto": "Las denuncias se rigen por la ley y, supletoriamente, por el NCPP, el CNA y, en lo que corresponda, el CPC",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "PV-16"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-028",
+  "disp": "Reglamento art. 3",
+  "texto": "Repite los sujetos del art. 7 de la ley",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-029",
+  "disp": "Reglamento art. 4.1",
+  "texto": "Víctima directa: quien sufre el daño. Víctimas indirectas: los niños presentes en el hecho o dañados al intervenir; los niños, adultos mayores y personas con discapacidad dependientes de la víctima; los hijos mayores que estudian y los mayores dependientes; según el caso, los demás integrantes",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "PV-02c; ver H102"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-030",
+  "disp": "Reglamento art. 4.2",
+  "texto": "Condición de vulnerabilidad: lista enunciativa que incluye pobreza, estado de gestación, discapacidad, migración y pertenencia a pueblos indígenas",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "Insumo para el triaje"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-031",
+  "disp": "Reglamento arts. 4.3 y 4.4",
+  "texto": "Por su condición de tal: violencia en contexto de género, con relaciones de dominio, control, poder, sometimiento o subordinación, analizada de modo contextual como proceso continuo. Grupo familiar: relación de responsabilidad, confianza o poder",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "PV-02b"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-032",
+  "disp": "Reglamento art. 4.7",
+  "texto": "Además del art. 8.d: (a) prohibir o condicionar el trabajo; (b) sustraer ingresos o impedir administrarlos; (c) proveer en forma diminuta y fraccionada los recursos del sustento familiar; (d) condicionar el cumplimiento de los alimentos como medio de sometimiento; (e) y (f) dañar o retener bienes de trabajo o personales",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "Amplía F-013, que se mantiene"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-033",
+  "disp": "Reglamento art. 8",
+  "texto": "Modalidades (8.1), tipos (8.2), violencia facilitada por tecnologías digitales (8.3) y acoso a través del proceso judicial (8.4): uso indebido de las herramientas judiciales por la persona demandada, en procesos de la Ley 30364, para acosar o desgastar a las mujeres",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "Ver H105"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-034",
+  "disp": "Reglamento art. 9",
+  "texto": "Reserva de la identidad de denunciantes y de los datos de las víctimas sin afectar el derecho de defensa; reserva absoluta de la ubicación de un hogar de refugio; reserva de la identidad de los niños (CNA art. 6)",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "Ver H106"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-035",
+  "disp": "PL 9138/2024-CR y PL 9609/2024-CR",
+  "texto": "Proponen tipificar como violencia económica el impago de la pensión durante un número de meses",
+  "estado": "PL",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §22.2"
+  ],
+  "obs": [
+   "Sin efecto jurídico (H101)"
+  ],
+  "cuenta": true,
+  "clase_estado": "PL",
+  "reserva": false
+ },
+ {
+  "id": "F-036",
+  "disp": "TUO art. 14",
+  "texto": "Competencia de los juzgados de familia; donde no los haya, juzgados de paz letrados o de paz. La fiscalía de familia interviene desde la etapa policial si las víctimas son niños",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-037",
+  "disp": "TUO art. 15",
+  "texto": "Denuncia escrita, verbal o por canales virtuales, correo, mensajería u otro medio habilitado, ante la Policía, las fiscalías penales o de familia y los juzgados de familia (o de paz letrados o de paz). La puede presentar la víctima, cualquier persona en su favor o la Defensoría del Pueblo, sin abogado, tasa ni formalidad. Quien denuncia debe identificarse, con reserva de su nombre en los casos de ley o por causa razonable, y la autoridad interviene de oficio. Los profesionales de salud y educación deben denunciar. No se exigen exámenes, pericias ni huellas visibles",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "Ley 31715 añadió la identificación y la reserva"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-038",
+  "disp": "TUO art. 16 (original 15-A)",
+  "texto": "La Policía aplica la ficha de riesgo; en riesgo severo prioriza el patrullaje; comunica los hechos al MIMP para la atención en los Centros Emergencia Mujer; en 24 horas remite copias a la fiscalía penal y al juzgado de familia a la vez; la víctima puede pedir atención por personal femenino",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "Modificación del D. Leg. 1703 no leída (ver F-043)",
+   "Estado cambiado en Fase 2 §24.8 (D51): CC → VT"
+  ],
+  "nota_auditoria": " | Texto corregido o completado en el paso 3 de la auditoría (CV-289); ver Auditoría y cierre §10.3",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-039",
+  "disp": "TUO art. 17 (original 15-B)",
+  "texto": "La fiscalía aplica la ficha, dispone exámenes y remite en 24 horas al juzgado de familia pidiendo medidas; la fiscalía penal sigue su trámite en paralelo",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-040",
+  "disp": "TUO art. 18 (original 15-C)",
+  "texto": "El juzgado de familia de turno aplica la ficha, cita a audiencia y puede ordenar pruebas de oficio",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "Audiencia y plazos en R4.3"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-041",
+  "disp": "TUO art. 43 (original 28)",
+  "texto": "La Policía, la fiscalía o el juzgado aplican la ficha de valoración del riesgo, también si conocen la violencia en otras funciones; la remiten al juzgado, que la evalúa; se actualiza si cambian las circunstancias",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-042",
+  "disp": "TUO art. 10.a, tercer párrafo",
+  "texto": "La Policía coordina con el Programa Warmi Ñan para contar de inmediato con intérpretes de lengua de señas al recibir denuncias de personas con discapacidad auditiva o con limitaciones para la expresión oral",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "Cierra parcialmente H107"
+  ],
+  "nota_auditoria": " | Texto corregido o completado en el paso 3 de la auditoría (CV-289); ver Auditoría y cierre §10.3",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-043",
+  "disp": "D. Leg. 1703 (24/01/2026), 2.ª y 3.ª DCM",
+  "texto": "Crea la Superintendencia de Defensa Pública y Acceso a la Justicia (SUNADEP), que absorbe la defensa pública del Minjusdh. Modifica los arts. 10 y 15-A de la ley (texto no leído) y los arts. 14.1, 15.1, 16.1 y 16.3 del reglamento, donde los servicios pasan a llamarse «Centros Emergencia Mujer y Familia» y «sedes de la Superintendencia de Defensa Pública y Acceso a la Justicia»",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "Ver H109",
+   "Estado cambiado en Fase 2 §24.8 (D51): VT y CC → VT"
+  ],
+  "nota_auditoria": " | Texto corregido o completado en el paso 3 de la auditoría (CV-289); ver Auditoría y cierre §10.3",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-044",
+  "disp": "Reglamento art. 14",
+  "texto": "Reciben denuncias la Policía (cualquier dependencia), el Poder Judicial y el Ministerio Público, bajo responsabilidad, y comunican el caso a los Centros Emergencia Mujer y Familia o a la SUNADEP. Canal digital: la Plataforma Digital Única de Denuncias. Si hay niños víctimas, o agresores de 14 a 17 años, también ante la fiscalía de familia. Riesgo o desprotección de niños y situaciones de adultos mayores se comunican a las instancias especializadas",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-045",
+  "disp": "Reglamento art. 15",
+  "texto": "Profesionales de salud y educación y funcionarios públicos que conozcan la violencia en sus funciones deben denunciar, bajo responsabilidad (cita CP art. 407 y NCPP art. 326)",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "El CP 407 no está en la exportación del SPIJ: EXT"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-046",
+  "disp": "Reglamento art. 16",
+  "texto": "Mínimo formalismo: quien denuncia se identifica; si no tiene documento, la denuncia igual se recibe; si denuncia un tercero, bastan referencias mínimas para ubicar a la víctima",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-047",
+  "disp": "Reglamento art. 17",
+  "texto": "Niñas, niños y adolescentes pueden denunciar sin un adulto ni representante; la entidad garantiza su seguridad hasta que se dicte la medida",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "Ver H112"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-048",
+  "disp": "Reglamento art. 18",
+  "texto": "La ficha la llena el personal de la Policía, la fiscalía o el juzgado, nunca la víctima",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-049",
+  "disp": "Reglamento art. 19",
+  "texto": "No se exigen certificados, informes, exámenes ni pericias; si hay documentos, se reciben, también en formato digital",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-050",
+  "disp": "Reglamento art. 20",
+  "texto": "Intérpretes (lengua de señas, lenguas originarias, extranjeros); el personal no puede culpabilizar, emitir juicios de valor ni negarse a recibir la denuncia; quien denuncia a favor de otra persona puede pedir reserva de su identidad",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-051",
+  "disp": "Reglamento art. 22",
+  "texto": "Toda comisaría, de cualquier especialidad, recibe y registra de inmediato; el registro es previo al examen pericial; en riesgo severo, patrullaje; las notificaciones nunca se encargan a la víctima",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-052",
+  "disp": "Reglamento art. 24",
+  "texto": "El informe policial va en 24 horas, en copia al juzgado y en original a la fiscalía penal. Incluye datos de víctima y denunciado, antecedentes, si el denunciado es funcionario o tiene licencia de armas, y la ficha de riesgo",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "Relevante para la persona denunciada (H114)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-053",
+  "disp": "Reglamento art. 28",
+  "texto": "La fiscalía de turno recibe la denuncia, aplica la ficha, coordina con apoyo a víctimas, CEM y defensa pública, y remite en 24 horas al juzgado",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-054",
+  "disp": "Reglamento arts. 29 a 31",
+  "texto": "El juzgado recibe denuncias derivadas o directas (también digitales), cita a audiencia y dicta medidas; si advierte delito, remite a la fiscalía penal en el día; en riesgo severo comunica de inmediato a la Policía",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-055",
+  "disp": "Reglamento art. 32",
+  "texto": "La inasistencia de la víctima no archiva el caso; tampoco el pedido de quien denunció",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "Concuerda con F-014"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-056",
+  "disp": "Reglamento, 10.ª DCF",
+  "texto": "La Plataforma Digital Única de Denuncias la implementa la Secretaría de Gobierno Digital de la PCM",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "Disponibilidad real no verificada (H110)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-057",
+  "disp": "Fichas de valoración del riesgo",
+  "texto": "Las fichas se aprueban por resolución ministerial del MIMP; la de mujeres víctimas de violencia de pareja se actualizó por la R.M. 328-2019-MIMP. Niveles: leve, moderado y severo",
+  "estado": "VT contenido; CC vigencia",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "No se leyó el texto vigente de las fichas ni si hay versiones posteriores",
+   "Estado cambiado en Fase 2 §24.8 (D51): CC → VT contenido; CC vigencia"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "F-058",
+  "disp": "Servicios del Programa Warmi Ñan (gob.pe)",
+  "texto": "Línea 100: llamada gratuita desde fijo o celular, 24 horas, todos los días; orienta y articula con los CEM, el Servicio de Atención Urgente, los hogares de refugio y la Policía. Chat 100 en línea. Centros Emergencia Mujer y Familia en todo el país, una parte en comisarías con atención las 24 horas",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.2"
+  ],
+  "obs": [
+   "Información de servicio, no norma; se revalida antes de cada versión del agente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-059",
+  "disp": "CP art. 407",
+  "texto": "Omisión de denuncia: quien, obligado por su profesión o empleo, no comunica a la autoridad la noticia de un delito, con pena privativa de libertad no mayor de dos años; de dos a cuatro si el delito no denunciado tiene pena mayor de cinco años",
+  "estado": "EXT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.8"
+  ],
+  "obs": [
+   "Texto aportado por la usuaria sin fuente; el SPIJ descargado no trae el artículo. Ver H119"
+  ],
+  "cuenta": true,
+  "clase_estado": "EXT",
+  "reserva": false
+ },
+ {
+  "id": "F-060",
+  "disp": "Reglamento art. 36.5 (D. Leg. 1703)",
+  "texto": "El juzgado de familia procura que la víctima tenga asistencia legal en la audiencia de medidas, pidiendo el servicio legal del Centro Emergencia Mujer y Familia o, si no puede, de la SUNADEP",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.8"
+  ],
+  "obs": [
+   "Pasa a R4.3"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-061",
+  "disp": "Reglamento arts. 72 y 73 (D. Leg. 1703)",
+  "texto": "Los Centros Emergencia Mujer y Familia derivan a la SUNADEP las materias conexas a la violencia; MIMP y SUNADEP promueven convenios de asistencia jurídica gratuita con colegios de abogados",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §24.8"
+  ],
+  "obs": [
+   "Las materias conexas incluyen alimentos (interpretación: CC)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-062",
+  "disp": "Ley 31715, art. 16 original (TUO 19)",
+  "texto": "Plazos de 24 y 48 horas; audiencia salvo riesgo severo; comunicación en el día; ejecución inmediata sea cual sea el riesgo",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-063",
+  "disp": "TUO art. 20",
+  "texto": "Si se desconoce el domicilio de la víctima y no hay otros elementos, el juzgado pasa los actuados a la fiscalía penal",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-064",
+  "disp": "TUO art. 21",
+  "texto": "Remisión a fiscalía o juzgado de paz letrado con cuaderno de medidas; si la violencia continúa o se incumple, el juzgado debe sustituir o ampliar y avisar a la fiscalía",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-065",
+  "disp": "TUO art. 22",
+  "texto": "Apelación en la audiencia o en 3 días, sin efecto suspensivo, con los plazos de 26.1",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-066",
+  "disp": "TUO art. 32 y Ley 31715",
+  "texto": "Objeto (incluye resguardar bienes) y catálogo de doce medidas; reglas de retiro del domicilio por nivel de riesgo",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-067",
+  "disp": "TUO art. 33",
+  "texto": "Criterios: ficha de riesgo, antecedentes, relación, edades y dependencia, discapacidad, situación económica y social, gravedad y posibilidad de nueva agresión; valen también para las cautelares",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-068",
+  "disp": "TUO art. 35",
+  "texto": "Vigencia mientras persista el riesgo, aunque termine el proceso penal; variación con audiencia; validez nacional ante cualquier comisaría",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-069",
+  "disp": "TUO art. 36 y Ley 31715 (23-A original)",
+  "texto": "La Policía ejecuta, con mapa georreferenciado, registro del servicio y canal directo; atender a víctimas con medidas es prioritario",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-070",
+  "disp": "TUO art. 37",
+  "texto": "El juzgado supervisa; visitas del equipo multidisciplinario en casos de víctimas vulnerables, o de otras entidades donde no lo haya",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-071",
+  "disp": "TUO art. 38",
+  "texto": "Informes de ejecución y periódicos; las entidades que conozcan un incumplimiento lo comunican en 24 horas",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-072",
+  "disp": "TUO art. 39",
+  "texto": "Incumplir una medida es delito de resistencia o desobediencia a la autoridad",
+  "estado": "VT (enlace a CP 368, EXT, en R4.6)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "F-073",
+  "disp": "Reglamento art. 35",
+  "texto": "Citación por el medio más célere; la audiencia se realiza aunque no se ubique a las partes; quien asiste queda notificado",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-074",
+  "disp": "Reglamento art. 36",
+  "texto": "Sin intimidación de la víctima; no se repite su declaración ni sus evaluaciones salvo para aclarar; fiscalía de familia en casos de niños y otros vulnerables; asistencia legal de la víctima (F-060); prescindencia de audiencia motivada",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-075",
+  "disp": "Reglamento art. 37",
+  "texto": "Ejecución inmediata y notificación para la defensa; no cabe solo un mandato genérico de cese de violencia; apercibimiento de medidas coercitivas del CPC y el CNA",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-076",
+  "disp": "Reglamento art. 38",
+  "texto": "Las medidas se extienden a todas las víctimas, incluidas las indirectas",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-077",
+  "disp": "Reglamento art. 39",
+  "texto": "Niños en riesgo o desprotección: comunicación a la DEMUNA o a la Unidad de Protección Especial",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-078",
+  "disp": "Reglamento art. 41",
+  "texto": "Variación de oficio o a pedido de parte; una nueva denuncia en la misma jurisdicción se acumula ante el juzgado que dictó las medidas",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-079",
+  "disp": "Reglamento arts. 42 a 44",
+  "texto": "Apelación también por la defensa y la fiscalía en casos de niños; la víctima no paga tasas; la sala puede integrar medidas y no anula por formalismos",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-080",
+  "disp": "Reglamento arts. 45 y 45-A",
+  "texto": "Comunicación a las entidades en 24 horas; la Policía ejecuta lo relativo a la seguridad personal; el juzgado que dictó o varió la medida supervisa",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-081",
+  "disp": "Reglamento art. 46",
+  "texto": "Registro nacional de medidas del Poder Judicial y de la Policía, con datos de la víctima y de la persona procesada",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-082",
+  "disp": "Reglamento art. 47",
+  "texto": "Acciones policiales: plan, visita a la víctima y a sus cuidadores, información a la persona procesada, rondas inopinadas, auxilio inmediato",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-083",
+  "disp": "Reglamento arts. 48 a 50",
+  "texto": "Remisión en 24 horas; la fiscalía y el juzgado de paz letrado no pueden devolver; violencia contra niños que no sea falta ni delito vuelve al juzgado de familia para el proceso de contravención",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-084",
+  "disp": "R.A. 483-2025-CE-PJ (30/12/2025)",
+  "texto": "Aprueba el Protocolo «Otorgamiento de Medidas de Protección en el marco de la Ley N° 30364», versión 001; en 2026 se dejó sin efecto el protocolo de 2022",
+  "estado": "VT (resolución); PEND (anexo)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "F-085",
+  "disp": "Directiva 003-2025-CE-PJ (R.A. 134-2025-CE-PJ)",
+  "texto": "Servicio judicial de alerta «Botón de pánico», versión 002",
+  "estado": "PEND",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "F-086",
+  "disp": "Directiva 009-2023-CE-PJ (R.A. 457-2023-CE-PJ)",
+  "texto": "Inscripción, variación y cese en el registro de víctimas con medidas de protección (REVIMEP)",
+  "estado": "PEND",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §26.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "F-087",
+  "disp": "TUO art. 34",
+  "texto": "Cautelares de alimentos, visitas, tenencia, suspensión de la patria potestad, acogimiento, disposición de bienes y conexos; el juzgado informa del derecho a iniciar el proceso de fondo y, a pedido, oficia al Minjusdh",
+  "estado": "VT (ver H137)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-088",
+  "disp": "Reglamento art. 40",
+  "texto": "Requisitos del CPC 611; la víctima puede iniciar el proceso de fondo; vigencia hasta sentencia firme o variación; remisión del cuaderno de alimentos; acogimiento con familia extensa",
+  "estado": "VT (amplía F-015)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-089",
+  "disp": "Reglamento art. 37.1",
+  "texto": "Las cautelares se resuelven en la misma resolución de las medidas de protección, de oficio o a pedido",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-090",
+  "disp": "CPC art. 608",
+  "texto": "Juez competente para cautelares: el habilitado para conocer la pretensión; finalidad: asegurar la decisión definitiva",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-091",
+  "disp": "CPC art. 611",
+  "texto": "Verosimilitud del derecho y necesidad por peligro en la demora; motivación bajo nulidad",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-092",
+  "disp": "CPC art. 612",
+  "texto": "Toda cautelar es provisoria, instrumental y variable",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-093",
+  "disp": "CPC art. 636",
+  "texto": "Cautelar ejecutada antes del proceso: demanda en 10 días; si no, caduca de pleno derecho",
+  "estado": "VT texto; CC aplicación (H131)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "F-094",
+  "disp": "CPC art. 637",
+  "texto": "Oposición de la parte afectada en 5 días, sin suspender la ejecución",
+  "estado": "VT texto; CC aplicación (H132)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "F-095",
+  "disp": "CPC art. 675",
+  "texto": "Asignación anticipada en el proceso de alimentos; de oficio para hijos menores con vínculo indubitable; se descuenta de la pensión de la sentencia",
+  "estado": "VT (cruce con R1)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-096",
+  "disp": "CPC art. 676",
+  "texto": "Si la sentencia es desfavorable, se devuelve lo percibido con interés legal",
+  "estado": "VT (cruce con R1)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-097",
+  "disp": "CPC art. 677, segundo párrafo",
+  "texto": "En procesos de familia, el juez adopta medidas para el cese inmediato de actos de violencia ocurridos durante el proceso",
+  "estado": "VT (ver H138)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-098",
+  "disp": "Ley 28970, art. 1",
+  "texto": "Inscripción en el REDAM por 3 cuotas de sentencias o actas, o por pensiones devengadas durante el proceso judicial de alimentos no pagadas en 3 meses",
+  "estado": "VT (cruce con R3)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-099",
+  "disp": "Reglamento del REDAM, arts. 2.2 y 4.1",
+  "texto": "En procesos en trámite, es moroso quien adeuda al menos tres pensiones devengadas en un proceso cautelar o con mandato cautelar",
+  "estado": "VT texto; CC aplicación a la cautelar de violencia",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §28.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "F-100",
+  "disp": "Ley 26872, art. 7 (D. Leg. 1070)",
+  "texto": "Son conciliables la pensión de alimentos, el régimen de visitas y la tenencia; el conciliador aplica el interés superior del niño",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-101",
+  "disp": "Ley 26872, art. 7-A h (Ley 29990; D. Leg. 1196)",
+  "texto": "No procede la conciliación en los casos de violencia familiar; desde 2013 sin la excepción de la conciliación fiscal",
+  "estado": "VT texto; CC alcance",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "F-102",
+  "disp": "Ley 26872, art. 8",
+  "texto": "Confidencialidad, salvo los hechos que indiquen un delito o una falta",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-103",
+  "disp": "Ley 26872, art. 9 (D. Leg. 1070)",
+  "texto": "La conciliación no es exigible para demandar alimentos, visitas o tenencia: es facultativa",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "nota_auditoria": " | Texto corregido o completado en el paso 3 de la auditoría (CV-289); ver Auditoría y cierre §10.3",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-104",
+  "disp": "Ley 26872, art. 16-A (D. Leg. 1070)",
+  "texto": "El acto jurídico contenido en el acta solo se anula en vía de acción por sentencia judicial",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-105",
+  "disp": "TUO del reglamento de conciliación, art. 14",
+  "texto": "La violencia familiar es materia no conciliable por ser indisponible",
+  "estado": "VT (actualiza C-039)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-106",
+  "disp": "CNA art. 45.1 c y h",
+  "texto": "La DEMUNA concilia alimentos, tenencia y visitas con actas que son título ejecutivo; debe comunicar o denunciar faltas, delitos o contravenciones contra niños",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-107",
+  "disp": "Reglamento de las DEMUNA, art. 37 (D.S. 003-2023-MIMP)",
+  "texto": "Concilia solo alimentos, tenencia y visitas; no hay exclusión expresa por violencia",
+  "estado": "VT texto; CC (aplicación de 7-A h)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "F-108",
+  "disp": "CNA art. 170 (Ley 29990)",
+  "texto": "En los procesos de violencia familiar no hay audiencia de conciliación",
+  "estado": "VT (ver H140)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-109",
+  "disp": "CC art. 487",
+  "texto": "El derecho a pedir alimentos es intransmisible, irrenunciable, intransigible e incompensable",
+  "estado": "VT (cruce con R1)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-110",
+  "disp": "Ley 29990, título",
+  "texto": "Según una fuente secundaria, modifica el CNA 170, el art. 7-A de la Ley de Conciliación y la Ley 27939 «a fin de eliminar la conciliación en los procesos de violencia familiar»",
+  "estado": "EXT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §30.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "EXT",
+  "reserva": false
+ },
+ {
+  "id": "F-111",
+  "disp": "D. Leg. 1696, art. 3 (CP 368, primer párrafo)",
+  "texto": "Desobediencia o resistencia a la orden de un funcionario: 5 a 8 años",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §32.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-112",
+  "disp": "CP 368, párrafo sobre medidas de protección",
+  "texto": "Desobediencia o resistencia a una medida de protección de la Ley 30364: 5 a 8 años",
+  "estado": "EXT (actualiza E-028)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §32.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "EXT",
+  "reserva": false
+ },
+ {
+  "id": "F-113",
+  "disp": "CP 57 (versión vigente)",
+  "texto": "Suspensión de la pena hasta 5 años; excepción hasta 8 para menores de 25 sin antecedentes; 122-B excluido; 368 no excluido",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §32.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-114",
+  "disp": "CP 122-B, inc. 6",
+  "texto": "Agravante de las agresiones si se contraviene una medida de protección",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §32.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-115",
+  "disp": "NCPP 446.1.a",
+  "texto": "Proceso inmediato obligatorio en flagrancia",
+  "estado": "VT (cruce con R3)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §32.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-116",
+  "disp": "TUO 25 y 26",
+  "texto": "Flagrancia: detención y comunicación al juzgado de familia; riesgo severo: protección de víctimas y medidas en la audiencia de incoación",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §32.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-117",
+  "disp": "Ley 29824, art. 7 inc. 7",
+  "texto": "El juez de paz denuncia por resistencia, previo requerimiento, a quien persista en incumplir sus medidas",
+  "estado": "VT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §32.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-118",
+  "disp": "CP 208 (D. Leg. 1323)",
+  "texto": "La exención de pena entre parientes por delitos patrimoniales no se aplica en contextos de violencia",
+  "estado": "EXT",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §32.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "EXT",
+  "reserva": false
+ },
+ {
+  "disp": "gob.pe (Mininter): central de emergencias 105 de la Policía",
+  "texto": "Central de emergencias 105; la llamada no es indispensable para denunciar",
+  "estado": "VT (información de servicio)",
+  "mod": "R4",
+  "orig": [
+   "Fase 2 §34"
+  ],
+  "obs": [],
+  "id": "F-119",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-120",
+  "disp": "CC 482",
+  "texto": "Aumento o reducción según varíen necesidades y posibilidades; reajuste automático sin nuevo juicio si la pensión está en porcentaje de las remuneraciones",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §50.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-121",
+  "disp": "CPC 565-A (Ley 29486, 23/12/2009)",
+  "texto": "Para admitir la demanda de reducción, variación, prorrateo o exoneración, el obligado demandante debe acreditar que está al día en el pago",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §50.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-122",
+  "disp": "CPC 546.1 y 547 (Ley 29887, 20/06/2012)",
+  "texto": "Alimentos en proceso sumarísimo; los jueces de paz letrados conocen los asuntos de alimentos",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §50.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-123",
+  "disp": "Regla sobre el juzgado que conoce la modificación",
+  "texto": "No leída",
+  "estado": "PEND",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §50.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "F-124",
+  "disp": "CC 483, primer párrafo (Ley 27646)",
+  "texto": "Causas de exoneración: menos ingresos con peligro para la propia subsistencia, o fin del estado de necesidad",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §52.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-125",
+  "disp": "CC 485",
+  "texto": "El alimentista indigno o desheredable solo puede exigir lo estrictamente necesario",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §52.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-126",
+  "disp": "CC 486",
+  "texto": "Extinción por muerte del obligado o del alimentista; gastos funerarios a cargo de los herederos del alimentista",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §52.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-127",
+  "disp": "CC 728",
+  "texto": "Porción disponible gravada para la pensión del hijo alimentista del CC 415",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §52.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-128",
+  "disp": "Ley 28970, art. 4.2; reglamento del REDAM, art. 6.2",
+  "texto": "Cancelación de la inscripción solo si se acredita el pago de la deuda",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §52.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-129",
+  "disp": "CC 477",
+  "texto": "División proporcional entre varios obligados; en urgencia, uno solo con derecho a repetir",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §54.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-130",
+  "disp": "CC 479",
+  "texto": "Entre ascendientes y descendientes, la obligación pasa por pobreza al siguiente obligado",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §54.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-131",
+  "disp": "CC 484",
+  "texto": "Otra forma de prestar alimentos por motivos especiales",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §54.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-132",
+  "disp": "Regla sobre desde cuándo rige el aumento, la reducción o la exoneración",
+  "texto": "No leída",
+  "estado": "PEND",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §54.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "F-133",
+  "disp": "CPC 346 a 351",
+  "texto": "Abandono: plazo, efectos, casos en que no procede (incluida la ejecución de sentencia)",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §56.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-134",
+  "disp": "CPC 354",
+  "texto": "Efecto del abandono sobre la prescripción",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §56.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-135",
+  "disp": "CC 487",
+  "texto": "El derecho de pedir alimentos es intransmisible, irrenunciable, intransigible e incompensable",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §56.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-136",
+  "disp": "CC 2001.5 (Ley 30179)",
+  "texto": "Prescripción de quince años de la acción que proviene de pensión alimenticia",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §56.3"
+  ],
+  "obs": [],
+  "cuenta": false,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-137",
+  "disp": "CC 1994.4",
+  "texto": "Suspensión de la prescripción entre menores y padres durante la patria potestad",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §56.3"
+  ],
+  "obs": [],
+  "cuenta": false,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-138",
+  "disp": "CPC 340 a 343",
+  "texto": "Desistimiento del proceso y de la pretensión",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §56.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-139",
+  "disp": "CPC 334 a 337; CC 1305",
+  "texto": "Transacción judicial: solo derechos patrimoniales, con cosa juzgada",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §56.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-140",
+  "disp": "Reglamento de la DEMUNA, art. 46 (DS 005-2019-MIMP)",
+  "texto": "Nuevas conciliaciones sobre las mismas materias; los nuevos acuerdos suplen a los anteriores; no deben perjudicar al niño",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §58.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-141",
+  "disp": "Reglamento de la DEMUNA, art. 45.4",
+  "texto": "El acuerdo del acta solo se anula por sentencia judicial",
+  "estado": "VT",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §58.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-142",
+  "disp": "Reglamento de la DEMUNA, art. 43.3",
+  "texto": "Conclusión de la audiencia ante delito o falta, con excepción para alimentos",
+  "estado": "VT; puede repetir una fila de R4.5: se revisa en la consolidación y no se cuenta como nueva",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §58.2"
+  ],
+  "obs": [],
+  "cuenta": false,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-143",
+  "disp": "Regla sobre nuevas actas en centros de conciliación",
+  "texto": "No leída",
+  "estado": "PEND",
+  "mod": "R6",
+  "orig": [
+   "Fase 2 §58.2"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "G-001",
+  "disp": "CC art. 2047",
+  "texto": "El derecho aplicable se determina primero por los tratados ratificados por el Perú que sean pertinentes y, en su defecto, por el Libro X; la doctrina es supletoria",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Hace depender todo el bloque de los tratados (14.3)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "G-002",
+  "disp": "CC art. 2057",
+  "texto": "Los tribunales peruanos conocen de acciones contra personas domiciliadas en el Perú",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Obligado en el Perú, alimentista en el extranjero"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "G-003",
+  "disp": "CC art. 2062",
+  "texto": "Hay competencia peruana si el derecho peruano es aplicable o si las partes se someten y la causa tiene vinculación efectiva con el Perú",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Obligado en el extranjero, alimentista en el Perú (H61)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "G-004",
+  "disp": "CC art. 2058 inc. 2",
+  "texto": "Hay competencia si la obligación debe ejecutarse en el Perú",
+  "estado": "CC",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Es interpretativo si los alimentos entran aquí o solo en el art. 2062"
+  ],
+  "cuenta": true,
+  "clase_estado": "CC",
+  "reserva": false
+ },
+ {
+  "id": "G-005",
+  "disp": "CC art. 2063",
+  "texto": "Los tribunales peruanos pueden dictarlas para personas que estén en el Perú, aunque no tengan competencia sobre el fondo",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Su uso para alimentos provisionales es interpretación"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "G-006",
+  "disp": "CC art. 2098",
+  "texto": "Las obligaciones que nacen por mandato de la ley se rigen por la ley del lugar del hecho originario",
+  "estado": "CC",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El Libro X no tiene una regla propia para alimentos; aplicar esta u otra norma es interpretativo (H60)"
+  ],
+  "cuenta": true,
+  "clase_estado": "CC",
+  "reserva": false
+ },
+ {
+  "id": "G-007",
+  "disp": "CC arts. 2102 y 2103",
+  "texto": "Vale lo que diga el tratado; sin tratado, rige la reciprocidad; no tiene fuerza si el otro país no cumple o revisa en el fondo los fallos peruanos",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "G-008",
+  "disp": "CC art. 2104",
+  "texto": "Ocho requisitos: competencia, emplazamiento con garantías, cosa juzgada, no litispendencia previa en el Perú, no contradicción con otra sentencia, orden público, reciprocidad, y que no sea materia de competencia peruana exclusiva",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "G-009",
+  "disp": "CC arts. 2106 a 2108",
+  "texto": "A solicitud del interesado; con copia íntegra legalizada y traducción oficial; luego tiene la fuerza de una sentencia nacional",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "El art. 2108 remite al Código de Procedimientos Civiles derogado; el trámite vigente está en el CPC (G-011)"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "G-010",
+  "disp": "CC arts. 2109 y 2110",
+  "texto": "La sentencia extranjera legalizada vale como instrumento público, y su cosa juzgada puede invocarse en juicio sin exequátur si cumple los requisitos",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Útil como prueba en un proceso peruano"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "G-011",
+  "disp": "CPC art. 749 inc. 11 y arts. 837 y 838",
+  "texto": "Proceso no contencioso ante la Sala Civil de la Corte Superior del domicilio de la persona contra quien se hace valer; la reciprocidad se presume",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Quien la niegue debe probarlo"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "G-012",
+  "disp": "CPC art. 839",
+  "texto": "Las cartas rogatorias para notificar o recibir declaraciones no requieren exequátur; basta que estén legalizadas y traducidas",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "G-013",
+  "disp": "CPC art. 151",
+  "texto": "El juez puede encargar actuaciones a los cónsules peruanos, que tienen sus atribuciones salvo los apremios",
+  "estado": "VT",
+  "mod": "",
+  "orig": [
+   "Fase 0 §14.1"
+  ],
+  "obs": [
+   "Vigencia: Vigente",
+   "Vía para notificar o actuar prueba respecto del obligado en el extranjero"
+  ],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-001",
+  "disp": "CC 2046",
+  "texto": "Los derechos civiles son comunes a peruanos y extranjeros",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-002",
+  "disp": "CC 2047",
+  "texto": "Primero los tratados ratificados por el Perú; luego el Libro X; supletoriamente, la doctrina",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-003",
+  "disp": "CC 2048 y 2049",
+  "texto": "Se aplica el derecho interno del Estado competente; se excluye la ley extranjera contraria al orden público internacional",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-004",
+  "disp": "CC 2050",
+  "texto": "Los derechos adquiridos válidamente en el extranjero tienen eficacia en el Perú, si son compatibles con el orden público",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-005",
+  "disp": "CC 2051 a 2053",
+  "texto": "La ley extranjera se aplica de oficio, puede probarse y puede pedirse un informe por vía diplomática",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-006",
+  "disp": "CC 2057",
+  "texto": "Competencia sobre personas domiciliadas en el Perú",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-007",
+  "disp": "CC 2058",
+  "texto": "Competencia en acciones patrimoniales contra domiciliados afuera: bienes en el Perú, obligaciones que deben ejecutarse en el Perú, sumisión",
+  "estado": "VT texto; CC (calificación de los alimentos)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "I-008",
+  "disp": "CC 2059",
+  "texto": "Sumisión tácita al apersonarse sin reserva",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-009",
+  "disp": "CC 2062",
+  "texto": "Competencia en relaciones familiares contra domiciliados afuera: si rige la ley peruana, o por sumisión con vinculación efectiva",
+  "estado": "VT texto; CC (aplicación)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "I-010",
+  "disp": "CC 2063",
+  "texto": "Foro de necesidad: medidas provisionales de protección para personas en el Perú",
+  "estado": "VT texto; CC (alcance)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "I-011",
+  "disp": "CC 2066",
+  "texto": "Litispendencia internacional y efecto de una resolución extranjera",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-012",
+  "disp": "CC 2067.3",
+  "texto": "Sin competencia en relaciones familiares si no hay vinculación efectiva con el Perú",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-013",
+  "disp": "CC 2077",
+  "texto": "Relaciones personales entre cónyuges: ley del domicilio conyugal",
+  "estado": "VT texto; CC (aplicación a alimentos)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "I-014",
+  "disp": "CC 2083 y 2084",
+  "texto": "Filiación matrimonial y extramatrimonial, y sus efectos",
+  "estado": "VT texto; CC (aplicación a alimentos)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "I-015",
+  "disp": "CC 2098",
+  "texto": "Obligaciones legales: ley del lugar del hecho originario",
+  "estado": "VT texto; CC (aplicación a alimentos)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §37.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "I-016",
+  "disp": "Convención Interamericana sobre Obligaciones Alimentarias (Montevideo, 1989)",
+  "texto": "El Congreso la aprobó por la Resolución Legislativa 28279 (16/07/2004, según el índice). El Perú aparece en la página de firmas y ratificaciones de la OEA, pero solo se leyó un fragmento: faltan la fecha de depósito, la entrada en vigor, las reservas y la autoridad central",
+  "estado": "VE (fuerte indicio de que el Perú es parte; vigencia sin verificar)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §39.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "I-017",
+  "disp": "Convención de Nueva York de 1956 sobre la obtención de alimentos en el extranjero",
+  "texto": "El Perú no figura entre los Estados parte en la lista del depositario (Naciones Unidas); asistió a la conferencia solo como observador",
+  "estado": "VT (el Perú no es parte)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §39.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-018",
+  "disp": "Convenio de La Haya de 2007 sobre cobro internacional de alimentos",
+  "texto": "El Perú no figura en la tabla de estado de la Conferencia de La Haya",
+  "estado": "VT (el Perú no es parte, a la fecha de la tabla)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §39.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-019",
+  "disp": "Convenio aprobado por la Resolución Legislativa 24813 (1988) sobre «reclamación internacional y ejecución de sentencias en materia de alimentos»",
+  "texto": "Existe la resolución aprobatoria; no se sabe con qué país o países ni si está vigente",
+  "estado": "PEND",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §39.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "I-020",
+  "disp": "Convención Interamericana sobre Exhortos o Cartas Rogatorias (1975) y su protocolo",
+  "texto": "Estado para el Perú no verificado. Cancillería publica en gob.pe un manual para tramitar cartas rogatorias en materia civil (práctica institucional, se lee en R5.3)",
+  "estado": "VE",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §39.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "I-021",
+  "disp": "Código Bustamante (1928)",
+  "texto": "Solo fuentes secundarias indican que el Perú es parte",
+  "estado": "EXT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §39.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "EXT",
+  "reserva": false
+ },
+ {
+  "id": "I-022",
+  "disp": "Convención sobre los Derechos del Niño, art. 27.4",
+  "texto": "El Perú aprobó una enmienda a esa Convención (Resolución Legislativa 27196), lo que supone que es parte; el texto del art. 27.4 no se leyó en fuente oficial",
+  "estado": "EXT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §39.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "EXT",
+  "reserva": false
+ },
+ {
+  "id": "I-023",
+  "disp": "Convención Interamericana sobre Eficacia Extraterritorial de las Sentencias (1979)",
+  "texto": "Estado para el Perú no verificado",
+  "estado": "VE",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §39.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "I-024",
+  "disp": "Tratados de Montevideo de 1889",
+  "texto": "Estado para el Perú no verificado",
+  "estado": "VE",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §39.1"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "I-025",
+  "disp": "CPC 14 (último párrafo)",
+  "texto": "Si el demandado vive afuera, es competente el juez de su último domicilio en el país, salvo disposición en contrario",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-026",
+  "disp": "CPC 150",
+  "texto": "Comunicación con autoridades extranjeras y consulados peruanos por conducto de Cancillería",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-027",
+  "disp": "CPC 151 a 154",
+  "texto": "Exhorto: contenido, trámite e intervención de las partes",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-028",
+  "disp": "CPC 162",
+  "texto": "Notificación fuera del país por exhorto, mediante los tribunales del país de residencia o el cónsul peruano",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-029",
+  "disp": "CPC 165 a 167",
+  "texto": "Edictos si el domicilio se ignora, con juramento de haber agotado las gestiones; publicación en el portal del Poder Judicial",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-030",
+  "disp": "CPC 219",
+  "texto": "Declaración de la parte que vive afuera por exhorto",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-031",
+  "disp": "CPC 73",
+  "texto": "Poder otorgado en el extranjero: traducción y aceptación expresa",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-032",
+  "disp": "CPC 241",
+  "texto": "Documentos en otro idioma: traducción oficial o de perito",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-033",
+  "disp": "CPC 839",
+  "texto": "Los exhortos de jueces extranjeros para notificar o recibir declaraciones se cumplen sin proceso de reconocimiento, con documentos legalizados y traducidos",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-034",
+  "disp": "Convenio de la Apostilla (R.L. 29445) y D.S. 005-2021-RE",
+  "texto": "Apostilla para documentos públicos entre Estados parte; legalización para los demás",
+  "estado": "VT; EXT (fecha de vigencia)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "I-035",
+  "disp": "Manual de Cancillería sobre cartas rogatorias en materia civil",
+  "texto": "Existe en gob.pe; no se pudo leer",
+  "estado": "PEND",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §41.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "I-036",
+  "disp": "CC 2102",
+  "texto": "Fuerza según tratados o, sin tratado, por reciprocidad",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-037",
+  "disp": "CC 2103",
+  "texto": "Reciprocidad negativa: sin fuerza si el otro país no cumple o revisa en el fondo las sentencias peruanas",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-038",
+  "disp": "CC 2104",
+  "texto": "Ocho requisitos de reconocimiento",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-039",
+  "disp": "CC 2106 a 2108",
+  "texto": "Ejecución a pedido del interesado; documentos legalizados y traducidos; misma fuerza que una sentencia peruana",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-040",
+  "disp": "CC 2109",
+  "texto": "Valor probatorio sin exequátur",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-041",
+  "disp": "CC 2110",
+  "texto": "Cosa juzgada invocable en juicio sin exequátur",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-042",
+  "disp": "CC 2111",
+  "texto": "Aplicación a otras resoluciones que ponen término al proceso",
+  "estado": "VT texto; CC alcance",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT-RES",
+  "reserva": true
+ },
+ {
+  "id": "I-043",
+  "disp": "CPC 749 inc. 11",
+  "texto": "El reconocimiento de resoluciones extranjeras es un proceso no contencioso",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-044",
+  "disp": "CPC 837",
+  "texto": "Competencia de la Sala Civil de turno de la Corte Superior del domicilio de la persona contra quien se hace valer",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-045",
+  "disp": "CPC 838",
+  "texto": "Presunción de reciprocidad; la prueba negativa corresponde a quien la niega",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-046",
+  "disp": "CPC 840",
+  "texto": "Copia certificada del expediente al terminar",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §43.4"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-047",
+  "disp": "CPC 563 (Ley 29279)",
+  "texto": "Prohibición de ausentarse del país a pedido de parte, con vínculo indubitable, mientras no se garantice el pago, aunque se venga pagando",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §45.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-048",
+  "disp": "NCPP 79",
+  "texto": "Contumacia y ausencia: conducción compulsiva, defensor de oficio; en juicio oral, archivo provisional y solo absolución posible",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §45.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-049",
+  "disp": "NCPP 517",
+  "texto": "Requisitos y causales de rechazo de la extradición (doble incriminación y pena de al menos dos años, entre otros)",
+  "estado": "VT",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §45.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-050",
+  "disp": "Reglamento del REDAM, arts. 9 a 11",
+  "texto": "Obligaciones de información del Ministerio de Trabajo, Sunarp y Banco de la Nación",
+  "estado": "VT (cruce con R3)",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §45.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "I-051",
+  "disp": "Trámite de Migraciones para impedimentos de salida",
+  "texto": "No leído",
+  "estado": "PEND",
+  "mod": "R5",
+  "orig": [
+   "Fase 2 §45.3"
+  ],
+  "obs": [],
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "F-144",
+  "disp": "CPC art. 689",
+  "texto": "Ejecución si la obligación es cierta, expresa y exigible; si es de dinero, además líquida o liquidable",
+  "estado": "VT",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-145",
+  "disp": "Ley 29227, art. 4 lit. a)",
+  "texto": "Separación convencional notarial o municipal: sin hijos menores o mayores con incapacidad, o con sentencia firme o acta de conciliación sobre patria potestad, alimentos, tenencia y visitas",
+  "estado": "VE",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "F-146",
+  "disp": "D.S. 009-2008-JUS, arts. 5 y 6",
+  "texto": "Acreditar y adjuntar copia certificada de la sentencia o acta sobre alimentos y demás regímenes",
+  "estado": "VE",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "F-147",
+  "disp": "Ley 26662, art. 1",
+  "texto": "Lista vigente de asuntos no contenciosos notariales (no leída)",
+  "estado": "PEND",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "F-148",
+  "disp": "TUO CEP (D.S. 003-2021-JUS), art. 75",
+  "texto": "Trabajo del interno remunerado; 10% para gastos; resto según reglamento; liquidaciones a cargo del director",
+  "estado": "VE",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "F-149",
+  "disp": "TUO CEP, art. 76",
+  "texto": "Remuneración del interno «sólo es embargable de acuerdo a ley»",
+  "estado": "VE",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "F-150",
+  "disp": "TUO CEP, arts. 28.10, 40.1 y 45",
+  "texto": "Falta grave negarse sin justificación a diligencias judiciales; comunicación con familia y abogado",
+  "estado": "VE",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VE",
+  "reserva": false
+ },
+ {
+  "id": "F-151",
+  "disp": "Reglamento CEP (D.S. 015-2003-JUS), distribución",
+  "texto": "Distribución de la remuneración del interno (no leído)",
+  "estado": "PEND",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "F-152",
+  "disp": "CC art. 46 (Ley 31945)",
+  "texto": "Cese de la incapacidad desde el nacimiento del hijo para actos tasados, incluidos los procesos de alimentos y las conciliaciones a favor de sus hijos",
+  "estado": "VT",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-153",
+  "disp": "CP art. 20 inc. 2",
+  "texto": "Exención penal del menor de 18; texto de la Ley 32330 declarado inconstitucional (publicado el 23-01-2026); el CP 149 no está entre sus excepciones",
+  "estado": "CC",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "CC",
+  "reserva": false
+ },
+ {
+  "id": "F-154",
+  "disp": "D. Leg. 1348",
+  "texto": "Régimen de responsabilidad penal de adolescentes (no leído)",
+  "estado": "PEND",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "PEND",
+  "reserva": false
+ },
+ {
+  "id": "F-155",
+  "disp": "CPC art. 610",
+  "texto": "Requisitos de la solicitud cautelar, incluida la contracautela",
+  "estado": "VT",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-156",
+  "disp": "CPC arts. 613 y 614",
+  "texto": "Contracautela real o personal, con caución juratoria proporcional y eficaz; exceptuados el Estado y la parte con auxilio judicial",
+  "estado": "VT",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-157",
+  "disp": "CPC art. 615",
+  "texto": "Con sentencia favorable, aunque impugnada, no se exigen los incs. 1 y 4 del art. 610",
+  "estado": "VT",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-158",
+  "disp": "CPC art. 617",
+  "texto": "Variación de la medida a pedido del titular o del afectado",
+  "estado": "VT",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-159",
+  "disp": "CPC art. 657",
+  "texto": "Embargo en forma de retención; orden electrónica a entidades financieras",
+  "estado": "VT",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-160",
+  "disp": "CNA arts. 176 y 177",
+  "texto": "Cautelares a favor del niño y del adolescente; medidas temporales y cese de la violencia",
+  "estado": "VT",
+  "mod": "",
+  "orig": "R7",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-161",
+  "disp": "CPC art. 568 (extremos no controvertidos)",
+  "texto": "El secretario liquida sobre la propuesta de las partes; traslado al obligado por tres días; con o sin contestación resuelve el juez; apelable sin efecto suspensivo; pensiones posteriores por adelantado. Cómputo de intereses sigue en B-037",
+  "estado": "VT",
+  "mod": "",
+  "orig": "D99",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-162",
+  "disp": "CNA art. 167-A (sin lit. f)",
+  "texto": "Contenido del auto admisorio y su notificación en domicilio real y casilla electrónica y, de ser el caso, por correo o mensajería instantánea. El lit. f) sigue en B-007",
+  "estado": "VT",
+  "mod": "",
+  "orig": "D99",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ },
+ {
+  "id": "F-163",
+  "disp": "CPC art. 565, primer párrafo",
+  "texto": "No se admite la contestación sin la última declaración jurada del impuesto a la renta o certificación jurada de ingresos con firma legalizada. La remisión al 564 sigue en B-033",
+  "estado": "VT",
+  "mod": "",
+  "orig": "D99",
+  "obs": "",
+  "cuenta": true,
+  "clase_estado": "VT",
+  "reserva": false
+ }
+]

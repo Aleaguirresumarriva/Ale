@@ -1,0 +1,8 @@
+ID,Duplicidad,Tratamiento
+DG-001,H90 a H92 en dos tablas,Resuelto: se cuentan una vez (CV-110 a CV-112)
+DG-011,51 grupos de filas de la matriz citan el mismo artículo,Propuesta PR-5
+DG-013,"B-049 y B-050 se superponen con B-028, B-029 y F-122 (CPC 546 y 547)",Propuesta PR-6
+DG-018,R1-31 en dos tablas,Resuelto: se cuenta una vez
+DG-027,"Un mismo pendiente con varios códigos (por ejemplo, B13 = TI-8 = PE-10 = PR-13 = AC-2)",Resuelto: una entrada en C5 (P-003)
+DG-021,"Tres juegos de códigos de cuestiones con niveles (CO, TI, FI; críticos de D24; R1 a R6)",Resuelto en C5 con remisión cruzada
+DG-033,Dos sistemas de códigos con la letra R (rutas de la v0.2 y decisiones de la fase 2),Pasa a C8: glosario de códigos

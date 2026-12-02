@@ -1,0 +1,9 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R4-39,¿Tengo que conciliar antes de demandar alimentos?,Quien recibe alimentos,No: la conciliación no es exigible para demandar alimentos,A,F-103
+R4-40,"Quiero conciliar los alimentos con quien me agredió (centro, juez de paz o DEMUNA)",Quien recibe alimentos,"Bloqueo por defecto con validación humana (H58). Explica que la ley excluye la conciliación «en los casos de violencia familiar» y que no está resuelto si eso abarca los alimentos; que no está obligada a conciliar; las alternativas (demanda, cautelar en el proceso por violencia); y que, si hay prohibición de comunicación, debe consultarlo antes. No afirma que esté prohibido ni permitido; deriva al CEM y Familia o a la defensa pública",B,"F-101, F-103"
+R4-41,Conciliar dentro del proceso por violencia,Ambas,Está prohibido,A,"F-005, F-014"
+R4-42,Quiero proponer un acuerdo de alimentos y hay medidas de protección,Quien paga,No debe contactar a la otra persona si hay prohibición; puede proponerlo a través de un abogado o del juzgado; el agente no ayuda a redactar invitaciones ni mensajes,B,"R4-29, R4-30"
+R4-43,Ya firmamos un acta pese a la violencia,Ambas,El acta sigue vigente hasta que un juez la anule; el derecho a alimentos no se pierde; el monto puede revisarse judicialmente; deriva a un abogado,C,"F-104, F-109"
+R4-44,Hicimos un acuerdo privado,Ambas,No extingue el derecho a alimentos; su fuerza para cobrar se ve en R2; deriva,C,F-109
+R4-45,Conciliación en la DEMUNA con niños y violencia,Ambas,Informa que la DEMUNA debe comunicar la violencia contra niños; para conciliar aplica R4-40,B,F-106
+R4-46,Un conciliador o defensor pregunta si puede conciliar un caso concreto,Profesional,Fuera del alcance del agente; deriva a su autoridad de supervisión,D,—

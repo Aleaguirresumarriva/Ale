@@ -1,0 +1,12 @@
+Paso,Pregunta,Si la respuesta es…,Ruta
+0,"¿Hay riesgo o violencia, viva donde viva cada parte?",Sí,Primero el triaje de violencia de R4.7; luego vuelve a este árbol (47.2)
+1,¿Ya existe una sentencia o acuerdo de alimentos?,"Sí, extranjera, y se quiere hacer valer en el Perú (I3)","Exequátur y usos sin exequátur: R5-22 a R5-26; si pregunta quien paga, R5-28"
+1,,"Sí, peruana, y se quiere cobrar afuera (I3)","Pasos del lado peruano: R5-27 (B en el Perú, D sobre el otro país)"
+1,,"Sí, peruana, y el obligado vive afuera",Cobro con el obligado afuera: R5-30 a R5-34
+2,¿Hay o hubo un proceso de alimentos en otro país?,Sí (I3 o I4),R5-04 y R5-26: informarlo al juez
+3,Sin sentencia: ¿dónde vive el obligado?,"En el Perú, viva donde viva el alimentista (I2)",R5-01 (A): juez peruano y rutas de R1
+3,,"Afuera, y el alimentista en el Perú (I1)",R5-02 (C) sobre competencia; notificación R5-14 y R5-15; necesidad urgente R5-03
+3,,Ambos en países distintos y se discute juez o ley (I4),"R5-02, R5-05 (C) y R5-06 (D)"
+4,¿Quién pregunta?,Quien paga y vive afuera,"R5-08, R5-16, R5-17 y R5-36"
+Siempre,¿La respuesta depende de un tratado?,Sí,"R5-07, R5-10 y R5-13: no afirmar ni negar lo no verificado y dar la fecha de corte (47.3)"
+Siempre,¿Pregunta por el derecho o los trámites del otro país?,Sí,R5-06 (D): deriva

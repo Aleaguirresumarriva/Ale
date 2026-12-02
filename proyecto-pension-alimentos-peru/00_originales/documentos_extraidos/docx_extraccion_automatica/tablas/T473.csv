@@ -1,0 +1,10 @@
+Fase,Contenido,Módulos,Entregables,Criterio de salida
+0,Preparación,M22 (arranque),"Glosario, plantillas de ficha y de fuente, modelo de datos implementado, línea base normativa al día de inicio",Modelo probado con 10 registros de ejemplo
+1,Fundamentos,"M01, M02, M03, M04","Reglas sustantivas, de filiación, legitimación y competencia",Criterios 9.10; preguntas P01–P08 resueltas o etiquetadas
+2,Corte vertical,"M06, M08, M09, M11.1, M12 (versión mínima)",Ruta R06→R14→R16 modelada con todos sus nodos y fundamentos,5 casos de prueba resueltos; ajustes al modelo de datos aprobados
+3,Inicio alternativo y tutela,"M05, M07, M16","Rutas R01–R05, R10–R12",Criterios 9.10
+4,Post-sentencia completo,"M10, M11, M12, M13, M14",Rutas R13–R17,Criterios 9.10
+5,Penal,"M15, M16 (parte penal)",Rutas R18–R20,Validación por penalista y fiscal o defensor
+6,Dinámica y especiales,"M17, M18, M19, M20",Rutas R21–R31,Criterios 9.10
+7,Capa operativa (paralela),M21,"DR por etapa, prácticas por distrito, costos",Muestra mínima de distritos aprobada
+8,Integración,"M00, M22, tablas 6.2 y 8","Catálogo de escenarios, catálogo final de decisiones, matriz de consistencia",Sin contradicciones abiertas entre módulos; aprobación para pasar a modelado BPMN

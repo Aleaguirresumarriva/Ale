@@ -1,0 +1,8 @@
+CV,Fecha,Cambio,Origen,Afecta a
+CV-276,01/12/2026,"Se agrega la sección 63 (R7: acuerdo notarial, obligado privado de libertad o adolescente, embargo preventivo)",D97; Fase 2 (continuación) §63,"M12.3, M03.3, M14.2, M14.4, M19"
+CV-277,01/12/2026,"Filas F-144 a F-160 en la matriz maestra (8 VT, 5 VE, 3 PEND, 1 CC)",§63.4,4. Matriz maestra §6
+CV-278,01/12/2026,"Decisiones R7-01 a R7-24 (A 9, B 9, C 3, D 3)",§63.5,3. Inventario maestro §7
+CV-279,01/12/2026,Hallazgos H235 a H242,§63.6,"7. Diagnóstico (vía AU-01: H237, H238, H241)"
+CV-280,01/12/2026,Pendientes complementarios P-064 a P-070,§63.7,5. Controvertidos y pendientes §8
+CV-281,01/12/2026,"Propagación de R7 a las pestañas de la v0.2.1 (secciones agregadas al final de cada pestaña, sin modificar las anteriores)",D98,Pestañas 2 a 6 y 8
+CV-282,01/12/2026,Inicio de AU-01 y AU-02 con un agente independiente,"D96, D98",8. Auditoría y cierre §7

@@ -1,0 +1,78 @@
+ID,Disposición,Estado
+A-018,CC art. 415,VT texto / CC aplicación
+A-029,CC art. 483,VT texto / CC
+A-033,CC art. 487,VT texto / CC
+A-035,CC art. 2001 inc. 5,VT texto / CC
+A-036,CC art. 1994 inc. 4,VT texto / CC
+A-045,"Ley 28457, art. 1",VT texto / CC
+A-054,"D.S. 002-2018-MIMP (reglamento de la Ley 30466), art. 26",VT texto / CC
+A-055,Directivas 007-2020-CE-PJ (proceso simplificado y virtual de pensión de alimentos) y 010-2020-CE-PJ (proceso único simplificado y virtual),VE
+A-056,CPC art. 85,VT texto / CC
+B-002,"CNA, Art. 160",VT texto / CC alcance
+B-003,"CNA, Art. 161",VT texto / CC alcance
+B-007,"CNA, Art. 167-A",VT texto / CC sobre su articulación con el CPC art. 675
+B-024,"LOPJ (TUO, D.S. 017-93-JUS), Art. 57",VT al corte (SPIJ-LOPJ) / CC con el CNA art. 96 (ver 9.0)
+B-025,"LOPJ, Art. 53",Ídem / CC sobre la concurrencia con B-024
+B-027,"Ley 31968, Arts. 1, 4, 8.2, 11 y disposiciones complementarias",VE+ (objeto y artículos clave leídos; reglamento NC)
+B-033,CPC art. 565,VT texto / CC
+B-037,CPC art. 568,VT texto / CC
+B-040,CPC art. 675,VT texto / CC
+B-041,CPC art. 688,VT texto / CC
+B-048,R.A. 000050-2024-CE-PJ,VE (concordancia del SPIJ al art. 690-A; texto no leído)
+B-085,"Directiva 022-2022-CE-PJ (R.A. 356-2022-CE-PJ, 29/09/2022)",VT (texto); versiones posteriores PEND
+B-088,Directiva 016-2020-CE-PJ y R.A. 404-2021-CE-PJ,VE
+C-004,"Ley 26872, art. 7-A",VT texto / CC
+C-015,"Ley 26872, arts. 33 a 38",VT texto / CC
+C-016,Ley 31165,VE (fecha de la adecuación NC)
+C-020,CNA art. 45.1 lit. g,VT texto / CC
+C-021,CNA art. 45.1 lit. i,VT texto / CC
+C-029,Ley 27007,NC
+C-030,Normas del MIMP sobre DEMUNA,NC
+D-012,"D.U. 012-2020, art. 4 lit. d (nota del SPIJ a la Ley 28970)",VE
+D-016,"Reglamento REDAM, art. 6",VT texto / CC
+D-021,"R.A. 226-2019-CE-PJ, R.A. 000091-2022-CE-PJ y Directiva 018-2022-CE-PJ (R.A. 000337-2022-CE-PJ)",VT (texto); versiones posteriores PEND
+D-023,CC arts. 1256 a 1259,VT texto / CC
+D-024,R.A. 226-2019-CE-PJ y R.A. 091-2022-CE-PJ,VE
+E-011,CP art. 68,CC
+E-017,NCPP art. 314,CC
+E-020,"D. Leg. 1459, DCT única",CC
+E-028,CP 368 (resistencia o desobediencia a la autoridad),EXT
+E-029,CP 411 (falsa declaración en procedimiento administrativo),EXT
+F-011,"D.S. 016-2024-JUS, art. 37 y 1.ª DCF",CC
+F-035,PL 9138/2024-CR y PL 9609/2024-CR,PL
+F-057,Fichas de valoración del riesgo,VT contenido; CC vigencia
+F-059,CP art. 407,EXT
+F-072,TUO art. 39,"VT (enlace a CP 368, EXT, en R4.6)"
+F-084,R.A. 483-2025-CE-PJ (30/12/2025),VT (resolución); PEND (anexo)
+F-085,Directiva 003-2025-CE-PJ (R.A. 134-2025-CE-PJ),PEND
+F-086,Directiva 009-2023-CE-PJ (R.A. 457-2023-CE-PJ),PEND
+F-093,CPC art. 636,VT texto; CC aplicación (H131)
+F-094,CPC art. 637,VT texto; CC aplicación (H132)
+F-099,"Reglamento del REDAM, arts. 2.2 y 4.1",VT texto; CC aplicación a la cautelar de violencia
+F-101,"Ley 26872, art. 7-A h (Ley 29990; D. Leg. 1196)",VT texto; CC alcance
+F-107,"Reglamento de las DEMUNA, art. 37 (D.S. 003-2023-MIMP)",VT texto; CC (aplicación de 7-A h)
+F-110,"Ley 29990, título",EXT
+F-112,"CP 368, párrafo sobre medidas de protección",EXT (actualiza E-028)
+F-118,CP 208 (D. Leg. 1323),EXT
+F-123,Regla sobre el juzgado que conoce la modificación,PEND
+F-132,"Regla sobre desde cuándo rige el aumento, la reducción o la exoneración",PEND
+F-143,Regla sobre nuevas actas en centros de conciliación,PEND
+G-004,CC art. 2058 inc. 2,CC
+G-006,CC art. 2098,CC
+I-007,CC 2058,VT texto; CC (calificación de los alimentos)
+I-009,CC 2062,VT texto; CC (aplicación)
+I-010,CC 2063,VT texto; CC (alcance)
+I-013,CC 2077,VT texto; CC (aplicación a alimentos)
+I-014,CC 2083 y 2084,VT texto; CC (aplicación a alimentos)
+I-015,CC 2098,VT texto; CC (aplicación a alimentos)
+I-016,"Convención Interamericana sobre Obligaciones Alimentarias (Montevideo, 1989)",VE (fuerte indicio de que el Perú es parte; vigencia sin verificar)
+I-019,Convenio aprobado por la Resolución Legislativa 24813 (1988) sobre «reclamación internacional y ejecución de sentencias en materia de alimentos»,PEND
+I-020,Convención Interamericana sobre Exhortos o Cartas Rogatorias (1975) y su protocolo,VE
+I-021,Código Bustamante (1928),EXT
+I-022,"Convención sobre los Derechos del Niño, art. 27.4",EXT
+I-023,Convención Interamericana sobre Eficacia Extraterritorial de las Sentencias (1979),VE
+I-024,Tratados de Montevideo de 1889,VE
+I-034,Convenio de la Apostilla (R.L. 29445) y D.S. 005-2021-RE,VT; EXT (fecha de vigencia)
+I-035,Manual de Cancillería sobre cartas rogatorias en materia civil,PEND
+I-042,CC 2111,VT texto; CC alcance
+I-051,Trámite de Migraciones para impedimentos de salida,PEND

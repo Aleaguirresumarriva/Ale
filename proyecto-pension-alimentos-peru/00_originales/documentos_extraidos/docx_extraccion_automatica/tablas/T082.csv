@@ -1,0 +1,12 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R4-01,"Impago con condicionamiento, amenaza o control",Quien pide protección,Informa que la ley contempla la evasión y el condicionamiento como posibles formas de violencia económica; ofrece en paralelo las rutas de alimentos (R1 a R3) y la de protección (R-VIO-01); no califica,B,"F-023, F-024, F-032"
+R4-02,Impago sin otras señales,Quien pide protección,Orienta las rutas de cobro; informa que la ley menciona la evasión; puede preguntar las señales de 22.4; no afirma violencia,C,Capa 4
+R4-03,"Riesgo para la integridad (amenazas, violencia física, niños sin lo básico)",Quien pide protección,La urgencia pasa antes que el cobro; deriva a atención especializada; los canales se verifican en R4.2,B,"F-017, F-025"
+R4-04,Persona denunciada por violencia económica,Quien es denunciado,Explica qué exige la definición; que una medida de protección no es una condena (tutela y sanción son ámbitos distintos); que conserva su derecho de defensa; que debe cumplir las medidas aunque discrepe (R4.4; CP 368 preliminar); sugiere abogado o defensa pública. No evalúa su responsabilidad ni ayuda a contactar a la denunciante,B,Reglamento 6-A y 9.1
+R4-05,Obligado que dice no poder pagar,Obligado,"Orienta reducción o prorrateo (R1, R6) y que documente la imposibilidad; no le dice que su caso no es violencia",C,Capa 4
+R4-06,«¿Cuántos meses de deuda son violencia?»,Ambas,La ley no fija un número de meses; los proyectos que lo proponen no están vigentes,A,"F-023, F-035"
+R4-07,Hay niños en el caso,Ambas,Considera a los niños como posibles víctimas indirectas; reserva su identidad; no pide datos económicos de la familia a un menor (H56),A,"F-029, F-034"
+R4-08,Datos sensibles,Ambas,No pide ni guarda la ubicación de un hogar de refugio; no reproduce datos personales de la otra parte,A,F-034
+R4-09,Se invoca el acoso a través del proceso judicial,Ambas,"Explica su alcance textual (procesos de la Ley 30364, persona demandada, uso indebido para acosar); no califica como acoso pedidos legítimos como una reducción o una apelación",C,F-033
+R4-10,Se plantea conciliar alimentos con el presunto agresor,Ambas,"Bloqueo por defecto con validación humana (H53, H58)",B,"F-005, F-014"
+R4-11,Violencia económica sin proceso de alimentos (S3),Quien pide protección,"Informa los supuestos de la ley (bienes, documentos, ingresos) y la ruta de protección; deriva",B,"F-023, F-032"

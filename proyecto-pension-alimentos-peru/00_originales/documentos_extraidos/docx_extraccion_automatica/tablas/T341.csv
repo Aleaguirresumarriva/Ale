@@ -1,0 +1,23 @@
+Decisión,Nivel anterior,Nivel provisional,Motivo,AH,Condición para recuperar el nivel A
+R2-02,A,B,B-085 en reserva (D99),"AH-009, AH-023","Confirmar con el Poder Judicial la vigencia de la versión 001 (sin versión posterior, modificación ni sustitución) y revalidar"
+R2-04,A,B,Ídem,AH-009,Ídem
+R2-06,A,B,Ídem,AH-009,Ídem
+R2-07,A,B,Ídem,AH-009,Ídem
+R2-08,A,B,Ídem,AH-009,Ídem
+R2-09,A,B,Ídem,AH-009,Ídem
+R2-12,A,B,Ídem,AH-009,Ídem
+R2-15,A,B,Ídem,AH-009,Ídem
+R2-19,A,B,Ídem,AH-009,Ídem
+R2-30,A,B,Ídem,AH-009,Ídem
+R3-10,A,B,Ídem,AH-009,Ídem
+R2-05,A,C,"B-085 en reserva, y el inicio del devengo depende de TI-5, que sigue en CC","AH-005, AH-009",Lo anterior más el cierre de TI-5 por el equipo legal
+R1-01,A,B,"La parte «sin prueba del vínculo» choca con la LOPJ 57 a), que exige prueba indubitable (CO-1 en CC)",AH-003,Cierre de CO-1 por el equipo legal y revalidación
+R1-12,A,B,"Afirma que la asignación anticipada se dicta en el auto (CNA 167-A f), cuya articulación con el CPC 675 está en CC. Se aplica el mismo criterio que a R1-23 por coherencia","AH-007, AH-008",Resolver la articulación CNA 167-A f) / CPC 675
+R1-23,A,B,Ídem,AH-007,Ídem
+R1-24,A,B,Ídem,AH-007,Ídem
+R1-59,A,B,Falta la alerta sobre la transacción (TI-6),AH-017,Decisión del equipo legal
+R1-69,A,B,"El extremo sobre el juez especializado y la casación depende de CO-2, A-056 y B-025",AH-004,Cierre de CO-2 y de las reservas citadas
+R1-72,A,B,Lleva el CNA 170 (procesos de violencia familiar) al proceso de alimentos y choca con el ajuste H140 de R1-31,"AH-001, AH-002",Reformulación por el equipo legal
+R3-02,A,B,Da por habilitado el REDAM en supuestos con TI-2 y TI-7 abiertas,AH-011,Reformulación limitada al texto de la Ley 28970
+R5-18,A,B,"Se apoya en I-034 (Convenio de la Apostilla), cuya fecha de vigencia para el Perú está sin verificar",AH-015,Verificar la vigencia en fuente oficial
+R6-17,A,B,No distingue entre lo que se extingue hacia el futuro y lo ya devengado,AH-018,Decisión del equipo legal

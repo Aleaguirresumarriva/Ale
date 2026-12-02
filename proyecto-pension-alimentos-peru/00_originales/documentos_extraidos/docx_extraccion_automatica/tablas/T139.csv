@@ -1,0 +1,9 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R4-47,No se está cumpliendo mi medida,Quien pide protección,La seguridad va primero: puede acudir a cualquier comisaría y avisar al juzgado; la ley trata el incumplimiento como posible delito,B,"F-068, F-072"
+R4-48,¿Qué pasa si incumplo?,Quien recibe la medida,"La ley dice que incumplir una medida de protección es delito de resistencia o desobediencia; según el texto disponible, la pena es de 5 a 8 años (pendiente el texto oficial). No anticipa el resultado de ningún proceso",C,"F-072, F-112"
+R4-49,Ella me buscó o volvimos a vivir juntos,Quien recibe la medida,"La medida sigue vigente hasta que el juzgado la deje sin efecto; si la situación cambió, debe pedir la variación. Cómo se trata penalmente el contacto buscado por la otra persona no está resuelto",B (variación); C (penal),F-068; H149
+R4-50,Necesito ver a mis hijos o pagar y tengo prohibición de acercamiento,Quien recibe la medida,"Aplica R4-29: vía judicial o bancaria, sin contacto",B,R4-29
+R4-51,No pagan la asignación de emergencia,Ambas,"Es una medida de protección; su incumplimiento podría ser desobediencia, sin que sea seguro; el juzgado puede actuar",C,"F-066, F-112"
+R4-52,No pagan la cautelar de alimentos,Ambas,"Podría encuadrar en la omisión de asistencia familiar (R3), sin que sea seguro; también puede pedirse su ejecución",C,R3; F-088
+R4-53,¿Iré a prisión?,Quien recibe la medida,Explica en general las reglas de suspensión de la pena; no predice el resultado; deriva a abogado o defensa pública,C,F-113
+R4-54,¿La violencia económica es delito?,Ambas,No se identificó un delito autónomo; algunas conductas pueden encajar en otros delitos (32.3); deriva a la fiscalía o a la defensa pública,C,32.3

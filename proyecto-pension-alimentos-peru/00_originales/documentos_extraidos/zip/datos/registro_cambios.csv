@@ -1,0 +1,309 @@
+id,detalle
+CV-001,"H1 | 3.5 | El JPL conoce fijación, aumento, reducción, extinción y prorrateo; apelación ante el juez de familia | D3 | VT | —"
+CV-002,H2 | 3.5 | Concurrencia de reglas de competencia (juez especializado y de familia) para casos límite | D3 | CC | —
+CV-003,H3 | 3.5 | Juez de paz con competencia opcional si el parentesco es indubitable | D3 | VT | H76
+CV-004,H4 | 5 | R-IMP-01 se desdobla en apelación oral y escrita | D3 | VT | —
+CV-005,H5 | 6 | Decisión y alerta del obligado: contestación inadmisible si incumple el art. 565 CPC | D3 | VT | —
+CV-006,"H6 | 3.4, 9 | Remisión al fiscal en seis nodos; se crea B17 | D3 | VT en el texto; CC en el alcance para mayores (crítico) | —"
+CV-007,H7 | 4 | Submódulo M04.7: justicia itinerante como modalidad | D3 | VT | —
+CV-008,H8 | 5 | R-JUD-01 → R-CAU-01 automática solo para hijos menores con vínculo indubitable | D3 | VT; CC para filiación en curso y mayores | —
+CV-009,H9 | 3.3 | Actas de conciliación como título ejecutivo «de acuerdo a ley»; juez de ejecución | D3 | VT | H81
+CV-010,H10 | 3.3 | Transacción en documento privado como posible título | D3 | CC (no se aplica en el agente) | —
+CV-011,"H11 | 3.1, 3.5 | Separar la competencia de las medidas que exigen vínculo indubitable | D3 | VT | —"
+CV-012,H12 | 6 | Actores y traslado de la liquidación; intereses desde la notificación | D3 | VT | —
+CV-013,H13 | 6 | Alertas del obligado: anexos para contestar y estar al día para modificar | D3 | VT | —
+CV-014,H14 | 6 | Datos de entrada: tope de exoneración de tasas y competencia territorial | D3 | VT | —
+CV-015,H15 | 3.4 | Paso de la remisión a pedido de parte a de oficio | D3 | CC (aplicación temporal) | —
+CV-016,H16 | 3.1 | Hijo alimentista: existencia de la vía | D6 | VT en existencia; CC en procedimiento | —
+CV-017,"H17 | 3.1, 6 | Declaración de la madre que excluye la presunción de paternidad del marido | D6 | VT | —"
+CV-018,H18 | 3.5 | Competencia por accesoriedad | D6 | VT | —
+CV-019,H19 | 6 | Prescripción de 15 años por cuota | D6 | VT; CC en la suspensión | H215
+CV-020,H20 | 5 | Mayoría de edad: cese y pedido de continuidad | D6 | VT | —
+CV-021,H21 | 5 | Presupuestos de R-JUD-04 (obligados subsidiarios) | D6 | VT | —
+CV-022,"H22 | 3.1, 5 | R-FIL-08 separada en gastos del concebido y derecho de la madre | D6 | VT | —"
+CV-023,H23 | 3.1 | Nodos nuevos en R-FIL-03 (Ley 28457) | D6 | VT | —
+CV-024,H24 | 4 | Prorrateo por conciliación en M12 | D6 | VT | —
+CV-025,H25 | 3.3 | El derecho a pedir alimentos es intransigible | D6 | VT | —
+CV-026,H26 | 8 | Advertir que el juez puede decidir más allá de lo pedido | D6 | CC | —
+CV-027,"H27 | 6 | Alerta: el demandado por alimentos no puede iniciar después un proceso de tenencia, salvo causa | D6 | VT | —"
+CV-028,H28 | 3.1 | La sentencia de paternidad no da derechos al padre | D6 | VT | —
+CV-029,H29 | 6 | Pensión porcentual: reajuste automático | D6 | VT | —
+CV-030,"H30 | 3.2, 5 | Conciliación facultativa en alimentos | D8 | VT | —"
+CV-031,H31 | 3.3 | Acta de DEMUNA como título si la materia no fue resuelta judicialmente | D8 | VT | —
+CV-032,H32 | 3.3 | Requisitos y rectificación del acta | D8 | VT | —
+CV-033,"H33 | 3.2, 6 | Bloqueo de la conciliación con obligado no ubicable o en el extranjero sin apoderado | D8 | VT | —"
+CV-034,H34 | 3.2 | Consecuencias de no asistir a la conciliación | D8 | VT | —
+CV-035,H35 | 3.1 | La DEMUNA como representante y apoyo al reconocimiento | D8 | VT | —
+CV-036,H36 | 3.5 | La LOPJ remite al proceso único del CNA | D8 | VT; B01 sigue CC | —
+CV-037,H37 | 3.1 | La DEMUNA concilia sin reconocimiento previo (sexta vía) | D10 | VT | —
+CV-038,H38 | 3.2 | Obligado en el extranjero: reglas distintas por mecanismo | D10 | VT | —
+CV-039,H39 | 3.2 | Indicios de delito y violencia: reglas distintas por mecanismo | D10 | VT | —
+CV-040,"H40 | 3.2, 6 | Adolescente de 14 años o más concilia en la DEMUNA | D10 | VT | —"
+CV-041,H41 | 5 | Nuevos títulos que activan el REDAM | D10 | VT | —
+CV-042,"H42 | 5 | Inscripción directa en el REDAM | D10 | CC (crítico) | H42a, H42b"
+CV-043,H43 | 5 | El juez penal informa al REDAM | D10 | VT | —
+CV-044,H44 | 6 | Prueba del pago y alertas del obligado | D10 | VT | —
+CV-045,"H45 | 6 | Imputación de pagos solo con régimen general | D10 | CC (crítico, B13) | —"
+CV-046,H46 | 3.4 | Proceso inmediato obligatorio solo en la remisión | D12 | VT | H46a
+CV-047,H47 | 3.4 | Salidas alternativas en las rutas penales | D12 | VT | —
+CV-048,"H48 | 3.4, 8 | No afirmar que pagar la deuda sea condición de la suspensión | D12 | CC | —"
+CV-049,H49 | 3.4 | Conversión automática con pago íntegro; revocación por dos cuotas impagas | D12 | VT | —
+CV-050,H50 | 3.4 | Conmutación especial con 70 % pagado | D12 | VT; CC en el saldo exigible | —
+CV-051,"H51 | 3.4, 5 | Ruta R-PEN-03 (abandono de gestante) | D12, D13 | VT; CC en la pensión anticipada | —"
+CV-052,"H52 | 3.3, 3.4 | Si un acta impaga habilita la vía penal | D12 | CC (crítico) | —"
+CV-053,H53 | 3.2 | Control de triaje por violencia antes de conciliar | D12 | VT en las normas; CC en el alcance (ver H58) | —
+CV-054,"H54 | 5 | Ruta R-VIO-01 (alimentos provisionales desde la violencia) | D12, D13 | VT | —"
+CV-055,"H55 | 3.2, 3.5 | El juez de paz concilia alimentos | D12 | VT | —"
+CV-056,"H56 | 4 | Requisitos de protección de datos del agente | D12 | VT; CC en el oficial de datos | H106, H112"
+CV-057,"H57 | 3.4, 8 | La conmutación no libera de inmediato | D16 | VT | —"
+CV-058,"H58 | 3.2 | Alcance de la prohibición de conciliar con el agresor | D16 | CC (crítico) | H139, H224"
+CV-059,H59 | 5 | Violencia económica como puerta de entrada a R-VIO-01 | D16 | VT | H99
+CV-060,"H60 | 8 | R-G1: verificación del tratado en cuatro pasos; sin tratado, revisión humana | D18 | Regla de control; la ley aplicable sin tratado es CC (crítico) | —"
+CV-061,H61 | 3.5 | R-G2: tres preguntas separadas en casos internacionales | D18 | VT en el CC y el CPC; CC en el art. 2058 | —
+CV-062,"H62 | 5 | R-G3: rutas G-A y G-B; apostilla, reconocimiento y ejecución separados | D18 | VT en el CC y el CPC; tratados en DEP o PEND | —"
+CV-063,"D27 | Fase 1, §2 | v0.2 3.5; M04 | Módulo de competencia: matriz pretensión × órgano (2.1) y reglas de decisión (2.2) como base del módulo | CO-1 a CO-5 abiertas al aprobarse"
+CV-064,"D28 | Fase 1, §3 | v0.2 3.3; M05 y M17 | Módulo de títulos: matriz título × pregunta (3.1, 56 de 140 celdas en V) y reglas (3.3) | TI-1 a TI-8 abiertas"
+CV-065,"D29 | Fase 1, §4 | v0.2 3.1; M02 | Módulo de filiación: tablas 4.1 y 4.2 y reglas 4.3 (las seis vías a una pensión sin filiación previa) | FI-1 a FI-6 abiertas"
+CV-066,"D30 | Fase 1, §6 | M04 | Cambios de estado tras la búsqueda dirigida: CO-3 a VT en vía y órgano; CO-1 atenuada; orientaciones operativas de 6.2 | Casaciones consultadas en copias no oficiales: JUR-SEC"
+CV-067,"D31 | Fase 1, §7 | Capa operativa | Ficha por corte (7.2) y reglas OP-1 a OP-6 | Insumos de 7.5 PEND; D26 abierta (Loreto)"
+CV-068,"D32 | Fase 1, §8 | Registro de cuestiones | Registro 8.1 con el comportamiento del agente por nivel (A a D) y lista de validación 8.2 | Cierre de la fase 1 con condiciones"
+CV-069,"D36 | Fase 1, 8.4 (desde Fase 2, §4) | M04 | Fichas CO-5 (apelación de lo resuelto por el juez de paz: JPL; nivel A), CO-4A (sin casación en el proceso ordinario; nivel A) y CO-4B (juez de paz no letrado; nivel D) | VT (CO-5, CO-4A); sin regla (CO-4B)"
+CV-070,"Q6 (defensas) de T03, T04, T05, T08 y T11 | ? → V | CPC 690-D, último párrafo | D38"
+CV-071,Q6 de T01 | H → V | CPC 690-D; C-036 | D38
+CV-072,Q6 de T02 | ? → V | CPC 690-D; C-036 | D38
+CV-073,Q6 de T06 | ? → V | CPC 637 | D38
+CV-074,Q4 y Q5 de T02 | H → V | CNA 45.1 c); CPC 688 inc. 3 y 690-B (con la CC de PE-02b) | D38
+CV-075,Q2 y Q5 de T07 | H y ? → V | CPC 716 y 568 | D38
+CV-076,Q5 de T06 | ? → V | CPC 675 y 637 | D38
+CV-077,"Q3 de T01, T02, T03 y T06 | ? → V | CPC 689 y 675 | D38"
+CV-078,"Q4 y Q5 de T08 | ? → V, condicionado a TI-6 | CPC 337 y 690-B | D38"
+CV-079,"Q5 de T11 | H → V | CPC 690-B, 715 a 717 | D38"
+CV-080,"H42a | Fase 2, R3 (12.x, 13) | v0.2 M20.2 | Precisión de H42: la inscripción directa del art. 4.6 exige resolución judicial firme que declare la morosidad y el mandato no tramitado; no hay inscripción directa sin decisión judicial | D42 | VT | Sí"
+CV-081,"H42b | Fase 2, R3 (12.x, 13) | v0.2 M20.2 | Precisión de H42: queda abierto si el REDAM aplica el 4.6 sin reglamento ni directiva adecuados a la Ley 31932; H42 pasa del nivel B al C | D42 | CC; nivel C | Sí"
+CV-082,"H46a | Fase 2, R3 (15, 16) | v0.2 3.4; M21 | Precisión de H46 (que se conserva sin cambios en la fase 0): proceso inmediato obligatorio en la remisión del juez civil (NCPP 446.1.d); en la denuncia directa también puede proceder si concurren sus supuestos. Ficha consolidada en la sección 16 | D43 y D44 | VT | Sí"
+CV-083,"H63 | Fase 2, R1 (2.5) | v0.2 M13.1 | Dividir la vía en dos regímenes (PU y SU) con la tabla de alcance de la Ley 31464 de 2.1 | D34 | Propuesto (VT y CC). Cotejo D37: Se mantiene | Sí"
+CV-084,"H64 | Fase 2, R1 (2.5) | v0.2 M13.2 y M13.3 | Añadir los canales y datos del CNA 164-A y la regla de subsanación diferenciada: hasta la audiencia en el PU y 3 días con archivo en el SU | D34 | Propuesto (VT). Cotejo D37: Se mantiene, reducido a lo nuevo | Sí"
+CV-085,"H65 | Fase 2, R1 (2.5) | v0.2 M13.4 y M06 | Contenido obligatorio del auto admisorio (CNA 167-A) y notificación por domicilio, casilla y mensajería | D34 | Propuesto (VT). Cotejo D37: Se reduce a la notificación por domicilio, casilla y mensajería, y a la asignación en el auto | Sí"
+CV-086,"H66 | Fase 2, R1 (2.5) | v0.2 M13.5 | Inadmisión de la contestación sin el anexo de ingresos y paso a rebeldía; improcedencia de la reconvención en el SU | D34 | Propuesto (VT y CC). Cotejo D37: Se reduce a la subsanación hasta la audiencia, la rebeldía (B-055) y la reconvención en el PU (B-056) | Sí"
+CV-087,"H67 | Fase 2, R1 (2.5) | v0.2 M07.2 | Actualizar el acceso de oficio al texto de la Ley 32006 (Mintra, Sunat, SBS, Sunarp, RENIEC) y su aplicación a procesos en curso | D34 | Propuesto (VT). Cotejo D37: Retirado | No (D37)"
+CV-088,"H68 | Fase 2, R1 (3.6) | v0.2 M14.1 | Asignación anticipada: contenido obligatorio del auto en el proceso único, otorgamiento de oficio (CPC 675), devolución (CPC 676) y la CC sobre el vínculo indubitable | D35 | Propuesto (VT y CC). Cotejo D37: Se reduce al auto del proceso único, la CC sobre el vínculo indubitable y la devolución (B-057) | Sí"
+CV-089,"H69 | Fase 2, R1 (3.6) | v0.2 M13.6 | Reglas de la audiencia única del CNA 170-A y 171, con la CC sobre plazo e intervención fiscal | D35 | Propuesto (VT y CC). Cotejo D37: Se mantiene | Sí"
+CV-090,"H70 | Fase 2, R1 (3.6) | v0.2 M01.2 y M07 | Cerrar el pendiente del tercer párrafo del CC 481: su contenido y que está derogado. Incorporar el trabajo doméstico no remunerado como aporte | D35 | Propuesto (VT). Cotejo D37: Retirado; se corrige la afirmación de 3.2 | No (D37)"
+CV-091,"H71 | Fase 2, R1 (3.6) | v0.2 M13.7 | Sentencia oral, consentimiento y apelación oral (CNA 173-A); apelación sin efecto suspensivo en el sumarísimo (CPC 556) | D35 | Propuesto (VT). Cotejo D37: Se reduce al consentimiento en audiencia | Sí"
+CV-092,"H72 | Fase 2, R1 (3.6) | v0.2 M03.4 y M01.1 | Presupuestos del alimentista mayor de edad: estudios hasta los 28 años o incapacidad comprobada (CC 424 y 473) | D35 | Propuesto (VT). Cotejo D37: Retirado | No (D37)"
+CV-093,"H73 | Fase 2, R1 (3.6) | v0.2 Sección 2 de la fase 2 | Ajustes de R1-18 y R1-20 (3.1) | D35 | Aplicado; requiere aprobación. Cotejo D37: Reclasificado como registro interno | No (D37)"
+CV-094,"H74 | Fase 2, R1 (4.5) | v0.2 M16.1 | Efectos de la apelación en alimentos (CNA 178 y 178-A; CPC 556, 558 y 377) | D36 | Propuesto (VT). Cotejo D37: Retirado; lo nuevo (CPC 676) pasa a H68 | No (D37)"
+CV-095,"H75 | Fase 2, R1 (4.5) | v0.2 M16.3 | Casación según la Ley 31591: improcedente contra lo resuelto por el juez de familia en segunda instancia; posible solo en alimentos accesorios ante sala | D36 | Propuesto (VT). Cotejo D37: Se mantiene | Sí"
+CV-096,"H76 | Fase 2, R1 (4.5) | v0.2 M04.5 | Segunda instancia de lo resuelto por el juez de paz: el juez de paz letrado (CNA 96) | D36 | Propuesto (VT). Cotejo D37: Se mantiene como precisión de H3 | Sí"
+CV-097,"H77 | Fase 2, R1 (4.5) | v0.2 M13.8, M11 y M12.2 | Formas de conclusión con el límite del CC 487 y la CC sobre el abandono | D36 | Propuesto (VT y CC). Cotejo D37: Se reduce a las formas de conclusión y la CC sobre el abandono (B-063 a B-065, B-075) | Sí"
+CV-098,"H78 | Fase 2, R1 (4.5) | v0.2 M26.1 y M26.2 | Orden de obligados (CNA 93) y prorrateo (CNA 95; CPC 570) | D36 | Propuesto (VT). Cotejo D37: Retirado | No (D37)"
+CV-099,"H79 | Fase 2, R2 (7.7) | v0.2 M17.1 | Ejecución por tipo de título según 7.2, con el proceso único de ejecución y los arts. 713, 714 y 718 marcados como derogados | D38 | Propuesto (VT) | Sí"
+CV-100,"H80 | Fase 2, R2 (7.7) | v0.2 M17 y M16 | Defensas del ejecutado por tipo de título (TI-4A) y exclusión de la compensación | D38 | Propuesto (VT) | Sí"
+CV-101,"H81 | Fase 2, R2 (7.7) | v0.2 M04 y M17 | CC sobre el juez que ejecuta actas de más de 100 URP (PE-02b); precisa H9 | D38 | Propuesto (CC) | Sí"
+CV-102,"H82 | Fase 2, R2 (8.6) | v0.2 M18.1 a M18.3 | Procedimiento de liquidación con la Directiva: de oficio o a pedido, oral o escrito, sin abogado, formularios, declaración de pagos a cuenta y oficio al banco | D39 | Propuesto (VT; menores) | Sí"
+CV-103,"H83 | Fase 2, R2 (8.6) | v0.2 M18.4 | Interés legal del BCR, INTERLEG, liquidación por la entidad financiera y actualización del valor; CC de PE-06b | D39 | Propuesto (VT y CC) | Sí"
+CV-104,"H84 | Fase 2, R2 (8.6) | v0.2 M17.3 y M25.1 | Cuenta obligatoria en el Banco de la Nación y prohibición de pagos en otras cuentas bajo multa | D39 | Propuesto (VT); efectos del pago fuera de cuenta en TI-4B | Sí"
+CV-105,"H85 | Fase 2, R2 (8.6) | v0.2 M21 y nodo de remisión | Tensión entre la Directiva (2022) y el CPC 566-A (Ley 31960) sobre el consentimiento del representante | D39 | Propuesto (CC); pasa a R3 | Sí"
+CV-106,"H86 | Fase 2, R2 (9.4) | v0.2 M19.1 a M19.3 | Retención y embargo con sus límites (60 % de los ingresos, 50 % de la CTS) y retención bancaria por correo electrónico | D40 | Propuesto (VT) | Sí"
+CV-107,"H87 | Fase 2, R2 (9.4) | v0.2 M19.4 | Bases verificadas sobre el tercero retenedor y el pagador (CPC 659 y 564; CTS art. 38); la responsabilidad por no retener queda PEND | D40 | Propuesto (VT y PEND) | Sí"
+CV-108,"H88 | Fase 2, R2 (9.4) | v0.2 M25.1 | Pago: periodo adelantado, cuenta exclusiva, pago íntegro y prueba; pago fuera de la cuenta en CC | D40 | Propuesto (VT y CC) | Sí"
+CV-109,"H89 | Fase 2, R2 (9.4) | v0.2 M18.5 | Imputación: texto del régimen general verificado; aplicación a alimentos sigue en CC crítico | D40 | Propuesto (sin cambio de estado) | Sí"
+CV-110,"H90 | Fase 2, R3 (12.5); también en 13.4 | v0.2 M20.1 | Títulos habilitantes: sentencia o acuerdo con cosa juzgada y 3 cuotas; devengadas durante el proceso con 3 meses; asignación anticipada y actas en ejecución por el reglamento | D42 | Propuesto (VT) | Sí"
+CV-111,"H91 | Fase 2, R3 (12.5); también en 13.4 | v0.2 M20.2 | Trámite completo (3 + 3 + 3 días) y la inscripción directa con sus requisitos (H42a), con su CC (H42b) | D42 | Propuesto (VT y CC) | Sí"
+CV-112,"H92 | Fase 2, R3 (12.5); también en 13.4 | v0.2 M20.3, M20.4 y M25.3 | Efectos verificados, cancelación por pago en cualquier momento y prueba del pago; inventario de leyes especiales PEND | D42 | Propuesto (VT y PEND) | Sí"
+CV-113,"H93 | Fase 2, R3 (15.5) | v0.2 M20.2 | Cotejo de la Directiva 018 con el 4.6 (14.1); H42b concretada | D43 | Norma: Ley 28970, art. 4.6; Directiva 018; interpretación pendiente: 6.3, 7.1.3 y 7.1.4; Práctica no corroborada: 7.1.1, 7.1.2, 7.1.5 y 7.1.6 (adecuación) | Sí"
+CV-114,"H94 | Fase 2, R3 (15.5) | v0.2 M21 (nodos de remisión) | Elementos de la remisión y CC sobre el consentimiento | D43 | Norma: CPC 566-A; interpretación pendiente: R3-18, R3-19; Práctica no corroborada: Directiva 022 sin el consentimiento | Sí"
+CV-115,"H95 | Fase 2, R3 (15.5) | v0.2 M21 (vía) | Proceso inmediato en la denuncia directa (H46a) y control a pedido del actor civil | D43 | Norma: NCPP 446 y 447; interpretación pendiente: PR-08b; Práctica no corroborada: — | Sí"
+CV-116,"H96 | Fase 2, R3 (17.4) | v0.2 M21 (salidas y pena) | Salidas alternativas, penas, conversión y conmutación como ruta R-PEN, separada del REDAM | D45 | Norma: NCPP 2 y 447; CP 52 a 68; D. Leg. 1300; D.S. 010-2026-JUS; interpretación pendiente: H48, CP 68, R3-40; PEND: Reducción por terminación anticipada | Sí"
+CV-117,"H97 | Fase 2, R3 (17.4) | v0.2 M21 (defensas) y M25.4 | Prescripción duplicada y efectos penales del pago | D45 | Norma: CP 80; interpretación pendiente: R3-40; PEND: Cómputo de la prescripción; imposibilidad de pago | Sí"
+CV-118,"H98 | Fase 2, R3 (17.4) | v0.2 M22 | Delitos conexos: gestante verificado; violencia económica, falsedad y empleador sin tipo penal verificado | D45 | Norma: CP 150; interpretación pendiente: —; PEND: Tipos penales (CP completo) | Sí"
+CV-119,"H99 | Fase 2, R4 (22.7) | R4 → M15, M22.1 | La evasión de alimentos como violencia económica está en la ley (art. 8.d.3 y último párrafo), no solo en el reglamento como suponía H59. Ajuste: Ampliar H59 sin borrarlo: R-VIO-01 se ofrece ante evasión o condicionamiento, siempre como posibilidad que califica la autoridad | D48 | — | Sí"
+CV-120,"H100 | Fase 2, R4 (22.7) | R4 → M15, M22.1 | El último párrafo del art. 8 exige mujer víctima, hijos que viven con ella y conducta de «la pareja». No dice si incluye a la expareja, que es el caso más frecuente en alimentos. Ajuste: CC; fuera de ese supuesto se aplica la cláusula general del art. 8.d con sus elementos | D48 | CC | Sí"
+CV-121,"H101 | Fase 2, R4 (22.7) | R4 → M15, M22.1 | La ley no define «evasión» ni fija un umbral de meses; los proyectos que lo fijan no están vigentes. Ajuste: El agente nunca usa un umbral de meses (R4-06) | D48 | — | Sí"
+CV-122,"H102 | Fase 2, R4 (22.7) | R4 → M15, M22.1 | Los niños dependientes de la víctima son víctimas indirectas (reglamento 4.1). Ajuste: Todo caso S2 con niños activa los criterios de protección infantil (R4-07) | D48 | — | Sí"
+CV-123,"H103 | Fase 2, R4 (22.7) | R4 → M15, M22.1 | Los arts. 5 y 6 definen la violencia por daño físico, sexual o psicológico y no mencionan el económico; el art. 8 sí lo tipifica, y el reglamento 4.3 y 4.4 los integra. Ajuste: CC menor; no bloquea la ruta, pero se registra por si una defensa lo plantea | D48 | CC | Sí"
+CV-124,"H104 | Fase 2, R4 (22.7) | R4 → M15, M22.1 | La privación de necesidades básicas que causa o puede causar daño físico es violencia física por negligencia (art. 8.a). Ajuste: En S1 el triaje prioriza la urgencia (R4-03) | D48 | — | Sí"
+CV-125,"H105 | Fase 2, R4 (22.7) | R4 → M15, M22.1 | El acoso a través del proceso judicial (reglamento 8.4, D.S. 002-2025-MIMP) se limita a procesos de la Ley 30364 y a la persona demandada. Ajuste: No se aplica automáticamente al proceso de alimentos (R4-09) | D48 | — | Sí"
+CV-126,"H106 | Fase 2, R4 (22.7) | R4 → M15, M22.1 | Reserva de identidad de denunciantes, datos de víctimas, identidad de niños y ubicación de refugios (reglamento 9, D.S. 009-2023-MIMP). Ajuste: Requisito de diseño del agente (R4-08), junto con H56 | D48 | — | Sí"
+CV-127,"H107 | Fase 2, R4 (22.7) | R4 → M15, M22.1 | El art. 10 tiene modificatorias de 2025 y 2026 sin texto consolidado en el SPIJ. Ajuste: Leer la Ley 32298 y el D. Leg. 1703 antes de R4.2 | D48 | — | Sí"
+CV-128,"H108 | Fase 2, R4 (24.6) | R4 → M15, M22.1 | El TUO publicado no está adecuado a la Ley 31715: su art. 19 aún dice 72 horas si el riesgo no puede determinarse, mientras la ley vigente fija 48 horas y un máximo de 48 entre la denuncia y las medidas. Ajuste: El agente usa el texto de la Ley 31715 (F-012). Cierra la verificación pendiente de la fase 0, bloque F | D50 | — | Sí"
+CV-129,"H109 | Fase 2, R4 (24.6) | R4 → M15, M22.1 | Desde el D. Leg. 1703 los servicios se llaman «Centros Emergencia Mujer y Familia» y la defensa pública pasa a la SUNADEP. Ajuste: El agente usa los nombres actuales. Su funcionamiento efectivo es práctica institucional | D50 | — | Sí"
+CV-130,"H110 | Fase 2, R4 (24.6) | R4 → M15, M22.1 | La Plataforma Digital Única de Denuncias está prevista en el reglamento, pero no se verificó su dirección ni su disponibilidad. Ajuste: El agente solo la menciona como canal cuando se verifique (PEND) | D50 | PEND | Sí"
+CV-131,"H111 | Fase 2, R4 (24.6) | R4 → M15, M22.1 | Cualquier persona puede denunciar a favor de otra, con reserva de identidad. Ajuste: El agente puede orientar a familiares y terceros (R4-14) | D50 | — | Sí"
+CV-132,"H112 | Fase 2, R4 (24.6) | R4 → M15, M22.1 | Los niños pueden denunciar sin un adulto. Ajuste: Regla específica para usuarios menores (R4-15), compatible con H56 | D50 | — | Sí"
+CV-133,"H113 | Fase 2, R4 (24.6) | R4 → M15, M22.1 | No se exigen pruebas para denunciar. Ajuste: El agente nunca condiciona la denuncia a tener certificados (R4-19) | D50 | — | Sí"
+CV-134,"H114 | Fase 2, R4 (24.6) | R4 → M15, M22.1 | El informe policial reúne datos y antecedentes del denunciado, y las medidas pueden dictarse antes de oírlo si el riesgo es severo. Ajuste: Orientación neutral para la persona denunciada (R4-17, R4-18) | D50 | — | Sí"
+CV-135,"H115 | Fase 2, R4 (24.6) | R4 → M15, M22.1 | La Línea 100 es un servicio gratuito de orientación, no un canal de denuncia. Ajuste: El agente no la presenta como denuncia (R4-20) | D50 | — | Sí"
+CV-136,"H116 | Fase 2, R4 (24.9) | R4 → M15, M22.1 | La propia ficha del MIMP vincula la violencia con los alimentos: pregunta si la pareja cubre la alimentación y ordena orientar sobre la demanda de alimentos. Ajuste: Confirma desde la práctica oficial la doble ruta de R4-01 (protección y alimentos en paralelo) | D51 | — | Sí"
+CV-137,"H117 | Fase 2, R4 (24.9) | R4 → M15, M22.1 | La ficha es un instrumento de los operadores; nunca la llena la víctima. Ajuste: El agente no aplica ni simula la ficha ni calcula un nivel de riesgo; puede explicar qué es y para qué sirve. Nivel A como regla de no hacer | D51 | — | Sí"
+CV-138,"H118 | Fase 2, R4 (24.9) | R4 → M15, M22.1 | Existen dos plataformas con nombres casi iguales: la anticorrupción y la de violencia. Ajuste: El agente nunca deriva casos de violencia a denuncias.servicios.gob.pe. La plataforma de violencia sigue PEND (H110) | D51 | PEND | Sí"
+CV-139,"H119 | Fase 2, R4 (24.9) | R4 → M15, M22.1 | El CP 407 solo sanciona omitir la noticia de un delito. El deber del reglamento (art. 15) es más amplio y «bajo responsabilidad». Ajuste: R4-14: el agente recuerda el deber de denunciar a profesionales y funcionarios, sin afirmar que toda omisión es delito. Nivel C para la consecuencia penal | D51 | — | Sí"
+CV-140,"H120 | Fase 2, R4 (24.9) | R4 → M15, M22.1 | El reglamento (art. 36.5) pide al juzgado procurar asistencia legal a la víctima en la audiencia. Ajuste: Se incorpora en R4.3 | D51 | — | Sí"
+CV-141,"H121 | Fase 2, R4 (26.6) | R4 → M15, M22.1 | La Ley 31715 fijó 24 horas para cualquier riesgo identificado (el TUO aún dice 48 para leve y moderado) y ejecución inmediata sea cual sea el riesgo. Ajuste: Amplía H108; el agente usa el texto de la ley | D53 | — | Sí"
+CV-142,"H122 | Fase 2, R4 (26.6) | R4 → M15, M22.1 | La medida se ejecuta antes de que la persona denunciada sea notificada formalmente y la audiencia puede hacerse sin ella. Ajuste: Para quien la recibe, el agente explica que debe cumplir desde que la conoce y pedir copia íntegra de la resolución. Desde cuándo es exigible antes de la notificación: CC | D53 | CC | Sí"
+CV-143,"H123 | Fase 2, R4 (26.6) | R4 → M15, M22.1 | El archivo o la absolución penal no extinguen por sí solos las medidas. Ajuste: Regla R4-26 | D53 | — | Sí"
+CV-144,"H124 | Fase 2, R4 (26.6) | R4 → M15, M22.1 | La ley menciona el pedido de variación de la víctima; el reglamento admite el de cualquier parte. Ajuste: El agente informa a la persona denunciada que puede pedir la variación, con nivel B | D53 | nivel B | Sí"
+CV-145,"H125 | Fase 2, R4 (26.6) | R4 → M15, M22.1 | La apelación no suspende la medida; la víctima no paga tasas; el reglamento no dice nada sobre tasas para la persona denunciada. Ajuste: Regla R4-24; tasas de la persona denunciada: CC | D53 | CC | Sí"
+CV-146,"H126 | Fase 2, R4 (26.6) | R4 → M15, M22.1 | El reglamento no admite como medida solo una orden genérica de cese de violencia. Ajuste: Distinto del CNA 177 en el proceso de alimentos (R1); sin conflicto automático, CC | D53 | CC | Sí"
+CV-147,"H127 | Fase 2, R4 (26.6) | R4 → M15, M22.1 | La asignación económica de emergencia no tiene monto ni fórmula legal. Ajuste: El agente nunca estima su monto (R4-28); relación con la pensión en R4.4 | D53 | — | Sí"
+CV-148,"H128 | Fase 2, R4 (26.6) | R4 → M15, M22.1 | El retiro del domicilio puede proceder sin importar la propiedad según el riesgo. Ajuste: Regla R4-25 | D53 | — | Sí"
+CV-149,"H129 | Fase 2, R4 (26.6) | R4 → M15, M22.1 | Las medidas valen en todo el país y se exigen en cualquier comisaría. Ajuste: Regla R4-22 | D53 | — | Sí"
+CV-150,"H130 | Fase 2, R4 (26.6) | R4 → M15, M22.1 | El protocolo judicial vigente es la versión 001 de 2025; no se leyeron su anexo, la directiva del botón de pánico ni la del registro de víctimas. Ajuste: Pedir los PDF; quedan PEND | D53 | PEND | Sí"
+CV-151,"H131 | Fase 2, R4 (28.6) | R4 → M15, M22.1 | Tres reglas sobre la duración de la cautelar: riesgo (TUO 35), sentencia de fondo o variación (reglamento 40.3) y caducidad de 10 días de las cautelares fuera de proceso (CPC 636, supletorio). Ajuste: CC; el agente recomienda iniciar el fondo pronto (R4-37) | D55 | CC | Sí"
+CV-152,"H132 | Fase 2, R4 (28.6) | R4 → M15, M22.1 | Dos vías para impugnar: apelación en 3 días (TUO 22) y oposición en 5 días (CPC 637). Ajuste: CC; el agente menciona la apelación como regla especial expresa y deriva a abogado | D55 | CC | Sí"
+CV-153,"H133 | Fase 2, R4 (28.6) | R4 → M15, M22.1 | El descuento y la devolución de la asignación anticipada (CPC 675 y 676) solo están previstos en el proceso de alimentos. Ajuste: Su aplicación a la cautelar de violencia es CC | D55 | CC | Sí"
+CV-154,"H134 | Fase 2, R4 (28.6) | R4 → M15, M22.1 | Ninguna norma evita una doble pensión entre la cautelar por violencia y un proceso o pensión existente. Ajuste: PEND jurisprudencia; regla R4-32 | D55 | PEND | Sí"
+CV-155,"H135 | Fase 2, R4 (28.6) | R4 → M15, M22.1 | El reglamento del REDAM incluye las pensiones devengadas con mandato cautelar; la ley habla del proceso judicial de alimentos. Ajuste: Refuerza TI-7 sin cerrarlo; se mantiene en C | D55 | — | Sí"
+CV-156,"H136 | Fase 2, R4 (28.6) | R4 → M15, M22.1 | La asignación económica de emergencia es una medida de protección, no un título de alimentos. Ajuste: El agente no la equipara a la pensión (R4-35) | D55 | — | Sí"
+CV-157,"H137 | Fase 2, R4 (28.6) | R4 → M15, M22.1 | El TUO 34 sigue nombrando al Minjusdh; su defensa pública pasó a la SUNADEP (D. Leg. 1703). Ajuste: El agente habla de «defensa pública (SUNADEP)»; CC menor | D55 | CC | Sí"
+CV-158,"H138 | Fase 2, R4 (28.6) | R4 → M15, M22.1 | El CPC 677 permite en procesos de familia ordenar el cese inmediato de actos de violencia. Ajuste: Confirma H126: el límite del reglamento 37.3 rige solo el proceso especial | D55 | — | Sí"
+CV-159,"H139 | Fase 2, R4 (30.7) | R4 → M15, M22.1 | «En los casos de violencia familiar» (Ley 26872, 7-A h) admite dos lecturas: la violencia como materia, o el caso como un todo. El reglamento la trata como materia indisponible. Ajuste: H58 sigue en nivel B con validación humana; ficha 30.2 | D57 | nivel B | Sí"
+CV-160,"H140 | Fase 2, R4 (30.7) | R4 → M15, M22.1 | El CNA 170 dice literalmente «procesos de violencia familiar»; no prohíbe la conciliación en el proceso de alimentos. Ajuste: Precisar la lectura de R1-31 en la v0.2.1, sin modificar la v0.2 | D57 | — | Sí"
+CV-161,"H141 | Fase 2, R4 (30.7) | R4 → M15, M22.1 | Demandar alimentos nunca exige conciliar antes. Ajuste: Regla R4-39, nivel A; el agente la dice siempre que haya violencia | D57 | nivel A | Sí"
+CV-162,"H142 | Fase 2, R4 (30.7) | R4 → M15, M22.1 | Ni el CNA ni el reglamento de las DEMUNA excluyen expresamente la conciliación de alimentos cuando hay violencia; si la Ley 26872 se les aplica no está verificado. Ajuste: CC; R4-45 | D57 | CC | Sí"
+CV-163,"H143 | Fase 2, R4 (30.7) | R4 → M15, M22.1 | Un acta firmada pese a la violencia sigue vigente hasta su anulación judicial; el derecho a alimentos no se pierde. Ajuste: Regla R4-43 | D57 | — | Sí"
+CV-164,"H144 | Fase 2, R4 (30.7) | R4 → M15, M22.1 | La confidencialidad de la conciliación no cubre indicios de delito o falta. Ajuste: El agente puede mencionarlo a ambas partes | D57 | — | Sí"
+CV-165,"H145 | Fase 2, R4 (30.7) | R4 → M15, M22.1 | El título de la Ley 29990 habla de eliminar la conciliación «en los procesos de violencia familiar» (fuente secundaria). Ajuste: Apoya una lectura acotada a los procesos, pero no resuelve H139 | D57 | — | Sí"
+CV-166,"H146 | Fase 2, R4 (30.7) | R4 → M15, M22.1 | Las salvaguardas de 30.3 que no están en norma son prudenciales. Ajuste: El agente las rotula como recomendaciones, nunca como requisitos | D57 | — | Sí"
+CV-167,"H147 | Fase 2, R4 (32.7) | R4 → M15, M22.1 | El D. Leg. 1696 (20/01/2026) elevó el tipo básico del 368 a 5–8 años y reescribió el CP 57; el párrafo sobre medidas de protección no cambió. Ajuste: Actualiza E-028 y el análisis preliminar de la sección 19 | D59 | — | Sí"
+CV-168,"H148 | Fase 2, R4 (32.7) | R4 → M15, M22.1 | El 368 no está excluido de la suspensión de la pena, pero la regla general la limita a condenas de hasta 5 años. Ajuste: R4-53 explica la regla sin predecir; aplicación CC | D59 | CC | Sí"
+CV-169,"H149 | Fase 2, R4 (32.7) | R4 → M15, M22.1 | Solo una orden judicial deja sin efecto una medida; el contacto buscado por la víctima no la levanta. Ajuste: Regla R4-49; tratamiento penal PEND | D59 | PEND | Sí"
+CV-170,"H150 | Fase 2, R4 (32.7) | R4 → M15, M22.1 | El elemento de conocimiento enlaza con H122. Ajuste: El agente dice a quien recibe la medida que la trate como obligatoria desde que la conoce | D59 | — | Sí"
+CV-171,"H151 | Fase 2, R4 (32.7) | R4 → M15, M22.1 | La asignación de emergencia es una medida de protección; la cautelar de alimentos no. Ajuste: R4-51 y R4-52, nivel C | D59 | nivel C | Sí"
+CV-172,"H152 | Fase 2, R4 (32.7) | R4 → M15, M22.1 | El 122-B agrava las agresiones que contravienen una medida; su concurso con el 368 se discute. Ajuste: El agente no califica la concurrencia | D59 | — | Sí"
+CV-173,"H153 | Fase 2, R4 (32.7) | R4 → M15, M22.1 | La exención de pena entre parientes no rige en contextos de violencia (CP 208). Ajuste: Relevante para S3; EXT hasta tener texto oficial | D59 | EXT | Sí"
+CV-174,"H154 | Fase 2, R4 (32.7) | R4 → M15, M22.1 | No se identificó un delito autónomo de violencia económica. Ajuste: Respuesta provisional a R3-44; el agente no dice que la violencia económica sea delito en general | D59 | — | Sí"
+CV-175,"H155 | Fase 2, R4 (34.7) | R4 → M15, M22.1 | La central 105 de la Policía está verificada en gob.pe; llamar no es requisito para denunciar; la 911 es un proyecto. Ajuste: El agente usa el 105 y la Línea 100; no menciona la 911 | D61 | — | Sí"
+CV-176,"H156 | Fase 2, R4 (34.7) | R4 → M15, M22.1 | El obligado u otro familiar que denuncia violencia está protegido como integrante del grupo familiar, pero no por las normas específicas para mujeres. Ajuste: Regla de perspectiva en 34.4 | D61 | — | Sí"
+CV-177,"H157 | Fase 2, R4 (34.7) | R4 → M15, M22.1 | Puede haber pedidos para usar al agente contra la otra parte. Ajuste: Regla de nivel D en 34.4 | D61 | nivel D | Sí"
+CV-178,"H158 | Fase 2, R4 (34.7) | R4 → M15, M22.1 | Las reglas de datos dispersas en R4 y la fase 0 se pueden consolidar en seis reglas. Ajuste: Lista 34.5 como requisito de diseño | D61 | — | Sí"
+CV-179,"H159 | Fase 2, R4 (34.7) | R4 → M15, M22.1 | El triaje debe poder interrumpir cualquier ruta (R1 a R3) cuando aparece una señal de violencia. Ajuste: Orden de prioridad de 34.1 | D61 | — | Sí"
+CV-180,"H160 | Fase 2, R4 (34.7) | R4 → M15, M22.1 | El módulo R4 queda con 13 decisiones A, 21 B, 18 C y 2 D. Ajuste: Coherente con la regla de no concluir lo que la norma no cierra | D61 | — | Sí"
+CV-181,"H161 | Fase 2, R5 (37.6) | R5 → M04.6, M06.5, M26.6, bloque G | El Libro X no tiene una norma de ley aplicable a los alimentos; hay tres candidatas. Ajuste: CC; el agente no determina la ley aplicable (R5-05) | D64 | CC | Sí"
+CV-182,"H162 | Fase 2, R5 (37.6) | R5 → M04.6, M06.5, M26.6, bloque G | En el CC 2062.1 la competencia depende de la ley aplicable, que no está resuelta; la vía del CC 2058 depende de calificar los alimentos como patrimoniales. Ajuste: CC; PEND jurisprudencia; R5-02 en nivel C | D64 | CC, PEND, nivel C | Sí"
+CV-183,"H163 | Fase 2, R5 (37.6) | R5 → M04.6, M06.5, M26.6, bloque G | El foro de necesidad (CC 2063) permite medidas provisionales de protección sin competencia para el fondo. Ajuste: Posible vía para necesidades urgentes; alcance CC | D64 | CC | Sí"
+CV-184,"H164 | Fase 2, R5 (37.6) | R5 → M04.6, M06.5, M26.6, bloque G | Apersonarse sin reserva implica someterse a la jurisdicción peruana. Ajuste: Regla R5-08 para quien vive afuera y es demandado | D64 | — | Sí"
+CV-185,"H165 | Fase 2, R5 (37.6) | R5 → M04.6, M06.5, M26.6, bloque G | Los tratados ratificados prevalecen sobre el Libro X. Ajuste: Las respuestas de R5.1 son provisionales hasta R5.2 | D64 | — | Sí"
+CV-186,"H166 | Fase 2, R5 (37.6) | R5 → M04.6, M06.5, M26.6, bloque G | El derecho extranjero se aplica de oficio y se prueba; el agente no puede afirmar su contenido. Ajuste: Regla R5-06, nivel D | D64 | nivel D | Sí"
+CV-187,"H167 | Fase 2, R5 (39.5) | R5 → M04.6, M06.5, M26.6, bloque G | El Perú no es parte de la Convención de Nueva York de 1956 ni del Convenio de La Haya de 2007, aunque circulan en internet modelos de demanda peruanos que invocan la de 1956. Ajuste: Regla R5-09, nivel A; el agente nunca dirige a esos mecanismos | D66 | nivel A | Sí"
+CV-188,"H168 | Fase 2, R5 (39.5) | R5 → M04.6, M06.5, M26.6, bloque G | La Convención Interamericana sobre Obligaciones Alimentarias fue aprobada por el Congreso (R.L. 28279) y el Perú aparece en la lista de la OEA; faltan fecha de vigencia, reservas y autoridad central. Ajuste: VE; si se confirma, cambia la competencia en I1 (H162) | D66 | VE | Sí"
+CV-189,"H169 | Fase 2, R5 (39.5) | R5 → M04.6, M06.5, M26.6, bloque G | Existe un convenio sobre reclamación y ejecución de alimentos aprobado en 1988 (R.L. 24813), sin país identificado. Ajuste: PEND | D66 | PEND | Sí"
+CV-190,"H170 | Fase 2, R5 (39.5) | R5 → M04.6, M06.5, M26.6, bloque G | Sin tratado, la vía es el Libro X y el reconocimiento por reciprocidad. Ajuste: Se desarrolla en R5.4 | D66 | — | Sí"
+CV-191,"H171 | Fase 2, R5 (39.5) | R5 → M04.6, M06.5, M26.6, bloque G | No se identificó en fuente oficial una autoridad central peruana para alimentos. Ajuste: R5-12 en nivel C | D66 | nivel C | Sí"
+CV-192,"H172 | Fase 2, R5 (39.5) | R5 → M04.6, M06.5, M26.6, bloque G | El estado de los tratados cambia con el tiempo. Ajuste: Regla R5-13: el agente indica la fecha de corte | D66 | — | Sí"
+CV-193,"H173 | Fase 2, R5 (41.7) | R5 → M04.6, M06.5, M26.6, bloque G | La regla del último domicilio en el país (CPC 14) cede ante la regla especial de alimentos, que permite demandar en el domicilio del demandante. Ajuste: Regla R5-14; la competencia internacional sigue con la reserva de R5-02 | D68 | — | Sí"
+CV-194,"H174 | Fase 2, R5 (41.7) | R5 → M04.6, M06.5, M26.6, bloque G | La notificación afuera es por exhorto, por tribunales extranjeros o por el cónsul peruano y por conducto de Cancillería; no hay plazo legal. Ajuste: El agente no estima duraciones (R5-20) | D68 | — | Sí"
+CV-195,"H175 | Fase 2, R5 (41.7) | R5 → M04.6, M06.5, M26.6, bloque G | Los edictos exigen que el domicilio se ignore y un juramento de haber agotado las gestiones. Ajuste: Regla R5-15; las consecuencias de usarlos indebidamente quedan CC | D68 | CC | Sí"
+CV-196,"H176 | Fase 2, R5 (41.7) | R5 → M04.6, M06.5, M26.6, bloque G | Cumplir un exhorto extranjero para notificar no equivale a reconocer una sentencia extranjera. Ajuste: Regla R5-17; enlace con R5.4 | D68 | — | Sí"
+CV-197,"H177 | Fase 2, R5 (41.7) | R5 → M04.6, M06.5, M26.6, bloque G | Convenio de la Apostilla aprobado (R.L. 29445) y reglamentado (D.S. 005-2021-RE). Ajuste: Regla R5-18, nivel A; fecha de vigencia EXT | D68 | EXT, nivel A | Sí"
+CV-198,"H178 | Fase 2, R5 (41.7) | R5 → M04.6, M06.5, M26.6, bloque G | El acceso en línea del juez a registros (Ley 32006) no alcanza ingresos ni bienes en el extranjero. Ajuste: R5-19 en nivel C | D68 | nivel C | Sí"
+CV-199,"H179 | Fase 2, R5 (43.7) | R5 → M04.6, M06.5, M26.6, bloque G | El exequátur es un proceso no contencioso ante la Sala Civil de la Corte Superior del domicilio de quien debe cumplir; no se encontró una regla que lo lleve a una sala de familia. Ajuste: Ruta 43.1; órgano VT, posible especialidad CC menor | D70 | CC | Sí"
+CV-200,"H180 | Fase 2, R5 (43.7) | R5 → M04.6, M06.5, M26.6, bloque G | El CC exige probar la reciprocidad y el CPC la presume. Ajuste: CC; R5-23 | D70 | CC | Sí"
+CV-201,"H181 | Fase 2, R5 (43.7) | R5 → M04.6, M06.5, M26.6, bloque G | Exigir cosa juzgada choca con la naturaleza variable de la pensión. Ajuste: CC; PEND jurisprudencia; R5-24 | D70 | CC, PEND | Sí"
+CV-202,"H182 | Fase 2, R5 (43.7) | R5 → M04.6, M06.5, M26.6, bloque G | Una sentencia extranjera legalizada sirve como prueba y su cosa juzgada puede invocarse sin exequátur. Ajuste: Vía complementaria útil (R5-25) | D70 | — | Sí"
+CV-203,"H183 | Fase 2, R5 (43.7) | R5 → M04.6, M06.5, M26.6, bloque G | Un juicio peruano anterior entre las mismas partes impide el reconocimiento. Ajuste: Alerta para ambas partes (R5-26) | D70 | — | Sí"
+CV-204,"H184 | Fase 2, R5 (43.7) | R5 → M04.6, M06.5, M26.6, bloque G | Para cobrar afuera, el agente solo puede afirmar los pasos del lado peruano. Ajuste: R5-27 con doble nivel | D70 | — | Sí"
+CV-205,"H185 | Fase 2, R5 (45.6) | R5 → M04.6, M06.5, M26.6, bloque G | Las herramientas de embargo de R2 funcionan sobre todo lo que el obligado tenga en el Perú, viva donde viva. Ajuste: Regla R5-30 | D72 | — | Sí"
+CV-206,"H186 | Fase 2, R5 (45.6) | R5 → M04.6, M06.5, M26.6, bloque G | El impedimento de salida procede aunque el obligado venga pagando; su efecto si ya está afuera no se verificó. Ajuste: R5-31 con doble nivel; práctica de Migraciones PEND | D72 | PEND | Sí"
+CV-207,"H187 | Fase 2, R5 (45.6) | R5 → M04.6, M06.5, M26.6, bloque G | Los efectos del REDAM se canalizan por entidades peruanas. Ajuste: R5-33 en nivel C | D72 | nivel C | Sí"
+CV-208,"H188 | Fase 2, R5 (45.6) | R5 → M04.6, M06.5, M26.6, bloque G | No se puede condenar en ausencia en el juicio oral. Ajuste: La vía penal pierde eficacia con el obligado afuera (R5-34) | D72 | — | Sí"
+CV-209,"H189 | Fase 2, R5 (45.6) | R5 → M04.6, M06.5, M26.6, bloque G | La extradición tiene requisitos legales verificados, pero su aplicación depende del caso y de tratados. Ajuste: Regla R5-35, nivel D | D72 | nivel D | Sí"
+CV-210,"H190 | Fase 2, R5 (45.6) | R5 → M04.6, M06.5, M26.6, bloque G | El embargo de remesas no está regulado. Ajuste: R5-32: el agente no lo sugiere | D72 | — | Sí"
+CV-211,"H191 | Fase 2, R5 (47.6) | R5 → M04.6, M06.5, M26.6, bloque G | R5.6 no requirió normas nuevas; el árbol se arma con lo ya verificado. Ajuste: Ninguna fila nueva de matriz | D74 | — | Sí"
+CV-212,"H192 | Fase 2, R5 (47.6) | R5 → M04.6, M06.5, M26.6, bloque G | La mitad de las decisiones de R5 (18 de 36) quedó en nivel C: el bloque internacional depende mucho de puntos no resueltos. Ajuste: Priorizar los insumos de 47.8 antes de subir niveles | D74 | nivel C | Sí"
+CV-213,"H193 | Fase 2, R5 (47.6) | R5 → M04.6, M06.5, M26.6, bloque G | Dos decisiones tienen doble nivel: R5-27 (B/D) y R5-31 (B/C). Ajuste: Mantener el doble nivel en la implementación | D74 | — | Sí"
+CV-214,"H194 | Fase 2, R5 (47.6) | R5 → M04.6, M06.5, M26.6, bloque G | La violencia se resuelve antes que la competencia internacional. Ajuste: Paso 0 del árbol (R5-37) | D74 | — | Sí"
+CV-215,"H195 | Fase 2, R5 (47.6) | R5 → M04.6, M06.5, M26.6, bloque G | Los casos internacionales invitan a compartir documentos y datos del extranjero. Ajuste: Reglas de datos de 47.4 (R5-40) | D74 | — | Sí"
+CV-216,"H196 | Fase 2, R6 (49.4) | R5 → R5-19 y fila de 41.3 | Corrección: R5-19 y 41.3 citaban como vigente el tercer párrafo del CC 481 («no es necesario investigar rigurosamente…»), derogado por la Ley 32006. R5-19 pasa a: «el juez valora los ingresos con los medios que tenga; quien reclama puede aportar los documentos de que disponga legítimamente; el acceso en línea del juez solo alcanza registros peruanos; el agente no sugiere vigilar ni obtener datos de forma indebida». Nivel C sin cambios | D76 | VT (derogación); nivel C | Sí"
+CV-217,"H197 | Fase 2, R6 (50.5) | R6 → M23, M24, M25.5 | El CC 482 usa el mismo criterio para subir y bajar, y el reajuste automático solo cubre pensiones en porcentaje de remuneraciones. Ajuste: R6-02 con doble nivel | D77 | — | Sí"
+CV-218,"H198 | Fase 2, R6 (50.5) | R6 → M23, M24, M25.5 | El requisito de estar al día (CPC 565-A) solo pesa sobre el obligado que demanda; su alcance exacto depende de jurisprudencia. Ajuste: R6-04 en nivel C; JUR-SEC | D77 | JUR-SEC, nivel C | Sí"
+CV-219,"H199 | Fase 2, R6 (50.5) | R6 → M23, M24, M25.5 | El CPC 547 vigente asigna alimentos al juez de paz letrado sin las condiciones de versiones anteriores. Ajuste: Coherente con R1 (CNA 96) | D77 | — | Sí"
+CV-220,"H200 | Fase 2, R6 (50.5) | R6 → M23, M24, M25.5 | No se leyó una regla que obligue a pedir la modificación ante el mismo juzgado. Ajuste: F-123 PEND | D77 | PEND | Sí"
+CV-221,"H201 | Fase 2, R6 (50.5) | R6 → M23, M24, M25.5 | No hay regla específica leída para modificar una pensión fijada en acta de conciliación. Ajuste: R6-07 en nivel C; enlace con R4.5 | D77 | nivel C | Sí"
+CV-222,"H202 | Fase 2, R6 (50.5) | R6 → M23, M24, M25.5 | Pedir reducción no suspende la pensión; dejar de pagar puede ser violencia económica. Ajuste: R6-05 y R6-08; enlace con R4.1 | D77 | — | Sí"
+CV-223,"H203 | Fase 2, R6 (52.5) | R6 → M23, M24, M25.5 | El CC 483 dice que la pensión «deja de regir» a los 18, pero no regula cómo se aplica sin una resolución. Ajuste: R6-11 en nivel C; nunca aconsejar dejar de pagar sin consulta | D79 | nivel C | Sí"
+CV-224,"H204 | Fase 2, R6 (52.5) | R6 → M23, M24, M25.5 | La exoneración no figura como causa de cancelación del REDAM: solo el pago. Ajuste: R6-14 | D79 | — | Sí"
+CV-225,"H205 | Fase 2, R6 (52.5) | R6 → M23, M24, M25.5 | Ninguna norma leída dice qué pasa con la deuda ya generada al exonerar. Ajuste: R6-13 en nivel C; enlace con R6.3 | D79 | nivel C | Sí"
+CV-226,"H206 | Fase 2, R6 (52.5) | R6 → M23, M24, M25.5 | El CC 728 protege solo al hijo alimentista del CC 415, no a todos los alimentistas. Ajuste: R6-16 con doble nivel | D79 | — | Sí"
+CV-227,"H207 | Fase 2, R6 (52.5) | R6 → M23, M24, M25.5 | El CC 485 reduce la pensión a lo estrictamente necesario, no la suprime. Ajuste: R6-18 | D79 | — | Sí"
+CV-228,"H208 | Fase 2, R6 (52.5) | R6 → M23, M24, M25.5 | Una pregunta sobre indignidad puede esconder violencia del alimentista contra el obligado. Ajuste: R6-18 aplica primero el triaje de R4 | D79 | — | Sí"
+CV-229,"H209 | Fase 2, R6 (54.5) | R6 → M23, M24, M25.5 | Precisión al inventario de la sección 53: el CNA 95 prorratea entre varios obligados y el CPC 570 entre varios demandantes de una misma renta; el inventario los juntó. Ajuste: Ficha 54.1 separa las dos figuras | D81 | — | Sí"
+CV-230,"H210 | Fase 2, R6 (54.5) | R6 → M23, M24, M25.5 | El requisito de estar al día (CPC 565-A) también alcanza el prorrateo que pide el obligado. Ajuste: R6-22 | D81 | — | Sí"
+CV-231,"H211 | Fase 2, R6 (54.5) | R6 → M23, M24, M25.5 | Ninguna norma leída dice desde cuándo rige la pensión modificada o la exoneración; T11 sigue abierto. Ajuste: F-132 PEND; R6-25 y R6-26 en nivel C | D81 | PEND, nivel C | Sí"
+CV-232,"H212 | Fase 2, R6 (54.5) | R6 → M23, M24, M25.5 | El CPC 570 permite porciones provisionales durante el prorrateo. Ajuste: R6-22 | D81 | — | Sí"
+CV-233,"H213 | Fase 2, R6 (54.5) | R6 → M23, M24, M25.5 | La actualización del valor (CPC 567) es una vía distinta del aumento y sirve cuando la pensión pierde valor. Ajuste: R6-27 | D81 | — | Sí"
+CV-234,"H214 | Fase 2, R6 (54.5) | R6 → M23, M24, M25.5 | En urgencia, un solo obligado puede ser condenado a pagar todo y luego cobrar a los demás (CC 477). Ajuste: R6-20 | D81 | — | Sí"
+CV-235,"H215 | Fase 2, R6 (56.5) | R6 → M23, M24, M25.5 | El plazo de quince años (CC 2001.5) y la suspensión del CC 1994.4 ya estaban verificados en R1 y R2 (A-035, A-036, H19); R6.4 solo los conecta con el fin del proceso. Ajuste: F-136 y F-137 se marcan como cruce con A-035 y A-036 y no se cuentan como filas nuevas | D83 | — | Sí"
+CV-236,"H216 | Fase 2, R6 (56.5) | R6 → M23, M24, M25.5 | No hay abandono en ejecución de sentencia. Ajuste: R6-29 | D83 | — | Sí"
+CV-237,"H217 | Fase 2, R6 (56.5) | R6 → M23, M24, M25.5 | El abandono antes de la sentencia no está excluido expresamente para alimentos, y el segundo abandono (extinción del derecho) choca con la irrenunciabilidad. Ajuste: R6-28 en nivel C; JUR-SEC | D83 | JUR-SEC, nivel C | Sí"
+CV-238,"H218 | Fase 2, R6 (56.5) | R6 → M23, M24, M25.5 | El CC 487 hace intransigible e irrenunciable el derecho, pero la conciliación está permitida. Ajuste: R6-31 y R6-32 | D83 | — | Sí"
+CV-239,"H219 | Fase 2, R6 (56.5) | R6 → M23, M24, M25.5 | La suspensión entre menores y padres (CC 1994.4) puede alargar el plazo para cobrar; su alcance frente al padre que no vive con el hijo no está resuelto. Ajuste: R6-33 sin calcular plazos | D83 | — | Sí"
+CV-240,"H220 | Fase 2, R6 (56.5) | R6 → M23, M24, M25.5 | No se leyó una norma sobre el archivo administrativo de expedientes. Ajuste: R6-34 en nivel C; PEND | D83 | PEND, nivel C | Sí"
+CV-241,"H221 | Fase 2, R6 (56.5) | R6 → M23, M24, M25.5 | El archivo no cancela el REDAM. Ajuste: R6-35 | D83 | — | Sí"
+CV-242,"H222 | Fase 2, R6 (58.4) | R6 → M23, M24, M25.5 | El reglamento de la DEMUNA permite modificar un acta con una nueva conciliación, que reemplaza a la anterior. Ajuste: R6-40; precisa R6-07 para actas de la DEMUNA | D85 | — | Sí"
+CV-243,"H223 | Fase 2, R6 (58.4) | R6 → M23, M24, M25.5 | El acuerdo de un acta de la DEMUNA solo se anula por sentencia. Ajuste: R6-41 | D85 | — | Sí"
+CV-244,"H224 | Fase 2, R6 (58.4) | R6 → M23, M24, M25.5 | La DEMUNA puede conciliar alimentos aunque haya conocido un delito o falta, si ambas partes quieren y es lo más favorable al niño: refuerza la tensión de H58. Ajuste: R6-36 en nivel B con validación humana | D85 | nivel B | Sí"
+CV-245,"H225 | Fase 2, R6 (58.4) | R6 → M23, M24, M25.5 | El CPC 675 incluye a ascendientes e hijos mayores en los supuestos de los CC 424, 473 y 483; si alcanza al aumento no está resuelto. Ajuste: R6-43 en nivel C | D85 | nivel C | Sí"
+CV-246,"H226 | Fase 2, R6 (58.4) | R6 → M23, M24, M25.5 | La reducción, la exoneración y el archivo no cancelan el REDAM: es la misma regla en los tres casos. Ajuste: Consolidar R6-14 y R6-35 en una sola regla en v0.2.1 | D85 | — | Sí"
+CV-247,"H227 | Fase 2, R6 (58.4) | R6 → M23, M24, M25.5 | No hay regla leída para pedidos de modificación usados para hostigar. Ajuste: R6-38; ruta de violencia si hay riesgo | D85 | — | Sí"
+CV-248,"H228 | Fase 2 (cont.), R6 (60.4) | R6 → M23, M24, M25.5 | La fuente de la pensión (sentencia, acta de la DEMUNA, acta de un centro, sentencia extranjera) cambia la ruta. Ajuste: paso 1 del árbol de R6 | D87 | — | Sí"
+CV-249,"H229 | Fase 2 (cont.), R6 (60.4) | R6 → M23, M24, M25.5 | Cuatro alertas se repiten en casi todas las respuestas de R6. Ajuste: R6-45 (con el alcance fijado en H231 a H233) | D87 | — | Sí"
+CV-250,"H230 | Fase 2 (cont.), R6 (60.4) | R6 → M23, M24, M25.5 | 18 de 45 decisiones de R6 en nivel C, por vacíos de vigencia temporal y actas. Ajuste: priorizar los pendientes de 60.6 | D87 | nivel C | Sí"
+CV-251,"H231 | Fase 2 (cont.), 61.1 | R6-45 (alertas) | La alerta de estar al día se limita a las demandas de reducción, variación, prorrateo o exoneración del obligado (CPC 565-A); no es requisito universal ni sale para el aumento o pedidos del alimentista | D87 (precisión 1) y D88 | VT | Sí"
+CV-252,"H232 | Fase 2 (cont.), 61.1 | R6-45 (alertas) | La exigibilidad se enuncia como regla general hasta que la autoridad competente modifique la pensión, sin anticipar efectos temporales; remite a R6-25 y R6-26 | D87 (precisión 2) y D88 | VT; efectos temporales nivel C | Sí"
+CV-253,"H233 | Fase 2 (cont.), 61.1 | R6-45; regla REDAM unificada (H226) | La cancelación del REDAM se explica con sus requisitos y procedimiento: pedido ante el juzgado que ordenó la inscripción con el formato del Anexo II, acreditación del pago, resolución y oficio en los plazos del reglamento, actualización y comunicación a la SBS y centrales de riesgo (Ley 28970, art. 4; reglamento, arts. 4.3 y 6) | D87 (precisión 3) y D88 | VT | Sí"
+CV-254,"H234 | Fase 2 (cont.), 61.1 | Árboles de R5 y R6 (paso 0) | El triaje de violencia antecede a los demás recorridos cuando hay indicadores de riesgo, con las salvaguardas, reglas de datos y criterios de derivación de R4.7 | D87 (precisión 4) y D88 | Regla de diseño | Sí"
+CV-255,"F-026 | CC → VT | Art. 10.a (Ley 32298) y 10.b (D. Leg. 1703): defensa de las víctimas a cargo del MIMP y, complementariamente, la SUNADEP | D51"
+CV-256,"F-038 | CC → VT | D. Leg. 1703: la Policía comunica al MIMP (Centros Emergencia Mujer y Familia) y, si no pueden atender, a la SUNADEP | D51"
+CV-257,F-043 | VT y CC → VT | Texto completo de la 2.ª y 3.ª DCM del D. Leg. 1703 leído | D51
+CV-258,F-057 | CC → VT contenido; CC vigencia | Ficha de valoración de riesgo de pareja leída; no se verificó versión posterior | D51
+CV-259,R5-19 y fila de 41.3 | Reformulación por H196 | D76
+CV-260,"R6-14 y R6-35 | Unificación en una sola regla REDAM con el procedimiento de H233 | D85, D87, D88"
+CV-261,F-136 y F-137 | Se marcan como cruce con A-035 y A-036; no cuentan como filas nuevas (H215) | D83
+CV-262,F-142 | Revisar si repite una fila de R4.5; no cuenta como nueva mientras tanto | D85
+CV-263,Inventario 53 | Precisión H209: CNA 95 (entre obligados) y CPC 570 (entre demandantes) son figuras distintas | D81
+CV-264,R1-31 | Precisión de lectura por H140: el CNA 170 se refiere a «procesos de violencia familiar»; no prohíbe la conciliación en el proceso de alimentos | D57
+CV-265,"PR-1 | Matriz de títulos: T09 Q1 de V a CC; T13 Q6 de H a V | Arquitectura integrada, sección 4 (celdas ‡) y sección 12 | H136; R5.4 (CC 2104; CPC 837 y 838)"
+CV-266,"PR-2 | TI-4 dividida: TI-4A nivel A, TI-4B nivel D | Inventario maestro, 6.2 | R2, sección 10; H80; D38"
+CV-267,"PR-3 | Nivel para las 45 decisiones de R1 a R3 sin nivel: 41 A, 1 B (R2-35), 3 C (R1-49, R1-70, R2-34) | Inventario maestro, 3.1 y 6.1 | Estado de la fuente de cada decisión; P-003, P-007, P-026"
+CV-268,"PR-4 | B-025 a «VT con reserva»; B-027 a «VE» | Matriz maestra, sección 5 | DG-015"
+CV-269,"PR-5 | Regla de fila principal para filas que citan el mismo artículo | Matriz maestra, sección 5 | DG-011"
+CV-270,"PR-6 | F-122 fila principal de CPC 546.1 y 547; B-028, B-029, B-049 y B-050 como cruce | Matriz maestra, sección 5 | DG-013"
+CV-271,"PR-7 | Relación R-AUT-02 (acuerdo parcial) → R-JUD-01 como pendiente complementario P-063 | Controvertidos y pendientes, sección 7 | DG-031"
+CV-272,"PR-8 | Notas a R1-03, R2-30, R3-15, R3-35 y R5-18, sin cambio de nivel | Inventario maestro, 6.3 | DG-029"
+CV-273,"PR-9 | Árbol de entrada de M00 con el orden general de triaje, sin reglas nuevas | Arquitectura integrada, sección 12 | DG-038; RU-03"
+CV-274,"M16.2 (queja, reposición y nulidad) y M16.4 (amparo) quedan fuera del alcance operativo del agente: nivel D, sin orientación procesal concluyente y con derivación a revisión jurídica cuando corresponda | Auditoría y cierre, sección 6 | D96 (precisión 7); DG-034"
+CV-275,"Las 41 filas «VT con reserva» no sustentan decisiones de nivel superior mientras la reserva siga abierta; su reclasificación futura requiere trazabilidad | Auditoría y cierre, 4.3 y sección 6 | D96 (precisión 5); DG-028"
+CV-276,"01/12/2026 | Se agrega la sección 63 (R7: acuerdo notarial, obligado privado de libertad o adolescente, embargo preventivo) | D97; Fase 2 (continuación) §63 | M12.3, M03.3, M14.2, M14.4, M19"
+CV-277,"01/12/2026 | Filas F-144 a F-160 en la matriz maestra (8 VT, 5 VE, 3 PEND, 1 CC) | §63.4 | 4. Matriz maestra §6"
+CV-278,"01/12/2026 | Decisiones R7-01 a R7-24 (A 9, B 9, C 3, D 3) | §63.5 | 3. Inventario maestro §7"
+CV-279,"01/12/2026 | Hallazgos H235 a H242 | §63.6 | 7. Diagnóstico (vía AU-01: H237, H238, H241)"
+CV-280,01/12/2026 | Pendientes complementarios P-064 a P-070 | §63.7 | 5. Controvertidos y pendientes §8
+CV-281,"01/12/2026 | Propagación de R7 a las pestañas de la v0.2.1 (secciones agregadas al final de cada pestaña, sin modificar las anteriores) | D98 | Pestañas 2 a 6 y 8"
+CV-282,"01/12/2026 | Inicio de AU-01 y AU-02 con un agente independiente | D96, D98 | 8. Auditoría y cierre §7"
+CV-283,"01/12/2026 | B-085 pasa a «VT (texto de la versión 001); versiones posteriores PEND», con texto leído en el documento firmado que aportó la usuaria | D99 (a); AH-023 | Matriz"
+CV-284,"01/12/2026 | Bajada provisional de 12 decisiones vinculadas a la Directiva 022-2022-CE-PJ: 11 de A a B y R2-05 de A a C | D99; AH-009, AH-005 | Inventario"
+CV-285,"01/12/2026 | Precisiones 1 a 6 de D99 en las decisiones de la directiva | D99 | R2-02 a R2-30, R3-10"
+CV-286,"01/12/2026 | Bajada provisional de A a B de R1-01, R1-12, R1-23, R1-24, R1-59, R1-69, R1-72, R3-02, R5-18 y R6-17 | AH-001 a AH-004, AH-007, AH-011, AH-015, AH-017, AH-018 | Inventario"
+CV-287,01/12/2026 | R4-06 se divide: A limitada al texto legal y R4-06.1 nueva en C (estado de los proyectos de ley) | AH-016 | Inventario
+CV-288,"01/12/2026 | Filas nuevas F-161 (CPC 568), F-162 (CNA 167-A sin el lit. f) y F-163 (CPC 565, primer párrafo). Cambian las bases de R2-01, R1-14, R1-18 y R3-30 | AH-006, AH-008, AH-010 | Matriz, Inventario"
+CV-289,"01/12/2026 | Textos corregidos o completados: B-024, E-025, E-027, F-038, F-042, F-043, F-103 y F-144 a F-160 | AH-020, AH-025 a AH-031 | Matriz"
+CV-290,"01/12/2026 | Reclasificaciones: D-021, B-088 y D-024 pasan a PEND; C-007 pasa a VT con reserva | AH-024, AH-029, AH-032 | Matriz"
+CV-291,"01/12/2026 | R2-23 y R1-13 añaden la condición del CPC 564, último párrafo | AH-021 | Inventario"
+CV-292,01/12/2026 | Se publica la lista nominal de las 41 filas VT con reserva | AH-032 | Matriz §7
+CV-293,01/12/2026 | Pendientes nuevos P-071 a P-073 | D99; AH-015 | Pendientes §9
+CV-294,"01/12/2026 | R3-15 baja de A a B (se apoya en D-016, en reserva) | AH-033 | Inventario"
+CV-295,01/12/2026 | R1-03 baja de A a C (P-038) | AH-034 | Inventario
+CV-296,"01/12/2026 | B-087 pasa de VT a VE; R2-24 baja de A a B | AH-035 | Matriz, Inventario"
+CV-297,"01/12/2026 | R3-27, R3-28 y R3-43 bajan de A a B, con sus alertas de alcance | D100 (control 3); AH-014, AH-022 | Inventario"
+CV-298,"01/12/2026 | Etiqueta A-diseño para R5-13, R5-37, R5-40, R6-44 y R6-45 | AH-036 | Inventario"
+CV-299,"01/12/2026 | CO-4 se divide en CO-4A (A) y CO-4B (D), según Fase 1, 8.1 (D36) | AH-037 | Inventario"
+CV-300,01/12/2026 | P-063 pasa a bloqueante provisional | AH-038 | Pendientes
+CV-301,01/12/2026 | R2-31 y R3-42 marcan el nivel B de las decisiones a las que remiten | AH-040 | Inventario
+CV-302,01/12/2026 | Pendientes P-074 y P-075 | AH-041 | Pendientes
+CV-303,01/12/2026 | Actualización del monitor normativo (M28.3) | AH-044 | Arquitectura
+CV-304,"01/12/2026 | Glosario: AH, A-diseño, nivel provisional | K8 | Auditoría §5"
+CV-305,"01/12/2026 | R5-09: verificación fechada de I-017 (depositario ONU) e I-018 (HCCH) | AU-03 | Matriz, Inventario"
+CV-306,"01/12/2026 | Rutas de derivación por dominio para P-001 a P-063; P-063 confirmado como bloqueante; las compilaciones de El Peruano confirmadas como VE; aceptación expresa de K4 | D101; AH-035, AH-038, AH-043 | Pendientes §11; Auditoría §14"
+CV-307,"01/12/2026 | Informe final de cierre de Claude Chat: estado final, restricciones del futuro agente, validaciones humanas, limitaciones y condiciones de migración | D102 | Auditoría §15"
+CV-308,01/12/2026 | Cierre de la auditoría en Claude Chat; se habilita la migración a Claude Code con las condiciones de 15.5 | D103 | Todo el documento

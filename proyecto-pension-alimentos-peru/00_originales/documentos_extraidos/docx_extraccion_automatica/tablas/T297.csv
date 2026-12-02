@@ -1,0 +1,6 @@
+Supuesto,Decisiones,Módulos,A,B,C,D
+Acuerdo notarial,R7-01 a R7-05,"M12.3, M08, M17",1,2,1,1
+Obligado privado de libertad,R7-06 a R7-11,"M01.3, M06, M07, M19, M21",1,3,2,0
+Obligado adolescente,R7-12 a R7-15,"M03.3, M20, M21",1,1,0,2
+Embargo preventivo,R7-16 a R7-24,"M14.2, M14.4, M19",6,3,0,0
+Total R7,24,,9,9,3,3

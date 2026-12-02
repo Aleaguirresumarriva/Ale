@@ -1,0 +1,8 @@
+ID,Relación,Estado
+X-033,"R7-02 depende de D-001 (REDAM), B-022 (CPC 566-A) y E-001 (CP 149): la escritura pública no habilita R2, R3 ni R4",Coherente
+X-034,"R7-01 depende de B-041, cuyo estado es «VT texto / CC»: queda en B hasta que AU-01 lo despeje",Abierta
+X-035,R7-06 y R7-10 con R5/R6 (reducción y exoneración) y con H231 y H232 (no anticipar efectos),Coherente
+X-036,"R7-12 y R7-13 (CC 46, Ley 31945) con M03.3 y con cualquier referencia anterior al texto del D. Leg. 1377 (H237)",Abierta hasta AU-01
+X-037,R7-14 (adolescente) con R4: el CP 149 no se aplica al menor de 18; régimen D. Leg. 1348 PEND,Abierta
+X-038,"R7-16 a R7-24 con R1 (cautelares, R1-27), R2 (retención y límites) y R4 (triaje de violencia, CNA 177)",Coherente
+X-039,R7-20 (contracautela) con B-031 (exoneración de tasas): no son equivalentes,Coherente

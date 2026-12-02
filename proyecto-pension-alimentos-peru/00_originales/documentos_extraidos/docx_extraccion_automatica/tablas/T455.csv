@@ -1,0 +1,10 @@
+Fase,Objetivo,Módulos,Preguntas bloqueantes que resuelve,Criterio de salida,Aprobación del equipo
+0,Base normativa verificada,M28,B16 y todas las referencias «Fase 0» de la sección 7.2,"100 % de las normas de nivel legal del mapa en VT, cotejadas con El Peruano o SPIJ",Sí
+1,Módulos estructurales,"M04, M05, M02, M03","B01, B02, B04, B07, B14, B15",Matriz de competencia y matriz de títulos sin celdas «?» en las filas T01–T07; rutas R-FIL cerradas,Sí
+2,Corte vertical,"M13, M06, M07, M14, M16, M17, M18 (versión mínima)","B08, B10",Ruta R-JUD-01 → R-IMP-01 → R-EJE-01 → R-EJE-03 modelada con estados de exigibilidad y 5 casos de prueba,Sí (valida el modelo de datos)
+3,Constitución autocompositiva y protección,"M08–M12, M15","B03, B05, B11",Cada mecanismo con la ficha de 3.2 completa,No
+4,Ejecución civil completa,M17–M20,"B09, B12",Ciclo cuota → pago → imputación → liquidación → coerción → REDAM cerrado,No
+5,Vía penal autónoma,"M21, M22","B06, B13",Etapas E01–E12 con fundamento; validación por penalista y por un fiscal o defensor,Sí
+6,Dinámica y especiales,"M23–M26, M01 completo",—,Rutas R-MOD y R-ESP cerradas,No
+7,Capa operativa (en paralelo desde la fase 2),M27,—,Fichas de evidencia para cada plazo del corte vertical; mínimo de distritos por definir,No
+8,Integración,"M00, M28 y secciones 5 y 8",Pendientes I11 e I13,Cero relaciones sin fundamento; cero rutas sin resultado; catálogo de decisiones del agente actualizado,Sí (paso a BPMN)

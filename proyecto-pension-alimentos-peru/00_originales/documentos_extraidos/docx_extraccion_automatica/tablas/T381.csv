@@ -1,0 +1,8 @@
+Hallazgo,Fundamento,Módulos,Rutas,Decisiones o relaciones afectadas,Ajuste propuesto
+"H1. El JPL conoce fijación, aumento, reducción, extinción y prorrateo; apelación ante el juez de familia","B-001, B-024",M04,"R-JUD-01, R-MOD-01 a 05, R-IMP-01",Matriz 3.5 de la v0.2,Pasar esas filas a VT
+H2. Concurrencia de reglas: el juez especializado y el juzgado de familia también tienen alimentos en su lista,"B-002, B-025",M04,R-JUD-03,D07 (competencia),Registrar como CC; resolver en la fase 1
+H3. Juez de paz con competencia opcional si el parentesco es indubitable; LOPJ art. 65 derogado,"B-001, B-026",M04.5,Variante de R-JUD-01,D07,Precisar la fila de justicia de paz (texto de la Ley 29824 en el bloque F)
+H4. Dos formas de apelar la sentencia (oral en audiencia y escrita en 3 días) y sentencia de segunda instancia en la vista,"B-010, B-011, B-012",M16.1,R-IMP-01,"D12 (impugnar), D21 (plazos)",Desdoblar R-IMP-01 en dos variantes
+H5. Contestación inadmisible si el demandado incumple el art. 565 CPC; prueba de oficio y audiencia en 10 días,"B-007, B-008","M13.4, M13.5",R-JUD-01,Nueva decisión del obligado (cumplir los requisitos para contestar),Añadir un punto de decisión y alerta de plazo para el obligado
+H6. El art. 566-A tiene seis elementos y alcance dudoso para alimentistas mayores,B-022,M21,R-PEN-01,Relación R-EJE-03 → R-PEN-01; D17,Desagregar en seis nodos; crear B17
+"H7. La justicia itinerante incluye alimentos, filiación y ejecución de actas de conciliación",B-027,"M04, M27","R-JUD-01, R-FIL-03, R-EJE-02",—,"Nuevo submódulo M04.7 como modalidad de prestación (no como vía distinta), sin inferir efectos sobre las actas"

@@ -1,0 +1,4 @@
+ID,Hallazgo,Tratamiento propuesto
+DG-026,"Los pendientes estaban repartidos en al menos ocho listas (cierre de la fase 0, registro 8.1 de la fase 1, cierres de R2, R3, R4, R5 y R6, y hallazgos sueltos) con códigos distintos (B, AC, CO, TI, FI, PE, PR, PJ, PV, H)",Este registro los reúne con un código único (P) y conserva los códigos de origen
+DG-027,"Algunos pendientes se repiten bajo varios códigos (por ejemplo, B13 = TI-8 = PE-10 = PR-13 = AC-2)",Se agrupan en una sola entrada (P-003)
+DG-028,"Hay 77 filas de la matriz que no son VT plenas y 91 decisiones en nivel C o D (anexos A y B); no todas tienen un pendiente propio, porque muchas son reservas de alcance que solo una revisión jurídica puede cerrar",La auditoría (C8) debe decidir si cada una queda como reserva permanente o pasa a un pendiente

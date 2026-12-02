@@ -1,0 +1,10 @@
+ID,Hallazgo,Tratamiento propuesto
+DG-001,"H90 a H92 aparecen en dos tablas (12.5 y 13.4): es el mismo cambio, con columnas de trazabilidad en la segunda","Se cuentan una vez (CV-110 a CV-112), con referencia a ambas"
+DG-002,"H196 se registró en un párrafo (49.4), no en una tabla de hallazgos",Incorporado como CV-216
+DG-003,"La fase 1 aprobó cambios por decisión, sin identificadores H",Registrados como CV-063 a CV-069 con la decisión como origen
+DG-004,Los 20 cambios de celdas de D38 no se reflejaron en la tabla 3.1 de la pestaña Fase 1,La pestaña Fase 1 queda como historial; los cambios se aplican en la matriz de títulos de la v0.2.1 (C4)
+DG-005,"H226, R6-14, R6-35 y la alerta de 60.2 dicen «solo el pago cancela el REDAM», más simple que lo que exige H233",En C3 la regla unificada usa el procedimiento completo de H233
+DG-006,En R1 a R3 el estado de los cambios figura como «Propuesto» aunque luego se aprobaron,Se conserva el texto original; la aprobación consta en la columna de decisión
+DG-007,Las tablas de hallazgos de R4 a R6 no tienen columna de estado; las marcas se extrajeron del texto,El estado normativo de cada disposición se toma de la matriz maestra (C2)
+DG-008,"Varios ajustes de la fase 0 fueron precisados después (por ejemplo, H3 por H76, H42 por H42a y H42b con cambio de nivel, H46 por H46a, H59 por H99)",Columna «Precisado por» en 2.1; en C4 se aplica la versión precisada
+DG-009,"Seis cambios se retiraron o reclasificaron en D37 (H67, H70, H72, H73, H74 y H78)",Se conservan en el registro marcados «No (D37)»; no se reutilizan

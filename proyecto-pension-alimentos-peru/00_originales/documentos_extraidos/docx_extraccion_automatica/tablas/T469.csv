@@ -1,0 +1,23 @@
+Código,Alternativas,Resultados posibles,Siguiente actuación,Revisión humana obligatoria cuando…
+D01,"Alimentista, representante, obligado, tercero",Perspectiva fijada,D02,El usuario parece ser menor de edad o hay conflicto de intereses
+D02,"Riesgo, sin riesgo",Derivación o continuidad,D03,Siempre que haya riesgo actual
+D03,"Determinada, no determinada, controvertida","R05, R07, R08 o continúa",D04,Hijo inscrito con otro padre; padre fallecido
+D04,"Ninguno, acta, sentencia, proceso en curso",Ruta inicial o post-título,D05 o D13,Hay títulos contradictorios
+D05,"Conciliación (centro, DEMUNA), demanda, acumulación","R02–R04, R06, R09",D07,—
+D06,"Asignación anticipada, medida Ley 30364, ninguna","R10, R12",D07,Necesidad de salud grave
+D07,Órganos posibles,Órgano elegido,D08,Elemento internacional
+D08,"Domicilio, digital, edictos",Canal elegido,D09,Obligado en el extranjero
+D09,"Pruebas propias, oficios, acceso de oficio",Plan probatorio,D10,—
+D10,"Porcentaje, monto fijo, mixto",Monto propuesto con rango,Demanda o conciliación,Siempre que el agente daría una cifra recomendada [criterio de diseño a decidir]
+D11,"Ejecutar, demandar por lo no acordado, demandar todo",R15 o R06,D13 o D07,Acta presuntamente lesiva para el niño
+D12,"Apelar, no apelar, otro recurso",R13,D13,Plazo vencido o por vencer en menos de 2 días hábiles [umbral a validar]
+D13,"Ejecución de sentencia, de acta, anticipada","R14, R15","D14, D15",—
+D14,"Liquidar, actualizar, no cobrable",R16,"D16, D17",Posible prescripción
+D15,"Retención, embargo, impedimento de salida","R11, R14",D22,Obligado informal o bienes de terceros
+D16,"Inscribir, esperar",R17,D17,—
+D17,"Pedir remisión, no pedirla",R18,D22,El usuario es el imputado (siempre)
+D18,"Aumento, reducción, prorrateo, forma","R21–R23, R26",D07,Varios alimentistas en juzgados distintos
+D19,"Exonerar, continuar, extinguir","R24, R25, R27",D22,Alimentista con discapacidad
+D20,Variantes M20,Ruta ajustada,Según ruta,"Internacional, subsidiarios, obligado preso"
+D21,"Actuar, pedir prórroga [PV], asumir consecuencia",Alerta,Según ruta,Plazo perentorio próximo a vencer
+D22,"Levantar medidas, cancelar REDAM, archivar",R31,Fin,—

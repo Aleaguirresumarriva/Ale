@@ -1,0 +1,6 @@
+ID,Hallazgo,Tratamiento propuesto
+DG-017,"En R1 a R3, 45 decisiones no aparecen en las tablas de nivel de su bloque: son reglas de ruta (actos, plazos, consecuencias) sin un comportamiento del agente asignado",En C7 se propone asignarles nivel o confirmar que solo describen la ruta
+DG-018,R1-31 aparece en dos tablas (3.3 y 29.1); la segunda es una cita de R4.5,Se cuenta una vez; la precisión de H140 se anota como ajuste
+DG-019,"Varias decisiones remiten a cuestiones que siguen en C o PEND (por ejemplo, R5-02, R6-25, R6-26, R6-43)",Se conservan en su nivel; el registro único de pendientes (C5) las separa en bloqueantes y complementarias
+DG-020,"Los módulos M08 (acuerdo privado), M27 (capa operativa) y M28 (monitor normativo) no tuvieron un módulo de ruta propio",En C4 se marcan como módulos sin investigación de ruta; en C8 se decide si bloquean el cierre
+DG-021,"Hay tres juegos de códigos de cuestiones con niveles: CO, TI y FI (fase 1), los puntos críticos de D24 y las decisiones R1 a R6",Se mantienen; C5 los reúne en un solo registro con remisión cruzada

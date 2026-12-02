@@ -1,0 +1,63 @@
+CV,Origen,Sección de la v0.2,Cambio,Aprobado en,Estado de validación,Precisado por
+CV-001,H1,3.5,"El JPL conoce fijación, aumento, reducción, extinción y prorrateo; apelación ante el juez de familia",D3,VT,—
+CV-002,H2,3.5,Concurrencia de reglas de competencia (juez especializado y de familia) para casos límite,D3,CC,—
+CV-003,H3,3.5,Juez de paz con competencia opcional si el parentesco es indubitable,D3,VT,H76
+CV-004,H4,5,R-IMP-01 se desdobla en apelación oral y escrita,D3,VT,—
+CV-005,H5,6,Decisión y alerta del obligado: contestación inadmisible si incumple el art. 565 CPC,D3,VT,—
+CV-006,H6,"3.4, 9",Remisión al fiscal en seis nodos; se crea B17,D3,VT en el texto; CC en el alcance para mayores (crítico),—
+CV-007,H7,4,Submódulo M04.7: justicia itinerante como modalidad,D3,VT,—
+CV-008,H8,5,R-JUD-01 → R-CAU-01 automática solo para hijos menores con vínculo indubitable,D3,VT; CC para filiación en curso y mayores,—
+CV-009,H9,3.3,Actas de conciliación como título ejecutivo «de acuerdo a ley»; juez de ejecución,D3,VT,H81
+CV-010,H10,3.3,Transacción en documento privado como posible título,D3,CC (no se aplica en el agente),—
+CV-011,H11,"3.1, 3.5",Separar la competencia de las medidas que exigen vínculo indubitable,D3,VT,—
+CV-012,H12,6,Actores y traslado de la liquidación; intereses desde la notificación,D3,VT,—
+CV-013,H13,6,Alertas del obligado: anexos para contestar y estar al día para modificar,D3,VT,—
+CV-014,H14,6,Datos de entrada: tope de exoneración de tasas y competencia territorial,D3,VT,—
+CV-015,H15,3.4,Paso de la remisión a pedido de parte a de oficio,D3,CC (aplicación temporal),—
+CV-016,H16,3.1,Hijo alimentista: existencia de la vía,D6,VT en existencia; CC en procedimiento,—
+CV-017,H17,"3.1, 6",Declaración de la madre que excluye la presunción de paternidad del marido,D6,VT,—
+CV-018,H18,3.5,Competencia por accesoriedad,D6,VT,—
+CV-019,H19,6,Prescripción de 15 años por cuota,D6,VT; CC en la suspensión,H215
+CV-020,H20,5,Mayoría de edad: cese y pedido de continuidad,D6,VT,—
+CV-021,H21,5,Presupuestos de R-JUD-04 (obligados subsidiarios),D6,VT,—
+CV-022,H22,"3.1, 5",R-FIL-08 separada en gastos del concebido y derecho de la madre,D6,VT,—
+CV-023,H23,3.1,Nodos nuevos en R-FIL-03 (Ley 28457),D6,VT,—
+CV-024,H24,4,Prorrateo por conciliación en M12,D6,VT,—
+CV-025,H25,3.3,El derecho a pedir alimentos es intransigible,D6,VT,—
+CV-026,H26,8,Advertir que el juez puede decidir más allá de lo pedido,D6,CC,—
+CV-027,H27,6,"Alerta: el demandado por alimentos no puede iniciar después un proceso de tenencia, salvo causa",D6,VT,—
+CV-028,H28,3.1,La sentencia de paternidad no da derechos al padre,D6,VT,—
+CV-029,H29,6,Pensión porcentual: reajuste automático,D6,VT,—
+CV-030,H30,"3.2, 5",Conciliación facultativa en alimentos,D8,VT,—
+CV-031,H31,3.3,Acta de DEMUNA como título si la materia no fue resuelta judicialmente,D8,VT,—
+CV-032,H32,3.3,Requisitos y rectificación del acta,D8,VT,—
+CV-033,H33,"3.2, 6",Bloqueo de la conciliación con obligado no ubicable o en el extranjero sin apoderado,D8,VT,—
+CV-034,H34,3.2,Consecuencias de no asistir a la conciliación,D8,VT,—
+CV-035,H35,3.1,La DEMUNA como representante y apoyo al reconocimiento,D8,VT,—
+CV-036,H36,3.5,La LOPJ remite al proceso único del CNA,D8,VT; B01 sigue CC,—
+CV-037,H37,3.1,La DEMUNA concilia sin reconocimiento previo (sexta vía),D10,VT,—
+CV-038,H38,3.2,Obligado en el extranjero: reglas distintas por mecanismo,D10,VT,—
+CV-039,H39,3.2,Indicios de delito y violencia: reglas distintas por mecanismo,D10,VT,—
+CV-040,H40,"3.2, 6",Adolescente de 14 años o más concilia en la DEMUNA,D10,VT,—
+CV-041,H41,5,Nuevos títulos que activan el REDAM,D10,VT,—
+CV-042,H42,5,Inscripción directa en el REDAM,D10,CC (crítico),"H42a, H42b"
+CV-043,H43,5,El juez penal informa al REDAM,D10,VT,—
+CV-044,H44,6,Prueba del pago y alertas del obligado,D10,VT,—
+CV-045,H45,6,Imputación de pagos solo con régimen general,D10,"CC (crítico, B13)",—
+CV-046,H46,3.4,Proceso inmediato obligatorio solo en la remisión,D12,VT,H46a
+CV-047,H47,3.4,Salidas alternativas en las rutas penales,D12,VT,—
+CV-048,H48,"3.4, 8",No afirmar que pagar la deuda sea condición de la suspensión,D12,CC,—
+CV-049,H49,3.4,Conversión automática con pago íntegro; revocación por dos cuotas impagas,D12,VT,—
+CV-050,H50,3.4,Conmutación especial con 70 % pagado,D12,VT; CC en el saldo exigible,—
+CV-051,H51,"3.4, 5",Ruta R-PEN-03 (abandono de gestante),"D12, D13",VT; CC en la pensión anticipada,—
+CV-052,H52,"3.3, 3.4",Si un acta impaga habilita la vía penal,D12,CC (crítico),—
+CV-053,H53,3.2,Control de triaje por violencia antes de conciliar,D12,VT en las normas; CC en el alcance (ver H58),—
+CV-054,H54,5,Ruta R-VIO-01 (alimentos provisionales desde la violencia),"D12, D13",VT,—
+CV-055,H55,"3.2, 3.5",El juez de paz concilia alimentos,D12,VT,—
+CV-056,H56,4,Requisitos de protección de datos del agente,D12,VT; CC en el oficial de datos,"H106, H112"
+CV-057,H57,"3.4, 8",La conmutación no libera de inmediato,D16,VT,—
+CV-058,H58,3.2,Alcance de la prohibición de conciliar con el agresor,D16,CC (crítico),"H139, H224"
+CV-059,H59,5,Violencia económica como puerta de entrada a R-VIO-01,D16,VT,H99
+CV-060,H60,8,"R-G1: verificación del tratado en cuatro pasos; sin tratado, revisión humana",D18,Regla de control; la ley aplicable sin tratado es CC (crítico),—
+CV-061,H61,3.5,R-G2: tres preguntas separadas en casos internacionales,D18,VT en el CC y el CPC; CC en el art. 2058,—
+CV-062,H62,5,"R-G3: rutas G-A y G-B; apostilla, reconocimiento y ejecución separados",D18,VT en el CC y el CPC; tratados en DEP o PEND,—

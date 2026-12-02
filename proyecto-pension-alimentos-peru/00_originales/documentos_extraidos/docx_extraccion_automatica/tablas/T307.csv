@@ -1,0 +1,41 @@
+P,Cuestión,Tipo,Nivel actual del agente,Qué afecta,Qué lo resolvería,Origen
+P-001,Conciliar alimentos cuando hay violencia entre las partes (alcance de la prohibición fuera del proceso de violencia),CC crítico,B con validación humana,"R4-40, R6-36; filas C-039, F-101, F-142","Jurisprudencia o criterio institucional sobre Ley 26872, 7-A h; texto oficial de la Ley 29990","H58, H139, H142, H224; AC-4; D24, D55, D57"
+P-002,Si un acta de conciliación o un auto impago habilita la vía penal,CC crítico; JUR-SEC,B,"R3 (PR-07), TI-1; T01, T02, T03 Q9",Validar las casaciones 1292-2024 Junín y 1977-2019 Lima Norte en fuente oficial,"H52, TI-1, AC-1, PR-07"
+P-003,"Imputación de pagos parciales entre devengados, intereses y reparación civil",CC crítico,B,"TI-8, PE-10, PR-13; M18.5",Regla específica o criterio jurisprudencial,"B13, H45, H89, AC-2"
+P-004,Remisión de oficio al fiscal cuando el alimentista es mayor de edad,CC crítico,B,"PR-06; R2-15, R2-16",Criterio jurisprudencial sobre el CPC 566-A en mayores,"B17, AC-5"
+P-005,Ley aplicable a alimentos con elemento extranjero sin tratado,CC crítico,B (revisión humana caso por caso) / C,R5-05; R-G1,"Jurisprudencia sobre CC 2098, 2077 y 2084; estado de la Convención Interamericana","H60, H161, AC-6"
+P-006,Inscripción directa en el REDAM (art. 4.6) sin reglamento ni directiva adecuados a la Ley 31932,CC,"C (antes B, por D42)",R3-08; TI-2,Reglamento o directiva adecuados; práctica del REDAM,"H42, H42b, H93, AC-3"
+P-007,Desde cuándo se deben las pensiones en la fijación (B08),CC (norma VT),C,TI-5; R1-49; T03 a T06 Q3,Criterio supremo; seguimiento del PL-03,"TI-5, B08"
+P-008,"Desde cuándo rige el aumento, la reducción o la exoneración (T11)",PEND,C,"R6-25, R6-26; F-132; T11 Q3",Regla o jurisprudencia sobre la remisión del CPC 571 al 568,"H211, B08"
+P-009,Qué pasa con la deuda ya generada al exonerar y con el proceso penal ya iniciado,CC,C (deuda) y D (penal),"R6-13, R6-15",Jurisprudencia,H205
+P-010,Si la pensión deja de regir a los 18 sin resolución judicial,CC,C,R6-11,Jurisprudencia sobre el CC 483,"H203, B15"
+P-011,Alcance del requisito de estar al día (CPC 565-A),JUR-SEC,C,R6-04; RU-02,"Jurisprudencia (deudas antiguas, pagos parciales)",H198
+P-012,Abandono del proceso de alimentos antes de la sentencia y segundo abandono frente a la irrenunciabilidad,CC; JUR-SEC,C,"R6-28; B-075, F-133",Jurisprudencia,"H77, H217, PJ-17"
+P-013,Modificación de actas de centros de conciliación por un nuevo acuerdo,PEND,C,"R6-07, R6-42; F-143",Reglamento de la Ley 26872,H201
+P-014,Asignación anticipada dentro de un proceso de aumento,CC,C,R6-43,Jurisprudencia sobre CPC 675 y 571,H225
+P-015,Alcance de la suspensión del CC 1994.4 frente al padre que no vive con el hijo,CC,C,R6-33; A-036,Jurisprudencia,"H19, H219, B09"
+P-016,Competencia internacional cuando el obligado vive afuera (calificación de la demanda),CC; PEND jurisprudencia,C,"R5-02, R5-14",Jurisprudencia; estado de la Convención Interamericana,H162
+P-017,"Estado de la Convención Interamericana sobre Obligaciones Alimentarias para el Perú (vigencia, reservas, autoridad central)",VE,C,"R5-10, R5-12; I-016",Ficha del Archivo Nacional de Tratados; texto de la R.L. 28279; registro OEA (B-54),"H168, H171"
+P-018,Reciprocidad y cosa juzgada en el exequátur de pensiones,CC; PEND jurisprudencia,C,"R5-23, R5-24",Jurisprudencia sobre CPC 838 y CC 2104,"H180, H181"
+P-019,Vínculo indubitable para la competencia del JPL (CNA 96 frente a LOPJ 57),CC atenuada,C,"CO-1; B-001, B-024",Jurisprudencia,CO-1
+P-020,Concurrencia de reglas de competencia (juez especializado y de familia),CC,C,CO-2,Jurisprudencia; criterio de los JPL de la muestra,"H2, CO-2"
+P-021,Si las reglas de la Ley 31464 alcanzan a mayores de edad en sumarísimo,CC,C,CO-3 (resto); PJ-02,Jurisprudencia,CO-3
+P-022,Qué juez ejecuta un acta de alimentos de más de 100 URP,CC,C,"PE-02b; T01, T02",Jurisprudencia sobre CPC 690-B frente a CNA 96,H81
+P-023,REDAM por acta de DEMUNA y por la cautelar de alimentos en el proceso por violencia,CC,C,"TI-2, TI-7, PR-02; T02 y T14 Q8",Jurisprudencia; práctica del REDAM,H135
+P-024,Defensas del ejecutado (TI-4B: lo no resuelto por TI-4A),Abierta,D (ver DG-024),TI-4; PE-03,Revisión de nivel en C7,"H80, DG-024"
+P-025,Valor de la transacción judicial y del acuerdo privado frente a la intransigibilidad; transacción sobre devengados,CC,C,TI-6; R6-31; M08,Jurisprudencia,"H10, H25, H218"
+P-026,Vía y juez de la pretensión del hijo alimentista (CC 415),CC,C,FI-1,Jurisprudencia,B02
+P-027,Efectos de una impugnación de paternidad fundada sobre pensiones,CC; JUR-SEC,C,FI-2,Validar las casaciones 2151-2016 Junín y 4850-2016 Huaura,B14
+P-028,Remisión de la Ley 28457 al «art. 85» del CPC,CC,C,FI-3,Criterio jurisprudencial,FI-3
+P-029,Vía de la pretensión de la madre (CC 414) y cómputo de la caducidad,PEND,D,FI-4,Lectura y jurisprudencia,"FI-4, H22"
+P-030,Asignación anticipada mientras la filiación está en trámite,CC,C,FI-5; R1-25,Jurisprudencia,"H8, FI-5"
+P-031,Alimentos que conoce el juez de paz no letrado,Sin regla,D,CO-4B,Delimitación competencial (Ley 29824 y su reglamento),CO-4B
+P-032,"Cautelar de alimentos por violencia: duración, impugnación, imputación y doble pensión",CC; PEND jurisprudencia,C (con las reservas de D55),R4-31 a R4-38,Jurisprudencia,H131 a H134
+P-033,Contacto buscado por la persona protegida y medida de protección,PEND jurisprudencia,B (variación) y C (penal),R4-49,Jurisprudencia,H149
+P-034,Violencia económica cuando el agresor es la expareja; criterios jurisprudenciales,CC; PEND,C,R4-01 a R4-11,Jurisprudencia (PV-01d),"H100, PV-01d"
+P-035,Imposibilidad real de pagar como defensa penal y cómputo de la prescripción penal,PEND jurisprudencia,D,"R3-39, R3-41",Jurisprudencia,R3
+P-036,Si pagar la deuda condiciona la suspensión o la reserva del fallo,CC,C,H48; R3,Jurisprudencia,H48
+P-037,Consentimiento del representante para la remisión: Directiva 022 frente al CPC 566-A,CC,C,"R2-16, R3-18, R3-19",Texto vigente de la Directiva 022 y criterio judicial,"H85, H94"
+P-038,Abogado en alimentos: CNA 164 frente al reglamento de la Ley 30466,CC,C (la ley no exige abogado; advertir la norma reglamentaria),R1-03,Criterio de jerarquía normativa,H26 (tensión de R1)
+P-039,Efecto del archivo administrativo del expediente,PEND,C,R6-34,Norma administrativa del Poder Judicial,H220
+P-040,Responsabilidad del empleador que no retiene,PEND,C,R2 (PE-08); M19.4,Norma o jurisprudencia,H87

@@ -1,0 +1,12 @@
+Pregunta del encargo,Hipótesis de trabajo,Módulo que la resuelve
+¿Cuándo acudir a conciliación?,Facultativa en alimentos; conveniente si hay disposición y no hay violencia. [PV],M05
+¿Cuándo acudir directo al juez?,"Si no hay acuerdo posible, hay violencia, urgencia o falta de filiación. [PV]","M05, M06"
+"¿Qué pasa con acuerdo total, parcial o sin acuerdo?",Total: título ejecutivo. Parcial: título sobre lo acordado y vía judicial para el resto. Sin acuerdo o inasistencia: vía judicial. [PV],M05
+¿Qué efectos tiene el acta?,Mérito ejecutivo; cosa juzgada [CC]; base para REDAM y vía penal [CC],"M05, M11, M14, M15"
+¿Qué pasa si se incumple el acta?,"Proceso único de ejecución, no proceso de alimentos nuevo",M11
+¿Qué pasa si se incumple la sentencia?,"Ejecución en el mismo expediente: liquidación, embargo, REDAM, remisión al fiscal",M11–M15
+¿Y si falta la filiación?,Reconocimiento (R05) o proceso especial (R07) antes o junto con los alimentos,M02
+¿Qué se activa durante el proceso?,"Asignación anticipada, cautelares, acceso a información, medidas por violencia","M07, M09, M16"
+¿Qué pasa con un recurso?,La apelación no suspende el pago de la pensión (art. 566 CPC) [PV],M10
+¿Cuándo hay consecuencia penal?,Tras requerimiento judicial incumplido y remisión al fiscal,M15
+¿Cómo se modifican o extinguen?,"Nuevos procesos (aumento, reducción, prorrateo, exoneración) con presupuestos propios","M17, M18"

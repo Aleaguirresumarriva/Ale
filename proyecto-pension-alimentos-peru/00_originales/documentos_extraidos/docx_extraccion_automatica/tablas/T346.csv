@@ -1,0 +1,7 @@
+Punto,Nivel que fija el pendiente,Nivel de las decisiones afectadas,Estado
+P-001,B con validación humana,R4-40 B; R6-36 B (validación humana),Coherente
+P-002,B,TI-1 B,Coherente
+P-003,B,TI-8 B,Coherente
+P-004,B,R2-15 B; R2-16 C,Coherente
+P-005,B caso por caso / C,R5-05 C,Coherente
+P-006,C (D42),R3-08 C; TI-2 C,Coherente

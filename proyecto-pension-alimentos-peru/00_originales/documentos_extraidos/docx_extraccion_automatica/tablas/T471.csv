@@ -1,0 +1,9 @@
+Criterio,Verificación
+Cobertura,Todas las preguntas jurídicas de la ficha respondidas o marcadas PV/CC con justificación
+Vigencia,Todos los artículos verificados contra texto oficial en los últimos 30 días
+Trazabilidad,100 % de nodos con al menos un Fundamento
+Doble revisión,Revisión por un segundo abogado que no investigó el módulo
+Validación operativa,"Contraste con al menos un operador (juez o especialista, conciliador, DEMUNA o defensor público, según módulo)"
+Consistencia,Sin contradicciones abiertas con módulos ya cerrados
+Casos de prueba,"El módulo resuelve correctamente al menos 5 escenarios predefinidos (camino feliz, alternativo, excepcional, posterior y uno de borde)"
+Separación DL/DR,Todos los plazos con DL; DR documentado o marcado como pendiente

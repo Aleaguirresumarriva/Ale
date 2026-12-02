@@ -1,0 +1,11 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R6-10,Ya no puedo pagar sin poner en riesgo mi subsistencia,Quien paga,Puede pedir exoneración; debe estar al día para que se la admitan; la pensión sigue exigible hasta que el juez decida; recomienda abogado,B,"F-124, F-121"
+R6-11,"Mi hijo cumplió 18, ¿dejo de pagar?",Quien paga,"La ley dice que la pensión deja de regir, pero cómo se aplica sin resolución no está resuelto y el hijo puede pedir la continuidad; recomienda consultar con un abogado antes de dejar de pagar",C,52.1
+R6-12,Cumplí 18 y estudio (o tengo una incapacidad),Quien cobra,"Puede pedir que la pensión continúe; explica los requisitos (estudios exitosos hasta los 28 y soltería, o incapacidad comprobada)",B,"CC 483, 424, 473"
+R6-13,"Me exoneraron, ¿y lo que debía?",Ambas,Ninguna norma leída extingue la deuda ya generada; el agente no presume que se pierda ni que se mantenga; deriva,C,52.1
+R6-14,"Me exoneraron, ¿salgo del REDAM?",Quien paga,La cancelación solo procede si acredita haber pagado la deuda; la exoneración no figura como causa,A (texto),F-128
+R6-15,"Me exoneraron, ¿qué pasa con la denuncia penal?",Quien paga,El agente no lo evalúa; deriva a abogado,D,52.1
+R6-16,Murió el obligado,Quien cobra,"La obligación se extingue; si era hijo alimentista del CC 415, la porción disponible de la herencia queda gravada; el resto es sucesorio y se deriva",B (regla); D (sucesión),"F-126, F-127"
+R6-17,Murió el alimentista,Quien paga,La obligación se extingue; los herederos del alimentista pagan los gastos funerarios,A,F-126
+R6-18,El alimentista me agredió o hizo algo grave contra mí,Quien paga,"El CC 485 limita a lo estrictamente necesario si es indigno o desheredable; el agente no determina si lo es; si hay violencia, aplica primero R4",C,F-125
+R6-19,Me exoneraron hace años y ahora lo necesito,Quien cobra,"Siendo mayor de edad, solo procede por incapacidad comprobada, salvo el supuesto de estudios; recomienda asesoría",C,"CC 473, 424"

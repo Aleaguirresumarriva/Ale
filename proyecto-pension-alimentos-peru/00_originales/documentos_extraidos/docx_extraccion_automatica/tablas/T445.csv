@@ -1,0 +1,30 @@
+Código,Bloque,Módulo,Submódulos,Origen en v0.1
+M00,Entrada,Diagnóstico y clasificación,00.1 Perfil y perspectiva · 00.2 Estado del caso (expedientes y títulos existentes) · 00.3 Riesgo y derivación,M00
+M01,Fundamentos,Derecho sustantivo de alimentos,01.1 Titularidad y contenido · 01.2 Criterios de cuantía · 01.3 Orden de obligados · 01.4 Límites · 01.5 Prescripción,M01
+M02,Fundamentos,Filiación y vínculo,02.1 Filiación determinada · 02.2 Reconocimiento voluntario · 02.3 Declaración judicial por la vía general · 02.4 Proceso especial Ley 28457 · 02.5 Acumulación de alimentos · 02.6 Impugnación de paternidad · 02.7 Inscripción controvertida · 02.8 Pretensión alimentaria sin filiación (CC art. 415),M02 ampliado (C01–C03)
+M03,Fundamentos,Legitimación y representación,03.1 Progenitor con tenencia · 03.2 Otros representantes (Ley 32266) · 03.3 Adolescente · 03.4 Alimentista mayor de edad · 03.5 Ministerio Público,"M03 (C11, C14)"
+M04,Estructural,Órganos y matriz de competencia,04.1 Catálogo de órganos · 04.2 Matriz por pretensión e instancia · 04.3 Competencia territorial · 04.4 Acumulación · 04.5 Justicia de paz · 04.6 Internacional,M04 reestructurado (C19)
+M05,Estructural,Títulos y obligaciones,05.1 Catálogo T01–T13 · 05.2 Matriz de las 10 preguntas · 05.3 Concurrencia de títulos sobre un mismo periodo,Nuevo (C08)
+M06,Estructural,Notificación y emplazamiento,06.1 Domicilio · 06.2 Medios electrónicos (CNA art. 167-A) · 06.3 Edictos y curador · 06.4 No habido · 06.5 Extranjero,M08 (C12)
+M07,Estructural,Prueba y capacidad económica,07.1 Necesidades · 07.2 Acceso de oficio en línea (Ley 32006) · 07.3 Ingresos informales · 07.4 Cargas del obligado,M09 (C13)
+M08,Constitución del título,Acuerdo privado,08.1 Forma · 08.2 Valor probatorio · 08.3 Conversión en título,Ex M05.1 (C04)
+M09,Constitución del título,Conciliación extrajudicial en centros,09.1 Procedibilidad · 09.2 Procedimiento · 09.3 Resultados · 09.4 Acta y defectos,"Ex M05.2 (C04, C05)"
+M10,Constitución del título,Conciliación ante DEMUNA,10.1 Competencia · 10.2 Procedimiento · 10.3 Acta y efectos,"Ex M05.3 (C04, C06)"
+M11,Constitución del título,Conciliación judicial,11.1 Oportunidad · 11.2 Aprobación · 11.3 Efectos,Nuevo (C07)
+M12,Constitución del título,Otros mecanismos,12.1 Juez de paz · 12.2 Transacción judicial · 12.3 Acuerdo notarial,Ex M05.4
+M13,Constitución del título,Proceso judicial de alimentos,13.1 Vía aplicable · 13.2 Demanda (CNA art. 164-A) · 13.3 Calificación · 13.4 Auto admisorio (art. 167-A) · 13.5 Contestación (art. 168) y rebeldía · 13.6 Audiencia única (art. 170-A) · 13.7 Sentencia · 13.8 Conclusión anticipada,M06 (C10)
+M14,Constitución del título,Tutela anticipada y cautelar,14.1 Asignación anticipada · 14.2 Embargo preventivo · 14.3 Impedimento de salida · 14.4 Cautelar fuera de proceso,"M07 (C09, C20)"
+M15,Constitución del título,Protección por violencia (Ley 30364),15.1 Medidas con contenido económico · 15.2 Coexistencia con el proceso de alimentos · 15.3 Límites a la conciliación,Ex M16.1 (C18)
+M16,Control,Impugnación y medios de defensa,"16.1 Apelación (efectos verificados) · 16.2 Queja, reposición, nulidad · 16.3 Casación · 16.4 Amparo",M10
+M17,Ejecución civil,Ejecución de títulos,17.1 Por tipo de título (según M05) · 17.2 Ejecución pese a la apelación · 17.3 Forma de pago y depósitos,M11
+M18,Ejecución civil,Liquidación e imputación de pagos,18.1 Cómputo (CNA art. 173-A) · 18.2 Observación · 18.3 Aprobación · 18.4 Intereses · 18.5 Imputación de pagos (civiles y penales),M12 ampliado
+M19,Ejecución civil,Coerción posterior al título,19.1 Retención · 19.2 Embargo ejecutivo · 19.3 Beneficios laborales · 19.4 Responsabilidad del empleador,M13 (C20)
+M20,Ejecución civil,REDAM,20.1 Títulos habilitantes · 20.2 Procedimiento · 20.3 Efectos · 20.4 Cancelación,M14
+M21,Penal,Omisión a la asistencia familiar,E01–E12 (sección 3.4),M15 reestructurado (C15–C17)
+M22,Penal,Otros delitos conexos,22.1 Violencia económica (penal) · 22.2 Falsedad en la declaración de ingresos · 22.3 Abandono de gestante · 22.4 Resistencia o falsedad del empleador,Ex M16.2–16.4
+M23,Dinámica,Modificación,23.1 Aumento · 23.2 Reducción · 23.3 Prorrateo · 23.4 Forma · 23.5 Requisito de estar al día · 23.6 Modificación de títulos no judiciales,M17
+M24,Dinámica,Exoneración y extinción,24.1 Mayoría de edad · 24.2 Estudios · 24.3 Muerte · 24.4 Cese de la necesidad · 24.5 Efecto de la impugnación de paternidad · 24.6 Suerte de los devengados,M18
+M25,Dinámica,Cumplimiento y cierre,25.1 Prueba del pago · 25.2 Levantamiento de medidas · 25.3 Salida del REDAM · 25.4 Efectos penales · 25.5 Archivo,M19
+M26,Transversal,Escenarios especiales,"26.1 Pluralidad de alimentistas · 26.2 Pluralidad de obligados · 26.3 Subsidiarios · 26.4 Concebido y gestante · 26.5 Obligado sin ingresos formales, preso, adolescente o fallecido · 26.6 Internacional",M20
+M27,Transversal,Capa operativa,27.1 Ficha de evidencia · 27.2 Duración real · 27.3 Formularios y canales · 27.4 Costos · 27.5 Variación territorial,M21 (C21)
+M28,Transversal,Monitor normativo y de verificación,28.1 Inventario de referencias (sección 7) · 28.2 Versiones y transitoriedad · 28.3 Proyectos de ley · 28.4 Jurisprudencia nueva,M22 (C22)

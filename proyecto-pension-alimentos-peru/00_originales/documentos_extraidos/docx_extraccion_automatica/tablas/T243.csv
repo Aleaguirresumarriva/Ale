@@ -1,0 +1,6 @@
+ID,Pregunta,Insumos
+PD-31,"¿Qué preguntas iniciales llevan al submódulo correcto (qué se quiere cambiar, quién pregunta, de dónde viene la pensión: sentencia, acta judicial, acta de la DEMUNA o de un centro de conciliación)?",Secciones 49 a 58
+PD-32,"¿Qué alertas comunes deben salir siempre (seguir pagando mientras se tramita, requisito de estar al día, REDAM)?","R6-05, R6-08, R6-14, F-121"
+PD-33,¿En qué punto del árbol entran la violencia (R4) y los casos internacionales (R5)?,"R4.7, R5.6, R6.5"
+PD-34,"¿Cuántas decisiones de R6 quedan en cada nivel y cuáles se consolidan (por ejemplo, R6-14 y R6-35, H226)?",R6-01 a R6-43
+PD-35,"¿Qué pendientes, insumos y correcciones a v0.2.1 deja R6 (H196, H209, H215)?",Secciones 49 a 58

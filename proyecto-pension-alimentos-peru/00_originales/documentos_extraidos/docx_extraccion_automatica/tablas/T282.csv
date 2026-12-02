@@ -1,0 +1,13 @@
+CV,Fecha,Cambio,Origen,Afecta a
+CV-294,01/12/2026,"R3-15 baja de A a B (se apoya en D-016, en reserva)",AH-033,Inventario
+CV-295,01/12/2026,R1-03 baja de A a C (P-038),AH-034,Inventario
+CV-296,01/12/2026,B-087 pasa de VT a VE; R2-24 baja de A a B,AH-035,"Matriz, Inventario"
+CV-297,01/12/2026,"R3-27, R3-28 y R3-43 bajan de A a B, con sus alertas de alcance","D100 (control 3); AH-014, AH-022",Inventario
+CV-298,01/12/2026,"Etiqueta A-diseño para R5-13, R5-37, R5-40, R6-44 y R6-45",AH-036,Inventario
+CV-299,01/12/2026,"CO-4 se divide en CO-4A (A) y CO-4B (D), según Fase 1, 8.1 (D36)",AH-037,Inventario
+CV-300,01/12/2026,P-063 pasa a bloqueante provisional,AH-038,Pendientes
+CV-301,01/12/2026,R2-31 y R3-42 marcan el nivel B de las decisiones a las que remiten,AH-040,Inventario
+CV-302,01/12/2026,Pendientes P-074 y P-075,AH-041,Pendientes
+CV-303,01/12/2026,Actualización del monitor normativo (M28.3),AH-044,Arquitectura
+CV-304,01/12/2026,"Glosario: AH, A-diseño, nivel provisional",K8,Auditoría §5
+CV-305,01/12/2026,R5-09: verificación fechada de I-017 (depositario ONU) e I-018 (HCCH),AU-03,"Matriz, Inventario"

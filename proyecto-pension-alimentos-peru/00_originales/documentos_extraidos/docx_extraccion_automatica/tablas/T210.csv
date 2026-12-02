@@ -1,0 +1,6 @@
+ID,Hallazgo,Ajuste propuesto
+H191,R5.6 no requirió normas nuevas; el árbol se arma con lo ya verificado,Ninguna fila nueva de matriz
+H192,La mitad de las decisiones de R5 (18 de 36) quedó en nivel C: el bloque internacional depende mucho de puntos no resueltos,Priorizar los insumos de 47.8 antes de subir niveles
+H193,Dos decisiones tienen doble nivel: R5-27 (B/D) y R5-31 (B/C),Mantener el doble nivel en la implementación
+H194,La violencia se resuelve antes que la competencia internacional,Paso 0 del árbol (R5-37)
+H195,Los casos internacionales invitan a compartir documentos y datos del extranjero,Reglas de datos de 47.4 (R5-40)

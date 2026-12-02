@@ -1,0 +1,25 @@
+Código,Qué identifica,Dónde se define
+"A-, B-, C-, D-, E-, F-, G-, I- con tres cifras","Filas de la matriz normativa (A: CC, CNA y filiación; B: proceso civil; C: conciliación y DEMUNA; D: ejecución y REDAM; E: vía penal; F: violencia y dinámica de la pensión; G: elemento extranjero de la fase 0; I: ámbito internacional de R5)",Matriz maestra
+"H1 a H234, H42a, H42b, H46a",Hallazgos y ajustes aprobados,Registro de cambios
+CV-001 a CV-273,Cambios de la v0.2.1,Registro de cambios
+D1 a D95,Decisiones de la usuaria,Cada pestaña de fase
+R1 a R6,Módulos de ruta de la fase 2,Fase 2
+R1-01 a R6-45,Decisiones del agente en los módulos de ruta,Inventario maestro
+"R-JUD-01, R-EJE-03, R-PEN-01 y similares",Rutas de la v0.2 (no confundir con las decisiones R1-01),"v0.2, sección 5"
+M00 a M28,Módulos de la v0.2,"v0.2, sección 4"
+T01 a T14,Títulos de la matriz de títulos,"Arquitectura integrada, sección 4"
+Q1 a Q10,Preguntas de la matriz de títulos,"Arquitectura integrada, sección 4"
+B01 a B17,Preguntas bloqueantes de la v0.2,"Arquitectura integrada, sección 10"
+"CO-, TI-, FI-, OP-",Cuestiones y reglas de los módulos estructurales,Fase 1
+"PJ-, PE-, PR-, PV-, PI-, PD-","Preguntas de investigación de R1, R2, R3, R4, R5 y R6",Fase 2
+AC-1 a AC-6,Alertas de revisión jurídica de los puntos críticos,"Cierre fase 0, sección 12"
+R-G1 a R-G3,Reglas para casos con elemento extranjero,Fase 0 (H60 a H62)
+RU-01 a RU-03,Reglas unificadas de la v0.2.1,"Inventario maestro, sección 4"
+S1 a S4; I1 a I4,Situaciones de violencia (R4) y casos internacionales (R5),"Fase 2, secciones 20 y 35"
+P-001 a P-063,Registro único de pendientes,Controvertidos y pendientes
+X-001 a X-032,Dependencias entre dominios,Dependencias
+DG-001 a DG-038,Hallazgos del diagnóstico,Diagnóstico
+PR-1 a PR-9,Propuestas del diagnóstico aprobadas en D95,Diagnóstico
+AU-01 a AU-07; K1 a K9,Controles de auditoría y criterios de cierre,Esta subpestaña
+"VT, CC, VE, NC, PL, EXT, PEND, JUR-SEC",Estados de verificación,"Arquitectura integrada, sección 0"
+"A, B, C, D",Niveles de respuesta del agente,"Arquitectura integrada, sección 0"

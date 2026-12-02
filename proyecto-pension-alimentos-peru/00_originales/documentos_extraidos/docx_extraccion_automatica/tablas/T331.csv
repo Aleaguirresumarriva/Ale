@@ -1,0 +1,8 @@
+Producto,Estado,Cifras
+Registro de cambios,"Aprobado (D89, D95)","273 entradas, 267 vigentes"
+Matriz maestra,"Aprobada (D90, D95)","448 filas que cuentan: 371 VT, 41 VT con reserva, 11 VE, 8 EXT, 8 PEND, 6 CC, 2 NC, 1 PL"
+Inventario maestro,"Aprobado (D91, D95)","293 decisiones: A 142, B 57, C 81, D 13; 22 cuestiones de la fase 1; reglas RU-01 a RU-03"
+Arquitectura integrada,"Aprobada (D92, D95)",29 módulos más M04.7; matriz de títulos con 76 de 140 celdas en V
+Controvertidos y pendientes,"Aprobado (D93, D95)",63 entradas: 40 bloqueantes (6 críticos) y 23 complementarias
+Dependencias,Aprobada (D94),"32 dependencias: 16 coherentes, 14 abiertas, 2 con tensión"
+Diagnóstico,Aprobado (D95),"38 hallazgos: 20 resueltos, 10 aplicados por D95, 8 pasan a esta sección"

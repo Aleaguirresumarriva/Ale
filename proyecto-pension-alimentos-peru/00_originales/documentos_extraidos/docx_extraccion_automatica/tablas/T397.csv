@@ -1,0 +1,8 @@
+Hallazgo,Fundamento,Módulos y rutas,Ajuste propuesto
+"H30. La conciliación es facultativa en alimentos, en todo el país",C-005,"M09.1; R-AUT-02, R-JUD-01",La relación R-AUT-02 → R-JUD-01 pasa de «alternativa o requisito (B03)» a «alternativa» (VT). El calendario solo es dato operativo
+H31. El acta de la DEMUNA es título ejecutivo en alimentos si la materia no fue resuelta judicialmente,C-018,"M10, M05; R-AUT-03, R-EJE-02",Nueva condición de procedencia en R-AUT-03: «no hay resolución judicial previa sobre la materia»
+"H32. Un acta sin ciertos requisitos no es título ejecutivo, pero puede rectificarse","C-010, C-011",M09.4; R-EJE-02,Checklist del acta en D11 y D13; nodo «rectificación» antes de la ejecución
+H33. La conciliación no procede si el obligado no es ubicable o vive en el extranjero sin apoderado,C-004,"M09.1, M06; R-AUT-02, R-ESP-01",Regla de bloqueo de la vía en D05
+"H34. Quien no asiste o se retira de la conciliación pierde la suspensión de la prescripción y, en ciertos casos, la posibilidad de reconvenir",C-009,M09.3; perspectiva del obligado,Alerta de consecuencias en D11
+"H35. La DEMUNA puede representar procesalmente en alimentos y filiación, y promover el reconocimiento voluntario","C-020, C-021","M03, M02.2",Registrar a la DEMUNA como representante y como vía de apoyo al reconocimiento (sin equiparar su acta de compromiso a un reconocimiento)
+H36. La LOPJ remite las acciones alimentarias del JPL al proceso único del CNA,9.0,M13.1; R-JUD-01,"Sustento normativo para B01, que sigue en CC"

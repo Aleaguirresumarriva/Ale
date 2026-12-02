@@ -1,0 +1,21 @@
+#,Riesgo,Cómo se manifestaría,Control preventivo,Control de detección
+1,Confundir procesos diferentes,Tratar el proceso único (CNA) y el sumarísimo (CPC) como uno; mezclar filiación con alimentos,Entidad Procedimiento con identidad propia y vía declarada,Revisión de que cada actividad pertenece a un solo procedimiento
+2,Mezclar la vía civil con la penal,Presentar la denuncia penal como forma de cobro civil,Pools BPMN separados; relación «paralelo» explícita,Caso de prueba: pago en sede penal y su imputación civil
+3,Confundir conciliación con ejecución,Tratar el acta como si ya fuera cobro,Separar M05 (genera título) de M11.2 (ejecuta título),Verificar que ninguna actividad de cobro esté en M05
+4,Omitir procedimientos especiales,"Ignorar Ley 28457, Ley 30364, justicia de paz, internacional",Inventario I-Y y M20 obligatorios,Checklist de variantes en cada módulo
+5,Reglas de competencia incorrectas,Juez de familia para un alimentos simple; error territorial,M04 como presupuesto con matriz de competencia,Revisión por operador judicial
+6,Plazos desactualizados,Usar plazos anteriores a la Ley 31464,Plazos versionados con fecha de verificación,Revalidación de plazos antes de cerrar cada módulo y cada 90 días
+7,Omitir excepciones,Mapa solo de camino feliz,Campo obligatorio «escenarios excepcionales»,Casos de prueba de borde
+8,Confundir posibilidades con obligaciones,Presentar una facultad (FL) como paso obligatorio (MN),Etiqueta de naturaleza obligatoria por nodo,Auditoría aleatoria de etiquetas por segundo revisor
+9,Omitir impugnaciones,Mapa sin recursos,Entidad Recurso vinculada a cada resolución,Verificar que toda resolución tenga al menos un recurso o la indicación de inimpugnable
+10,Confundir exigibilidad con cumplimiento,Dar por resuelto el caso con la sentencia,M19 como módulo propio; Estado jurídico «exigible» distinto de «satisfecho»,Caso de prueba con sentencia incumplida
+11,Asumir secuencialidad,Ignorar paralelismos,Tipo de relación obligatorio en tabla 6.2,Revisión de concurrencias (6.3)
+12,Confundir ley con práctica,Presentar plazos legales como duración real,Campos DL y DR separados; etiqueta PI,Contraste con estadísticas y operadores
+13,Confundir representante con titular,Tratar a la madre como acreedora,M03 transversal,Caso de prueba: alimentista que cumple 18 años
+14,Tratar proyectos de ley como vigentes,Incorporar PL 188/2026-CR o PL 13903/2025-CR como norma,"Proyectos solo en M22, sin Fundamento",Auditoría de Fundamentos: ninguno apunta a un proyecto
+15,Aplicación temporal incorrecta,Aplicar reglas nuevas a procesos antiguos sin analizar transitoriedad,Campo «régimen transitorio» en Artículo,Caso de prueba con proceso iniciado antes de 2022
+16,Sesgo de fuentes secundarias,Citar portales privados como fundamento,"Jerarquía 9.2, nivel 10 no citable",Revisión de fichas de fuente
+17,Generalizar la práctica de un distrito,Tomar Lima como representativa del país,Atributo distrito en Práctica y DR,Muestra de al menos 3 distritos (Lima y dos regiones) [criterio a aprobar]
+18,Sesgo de perspectiva,Mapa solo desde la demandante,Reglas desde ambas perspectivas (D01),Casos de prueba del obligado
+19,Sobrecarga de módulos sin cierre,Investigación abierta indefinidamente,Criterios de cierre 9.10,Tablero de estado por módulo
+20,Riesgo para el usuario por mala derivación,No detectar violencia o urgencia,D02 al inicio de cualquier flujo,Pruebas con relatos de riesgo

@@ -1,0 +1,475 @@
+tabla,bloque,ruta,filas_total,filas_datos,columnas,encabezado
+T001,4,Fase 2. Módulos de ruta,7,6,4,Código | Módulo de ruta | Módulos de la v0.2.1 que cubre | Estado
+T002,16,Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos,12,11,4,Código | Submódulo | Contenido | v0.2.1
+T003,19,Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.3 Preguntas jurídicas a resolver,22,21,4,ID | Pregunta | Tipo | Vínculo
+T004,21,Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.4 Fuentes prioritarias,8,7,4,Prioridad | Fuente | Uso | Disponibilidad
+T005,23,Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.5 Dependencias con lo ya trabajado,7,6,3,De | Qué aporta a R1 | Restricción que se hereda
+T006,30,Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.7 Secuencia y puntos de revisión,4,3,3,Bloque | Submódulos | Revisión
+T007,47,"Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",23,22,9,ID | Submódulo | Acto o regla | Actor | Plazo legal | Consecuencia o decisión | Fuente vigente | Vía | Estado
+T008,49,"Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.3 Estado de las preguntas del bloque A",9,8,3,ID | Resultado | Estado
+T009,51,"Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.4 Decisiones del agente en el bloque A",4,3,2,Nivel | Qué hace el agente
+T010,53,"Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.5 Cambios propuestos a la v0.2.1",6,5,4,ID | Sección de la v0.2 | Cambio | Estado
+T011,67,"Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",30,29,9,ID | Submódulo | Acto o regla | Actor | Plazo legal | Consecuencia o decisión | Fuente vigente | Vía | Estado
+T012,69,"Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.4 Estado de las preguntas del bloque B",7,6,3,ID | Resultado | Estado
+T013,71,"Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.5 Decisiones del agente en el bloque B",5,4,2,Nivel | Qué hace el agente
+T014,73,"Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.6 Cambios propuestos a la v0.2.1",7,6,4,ID | Sección de la v0.2 | Cambio | Estado
+T015,83,"Fase 2. Módulos de ruta > 4. R1, bloque C: recursos, formas de conclusión y bifurcaciones > 4.2 Matriz de ruta del bloque C",22,21,9,ID | Submódulo | Acto o regla | Actor | Plazo legal | Consecuencia o decisión | Fuente vigente | Vía | Estado
+T016,85,"Fase 2. Módulos de ruta > 4. R1, bloque C: recursos, formas de conclusión y bifurcaciones > 4.3 Estado de las preguntas del bloque C",8,7,3,ID | Resultado | Estado
+T017,87,"Fase 2. Módulos de ruta > 4. R1, bloque C: recursos, formas de conclusión y bifurcaciones > 4.4 Decisiones del agente en el bloque C",5,4,2,Nivel | Qué hace el agente
+T018,89,"Fase 2. Módulos de ruta > 4. R1, bloque C: recursos, formas de conclusión y bifurcaciones > 4.5 Cambios propuestos a la v0.2.1",6,5,4,ID | Sección de la v0.2 | Cambio | Estado
+T019,106,Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.1 Efectos de la apelación,9,8,5,Vía | Resolución | Efecto | Plazo | Norma
+T020,113,Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.2 Renuncia y transacción,4,3,4,Objeto | Regla | Estado | Agente
+T021,121,Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.3 Mayoría de edad durante el proceso,4,3,4,N.º | Interpretación | Fundamento posible | Debilidad
+T022,125,Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.4 Abandono del proceso,3,2,3,Argumento | Apoyo | En contra
+T023,128,Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.5 Ingresos informales y cargas del obligado,4,3,3,Capa | Contenido | Estado
+T024,134,Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.6 Cotejo con la matriz de la fase 0,25,24,5,ID | Disposición | Texto vigente y modificatorias | Filas R1 | PJ
+T025,137,Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.6 Cotejo con la matriz de la fase 0,17,16,3,ID | Resultado del cotejo | Queda como
+T026,140,Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.7 Coherencia con los módulos estructurales,6,5,2,Punto | Resultado
+T027,146,"Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste",8,7,3,Código | Submódulo | Contenido
+T028,148,Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.3 Preguntas jurídicas iniciales,11,10,3,ID | Pregunta | Vínculo
+T029,172,"Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.2 Matriz de ejecución por título",14,13,7,Título | Mérito ejecutivo | Exigibilidad | Órgano | Vía | Defensas del ejecutado | Estado
+T030,175,"Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.3 Cambios propuestos en la matriz de títulos de la fase 1 (para aprobar)",11,10,4,Celda | De | A | Base
+T031,181,"Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.4 Preguntas del bloque A",6,5,3,ID | Resultado | Estado
+T032,183,"Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.5 Decisiones del agente en el bloque A",5,4,2,Nivel | Qué hace el agente
+T033,185,"Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.6 Matriz normativa",11,10,4,ID | Disposición | Texto vigente | Estado
+T034,188,"Fase 2. Módulos de ruta > 7. R2, bloque A: títulos de ejecución > 7.7 Cambios propuestos a la v0.2.1",4,3,4,ID | Sección de la v0.2 | Cambio | Estado
+T035,200,"Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.2 Matriz de ruta del bloque B",20,19,8,ID | Submódulo | Acto o regla | Actor | Plazo | Consecuencia | Fuente | Estado
+T036,204,"Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.4 Preguntas del bloque B",6,5,3,ID | Resultado | Estado
+T037,206,"Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.5 Decisiones del agente en el bloque B",4,3,2,Nivel | Qué hace el agente
+T038,208,"Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.6 Matriz normativa y cambios a la v0.2.1",5,4,3,ID | Disposición | Estado
+T039,210,"Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.6 Matriz normativa y cambios a la v0.2.1",5,4,4,ID | Sección de la v0.2 | Cambio | Estado
+T040,219,"Fase 2. Módulos de ruta > 9. R2, bloque C: medidas de ejecución, pagos e imputación > 9.1 Matriz de ruta del bloque C",18,17,7,ID | Submódulo | Acto o regla | Actor | Consecuencia | Fuente | Estado
+T041,221,"Fase 2. Módulos de ruta > 9. R2, bloque C: medidas de ejecución, pagos e imputación > 9.2 Estado de las preguntas del bloque C",5,4,3,ID | Resultado | Estado
+T042,223,"Fase 2. Módulos de ruta > 9. R2, bloque C: medidas de ejecución, pagos e imputación > 9.3 Decisiones del agente en el bloque C",6,5,2,Nivel | Qué hace el agente
+T043,225,"Fase 2. Módulos de ruta > 9. R2, bloque C: medidas de ejecución, pagos e imputación > 9.4 Matriz normativa y cambios a la v0.2.1",5,4,3,ID | Disposición | Estado
+T044,227,"Fase 2. Módulos de ruta > 9. R2, bloque C: medidas de ejecución, pagos e imputación > 9.4 Matriz normativa y cambios a la v0.2.1",5,4,4,ID | Sección de la v0.2 | Cambio | Estado
+T045,264,Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos,12,11,3,Código | Submódulo | Contenido
+T046,266,Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.3 Preguntas jurídicas,14,13,3,ID | Pregunta | Vínculo
+T047,283,Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.6 Secuencia,4,3,3,Bloque | Submódulos | Revisión
+T048,304,"Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.2 Matriz de ruta del bloque A",17,16,8,ID | Submódulo | Acto o regla | Actor | Plazo | Consecuencia | Fuente | Estado
+T049,306,"Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.3 Estado de las preguntas del bloque A",5,4,3,ID | Resultado | Estado
+T050,308,"Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.4 Decisiones del agente en el bloque A",6,5,2,Nivel | Qué hace el agente
+T051,311,"Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.5 Matriz normativa y cambios a la v0.2.1",4,3,4,ID | Sección de la v0.2 | Cambio | Estado
+T052,317,Fase 2. Módulos de ruta > 13. Ajustes de D42 al REDAM > 13.1 Ficha H42: inscripción directa a solicitud de parte,7,6,4,Elemento | Contenido | Fuente | Estado
+T053,328,Fase 2. Módulos de ruta > 13. Ajustes de D42 al REDAM > 13.3 Estructura de las fichas del REDAM,8,7,4,Ficha | Contenido | Filas | Estado
+T054,331,Fase 2. Módulos de ruta > 13. Ajustes de D42 al REDAM > 13.4 Control de cambios H90 a H92,4,3,7,ID | Sección de la v0.2 | Cambio | Norma verificada | Interpretación pendiente | Práctica no corroborada | Aprobado en
+T055,343,"Fase 2. Módulos de ruta > 14. Directiva 018-2022-CE-PJ consolidada > 14.1 Cotejo con la Ley 28970, art. 4.6 (Ley 31932)",14,13,4,Numeral | Qué dice | Relación con el 4.6 | Calificación
+T056,364,"Fase 2. Módulos de ruta > 15. R3, bloque B: remisión al fiscal, tipo penal y vía procesal > 15.2 Matriz de ruta del bloque B",15,14,8,ID | Submódulo | Acto o regla | Actor | Plazo | Consecuencia | Fuente | Estado
+T057,366,"Fase 2. Módulos de ruta > 15. R3, bloque B: remisión al fiscal, tipo penal y vía procesal > 15.3 Preguntas del bloque B",6,5,3,ID | Resultado | Estado
+T058,368,"Fase 2. Módulos de ruta > 15. R3, bloque B: remisión al fiscal, tipo penal y vía procesal > 15.4 Decisiones del agente en el bloque B",5,4,2,Nivel | Qué hace el agente
+T059,370,"Fase 2. Módulos de ruta > 15. R3, bloque B: remisión al fiscal, tipo penal y vía procesal > 15.5 Matriz normativa y cambios a la v0.2.1",4,3,3,ID | Disposición | Estado
+T060,372,"Fase 2. Módulos de ruta > 15. R3, bloque B: remisión al fiscal, tipo penal y vía procesal > 15.5 Matriz normativa y cambios a la v0.2.1",4,3,6,ID | Sección de la v0.2 | Cambio | Norma verificada | Interpretación pendiente | Práctica no corroborada
+T061,379,Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.1 Disposiciones del D. Leg. 1735 que tocan esta ruta,9,8,4,Disposición | Cambio | Contenido vigente | Regla temporal en la nota del SPIJ
+T062,386,Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.2 Articulación entre los supuestos,8,7,3,Punto | Lectura del texto | Estado
+T063,388,Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto,7,6,9,Supuesto | Requisitos | Actores | Momento y plazos | Excepciones | Aplicación temporal | Fuente | Estado | Agente
+T064,398,Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.4 Cotejo con la matriz y control de cambios,3,2,3,ID | Texto | Estado
+T065,412,"Fase 2. Módulos de ruta > 17. R3, bloque C: salidas alternativas, pena, defensas y delitos conexos > 17.1 Matriz de ruta del bloque C",17,16,6,ID | Ruta | Acto o regla | Consecuencia | Fuente | Estado
+T066,414,"Fase 2. Módulos de ruta > 17. R3, bloque C: salidas alternativas, pena, defensas y delitos conexos > 17.2 Estado de las preguntas del bloque C",6,5,3,ID | Resultado | Estado
+T067,416,"Fase 2. Módulos de ruta > 17. R3, bloque C: salidas alternativas, pena, defensas y delitos conexos > 17.3 Decisiones del agente en el bloque C",6,5,2,Nivel | Qué hace el agente
+T068,419,"Fase 2. Módulos de ruta > 17. R3, bloque C: salidas alternativas, pena, defensas y delitos conexos > 17.4 Matriz y cambios a la v0.2.1",4,3,6,ID | Sección de la v0.2 | Cambio | Norma verificada | Interpretación pendiente | PEND
+T069,438,Fase 2. Módulos de ruta > 19. Consolidación final de R3 > 19.1 Pago y consecuencias penales: siete figuras distintas,8,7,6,Figura | Qué es | Qué la activa | Qué no hace | Fuente | Estado
+T070,444,Fase 2. Módulos de ruta > 19. Consolidación final de R3 > 19.2 Ficha de la conmutación especial (D.S. 010-2026-JUS),7,6,3,Etapa | Contenido | Fuente
+T071,452,Fase 2. Módulos de ruta > 19. Consolidación final de R3 > 19.3 Delitos conexos: CP 368 y 411,6,5,3,Elemento | CP 368 frente al empleador que no retiene | CP 411 frente al obligado que declara ingresos falsos
+T072,475,Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos,8,7,3,Código | Submódulo | Contenido
+T073,477,Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.3 Preguntas jurídicas,13,12,3,ID | Pregunta | Vínculo
+T074,511,Fase 2. Módulos de ruta > 21. R4.1: inventario previo (definiciones y ámbito de la Ley 30364) > 21.1 Preguntas jurídicas de R4.1,13,12,4,ID | Pregunta | Capa | Situación
+T075,514,Fase 2. Módulos de ruta > 21. R4.1: inventario previo (definiciones y ámbito de la Ley 30364) > 21.2 Disposiciones que se revisarán,7,6,3,Norma | Disposiciones | Para qué
+T076,516,Fase 2. Módulos de ruta > 21. R4.1: inventario previo (definiciones y ámbito de la Ley 30364) > 21.3 Fuentes oficiales,5,4,2,Fuente | Disponibilidad
+T077,518,Fase 2. Módulos de ruta > 21. R4.1: inventario previo (definiciones y ámbito de la Ley 30364) > 21.4 Dependencias,6,5,2,Módulo | Vínculo con R4.1
+T078,535,Fase 2. Módulos de ruta > 22. R4.1: definiciones y ámbito de la Ley 30364 (investigación) > 22.2 Matriz de definiciones (F-016 a F-035),21,20,7,ID | Disposición | Modificatorias | Texto aplicable (síntesis) | Estado | Situación | Observaciones
+T079,537,Fase 2. Módulos de ruta > 22. R4.1: definiciones y ámbito de la Ley 30364 (investigación) > 22.3 Respuestas a las preguntas de R4.1,13,12,3,ID | Respuesta | Estado
+T080,541,Fase 2. Módulos de ruta > 22. R4.1: definiciones y ámbito de la Ley 30364 (investigación) > 22.4 Ficha de subsunción para S2 en cuatro capas,9,8,3,Conducta relatada | Texto con el que podría encajar | Qué falta por evaluar
+T081,551,Fase 2. Módulos de ruta > 22. R4.1: definiciones y ámbito de la Ley 30364 (investigación) > 22.5 Mapa de sujetos protegidos (PV-02a y PV-02c),11,10,4,Relación con el caso de alimentos | ¿Sujeto de protección? | Base | Estado
+T082,554,Fase 2. Módulos de ruta > 22. R4.1: definiciones y ámbito de la Ley 30364 (investigación) > 22.6 Decisiones del agente (R4-01 a R4-11),12,11,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T083,556,Fase 2. Módulos de ruta > 22. R4.1: definiciones y ámbito de la Ley 30364 (investigación) > 22.7 Hallazgos y cambios propuestos a v0.2.1 (H99 a H107),10,9,3,ID | Hallazgo | Ajuste propuesto
+T084,566,Fase 2. Módulos de ruta > 23. R4.2: inventario previo (denuncia y autoridades) > 23.1 Preguntas jurídicas de R4.2,10,9,3,ID | Pregunta | Situación
+T085,569,Fase 2. Módulos de ruta > 23. R4.2: inventario previo (denuncia y autoridades) > 23.2 Disposiciones que se revisarán,7,6,3,Norma | Disposiciones | Para qué
+T086,571,Fase 2. Módulos de ruta > 23. R4.2: inventario previo (denuncia y autoridades) > 23.3 Fuentes oficiales,4,3,2,Fuente | Disponibilidad
+T087,573,Fase 2. Módulos de ruta > 23. R4.2: inventario previo (denuncia y autoridades) > 23.4 Dependencias,5,4,2,Módulo | Vínculo con R4.2
+T088,586,Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.1 Correspondencia de numeración,8,7,3,Ley 30364 original | TUO (D.S. 004-2020-MIMP) | Materia
+T089,588,Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.2 Matriz (F-036 a F-058),24,23,6,ID | Disposición | Modificatorias | Texto aplicable (síntesis) | Estado | Observaciones
+T090,590,Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.3 Respuestas a las preguntas de R4.2,10,9,3,ID | Respuesta | Estado
+T091,592,Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.4 Mapa de puertas de entrada,6,5,4,Puerta | Qué hace al recibir | Plazo legal | Remite a
+T092,595,Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.5 Decisiones del agente (R4-12 a R4-20),10,9,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T093,597,Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.6 Hallazgos y cambios propuestos a v0.2.1 (H108 a H115),9,8,3,ID | Hallazgo | Ajuste propuesto
+T094,606,Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.8 Cierre de insumos de R4.2,5,4,4,Fila | Antes | Ahora | Motivo
+T095,608,Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.8 Cierre de insumos de R4.2,4,3,5,ID | Disposición | Texto aplicable (síntesis) | Estado | Observaciones
+T096,617,Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.9 Hallazgos adicionales (H116 a H120),6,5,3,ID | Hallazgo | Ajuste propuesto
+T097,626,Fase 2. Módulos de ruta > 25. R4.3: inventario previo (proceso de protección) > 25.1 Preguntas jurídicas de R4.3,12,11,3,ID | Pregunta | Etapa
+T098,628,Fase 2. Módulos de ruta > 25. R4.3: inventario previo (proceso de protección) > 25.2 Disposiciones que se revisarán,6,5,3,Norma | Disposiciones | Para qué
+T099,631,Fase 2. Módulos de ruta > 25. R4.3: inventario previo (proceso de protección) > 25.3 Fuentes oficiales,3,2,2,Fuente | Disponibilidad
+T100,633,Fase 2. Módulos de ruta > 25. R4.3: inventario previo (proceso de protección) > 25.4 Dependencias,6,5,2,Módulo | Vínculo con R4.3
+T101,645,Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.1 Ciclo de vida de la medida de protección,10,9,5,Etapa | Autoridad | Plazo legal | Qué pasa y con qué consecuencia | Base
+T102,648,Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.2 Medidas con contenido económico o patrimonial,7,6,3,Medida | Contenido | Puntos de atención
+T103,650,Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.3 Matriz (F-062 a F-086),26,25,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T104,652,Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.4 Respuestas a las preguntas de R4.3,12,11,3,ID | Respuesta | Estado
+T105,654,Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.5 Decisiones del agente (R4-21 a R4-30),11,10,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T106,656,Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.6 Hallazgos y cambios propuestos a v0.2.1 (H121 a H130),11,10,3,ID | Hallazgo | Ajuste propuesto
+T107,666,Fase 2. Módulos de ruta > 27. R4.4: inventario previo (cautelares de alimentos y articulación con las rutas de alimentos) > 27.1 Preguntas jurídicas de R4.4,11,10,3,ID | Pregunta | Vínculo
+T108,668,Fase 2. Módulos de ruta > 27. R4.4: inventario previo (cautelares de alimentos y articulación con las rutas de alimentos) > 27.2 Disposiciones que se revisarán,7,6,3,Norma | Disposiciones | Para qué
+T109,670,Fase 2. Módulos de ruta > 27. R4.4: inventario previo (cautelares de alimentos y articulación con las rutas de alimentos) > 27.3 Fuentes oficiales,3,2,2,Fuente | Disponibilidad
+T110,672,Fase 2. Módulos de ruta > 27. R4.4: inventario previo (cautelares de alimentos y articulación con las rutas de alimentos) > 27.4 Dependencias,6,5,2,Módulo | Vínculo con R4.4
+T111,684,Fase 2. Módulos de ruta > 28. R4.4: cautelares de alimentos y articulación (investigación) > 28.1 Mapa de articulación por escenario,4,3,4,Escenario | Qué puede pasar en el proceso por violencia | Qué no está resuelto | Estado
+T112,686,Fase 2. Módulos de ruta > 28. R4.4: cautelares de alimentos y articulación (investigación) > 28.2 Ficha de la cautelar de alimentos en el proceso por violencia,10,9,4,Aspecto | Regla | Base | Estado
+T113,688,Fase 2. Módulos de ruta > 28. R4.4: cautelares de alimentos y articulación (investigación) > 28.3 Matriz (F-087 a F-099),14,13,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T114,690,Fase 2. Módulos de ruta > 28. R4.4: cautelares de alimentos y articulación (investigación) > 28.4 Respuestas a las preguntas de R4.4,11,10,3,ID | Respuesta | Estado
+T115,692,Fase 2. Módulos de ruta > 28. R4.4: cautelares de alimentos y articulación (investigación) > 28.5 Decisiones del agente (R4-31 a R4-38),9,8,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T116,694,Fase 2. Módulos de ruta > 28. R4.4: cautelares de alimentos y articulación (investigación) > 28.6 Hallazgos y cambios propuestos a v0.2.1 (H131 a H138),9,8,3,ID | Hallazgo | Ajuste propuesto
+T117,701,Fase 2. Módulos de ruta > 28. R4.4: cautelares de alimentos y articulación (investigación) > 28.8 D55: aprobación con observaciones,7,6,2,Punto | Condición aprobada
+T118,705,Fase 2. Módulos de ruta > 28. R4.4: cautelares de alimentos y articulación (investigación) > 28.8 D55: aprobación con observaciones,5,4,5,Supuesto | Órgano | Vía expresa | Oposición del CPC 637 | Estado
+T119,710,Fase 2. Módulos de ruta > 29. R4.5: inventario previo (límites a la conciliación) > 29.1 Punto de partida ya verificado,7,6,4,Fila | Norma | Lo verificado | Lo que no resuelve
+T120,713,Fase 2. Módulos de ruta > 29. R4.5: inventario previo (límites a la conciliación) > 29.2 Preguntas jurídicas de R4.5,9,8,2,ID | Pregunta
+T121,715,Fase 2. Módulos de ruta > 29. R4.5: inventario previo (límites a la conciliación) > 29.3 Disposiciones que se revisarán,8,7,3,Norma | Disposiciones | Para qué
+T122,717,Fase 2. Módulos de ruta > 29. R4.5: inventario previo (límites a la conciliación) > 29.4 Fuentes oficiales,4,3,2,Fuente | Disponibilidad
+T123,719,Fase 2. Módulos de ruta > 29. R4.5: inventario previo (límites a la conciliación) > 29.5 Dependencias,5,4,2,Módulo | Vínculo con R4.5
+T124,732,Fase 2. Módulos de ruta > 30. R4.5: límites a la conciliación (investigación) > 30.1 Prohibiciones por foro,7,6,5,Foro | Texto | Supuesto que la activa | Alcance sobre los alimentos | Estado
+T125,734,Fase 2. Módulos de ruta > 30. R4.5: límites a la conciliación (investigación) > 30.2 Ficha de H58 por escenarios,7,6,4,Escenario | Clasificación | Base | Lo que no se puede afirmar
+T126,746,Fase 2. Módulos de ruta > 30. R4.5: límites a la conciliación (investigación) > 30.4 Matriz (F-100 a F-110),12,11,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T127,748,Fase 2. Módulos de ruta > 30. R4.5: límites a la conciliación (investigación) > 30.5 Respuestas a las preguntas de R4.5,9,8,3,ID | Respuesta | Estado
+T128,750,Fase 2. Módulos de ruta > 30. R4.5: límites a la conciliación (investigación) > 30.6 Decisiones del agente (R4-39 a R4-46),9,8,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T129,752,Fase 2. Módulos de ruta > 30. R4.5: límites a la conciliación (investigación) > 30.7 Hallazgos y cambios propuestos a v0.2.1 (H139 a H146),9,8,3,ID | Hallazgo | Ajuste propuesto
+T130,762,Fase 2. Módulos de ruta > 31. R4.6: inventario previo (incumplimiento de medidas y vía penal) > 31.1 Preguntas jurídicas de R4.6,10,9,3,ID | Pregunta | Perspectiva
+T131,764,Fase 2. Módulos de ruta > 31. R4.6: inventario previo (incumplimiento de medidas y vía penal) > 31.2 Disposiciones que se revisarán,7,6,3,Norma | Disposiciones | Para qué
+T132,766,Fase 2. Módulos de ruta > 31. R4.6: inventario previo (incumplimiento de medidas y vía penal) > 31.3 Fuentes oficiales,6,5,2,Fuente | Disponibilidad
+T133,768,Fase 2. Módulos de ruta > 31. R4.6: inventario previo (incumplimiento de medidas y vía penal) > 31.4 Dependencias,5,4,2,Módulo | Vínculo con R4.6
+T134,781,Fase 2. Módulos de ruta > 32. R4.6: incumplimiento de medidas y vía penal (investigación) > 32.1 Ficha del CP 368 en su vínculo con la Ley 30364,9,8,3,Aspecto | Contenido | Estado
+T135,783,Fase 2. Módulos de ruta > 32. R4.6: incumplimiento de medidas y vía penal (investigación) > 32.2 Consecuencias del incumplimiento,8,7,5,Tipo | Consecuencia | Autoridad | Base | Estado
+T136,785,Fase 2. Módulos de ruta > 32. R4.6: incumplimiento de medidas y vía penal (investigación) > 32.3 Tipos penales para conductas económicas en la familia,8,7,3,Conducta | Tipo posible | Estado
+T137,787,Fase 2. Módulos de ruta > 32. R4.6: incumplimiento de medidas y vía penal (investigación) > 32.4 Matriz (F-111 a F-118),9,8,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T138,789,Fase 2. Módulos de ruta > 32. R4.6: incumplimiento de medidas y vía penal (investigación) > 32.5 Respuestas a las preguntas de R4.6,10,9,3,ID | Respuesta | Estado
+T139,791,Fase 2. Módulos de ruta > 32. R4.6: incumplimiento de medidas y vía penal (investigación) > 32.6 Decisiones del agente (R4-47 a R4-54),9,8,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T140,793,Fase 2. Módulos de ruta > 32. R4.6: incumplimiento de medidas y vía penal (investigación) > 32.7 Hallazgos y cambios propuestos a v0.2.1 (H147 a H154),9,8,3,ID | Hallazgo | Ajuste propuesto
+T141,803,Fase 2. Módulos de ruta > 33. R4.7: inventario previo (triaje del agente) > 33.1 Preguntas de R4.7,9,8,3,ID | Pregunta | Base existente
+T142,805,Fase 2. Módulos de ruta > 33. R4.7: inventario previo (triaje del agente) > 33.2 Disposiciones y fuentes que se revisarán,6,5,3,Fuente | Qué se revisa | Disponibilidad
+T143,807,Fase 2. Módulos de ruta > 33. R4.7: inventario previo (triaje del agente) > 33.3 Dependencias,5,4,2,Módulo | Vínculo con R4.7
+T144,821,Fase 2. Módulos de ruta > 34. R4.7: triaje del agente y cierre del módulo R4 > 34.1 Árbol de triaje,5,4,4,Nivel | Pregunta que resuelve | Si la respuesta es sí | Decisiones
+T145,826,Fase 2. Módulos de ruta > 34. R4.7: triaje del agente y cierre del módulo R4 > 34.3 Matriz de derivación,10,9,4,Condición | Servicio | Canal verificado | Nivel
+T146,829,Fase 2. Módulos de ruta > 34. R4.7: triaje del agente y cierre del módulo R4 > 34.4 Reglas por perspectiva,8,7,2,Perspectiva | Reglas
+T147,838,Fase 2. Módulos de ruta > 34. R4.7: triaje del agente y cierre del módulo R4 > 34.6 Decisiones consolidadas por nivel,5,4,3,Nivel | Cantidad | Decisiones
+T148,841,Fase 2. Módulos de ruta > 34. R4.7: triaje del agente y cierre del módulo R4 > 34.7 Hallazgos y cambios propuestos a v0.2.1 (H155 a H160),7,6,3,ID | Hallazgo | Ajuste propuesto
+T149,846,Fase 2. Módulos de ruta > 34. R4.7: triaje del agente y cierre del módulo R4 > 34.8 Cierre del módulo R4,6,5,3,Punto | Estado | Tratamiento en el agente
+T150,853,Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.1 Situaciones que R5 debe distinguir,5,4,2,Código | Situación
+T151,855,Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos,7,6,3,Código | Submódulo | Contenido
+T152,857,Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.3 Preguntas generales (PI-01 a PI-12),13,12,3,ID | Pregunta | Submódulo
+T153,859,Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.4 Fuentes previstas,5,4,2,Fuente | Disponibilidad
+T154,861,Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.5 Dependencias,6,5,2,Módulo | Vínculo con R5
+T155,870,Fase 2. Módulos de ruta > 36. R5.1: inventario previo (competencia y ley aplicable) > 36.1 Preguntas jurídicas de R5.1,9,8,3,ID | Pregunta | Situación
+T156,872,Fase 2. Módulos de ruta > 36. R5.1: inventario previo (competencia y ley aplicable) > 36.2 Disposiciones que se revisarán,5,4,3,Norma | Disposiciones | Para qué
+T157,874,Fase 2. Módulos de ruta > 36. R5.1: inventario previo (competencia y ley aplicable) > 36.3 Fuentes oficiales,3,2,2,Fuente | Disponibilidad
+T158,876,Fase 2. Módulos de ruta > 36. R5.1: inventario previo (competencia y ley aplicable) > 36.4 Dependencias,4,3,2,Módulo | Vínculo con R5.1
+T159,888,Fase 2. Módulos de ruta > 37. R5.1: competencia y ley aplicable (investigación) > 37.1 Competencia por situación,7,6,4,Situación | Regla | Lo que queda abierto | Estado
+T160,892,Fase 2. Módulos de ruta > 37. R5.1: competencia y ley aplicable (investigación) > 37.2 Ficha de ley aplicable,4,3,3,Regla candidata | Conexión | Problema
+T161,895,Fase 2. Módulos de ruta > 37. R5.1: competencia y ley aplicable (investigación) > 37.3 Matriz (I-001 a I-015),16,15,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T162,897,Fase 2. Módulos de ruta > 37. R5.1: competencia y ley aplicable (investigación) > 37.4 Respuestas a las preguntas de R5.1,9,8,3,ID | Respuesta | Estado
+T163,899,Fase 2. Módulos de ruta > 37. R5.1: competencia y ley aplicable (investigación) > 37.5 Decisiones del agente (R5-01 a R5-08),9,8,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T164,901,Fase 2. Módulos de ruta > 37. R5.1: competencia y ley aplicable (investigación) > 37.6 Hallazgos y cambios propuestos a v0.2.1 (H161 a H166),7,6,3,ID | Hallazgo | Ajuste propuesto
+T165,911,Fase 2. Módulos de ruta > 38. R5.2: inventario previo (tratados y cooperación) > 38.1 Tratados candidatos,9,8,4,Candidato | Ámbito | Para qué serviría | Estado inicial
+T166,914,Fase 2. Módulos de ruta > 38. R5.2: inventario previo (tratados y cooperación) > 38.2 Preguntas jurídicas de R5.2,7,6,2,ID | Pregunta
+T167,916,Fase 2. Módulos de ruta > 38. R5.2: inventario previo (tratados y cooperación) > 38.3 Fuentes oficiales,5,4,2,Fuente | Disponibilidad
+T168,918,Fase 2. Módulos de ruta > 38. R5.2: inventario previo (tratados y cooperación) > 38.4 Dependencias,5,4,2,Módulo | Vínculo con R5.2
+T169,930,Fase 2. Módulos de ruta > 39. R5.2: tratados y cooperación (investigación) > 39.1 Estado de los tratados para el Perú,10,9,4,ID | Tratado | Resultado | Estado
+T170,935,Fase 2. Módulos de ruta > 39. R5.2: tratados y cooperación (investigación) > 39.3 Respuestas a las preguntas de R5.2,7,6,3,ID | Respuesta | Estado
+T171,937,Fase 2. Módulos de ruta > 39. R5.2: tratados y cooperación (investigación) > 39.4 Decisiones del agente (R5-09 a R5-13),6,5,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T172,939,Fase 2. Módulos de ruta > 39. R5.2: tratados y cooperación (investigación) > 39.5 Hallazgos y cambios propuestos a v0.2.1 (H167 a H172),7,6,3,ID | Hallazgo | Ajuste propuesto
+T173,952,Fase 2. Módulos de ruta > 40. R5.3: inventario previo (proceso con una parte en el extranjero) > 40.1 Preguntas jurídicas de R5.3,9,8,3,ID | Pregunta | Situación
+T174,954,Fase 2. Módulos de ruta > 40. R5.3: inventario previo (proceso con una parte en el extranjero) > 40.2 Disposiciones que se revisarán,6,5,3,Norma | Disposiciones | Para qué
+T175,956,Fase 2. Módulos de ruta > 40. R5.3: inventario previo (proceso con una parte en el extranjero) > 40.3 Fuentes oficiales,4,3,2,Fuente | Disponibilidad
+T176,958,Fase 2. Módulos de ruta > 40. R5.3: inventario previo (proceso con una parte en el extranjero) > 40.4 Dependencias,4,3,2,Módulo | Vínculo con R5.3
+T177,971,Fase 2. Módulos de ruta > 41. R5.3: proceso con una parte en el extranjero (investigación) > 41.1 Ruta de notificación a quien vive en el extranjero,7,6,4,Paso | Regla | Base | Estado
+T178,973,Fase 2. Módulos de ruta > 41. R5.3: proceso con una parte en el extranjero (investigación) > 41.2 Ficha de documentos extranjeros,5,4,4,Aspecto | Regla | Base | Estado
+T179,975,Fase 2. Módulos de ruta > 41. R5.3: proceso con una parte en el extranjero (investigación) > 41.3 Prueba de ingresos de quien vive afuera,5,4,3,Punto | Contenido | Estado
+T180,977,Fase 2. Módulos de ruta > 41. R5.3: proceso con una parte en el extranjero (investigación) > 41.4 Matriz (I-025 a I-035),12,11,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T181,979,Fase 2. Módulos de ruta > 41. R5.3: proceso con una parte en el extranjero (investigación) > 41.5 Respuestas a las preguntas de R5.3,9,8,3,ID | Respuesta | Estado
+T182,981,Fase 2. Módulos de ruta > 41. R5.3: proceso con una parte en el extranjero (investigación) > 41.6 Decisiones del agente (R5-14 a R5-21),9,8,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T183,983,Fase 2. Módulos de ruta > 41. R5.3: proceso con una parte en el extranjero (investigación) > 41.7 Hallazgos y cambios propuestos a v0.2.1 (H173 a H178),7,6,3,ID | Hallazgo | Ajuste propuesto
+T184,993,Fase 2. Módulos de ruta > 42. R5.4: inventario previo (reconocimiento y ejecución de sentencias) > 42.1 Preguntas jurídicas de R5.4,9,8,3,ID | Pregunta | Dirección
+T185,995,Fase 2. Módulos de ruta > 42. R5.4: inventario previo (reconocimiento y ejecución de sentencias) > 42.2 Disposiciones que se revisarán,6,5,3,Norma | Disposiciones | Para qué
+T186,997,Fase 2. Módulos de ruta > 42. R5.4: inventario previo (reconocimiento y ejecución de sentencias) > 42.3 Fuentes oficiales,3,2,2,Fuente | Disponibilidad
+T187,999,Fase 2. Módulos de ruta > 42. R5.4: inventario previo (reconocimiento y ejecución de sentencias) > 42.4 Dependencias,5,4,2,Módulo | Vínculo con R5.4
+T188,1011,Fase 2. Módulos de ruta > 43. R5.4: reconocimiento y ejecución de sentencias (investigación) > 43.1 Ruta del exequátur de una sentencia extranjera de alimentos,9,8,4,Paso | Regla | Base | Estado
+T189,1013,Fase 2. Módulos de ruta > 43. R5.4: reconocimiento y ejecución de sentencias (investigación) > 43.2 Usos de una sentencia extranjera sin exequátur,4,3,4,Uso | Regla | Base | Estado
+T190,1017,Fase 2. Módulos de ruta > 43. R5.4: reconocimiento y ejecución de sentencias (investigación) > 43.4 Matriz (I-036 a I-046),12,11,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T191,1019,Fase 2. Módulos de ruta > 43. R5.4: reconocimiento y ejecución de sentencias (investigación) > 43.5 Respuestas a las preguntas de R5.4,9,8,3,ID | Respuesta | Estado
+T192,1021,Fase 2. Módulos de ruta > 43. R5.4: reconocimiento y ejecución de sentencias (investigación) > 43.6 Decisiones del agente (R5-22 a R5-29),9,8,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T193,1023,Fase 2. Módulos de ruta > 43. R5.4: reconocimiento y ejecución de sentencias (investigación) > 43.7 Hallazgos y cambios propuestos a v0.2.1 (H179 a H184),7,6,3,ID | Hallazgo | Ajuste propuesto
+T194,1033,Fase 2. Módulos de ruta > 44. R5.5: inventario previo (cobro con el obligado afuera) > 44.1 Preguntas jurídicas de R5.5,7,6,2,ID | Pregunta
+T195,1035,Fase 2. Módulos de ruta > 44. R5.5: inventario previo (cobro con el obligado afuera) > 44.2 Disposiciones que se revisarán,7,6,3,Norma | Disposiciones | Para qué
+T196,1037,Fase 2. Módulos de ruta > 44. R5.5: inventario previo (cobro con el obligado afuera) > 44.3 Fuentes oficiales,4,3,2,Fuente | Disponibilidad
+T197,1039,Fase 2. Módulos de ruta > 44. R5.5: inventario previo (cobro con el obligado afuera) > 44.4 Dependencias,4,3,2,Módulo | Vínculo con R5.5
+T198,1051,Fase 2. Módulos de ruta > 45. R5.5: cobro con el obligado afuera (investigación) > 45.1 Herramientas de cobro con el obligado afuera,8,7,4,Herramienta | Qué permite | Límite cuando el obligado vive afuera | Estado
+T199,1053,Fase 2. Módulos de ruta > 45. R5.5: cobro con el obligado afuera (investigación) > 45.2 Ficha del impedimento de salida,7,6,3,Aspecto | Regla | Estado
+T200,1055,Fase 2. Módulos de ruta > 45. R5.5: cobro con el obligado afuera (investigación) > 45.3 Matriz (I-047 a I-051),6,5,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T201,1057,Fase 2. Módulos de ruta > 45. R5.5: cobro con el obligado afuera (investigación) > 45.4 Respuestas a las preguntas de R5.5,7,6,3,ID | Respuesta | Estado
+T202,1059,Fase 2. Módulos de ruta > 45. R5.5: cobro con el obligado afuera (investigación) > 45.5 Decisiones del agente (R5-30 a R5-36),8,7,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T203,1061,Fase 2. Módulos de ruta > 45. R5.5: cobro con el obligado afuera (investigación) > 45.6 Hallazgos y cambios propuestos a v0.2.1 (H185 a H190),7,6,3,ID | Hallazgo | Ajuste propuesto
+T204,1070,Fase 2. Módulos de ruta > 46. R5.6: triaje internacional y cierre de R5 (inventario) > 46.1 Preguntas a responder,7,6,3,ID | Pregunta | Insumos
+T205,1087,Fase 2. Módulos de ruta > 47. R5.6: triaje internacional y cierre de R5 (investigación) > 47.1 Árbol de triaje internacional (PI-11a y PI-11b),12,11,4,Paso | Pregunta | Si la respuesta es… | Ruta
+T206,1090,Fase 2. Módulos de ruta > 47. R5.6: triaje internacional y cierre de R5 (investigación) > 47.2 Cruce con violencia (PI-12a),5,4,4,Situación | Ruta | Nivel | Base
+T207,1092,Fase 2. Módulos de ruta > 47. R5.6: triaje internacional y cierre de R5 (investigación) > 47.3 Tratados sin confirmar en el árbol (PI-11c),5,4,3,Punto del árbol | Estado | Cómo se muestra
+T208,1095,Fase 2. Módulos de ruta > 47. R5.6: triaje internacional y cierre de R5 (investigación) > 47.4 Reglas de datos para casos internacionales (PI-12b),7,6,2,Dato | Regla del agente
+T209,1097,Fase 2. Módulos de ruta > 47. R5.6: triaje internacional y cierre de R5 (investigación) > 47.5 Decisiones del agente (R5-37 a R5-40),5,4,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T210,1099,Fase 2. Módulos de ruta > 47. R5.6: triaje internacional y cierre de R5 (investigación) > 47.6 Hallazgos (H191 a H195),6,5,3,ID | Hallazgo | Ajuste propuesto
+T211,1102,Fase 2. Módulos de ruta > 47. R5.6: triaje internacional y cierre de R5 (investigación) > 47.7 Cierre de R5,5,4,3,Nivel | Cantidad | Decisiones
+T212,1107,Fase 2. Módulos de ruta > 47. R5.6: triaje internacional y cierre de R5 (investigación) > 47.8 Pendientes e insumos de R5,7,6,2,Pendiente | Qué destraba
+T213,1118,Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos,7,6,4,Submódulo | Tema | Preguntas que abre | Fuentes a leer (sin afirmar su contenido todavía)
+T214,1131,Fase 2. Módulos de ruta > 49. R6.1: aumento y reducción (inventario) > 49.1 Preguntas a responder,8,7,3,ID | Pregunta | Fuentes a leer
+T215,1149,Fase 2. Módulos de ruta > 50. R6.1: aumento y reducción (investigación) > 50.1 Ficha de aumento y reducción,11,10,4,Aspecto | Aumento | Reducción | Estado
+T216,1151,Fase 2. Módulos de ruta > 50. R6.1: aumento y reducción (investigación) > 50.2 Matriz (F-120 a F-123),5,4,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T217,1153,Fase 2. Módulos de ruta > 50. R6.1: aumento y reducción (investigación) > 50.3 Respuestas a las preguntas de R6.1,8,7,3,ID | Respuesta | Estado
+T218,1155,Fase 2. Módulos de ruta > 50. R6.1: aumento y reducción (investigación) > 50.4 Decisiones del agente (R6-01 a R6-09),10,9,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T219,1157,Fase 2. Módulos de ruta > 50. R6.1: aumento y reducción (investigación) > 50.5 Hallazgos (H197 a H202),7,6,3,ID | Hallazgo | Ajuste propuesto
+T220,1166,Fase 2. Módulos de ruta > 51. R6.2: exoneración y extinción (inventario) > 51.1 Preguntas a responder,8,7,3,ID | Pregunta | Fuentes a leer
+T221,1181,Fase 2. Módulos de ruta > 52. R6.2: exoneración y extinción (investigación) > 52.1 Ficha de exoneración y extinción,14,13,3,Aspecto | Regla | Estado
+T222,1183,Fase 2. Módulos de ruta > 52. R6.2: exoneración y extinción (investigación) > 52.2 Matriz (F-124 a F-128),6,5,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T223,1185,Fase 2. Módulos de ruta > 52. R6.2: exoneración y extinción (investigación) > 52.3 Respuestas a las preguntas de R6.2,8,7,3,ID | Respuesta | Estado
+T224,1187,Fase 2. Módulos de ruta > 52. R6.2: exoneración y extinción (investigación) > 52.4 Decisiones del agente (R6-10 a R6-19),11,10,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T225,1189,Fase 2. Módulos de ruta > 52. R6.2: exoneración y extinción (investigación) > 52.5 Hallazgos (H203 a H208),7,6,3,ID | Hallazgo | Ajuste propuesto
+T226,1198,"Fase 2. Módulos de ruta > 53. R6.3: prorrateo, cambio de forma y vigencia de la nueva pensión (inventario) > 53.1 Preguntas a responder",7,6,3,ID | Pregunta | Fuentes a leer
+T227,1213,"Fase 2. Módulos de ruta > 54. R6.3: prorrateo, cambio de forma y vigencia (investigación) > 54.1 Ficha de prorrateo y cambio de forma",7,6,4,Figura | Regla | Quién la pide | Estado
+T228,1215,"Fase 2. Módulos de ruta > 54. R6.3: prorrateo, cambio de forma y vigencia (investigación) > 54.2 Vigencia temporal de lo modificado (PD-18 a PD-20)",7,6,3,Caso | Desde cuándo rige | Estado
+T229,1218,"Fase 2. Módulos de ruta > 54. R6.3: prorrateo, cambio de forma y vigencia (investigación) > 54.3 Matriz (F-129 a F-132)",5,4,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T230,1220,"Fase 2. Módulos de ruta > 54. R6.3: prorrateo, cambio de forma y vigencia (investigación) > 54.4 Decisiones del agente (R6-20 a R6-27)",9,8,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T231,1222,"Fase 2. Módulos de ruta > 54. R6.3: prorrateo, cambio de forma y vigencia (investigación) > 54.5 Hallazgos (H209 a H214)",7,6,3,ID | Hallazgo | Ajuste propuesto
+T232,1231,Fase 2. Módulos de ruta > 55. R6.4: archivo y fin del proceso (inventario) > 55.1 Preguntas a responder,6,5,3,ID | Pregunta | Fuentes a leer
+T233,1245,Fase 2. Módulos de ruta > 56. R6.4: archivo y fin del proceso (investigación) > 56.1 Ficha de formas de terminar el proceso,9,8,4,Forma | Regla | Límite en alimentos | Estado
+T234,1247,Fase 2. Módulos de ruta > 56. R6.4: archivo y fin del proceso (investigación) > 56.2 Prescripción y archivo (PD-23 a PD-25),7,6,3,Tema | Regla | Estado
+T235,1249,Fase 2. Módulos de ruta > 56. R6.4: archivo y fin del proceso (investigación) > 56.3 Matriz (F-133 a F-139),8,7,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T236,1251,Fase 2. Módulos de ruta > 56. R6.4: archivo y fin del proceso (investigación) > 56.4 Decisiones del agente (R6-28 a R6-35),9,8,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T237,1253,Fase 2. Módulos de ruta > 56. R6.4: archivo y fin del proceso (investigación) > 56.5 Hallazgos (H215 a H221),8,7,3,ID | Hallazgo | Ajuste propuesto
+T238,1262,Fase 2. Módulos de ruta > 57. R6.5: cruces (inventario) > 57.1 Preguntas a responder,6,5,3,ID | Pregunta | Insumos
+T239,1275,Fase 2. Módulos de ruta > 58. R6.5: cruces (investigación) > 58.1 Tabla de cruces,16,15,4,Tema | Cruce | Regla que prevalece | Estado
+T240,1277,Fase 2. Módulos de ruta > 58. R6.5: cruces (investigación) > 58.2 Matriz (F-140 a F-143),5,4,4,ID | Disposición | Texto aplicable (síntesis) | Estado
+T241,1279,Fase 2. Módulos de ruta > 58. R6.5: cruces (investigación) > 58.3 Decisiones del agente (R6-36 a R6-43),9,8,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T242,1281,Fase 2. Módulos de ruta > 58. R6.5: cruces (investigación) > 58.4 Hallazgos (H222 a H227),7,6,3,ID | Hallazgo | Ajuste propuesto
+T243,1290,Fase 2. Módulos de ruta > 59. R6.6: triaje y cierre de R6 (inventario) > 59.1 Preguntas a responder,6,5,3,ID | Pregunta | Insumos
+T244,1307,Fase 2 (continuación) > 60. R6.6: triaje y cierre de R6 (investigación) > 60.1 Árbol de triaje de R6 (PD-31 y PD-33),17,16,4,Paso | Pregunta | Si la respuesta es… | Ruta
+T245,1309,Fase 2 (continuación) > 60. R6.6: triaje y cierre de R6 (investigación) > 60.2 Alertas comunes (PD-32),5,4,3,Alerta | Cuándo sale | Base
+T246,1311,Fase 2 (continuación) > 60. R6.6: triaje y cierre de R6 (investigación) > 60.3 Decisiones del agente (R6-44 y R6-45),3,2,6,ID | Situación | Perspectiva | Decisión | Nivel | Base
+T247,1313,Fase 2 (continuación) > 60. R6.6: triaje y cierre de R6 (investigación) > 60.4 Hallazgos (H228 a H230),4,3,3,ID | Hallazgo | Ajuste propuesto
+T248,1316,Fase 2 (continuación) > 60. R6.6: triaje y cierre de R6 (investigación) > 60.5 Cierre de R6,5,4,3,Nivel | Cantidad | Decisiones
+T249,1328,"Fase 2 (continuación) > 60. R6.6: triaje y cierre de R6 (investigación) > 60.6 Pendientes, insumos y correcciones que deja R6",10,9,2,Pendiente | Qué destraba
+T250,1338,Fase 2 (continuación) > 61. Cierre de R6 y plan de la consolidación v0.2.1 (inventario) > 61.1 Precisiones de D87 a R6 (H231 a H234),5,4,3,ID | Precisión de la usuaria | Ajuste
+T251,1347,Fase 2 (continuación) > 61. Cierre de R6 y plan de la consolidación v0.2.1 (inventario) > 61.3 Dónde va cada entregable,9,8,2,Subpestaña | Entregable de D87
+T252,1350,Fase 2 (continuación) > 61. Cierre de R6 y plan de la consolidación v0.2.1 (inventario) > 61.4 Orden de trabajo propuesto,9,8,3,Bloque | Qué se hace | Por qué en este orden
+T253,1364,Fase 2 (continuación) > 62. R7: remanentes de cobertura (inventario) > 62.1 R7.1: acuerdo notarial (M12.3),5,4,3,ID | Pregunta | Fuentes a leer (sin afirmar su contenido todavía)
+T254,1366,Fase 2 (continuación) > 62. R7: remanentes de cobertura (inventario) > 62.2 R7.2: obligado privado de libertad o adolescente (M26.5),7,6,3,ID | Pregunta | Fuentes a leer
+T255,1368,Fase 2 (continuación) > 62. R7: remanentes de cobertura (inventario) > 62.3 R7.3: embargo preventivo durante el proceso (M14.2),5,4,3,ID | Pregunta | Fuentes a leer
+T256,1382,Fase 2 (continuación) > 63. R7: supuestos especiales acotados (resultados) > 63.0 Fuentes leídas y no leídas,11,10,3,Fuente | Acceso | Estado
+T257,1412,Fase 2 (continuación) > 63. R7: supuestos especiales acotados (resultados) > 63.4 Filas nuevas de la matriz (F-144–F-160),18,17,5,ID | Disposición | Contenido | Estado | Fuente
+T258,1416,Fase 2 (continuación) > 63. R7: supuestos especiales acotados (resultados) > 63.5 Decisiones del agente (R7-01–R7-24),25,24,5,ID | Decisión | Persp. | Fuente | Nivel
+T259,1430,Fase 2 (continuación) > 63. R7: supuestos especiales acotados (resultados) > 63.7 Pendientes nuevos (P-064–P-070),8,7,3,ID | Pendiente | Afecta a
+T260,1441,v0.2.1 consolidada > Subpestañas,9,8,4,N.º | Subpestaña | Bloque | Estado
+T261,1455,1. Arquitectura integrada v0.2.1 (C4) > 1. Estructura general,5,4,3,Capa | Qué aporta | Dónde está
+T262,1460,"1. Arquitectura integrada v0.2.1 (C4) > 2. Filiación y vínculo (M02; v0.2, 3.1)",7,6,6,Vía | Exige filiación previa | Quién la tramita | Qué produce | Base | Estado
+T263,1477,"1. Arquitectura integrada v0.2.1 (C4) > 4. Títulos y obligaciones (M05 y M17; v0.2, 3.3)",15,14,11,Título | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Q8 | Q9 | Q10
+T264,1491,"1. Arquitectura integrada v0.2.1 (C4) > 6. Órganos y competencia (M04; v0.2, 3.5)",18,17,6,Pretensión o actuación | Órgano de primera instancia | Apelación | Base en la matriz | Estado | Observaciones
+T265,1497,1. Arquitectura integrada v0.2.1 (C4) > 8. Reglas transversales del agente,9,8,3,Regla | Contenido | Fuente
+T266,1500,"1. Arquitectura integrada v0.2.1 (C4) > 9. Modelo de datos (v0.2, 6)",16,15,4,Nivel | Entidad | Para qué | Atributos clave
+T267,1504,1. Arquitectura integrada v0.2.1 (C4) > 10. Preguntas bloqueantes B01 a B17,18,17,4,Código | Estado al cierre de la fase 0 | Qué faltaba | Avance posterior en la fase 1 y la fase 2
+T268,1506,1. Arquitectura integrada v0.2.1 (C4) > 11. Hallazgos para el diagnóstico (DG-022 a DG-025),5,4,3,ID | Hallazgo | Tratamiento propuesto
+T269,1512,1. Arquitectura integrada v0.2.1 (C4) > 12. Ajustes aprobados en D95,8,7,4,Paso | Pregunta | Si la respuesta es… | Ruta
+T270,1526,2. Registro de cambios (C1) > 1. Resumen,8,7,4,Origen | Entradas | Vigentes | Dónde está el detalle
+T271,1534,2. Registro de cambios (C1) > 2. Registro > 2.1 Fase 0 (H1 a H62),63,62,7,CV | Origen | Sección de la v0.2 | Cambio | Aprobado en | Estado de validación | Precisado por
+T272,1537,2. Registro de cambios (C1) > 2. Registro > 2.2 Fase 1 (módulos estructurales),8,7,6,CV | Origen | Dónde se registró | Qué afecta | Cambio | Estado
+T273,1539,2. Registro de cambios (C1) > 2. Registro > 2.2 Fase 1 (módulos estructurales),11,10,5,CV | Celdas | Cambio | Base | Aprobado en
+T274,1542,2. Registro de cambios (C1) > 2. Registro > 2.3 Fase 2 y consolidación (H63 a H234),176,175,8,CV | Origen | Dónde se registró | Qué afecta | Cambio | Aprobado en | Estado o marca | Vigente
+T275,1544,2. Registro de cambios (C1) > 2. Registro > 2.4 Cambios de estado de filas de la matriz,5,4,5,CV | Fila | Cambio de estado | Motivo | Aprobado en
+T276,1547,2. Registro de cambios (C1) > 2. Registro > 2.5 Correcciones y precisiones que se aplican en la consolidación,7,6,4,CV | Qué se corrige | Cómo | Aprobado en
+T277,1550,2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009),10,9,3,ID | Hallazgo | Tratamiento propuesto
+T278,1554,2. Registro de cambios (C1) > 4. Cambios aprobados en D95 (CV-265 a CV-273),10,9,5,CV | Propuesta | Qué cambia | Dónde se aplicó | Respaldo
+T279,1556,2. Registro de cambios (C1) > 5. Cambios aprobados en D96,3,2,4,CV | Qué cambia | Dónde | Respaldo
+T280,1558,2. Registro de cambios (C1) > 6. Cambios de R7 (D97 y D98),8,7,5,CV | Fecha | Cambio | Origen | Afecta a
+T281,1561,2. Registro de cambios (C1) > 7. Cambios del paso 3 de la auditoría (D99),12,11,5,CV | Fecha | Cambio | Origen | Afecta a
+T282,1564,2. Registro de cambios (C1) > 8. Cambios del paso 4 de la auditoría (D100),13,12,5,CV | Fecha | Cambio | Origen | Afecta a
+T283,1566,2. Registro de cambios (C1) > 8. Cambios del paso 4 de la auditoría (D100),2,1,5,CV | Fecha | Cambio | Origen | Afecta a
+T284,1568,2. Registro de cambios (C1) > 8. Cambios del paso 4 de la auditoría (D100),2,1,5,CV | Fecha | Cambio | Origen | Afecta a
+T285,1570,2. Registro de cambios (C1) > 8. Cambios del paso 4 de la auditoría (D100),2,1,5,CV | Fecha | Cambio | Origen | Afecta a
+T286,1577,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",30,29,6,Código | Bloque | Módulo | Submódulos (v0.2) | Dónde se investigó | Cambios registrados (CV)
+T287,1581,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2",7,6,5,Código | Módulo de ruta | Módulos de la v0.2.1 que cubre | Decisiones | Cierre
+T288,1584,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios",42,41,5,Código | Ruta | Clase | Presupuestos (estado en la v0.2) | Cambios (CV)
+T289,1589,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 3. Decisiones del agente > 3.1 Conteo por nivel",8,7,7,Ruta | A | B | C | D | Sin nivel | Total
+T290,1593,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 3. Decisiones del agente > 3.2 Cuestiones de los módulos estructurales (fase 1)",23,22,5,ID | Cuestión | Estado | Nivel | Origen
+T291,1596,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 3. Decisiones del agente > 3.3 Decisiones R1-01 a R6-45",294,293,10,ID | Submódulo o sección | Situación o acto | Actor o perspectiva | Decisión o consecuencia | Nivel | Base o fuente | Estado | Origen | Ajuste v0.2.1
+T292,1598,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 4. Reglas unificadas",4,3,5,ID | Regla | Sustituye o integra | Base | Nivel
+T293,1600,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 5. Hallazgos para el diagnóstico (DG-017 a DG-021)",6,5,3,ID | Hallazgo | Tratamiento propuesto
+T294,1606,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 6. Ajustes aprobados en D95 > 6.1 PR-3: niveles de las 45 decisiones de R1 a R3 que no tenían nivel (CV-267)",6,5,3,Nivel asignado | Decisiones | Motivo
+T295,1608,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 6. Ajustes aprobados en D95 > 6.2 PR-2: TI-4 dividida (CV-266)",3,2,3,ID | Cuestión | Nivel
+T296,1611,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 6. Ajustes aprobados en D95 > 6.3 PR-8: notas a decisiones de nivel A que se apoyan en filas con reserva (CV-272)",6,5,2,Decisión | Nota
+T297,1614,"3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)",6,5,7,Supuesto | Decisiones | Módulos | A | B | C | D
+T298,1639,4. Matriz maestra de disposiciones y fuentes (C2) > 1. Resumen,13,12,3,Estado | Filas | Qué significa en esta tabla
+T299,1641,4. Matriz maestra de disposiciones y fuentes (C2) > 1. Resumen,9,8,3,Prefijo | Materia | Filas que cuentan
+T300,1648,4. Matriz maestra de disposiciones y fuentes (C2) > 2. Matriz maestra,453,452,8,ID | Disposición | Contenido (síntesis) | Estado | Módulo / ruta | Origen | Observaciones | Misma disposición que
+T301,1651,4. Matriz maestra de disposiciones y fuentes (C2) > 3. Filas que citan el mismo artículo,52,51,2,Norma y artículo | Filas
+T302,1653,4. Matriz maestra de disposiciones y fuentes (C2) > 4. Hallazgos para el diagnóstico (DG-010 a DG-016),8,7,3,ID | Hallazgo | Tratamiento propuesto
+T303,1657,4. Matriz maestra de disposiciones y fuentes (C2) > 5. Ajustes aprobados en D95,4,3,2,CV | Ajuste
+T304,1661,"4. Matriz maestra de disposiciones y fuentes (C2) > 6. Filas de R7 (D98, CV-277)",18,17,3,ID | Disposición | Estado
+T305,1665,4. Matriz maestra de disposiciones y fuentes (C2) > 7. Ajustes del paso 3 de la auditoría (D99) > 7.1 Filas nuevas,4,3,4,ID | Disposición | Contenido | Estado
+T306,1689,5. Registro único de controvertidos y pendientes (C5) > 2. Resumen,5,4,2,Clase | Cantidad
+T307,1691,5. Registro único de controvertidos y pendientes (C5) > 3. Pendientes bloqueantes,41,40,7,P | Cuestión | Tipo | Nivel actual del agente | Qué afecta | Qué lo resolvería | Origen
+T308,1693,5. Registro único de controvertidos y pendientes (C5) > 4. Pendientes complementarios,23,22,6,P | Pendiente | Tipo | Qué afecta | Dónde buscarlo | Origen
+T309,1701,5. Registro único de controvertidos y pendientes (C5) > Anexo A. Filas de la matriz que no son VT plenas,78,77,3,ID | Disposición | Estado
+T310,1704,5. Registro único de controvertidos y pendientes (C5) > Anexo B. Decisiones del agente en nivel C o D,92,91,3,ID | Nivel | Situación
+T311,1706,5. Registro único de controvertidos y pendientes (C5) > 6. Hallazgos para el diagnóstico (DG-026 a DG-028),4,3,3,ID | Hallazgo | Tratamiento propuesto
+T312,1710,5. Registro único de controvertidos y pendientes (C5) > 7. Ajustes aprobados en D95,2,1,6,P | Pendiente | Tipo | Qué afecta | Dónde buscarlo | Origen
+T313,1714,"5. Registro único de controvertidos y pendientes (C5) > 8. Pendientes de R7 (D98, CV-280)",8,7,6,ID | Pendiente | Decisión afectada | Certeza | Restricción | Derivación
+T314,1717,"5. Registro único de controvertidos y pendientes (C5) > 9. Pendientes del paso 3 de la auditoría (D99, CV-293)",4,3,7,ID | Pendiente | Clase | Afecta a | Certeza | Restricción | Derivación
+T315,1720,5. Registro único de controvertidos y pendientes (C5) > 10. Pendientes del paso 4 de la auditoría (D100),3,2,7,ID | Pendiente | Clase | Filas o decisiones | Certeza | Restricción | Derivación
+T316,1729,"5. Registro único de controvertidos y pendientes (C5) > 11. Rutas de derivación de P-001 a P-063 (D101, CV-306)",7,6,3,Dominio | Pendientes | Ruta de derivación
+T317,1738,6. Matriz de dependencias y referencias cruzadas (C6) > 1. Mapa de dependencias entre dominios,12,11,12,Origen \ Destino | Comp. | Fil. | Tít. | Proc. | Conc. | Ejec. | REDAM | Penal | Viol. | Int. | Modif.
+T318,1741,6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias,33,32,9,X | Origen | Destino | Tipo | Qué conecta | Fundamento | Estado | Revisión | Pendiente o hallazgo
+T319,1744,6. Matriz de dependencias y referencias cruzadas (C6) > 3. Relaciones entre rutas de la v0.2 y su estado en la v0.2.1,22,21,5,Relación | Tipo | Estado en la v0.2 | Estado en la v0.2.1 | Cambios (CV)
+T320,1747,6. Matriz de dependencias y referencias cruzadas (C6) > 4. Integridad de las referencias cruzadas,6,5,2,Comprobación | Resultado
+T321,1749,6. Matriz de dependencias y referencias cruzadas (C6) > 4. Integridad de las referencias cruzadas,7,6,5,Decisión | Nivel | Fila en que se apoya | Estado de la fila | Lectura
+T322,1751,6. Matriz de dependencias y referencias cruzadas (C6) > 5. Hallazgos para el diagnóstico (DG-029 a DG-033),6,5,3,ID | Hallazgo | Tratamiento propuesto
+T323,1754,6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98),8,7,3,ID | Relación | Estado
+T324,1760,"7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 1. Resumen",6,5,5,Clase | Hallazgos | Ya resueltos en la v0.2.1 | Con propuesta para aprobar | Pasan a C8
+T325,1763,"7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 2. Vacíos",9,8,4,ID | Vacío | Efecto | Tratamiento
+T326,1765,"7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 3. Duplicidades",8,7,3,ID | Duplicidad | Tratamiento
+T327,1767,"7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 3. Duplicidades",7,6,4,Familia | Grupos | Qué son | Fila principal propuesta
+T328,1769,"7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 4. Inconsistencias",14,13,3,ID | Inconsistencia | Tratamiento
+T329,1771,"7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 5. Trazabilidad y método",11,10,3,ID | Hallazgo | Estado
+T330,1773,"7. Diagnóstico de vacíos, duplicidades e inconsistencias (C7) > 6. Propuestas que necesitan tu decisión",10,9,3,ID | Propuesta | Efecto si se aprueba
+T331,1781,8. Auditoría transversal y criterios de cierre (C8) > 1. Estado de la consolidación al cerrar C7,8,7,3,Producto | Estado | Cifras
+T332,1784,8. Auditoría transversal y criterios de cierre (C8) > 2. Propuesta de auditoría transversal,8,7,6,ID | Control | Qué se revisa | Cómo | Quién | Criterio de aprobación
+T333,1788,8. Auditoría transversal y criterios de cierre (C8) > 3. Criterios para declarar cerrada la investigación en el chat,10,9,3,ID | Criterio | Estado actual
+T334,1791,8. Auditoría transversal y criterios de cierre (C8) > 4. Decisiones que quedaron de C7 > 4.1 Módulos sin ruta propia (DG-020),4,3,3,Módulo | Situación | Propuesta
+T335,1793,8. Auditoría transversal y criterios de cierre (C8) > 4. Decisiones que quedaron de C7 > 4.2 Vacíos de cobertura (DG-034 a DG-037),6,5,4,Vacío | Opción A: investigar antes de cerrar | Opción B: declararlo fuera del alcance de la v0.2.1 | Recomendación
+T336,1800,8. Auditoría transversal y criterios de cierre (C8) > 5. Glosario de códigos (DG-033),25,24,3,Código | Qué identifica | Dónde se define
+T337,1804,8. Auditoría transversal y criterios de cierre (C8) > 6. D96: aprobación y precisiones,10,9,3,N.º | Precisión | Cómo se aplica
+T338,1806,8. Auditoría transversal y criterios de cierre (C8) > 7. Estado de la secuencia D96 (D98),7,6,2,Paso | Estado
+T339,1823,8. Auditoría transversal y criterios de cierre (C8) > 8. Resultado de AU-01 y AU-02 (agente independiente),33,32,7,AH | Elemento | Tipo | Impacto | Corrección propuesta | Responsable | Estado
+T340,1835,8. Auditoría transversal y criterios de cierre (C8) > 9. Cotejo de la Directiva 022-2022-CE-PJ (AH-009 y AH-023),13,12,3,Decisión | Numerales citados | Resultado del cotejo
+T341,1851,8. Auditoría transversal y criterios de cierre (C8) > 10. Paso 3: correcciones (D99) > 10.1 Cambios de nivel provisionales,23,22,6,Decisión | Nivel anterior | Nivel provisional | Motivo | AH | Condición para recuperar el nivel A
+T342,1858,"8. Auditoría transversal y criterios de cierre (C8) > 10. Paso 3: correcciones (D99) > 10.2 Precisiones a las decisiones de la Directiva 022-2022-CE-PJ (D99, 1 a 6)",7,6,3,Precisión | Decisiones | Texto que se añade
+T343,1860,8. Auditoría transversal y criterios de cierre (C8) > 10. Paso 3: correcciones (D99) > 10.3 Correcciones del equipo de construcción (matriz),15,14,4,AH | Corrección aplicada | Fuente leída | Efecto
+T344,1876,8. Auditoría transversal y criterios de cierre (C8) > 11. Paso 4: AU-03 a AU-07 (D100) > 11.1 Control 1: conteos e integridad,5,4,2,Comprobación | Resultado
+T345,1887,8. Auditoría transversal y criterios de cierre (C8) > 11. Paso 4: AU-03 a AU-07 (D100) > 11.2 AU-03: coherencia de niveles,5,4,3,Decisión | Evidencia revisada | Resultado
+T346,1894,8. Auditoría transversal y criterios de cierre (C8) > 11. Paso 4: AU-03 a AU-07 (D100) > 11.3 AU-04: puntos críticos P-001 a P-006,7,6,4,Punto | Nivel que fija el pendiente | Nivel de las decisiones afectadas | Estado
+T347,1919,8. Auditoría transversal y criterios de cierre (C8) > 11. Paso 4: AU-03 a AU-07 (D100) > 11.7 Hallazgos de AU-03 a AU-07,13,12,7,AH | Elemento | Tipo | Impacto | Corrección | Responsable | Estado
+T348,1926,8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5),10,9,4,K | Criterio | Estado | Evidencia o lo que falta
+T349,1953,8. Auditoría transversal y criterios de cierre (C8) > 13. Ampliación del glosario de la sección 5 (CV-304),6,5,2,Código o término | Significado
+T350,1960,8. Auditoría transversal y criterios de cierre (C8) > 14. D101 aplicada y balance actualizado de K1 a K9,10,9,2,K | Estado
+T351,1965,"8. Auditoría transversal y criterios de cierre (C8) > 15. Informe final de cierre de Claude Chat (paso 6, D102) > 15.1 Estado final",10,9,2,Elemento | Cifra al cierre
+T352,2029,Fase 1 — Módulos estructurales y capa operativa > 1. Paso 1 — Delimitación operativa de las cortes (preliminar) > 1.1 Corte Superior de Justicia de Lima,7,6,4,Elemento | Dato | Fuente | Estado
+T353,2031,Fase 1 — Módulos estructurales y capa operativa > 1. Paso 1 — Delimitación operativa de las cortes (preliminar) > 1.2 Corte Superior de Justicia de Arequipa,7,6,4,Elemento | Dato | Fuente | Estado
+T354,2033,Fase 1 — Módulos estructurales y capa operativa > 1. Paso 1 — Delimitación operativa de las cortes (preliminar) > 1.3 Corte Superior de Justicia de Loreto,6,5,4,Elemento | Dato | Fuente | Estado
+T355,2053,Fase 1 — Módulos estructurales y capa operativa > 2. Paso 2 — Módulo de competencia (M04) > 2.1 Matriz pretensión × órgano (normativa),15,14,6,Pretensión o actuación | Órgano de primera instancia | Apelación | Base en la matriz | Estado | Observaciones
+T356,2061,Fase 1 — Módulos estructurales y capa operativa > 2. Paso 2 — Módulo de competencia (M04) > 2.3 Cuestiones abiertas del módulo,6,5,5,ID | Cuestión | Base | Estado | Qué la resolvería
+T357,2089,Fase 1 — Módulos estructurales y capa operativa > 3. Paso 3 — Módulo de títulos jurídicos (M05 y M17) > 3.1 Matriz título × pregunta al 01/12/2026,15,14,11,Título | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Q8 | Q9 | Q10
+T358,2092,Fase 1 — Módulos estructurales y capa operativa > 3. Paso 3 — Módulo de títulos jurídicos (M05 y M17) > 3.2 Bases de las celdas verificadas,13,12,2,Título | Celdas V y su base
+T359,2101,Fase 1 — Módulos estructurales y capa operativa > 3. Paso 3 — Módulo de títulos jurídicos (M05 y M17) > 3.4 Cuestiones abiertas del módulo,9,8,4,ID | Cuestión | Celdas | Estado
+T360,2108,Fase 1 — Módulos estructurales y capa operativa > 4. Paso 4 — Módulo de filiación (M02) > 4.1 Primera pregunta: ¿cómo está inscrito el hijo?,7,6,4,Situación de partida | Qué se puede hacer | Base | Estado
+T361,2110,Fase 1 — Módulos estructurales y capa operativa > 4. Paso 4 — Módulo de filiación (M02) > 4.2 Las vías a una pensión y sus presupuestos,7,6,6,Vía | Exige filiación previa | Quién la tramita | Qué produce | Base | Estado
+T362,2120,Fase 1 — Módulos estructurales y capa operativa > 4. Paso 4 — Módulo de filiación (M02) > 4.4 Cuestiones abiertas del módulo,7,6,4,ID | Cuestión | Base | Estado
+T363,2123,Fase 1 — Módulos estructurales y capa operativa > 5. Estado de los módulos estructurales,4,3,4,Módulo | Base normativa | Cuestiones abiertas | Capa por corte
+T364,2134,"Fase 1 — Módulos estructurales y capa operativa > 6. Búsqueda dirigida de jurisprudencia y verificación complementaria > 6.1 Verificación complementaria (normas, SPIJ)",4,3,6,ID | Disposición | Texto aplicable (síntesis) | Modificatorias | Estado | Efecto
+T365,2137,Fase 1 — Módulos estructurales y capa operativa > 6. Búsqueda dirigida de jurisprudencia y verificación complementaria > 6.2 Resultado por cuestión,7,6,5,Cuestión | Hallazgo | Fuente | Estado nuevo | Efecto en el agente
+T366,2148,Fase 1 — Módulos estructurales y capa operativa > 7. Datos operativos de los tres ámbitos (paso 5) > 7.1 Capa nacional (rige para las tres cortes),10,9,6,Código | Instrumento | Qué regula | Fuente y fecha | Estado | Uso en el agente
+T367,2150,Fase 1 — Módulos estructurales y capa operativa > 7. Datos operativos de los tres ámbitos (paso 5) > 7.2 Ficha por corte,7,6,4,Dato | CSJ Lima | CSJ Arequipa | CSJ Loreto
+T368,2174,Fase 1 — Módulos estructurales y capa operativa > 8. Balance de cierre de la fase 1 > 8.1 Registro consolidado de cuestiones,5,4,3,Comportamiento del agente | Cuestiones | Condición
+T369,2199,Fase 1 — Módulos estructurales y capa operativa > 8. Balance de cierre de la fase 1 > 8.4 Fichas actualizadas por D36 (01/12/2026),4,3,6,ID | Supuesto exacto | Regla | Base | Límite de la respuesta | Nivel
+T370,2210,Fase 0 — Verificación normativa y matriz maestra > 1. Plan operativo de la fase 0 > 1.1 Inventario de partida,8,7,5,Bloque | Contenido | Referencias v0.2 de origen | Disposiciones estimadas | Estado
+T371,2224,Fase 0 — Verificación normativa y matriz maestra > 1. Plan operativo de la fase 0 > 1.4 Protocolo de fuentes,6,5,4,Orden | Fuente | Qué permite verificar | Uso
+T372,2235,Fase 0 — Verificación normativa y matriz maestra > 2. Entregable 1 (preliminar): diagnóstico de la base normativa de la v0.2 > 2.1 Estado de las referencias de la v0.2 tocadas por el bloque B,9,8,4,Referencia v0.2 | Estado en v0.2 | Estado tras el bloque B | Qué cambió
+T373,2242,Fase 0 — Verificación normativa y matriz maestra > 2. Entregable 1 (preliminar): diagnóstico de la base normativa de la v0.2 > 2.3 Errores e inconsistencias detectados en la v0.2,6,5,4,# | Ubicación en v0.2 | Problema | Corrección propuesta (no aplicada)
+T374,2252,"Fase 0 — Verificación normativa y matriz maestra > 3. Bloque B — Matriz maestra: procedimiento civil y proceso de alimentos > 3.1-a Disposiciones verificadas, total o parcialmente: descripción y texto",28,27,7,"ID | Norma | Disposición | Materia | Texto original y modificatorias | Texto aplicable al corte (síntesis fiel; entre comillas, literal) | Vigencia y fechas"
+T375,2254,"Fase 0 — Verificación normativa y matriz maestra > 3. Bloque B — Matriz maestra: procedimiento civil y proceso de alimentos > 3.1-b Disposiciones verificadas, total o parcialmente: fuente, estado y arquitectura",28,27,7,ID | Fuente oficial y qué permitió verificar | Estado | Módulo | Ruta | Observaciones | Validación humana
+T376,2257,Fase 0 — Verificación normativa y matriz maestra > 3. Bloque B — Matriz maestra: procedimiento civil y proceso de alimentos > 3.2 Disposiciones del CPC verificadas en el SPIJ (antes NC),22,21,10,"ID | Disposición | Materia | Texto original y modificatorias | Texto aplicable al corte (síntesis fiel; entre comillas, literal) | Vigencia | Estado | Módulo | Ruta | Observaciones"
+T377,2263,"Fase 0 — Verificación normativa y matriz maestra > 4. Puntos estructurales 8.1, 8.2 y 8.3 > 4.1 Representación procesal del menor (CPC art. 561; B-017)",4,3,3,Presupuesto | Texto | Estado
+T378,2267,"Fase 0 — Verificación normativa y matriz maestra > 4. Puntos estructurales 8.1, 8.2 y 8.3 > 4.2 Asignación anticipada (CNA arts. 165 y 167-A; CPC art. 675)",7,6,3,Disposición | Qué regula | Estado
+T379,2272,"Fase 0 — Verificación normativa y matriz maestra > 4. Puntos estructurales 8.1, 8.2 y 8.3 > 4.3 Remisión de copias al Ministerio Público (CPC art. 566-A; B-022)",7,6,5,# | Elemento | Naturaleza | Quién | Estado
+T380,2282,Fase 0 — Verificación normativa y matriz maestra > 5. Registro de modificaciones del bloque B,24,23,6,Fecha de publicación | Norma | Disposiciones afectadas | Tipo de cambio | Reglas de vigencia | Estado
+T381,2287,"Fase 0 — Verificación normativa y matriz maestra > 6. Impacto sobre la arquitectura y preguntas bloqueantes > 6.1 Matriz de impacto (Entregable 4, bloque B)",8,7,6,Hallazgo | Fundamento | Módulos | Rutas | Decisiones o relaciones afectadas | Ajuste propuesto
+T382,2289,"Fase 0 — Verificación normativa y matriz maestra > 6. Impacto sobre la arquitectura y preguntas bloqueantes > 6.1 Matriz de impacto (Entregable 4, bloque B)",9,8,6,Hallazgo | Fundamento | Módulos | Rutas | Decisiones o relaciones afectadas | Ajuste propuesto
+T383,2292,"Fase 0 — Verificación normativa y matriz maestra > 6. Impacto sobre la arquitectura y preguntas bloqueantes > 6.2 Preguntas B01–B16 tocadas por el bloque B (Entregable 5, parcial)",9,8,7,Pregunta | Normas relacionadas | Qué se verificó | Qué falta | Tipo de investigación | Módulos | ¿Bloquea otros módulos?
+T384,2297,"Fase 0 — Verificación normativa y matriz maestra > 7. Pendientes del bloque B, estado de cierre y decisiones para revisión > 7.1 Estado numérico del bloque B",6,5,3,Estado | Disposiciones | %
+T385,2300,"Fase 0 — Verificación normativa y matriz maestra > 7. Pendientes del bloque B, estado de cierre y decisiones para revisión > 7.2 Registro de pendientes por prioridad (Entregable 7, bloque B)",12,11,5,Prioridad | Pendiente | Filas | Módulos y rutas | Qué lo resuelve
+T386,2307,"Fase 0 — Verificación normativa y matriz maestra > 7. Pendientes del bloque B, estado de cierre y decisiones para revisión > 7.4 Insumos adicionales necesarios (exportaciones del SPIJ, en este orden)",13,12,3,Prioridad | Bloque | Documento
+T387,2318,Fase 0 — Verificación normativa y matriz maestra > 8. Bloque A — Familia y derecho sustantivo > 8.1 Matriz del bloque A (parte 1: Código Civil),37,36,10,"ID | Disposición | Materia | Texto original y modificatorias | Texto aplicable al corte (síntesis fiel; entre comillas, literal) | Vigencia | Estado | Módulo | Ruta | Observaciones"
+T388,2321,"Fase 0 — Verificación normativa y matriz maestra > 8. Bloque A — Familia y derecho sustantivo > 8.2 Matriz del bloque A (parte 2: CNA, Ley 28457, Ley 30466 y CPC conexo)",22,21,10,"ID | Disposición | Materia | Texto original y modificatorias | Texto aplicable al corte (síntesis fiel; entre comillas, literal) | Vigencia | Estado | Módulo | Ruta | Observaciones"
+T389,2324,Fase 0 — Verificación normativa y matriz maestra > 8. Bloque A — Familia y derecho sustantivo > 8.3 Punto estructural 8.4: filiación y alimentos,6,5,5,Camino | Base verificada | ¿Exige filiación previa? | Clase | Ruta
+T390,2336,Fase 0 — Verificación normativa y matriz maestra > 8. Bloque A — Familia y derecho sustantivo > 8.5 Registro de modificaciones del bloque A,17,16,5,Fecha de publicación | Norma | Disposiciones afectadas | Cambio | Estado
+T391,2339,Fase 0 — Verificación normativa y matriz maestra > 8. Bloque A — Familia y derecho sustantivo > 8.6 Impacto sobre la arquitectura (H16 a H29),15,14,6,Hallazgo | Fundamento | Módulos | Rutas | Decisiones afectadas | Ajuste propuesto
+T392,2341,Fase 0 — Verificación normativa y matriz maestra > 8. Bloque A — Familia y derecho sustantivo > 8.7 Preguntas B01–B17 tocadas por el bloque A,7,6,6,Pregunta | Normas | Qué se verificó | Qué falta | Tipo de investigación | ¿Bloquea?
+T393,2344,"Fase 0 — Verificación normativa y matriz maestra > 8. Bloque A — Familia y derecho sustantivo > 8.8 Pendientes, insumos y decisiones",9,8,4,Prioridad | Pendiente | Filas | Módulos y rutas
+T394,2365,Fase 0 — Verificación normativa y matriz maestra > 9. Bloque C — Conciliación y mecanismos alternativos (parcial) > 9.1 Matriz del bloque C,31,30,10,"ID | Disposición | Materia | Texto original y modificatorias | Texto aplicable al corte (síntesis fiel; entre comillas, literal) | Vigencia | Estado | Módulo | Ruta | Observaciones"
+T395,2368,Fase 0 — Verificación normativa y matriz maestra > 9. Bloque C — Conciliación y mecanismos alternativos (parcial) > 9.2 Mecanismos autocompositivos con el texto vigente,11,10,6,Atributo | Centro de conciliación (M09) | DEMUNA (M10) | Conciliación judicial (M11) | Juez de paz o JPL como conciliador (M12.1) | Acuerdo privado (M08)
+T396,2370,Fase 0 — Verificación normativa y matriz maestra > 9. Bloque C — Conciliación y mecanismos alternativos (parcial) > 9.3 Matriz de títulos: celdas que cambian,4,3,4,Título | Celdas que pasan a V | Fundamento | Siguen abiertas
+T397,2372,Fase 0 — Verificación normativa y matriz maestra > 9. Bloque C — Conciliación y mecanismos alternativos (parcial) > 9.4 Impacto sobre la arquitectura (H30 a H36),8,7,4,Hallazgo | Fundamento | Módulos y rutas | Ajuste propuesto
+T398,2374,Fase 0 — Verificación normativa y matriz maestra > 9. Bloque C — Conciliación y mecanismos alternativos (parcial) > 9.5 Preguntas bloqueantes tocadas por el bloque C,5,4,4,Pregunta | Qué se verificó | Qué falta | Estado
+T399,2390,"Fase 0 — Verificación normativa y matriz maestra > 10. Cierre del bloque C y bloque D — Ejecución, REDAM y cumplimiento > 10.1 Cierre del bloque C: filas nuevas y cambios",10,9,7,"ID | Disposición | Texto aplicable al corte (síntesis fiel; entre comillas, literal) | Vigencia | Estado | Módulo y ruta | Observaciones"
+T400,2394,"Fase 0 — Verificación normativa y matriz maestra > 10. Cierre del bloque C y bloque D — Ejecución, REDAM y cumplimiento > 10.2 Matriz del bloque D",24,23,10,"ID | Disposición | Materia | Texto original y modificatorias | Texto aplicable al corte (síntesis fiel; entre comillas, literal) | Vigencia | Estado | Módulo | Ruta | Observaciones"
+T401,2396,"Fase 0 — Verificación normativa y matriz maestra > 10. Cierre del bloque C y bloque D — Ejecución, REDAM y cumplimiento > 10.3 Matriz de títulos: Q8 (REDAM) y Q10",9,8,4,Título | Q8 ¿Habilita el REDAM? | Fundamento | Estado
+T402,2399,"Fase 0 — Verificación normativa y matriz maestra > 10. Cierre del bloque C y bloque D — Ejecución, REDAM y cumplimiento > 10.4 Impacto sobre la arquitectura (H37 a H45)",10,9,4,Hallazgo | Fundamento | Módulos y rutas | Ajuste propuesto
+T403,2401,"Fase 0 — Verificación normativa y matriz maestra > 10. Cierre del bloque C y bloque D — Ejecución, REDAM y cumplimiento > 10.5 Preguntas bloqueantes tocadas",5,4,2,Pregunta | Estado tras esta entrega
+T404,2403,"Fase 0 — Verificación normativa y matriz maestra > 10. Cierre del bloque C y bloque D — Ejecución, REDAM y cumplimiento > 10.6 Estado de la fase 0, insumos y decisiones",9,8,7,Bloque | Disposiciones | VT | CC o vigencia pendiente | VE | NC | Estado
+T405,2417,Fase 0 — Verificación normativa y matriz maestra > 11. Cierre del bloque C y bloque E — Vía penal > 11.0 Decisiones e insumos,10,9,3,Exportación SPIJ | Norma | Uso
+T406,2421,Fase 0 — Verificación normativa y matriz maestra > 11. Cierre del bloque C y bloque E — Vía penal > 11.1 Cierre del bloque C y de B-023,7,6,10,ID | Norma y disposición | Materia | Modificatorias | Texto aplicable al corte (síntesis) | Vigencia | Estado | Módulo | Ruta | Observaciones
+T407,2426,Fase 0 — Verificación normativa y matriz maestra > 11. Cierre del bloque C y bloque E — Vía penal > 11.2 Matriz del bloque E,24,23,9,ID | Norma y disposición | Materia | Modificatorias | Texto aplicable al corte (síntesis) | Vigencia | Estado | Ruta | Observaciones
+T408,2429,Fase 0 — Verificación normativa y matriz maestra > 11. Cierre del bloque C y bloque E — Vía penal > 11.3 Hallazgos y ajustes propuestos (H46 a H52),8,7,3,ID | Hallazgo | Ajuste propuesto a v0.2
+T409,2433,"Fase 0 — Verificación normativa y matriz maestra > 12. Bloque F — Violencia, justicia de paz y datos personales (parcial)",12,11,10,ID | Norma y disposición | Materia | Modificatorias | Texto aplicable al corte (síntesis) | Vigencia | Estado | Módulo | Ruta | Observaciones
+T410,2436,"Fase 0 — Verificación normativa y matriz maestra > 12. Bloque F — Violencia, justicia de paz y datos personales (parcial) > 12.1 Hallazgos y ajustes propuestos (H53 a H56)",5,4,3,ID | Hallazgo | Ajuste propuesto a v0.2
+T411,2438,"Fase 0 — Verificación normativa y matriz maestra > 12. Bloque F — Violencia, justicia de paz y datos personales (parcial) > 12.2 Estado global y decisiones",5,4,6,Bloque | Disposiciones | VT | CC | VE | NC
+T412,2450,Fase 0 — Verificación normativa y matriz maestra > 13. Cierre de los bloques E y F > 13.0 Decisiones e insumos,5,4,2,Exportación SPIJ | Norma
+T413,2453,Fase 0 — Verificación normativa y matriz maestra > 13. Cierre de los bloques E y F > 13.1 Cierres y filas nuevas,7,6,10,ID | Norma y disposición | Materia | Modificatorias | Texto aplicable al corte (síntesis) | Vigencia | Estado | Módulo | Ruta | Observaciones
+T414,2457,Fase 0 — Verificación normativa y matriz maestra > 13. Cierre de los bloques E y F > 13.2 Hallazgos y ajustes propuestos (H57 a H59),4,3,3,ID | Hallazgo | Ajuste propuesto a v0.2
+T415,2459,Fase 0 — Verificación normativa y matriz maestra > 13. Cierre de los bloques E y F > 13.3 Estado global,5,4,6,Bloque | Disposiciones | VT | CC | VE | NC
+T416,2473,"Fase 0 — Verificación normativa y matriz maestra > 14. Bloque G — Casos con elemento extranjero (R-ESP-01) > 14.1 Matriz del bloque G, parte interna",14,13,8,ID | Norma y disposición | Materia | Modificatorias | Texto aplicable al corte (síntesis) | Vigencia | Estado | Observaciones
+T417,2476,Fase 0 — Verificación normativa y matriz maestra > 14. Bloque G — Casos con elemento extranjero (R-ESP-01) > 14.2 Hallazgos y ajustes propuestos (H60 a H62),4,3,3,ID | Hallazgo | Ajuste propuesto a v0.2
+T418,2479,Fase 0 — Verificación normativa y matriz maestra > 14. Bloque G — Casos con elemento extranjero (R-ESP-01) > 14.3 Tratados candidatos (insumos que pido),13,12,3,ID | Instrumento | Por qué importa
+T419,2481,Fase 0 — Verificación normativa y matriz maestra > 14. Bloque G — Casos con elemento extranjero (R-ESP-01) > 14.4 Estado global y decisiones,4,3,6,Bloque | Disposiciones | VT | CC | VE | NC
+T420,2521,Fase 0 — Verificación normativa y matriz maestra > 15. Bloque G — Matriz de instrumentos internacionales > 15.2 Estado de cada instrumento para el Perú (datos verificados en el depositario),14,13,7,ID | Instrumento | Fuente oficial | Datos del Perú | Entrada en vigor | Reservas y declaraciones del Perú | Estado
+T421,2525,"Fase 0 — Verificación normativa y matriz maestra > 15. Bloque G — Matriz de instrumentos internacionales > 15.3 Función, mecanismo y limitaciones",13,12,6,ID | Función | Materia regulada | Autoridad competente en el Perú | Mecanismo que habilita | Limitaciones
+T422,2528,Fase 0 — Verificación normativa y matriz maestra > 15. Bloque G — Matriz de instrumentos internacionales > 15.4 Población peruana en el exterior y prioridad bilateral,8,7,7,País | Alimentos (T-03) | Reconocimiento | Notificación y prueba | Medidas cautelares | Apostilla (T-09) | Bilateral identificado
+T423,2561,Fase 0 — Verificación normativa y matriz maestra > 16. Entregable 6 — Monitor legislativo > 16.1 Proyectos en seguimiento,4,3,8,ID | Proyecto | Normas que tocaría | Contenido | Último estado conocido | Fuente y fecha | Impacto si se aprueba | Módulos
+T424,2565,Fase 0 — Verificación normativa y matriz maestra > 16. Entregable 6 — Monitor legislativo > 16.2 Normas ya promulgadas que aparecieron en la búsqueda,2,1,10,ID | Norma y disposición | Materia | Modificatorias | Texto aplicable al corte (síntesis) | Vigencia | Estado | Módulo | Ruta | Observaciones
+T425,2583,Informe de cierre de la fase 0 y cambios para la v0.2.1 > 1. Resultado de la verificación,9,8,7,Bloque | Materia | Disposiciones | VT | CC | VE | NC
+T426,2588,Informe de cierre de la fase 0 y cambios para la v0.2.1 > 2. Cambios de la v0.2 a la v0.2.1,12,11,3,Sección de la v0.2 | Cambio en la v0.2.1 | Ajustes
+T427,2590,Informe de cierre de la fase 0 y cambios para la v0.2.1 > 3. Preguntas bloqueantes al cierre,18,17,3,Código | Estado normativo al cierre | Qué falta
+T428,2617,Informe de cierre de la fase 0 y cambios para la v0.2.1 > 5. Registro de decisiones,24,23,3,Decisión | Contenido | Resultado
+T429,2634,Informe de cierre de la fase 0 y cambios para la v0.2.1 > 9. Paquete de cierre,9,8,3,N.º | Componente | Dónde está
+T430,2637,Informe de cierre de la fase 0 y cambios para la v0.2.1 > 10. v0.2.1: registro trazable de cambios,63,62,5,Ajuste | Sección de la v0.2 | Cambio | Aprobado en | Estado de validación
+T431,2640,Informe de cierre de la fase 0 y cambios para la v0.2.1 > 11. Índice de la matriz normativa maestra,9,8,4,Bloque | Secciones de la pestaña Fase 0 | IDs | Disposiciones
+T432,2643,Informe de cierre de la fase 0 y cambios para la v0.2.1 > 12. Alertas de revisión jurídica para los pendientes críticos,7,6,5,ID | Punto | Cuándo se activa la alerta | Qué puede decir el agente | Derivación
+T433,2645,Informe de cierre de la fase 0 y cambios para la v0.2.1 > 13. Inventario de instrumentos internacionales (resumen),15,14,4,ID | Instrumento | Función | Estado para el Perú
+T434,2661,Informe de cierre de la fase 0 y cambios para la v0.2.1 > 15. Secuencia de investigación de la fase 1,6,5,5,Paso | Trabajo | Insumos | Salida | Punto de revisión
+T435,2671,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 0. Estado y convenciones nuevas,5,4,3,Código | Estado | Criterio
+T436,2676,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 1. Diagnóstico de la arquitectura v0.1,10,9,4,Dimensión | Fortaleza en v0.1 | Debilidad detectada | Gravedad
+T437,2679,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 2. Correcciones realizadas y su justificación,25,24,5,# | Tipo | Corrección | Justificación | Dónde queda en v0.2
+T438,2684,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 3. Arquitectura consolidada v0.2 > 3.1 Filiación y alimentos,9,8,5,Figura | Naturaleza | Qué produce | Relación con alimentos | Estado
+T439,2692,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 3. Arquitectura consolidada v0.2 > 3.2 Mecanismos autocompositivos,13,12,6,Atributo | M08 Acuerdo privado | M09 Conciliación extrajudicial en centro | M10 Conciliación ante DEMUNA | M11 Conciliación judicial | M12 Otros mecanismos
+T440,2696,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 3. Arquitectura consolidada v0.2 > 3.3 Títulos y obligaciones (módulo transversal M05),14,13,4,Código | Título o acto | Emisor | Base a verificar
+T441,2698,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 3. Arquitectura consolidada v0.2 > 3.3 Títulos y obligaciones (módulo transversal M05),14,13,11,Título | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Q8 | Q9 | Q10
+T442,2709,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 3. Arquitectura consolidada v0.2 > 3.4 Vía penal como procedimiento autónomo (M21),14,13,5,Etapa | Contenido | Actor principal | Estado | Interacción con la vía civil
+T443,2714,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 3. Arquitectura consolidada v0.2 > 3.5 Órganos y matriz de competencia (M04),19,18,7,Pretensión o actuación | Procedimiento | 1.ª instancia o autoridad | 2.ª instancia | Casación o control | Otros intervinientes | Estado
+T444,2717,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 3. Arquitectura consolidada v0.2 > 3.6 Capa operativa con control de evidencia (M27),9,8,2,Campo | Contenido obligatorio
+T445,2721,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 4. Nuevo inventario de módulos y submódulos,30,29,5,Código | Bloque | Módulo | Submódulos | Origen en v0.1
+T446,2726,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.1 Catálogo de rutas,42,41,5,Código | Ruta | Clase | Presupuestos (estado) | Resultados posibles
+T447,2728,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.2 Relaciones entre rutas,22,21,6,Origen | Destino | Tipo | Fundamento | Estado | ¿Automática?
+T448,2732,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 6. Modelo de datos actualizado > 6.1 Entidades nuevas,16,15,4,Nivel | Entidad | Para qué | Atributos clave
+T449,2734,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 6. Modelo de datos actualizado > 6.2 Cobertura de los requisitos del encargo,11,10,2,Requisito | Entidades que lo resuelven
+T450,2751,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 7. Inventario de referencias normativas y estado de verificación > 7.1 Normas revisadas en esta iteración,8,7,5,Referencia | Clasificación | Fuente oficial consultada | Estado | Hallazgo relevante para el mapa
+T451,2753,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 7. Inventario de referencias normativas y estado de verificación > 7.2 Normas pendientes de verificación,20,19,5,Referencia | Uso en el mapa | Clasificación provisional | Estado | Prioridad
+T452,2755,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 7. Inventario de referencias normativas y estado de verificación > 7.3 Proyectos de ley (solo monitor; nunca sustentan un nodo),6,5,3,Proyecto | Tema | Estado comprobado
+T453,2759,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 8. Control de integridad cruzado,17,16,4,# | Tipo | Hallazgo en v0.1 | Resolución en v0.2
+T454,2764,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 9. Preguntas jurídicas bloqueantes,17,16,4,Código | Pregunta | Bloquea | Lo ya verificado
+T455,2767,Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 10. Secuencia definitiva de investigación,10,9,6,Fase | Objetivo | Módulos | Preguntas bloqueantes que resuelve | Criterio de salida | Aprobación del equipo
+T456,2779,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 0. Convenciones del documento,10,9,3,Etiqueta | Categoría | Uso en el mapa
+T457,2799,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 1. Comprensión del proyecto,4,3,3,Capa | Pregunta que responde | Fuentes dominantes
+T458,2803,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 2. Delimitación del universo jurídico,7,6,4,Ámbito | Dentro del alcance | Frontera (entra solo por conexión) | Fuera del alcance
+T459,2809,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 3. Inventario de instituciones jurídicas,41,40,5,Código | Institución | Tipo en el mapa | Base normativa a verificar | Por qué importa
+T460,2813,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 4. Inventario de rutas procesales > 4.1 Catálogo de rutas,33,32,6,Código | Ruta | Tipo | Presupuestos mínimos (a verificar) | Resultado posible | Paralela con
+T461,2815,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 4. Inventario de rutas procesales > 4.2 Respuestas preliminares a las preguntas de la sección 6 del encargo (hipótesis a verificar),12,11,3,Pregunta del encargo | Hipótesis de trabajo | Módulo que la resuelve
+T462,2823,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 5. Arquitectura de módulos y submódulos > 5.1 Mapa de módulos,24,23,4,Bloque | Código | Módulo | Submódulos
+T463,3160,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 6. Relaciones y dependencias entre módulos > 6.1 Tipos de relación,7,6,3,Tipo | Significado | Traducción BPMN prevista
+T464,3162,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 6. Relaciones y dependencias entre módulos > 6.2 Matriz de dependencias,23,22,4,Origen | Destino | Tipo | Condición o dato que transmite
+T465,3170,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 6. Relaciones y dependencias entre módulos > 6.4 Puntos de convergencia críticos,6,5,2,Nodo | Por qué es crítico
+T466,3174,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 7. Modelo de datos preliminar > 7.1 Entidades,24,23,3,Entidad | Definición | Atributos clave
+T467,3177,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 7. Modelo de datos preliminar > 7.2 Relaciones principales,15,14,2,Relación | Cardinalidad
+T468,3185,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 8. Requerimientos para el futuro agente de IA > 8.1 Catálogo de decisiones: activación y datos,23,22,7,Código | Decisión | Situación que la activa | Pregunta que resuelve | Información a pedir | Documentos a verificar | Módulo de reglas
+T469,3187,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 8. Requerimientos para el futuro agente de IA > 8.2 Catálogo de decisiones: salidas y revisión humana,23,22,5,Código | Alternativas | Resultados posibles | Siguiente actuación | Revisión humana obligatoria cuando…
+T470,3210,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 9. Metodología de investigación > 9.2 Jerarquía de fuentes,11,10,4,Nivel | Fuente | Uso | Repositorio oficial
+T471,3242,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 9. Metodología de investigación > 9.10 Validación y cierre de módulo,9,8,2,Criterio | Verificación
+T472,3245,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 10. Riesgos metodológicos y controles,21,20,5,# | Riesgo | Cómo se manifestaría | Control preventivo | Control de detección
+T473,3248,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 11. Propuesta de secuencia de ejecución,10,9,5,Fase | Contenido | Módulos | Entregables | Criterio de salida
+T474,3252,Arquitectura de investigación AS-IS — Procedimiento de alimentos en el Perú > 12. Preguntas jurídicas que requieren investigación prioritaria,33,32,4,Código | Pregunta | Módulo | Prioridad

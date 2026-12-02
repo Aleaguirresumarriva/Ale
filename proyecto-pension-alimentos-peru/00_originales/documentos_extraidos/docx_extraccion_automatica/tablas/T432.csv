@@ -1,0 +1,7 @@
+ID,Punto,Cuándo se activa la alerta,Qué puede decir el agente,Derivación
+AC-1,H52: vía penal desde un acta impaga,El usuario tiene un acta de conciliación impaga y pregunta por denunciar,Que el art. 149 CP se refiere a obligaciones fijadas por resolución judicial y que la ejecución del acta es una vía verificada,"Sí, antes de denunciar"
+AC-2,B13: imputación de pagos,"Hay pagos parciales y deudas de distinto origen (devengados, intereses, reparación civil)",Que solo hay régimen general en el CC y que el criterio aplicable no está definido,"Sí, si hay liquidación o controversia de montos"
+AC-3,H42: inscripción directa en el REDAM,El juez no ordenó la inscripción en plazo,Que la Ley 28970 prevé el pedido de parte y que el reglamento dice otra cosa,"Sí, antes de presentar la solicitud"
+AC-4,H58: conciliar con el agresor,Hay señales de violencia y el usuario quiere conciliar alimentos,Que la conciliación está bloqueada por defecto y que existen vías judiciales y la ruta R-VIO-01,"Sí, siempre"
+AC-5,B17: remisión de oficio para mayores,El alimentista es mayor de edad y hay sentencia impaga,Que la denuncia directa es posible y que la remisión de oficio no está confirmada para su caso,"Sí, si se busca la remisión"
+AC-6,R-G1: ley aplicable sin tratado,Una parte vive en un país sin instrumento aplicable verificado con el Perú,"Las tres preguntas de R-G2, sin afirmar la ley aplicable","Sí, siempre"

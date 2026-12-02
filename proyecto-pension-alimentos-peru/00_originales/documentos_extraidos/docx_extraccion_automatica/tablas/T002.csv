@@ -1,0 +1,12 @@
+Código,Submódulo,Contenido,v0.2.1
+R1.1,Antes de demandar,"Vía según la edad del alimentista; legitimación y representación (progenitor, otros representantes, adolescente, mayor de edad, Ministerio Público); patrocinio o formulario sin abogado; gratuidad; relación con títulos previos (si ya hay acta o sentencia, R1 no es la ruta: se va a R2 o a modificación)","M13.1, M03"
+R1.2,Demanda y calificación,"Requisitos y anexos; formulario oficial; canales de presentación; admisibilidad, inadmisibilidad e improcedencia; subsanación","M13.2, M13.3"
+R1.3,Auto admisorio y emplazamiento,Contenido del auto; notificación por domicilio y medios electrónicos; edictos y curador; obligado no habido,"M13.4, M06"
+R1.4,Contestación y conducta del demandado,Plazo; requisitos y documentos exigidos al obligado; defensas y excepciones; allanamiento; rebeldía y sus efectos,M13.5
+R1.5,Asignación anticipada y medidas dentro del proceso,"Oportunidad, de oficio o a pedido; cuantía; relación con la filiación en trámite (FI-5); embargo e impedimento de salida mientras se tramita el proceso",M14.1–14.3
+R1.6,Audiencia única,"Saneamiento, conciliación, puntos controvertidos, actuación y alegatos; inasistencia de las partes; sentencia en audiencia","M13.6, M11"
+R1.7,Prueba,Necesidades; capacidad económica y acceso de oficio a información (Ley 32006); ingresos informales; cargas y otros alimentistas; carga de la prueba,M07
+R1.8,Sentencia,Contenido; fijación en porcentaje o en monto; desde cuándo se debe (TI-5); ejecución inmediata,M13.7
+R1.9,Recursos,"Apelación (plazo, efectos, órgano); queja, reposición y nulidad; casación (CO-4); apelación de lo resuelto por el juez de paz (CO-5)",M16
+R1.10,Formas especiales de conclusión,Conciliación judicial; transacción (TI-6); desistimiento; abandono; conclusión anticipada,"M11, M12.2, M13.8"
+R1.11,Bifurcaciones y escenarios,"Acumulación con filiación (Ley 28457); acumulación con tenencia u otras pretensiones; pluralidad de alimentistas u obligados; alimentista que cumple 18 años durante el proceso; gestante y concebido; obligado preso, sin ingresos formales o en el extranjero; indicios de violencia","M02.5, M04.4, M26"

@@ -1,0 +1,6 @@
+ID,Hallazgo,Tratamiento propuesto
+DG-029,"Cuatro decisiones de nivel A se apoyan en filas con reserva (R1-03, R3-15, R3-35, R5-18), además de R2-30 con versión posterior pendiente",En C7 se revisa cada una; R4-06 es coherente
+DG-030,Tensión entre violencia y títulos: T09 Q1 en V frente a H136 (la asignación económica de emergencia no es título de alimentos),Se decide en C7 junto con DG-022
+DG-031,"De las 12 relaciones de la v0.2 en NC, 11 quedaron verificadas o clasificadas (VT, CC o PEND); una (R-AUT-02 parcial → R-JUD-01) no tuvo cambio registrado",En C7 se decide si se investiga o se marca como pendiente complementario
+DG-032,Tensión entre competencia y ejecución por las actas de más de 100 URP (CPC 690-B frente a CNA 96),Ya es P-022; se mantiene en nivel C
+DG-033,"Conviven dos sistemas de códigos con la letra R: las rutas de la v0.2 (R-JUD-01, R-EJE-03) y las decisiones de los módulos de ruta (R1-01 a R6-45)",Glosario de códigos en la auditoría (C8)

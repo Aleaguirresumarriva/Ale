@@ -1,0 +1,6 @@
+Orden,Fuente,Qué permite verificar,Uso
+1,"El Peruano, publicación original (busquedas.elperuano.pe)",Texto introducido por la norma y fecha de publicación,Cotejo de cierre
+2,"El Peruano, «Normas Legales Actualizadas» (diariooficial.elperuano.pe), con su fecha de actualización",Texto consolidado del código a esa fecha,Texto aplicable si la fecha de actualización es cercana al corte
+3,"Congreso, texto consolidado de la ley (leyes.congreso.gob.pe)",Texto de la ley y sus disposiciones complementarias,Fuente de trabajo
+4,SPIJ,Texto vigente y modificatorias,No accesible desde este entorno; requiere apoyo del equipo
+—,Portales privados y prensa,Solo pistas,Nunca cierran una verificación

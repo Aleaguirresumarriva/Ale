@@ -1,0 +1,23 @@
+ID,Cuestión,Estado,Nivel,Origen
+CO-1,CNA art. 96 frente a LOPJ art. 57: ¿se exige prueba indubitable del vínculo para la competencia del juez de paz letrado?,"CC, atenuada (sección 6)",C,Fase 1 §2.3
+CO-2,Concurrencia de reglas: el juez especializado y el juzgado de familia también tienen alimentos en su lista,CC,C,Fase 1 §2.3
+CO-3,Vía y órgano para alimentistas mayores de edad,VT en vía y órgano (sección 6); sigue CC si la Ley 31464 alcanza a mayores de edad,A,Fase 1 §2.3
+CO-4,Casación en alimentos y en filiación especial; alimentos que conoce el juez de paz no letrado,Abierta,ver 8.4,Fase 1 §2.3
+CO-5,Apelación de lo resuelto por el juez de paz,PEND,A,Fase 1 §2.3
+TI-1,Si un acta o auto impago habilita la vía penal,"CC (crítico, AC-1)",B,Fase 1 §3.4
+TI-2,Si el acta de DEMUNA habilita el REDAM,CC (AC-3),C,Fase 1 §3.4
+TI-3,Trámite y juez de ejecución del acta de DEMUNA,H,A,Fase 1 §3.4
+TI-4,Defensas del ejecutado frente a cada título,Abierta (B05),D,Fase 1 §3.4
+TI-5,Exigibilidad y cómputo de las pensiones devengadas,CC (B08); hay un proyecto de ley en seguimiento (PL-03),C,Fase 1 §3.4
+TI-6,Valor de la transacción judicial y del acuerdo privado frente a la intransigibilidad del derecho,"CC (H10, H25)",C,Fase 1 §3.4
+TI-7,REDAM para la cautelar de alimentos por violencia,CC,C,Fase 1 §3.4
+TI-8,Imputación de pagos,"CC (crítico, AC-2, B13)",B,Fase 1 §3.4
+FI-1,"Vía, juez y relación con la Ley 28457 de la pretensión del hijo alimentista",CC,C,Fase 1 §4.4
+FI-2,Efectos de una impugnación de paternidad fundada sobre pensiones fijadas y devengadas,CC,C,Fase 1 §4.4
+FI-3,"La Ley 28457 remite al «art. 85» del CPC, una referencia desactualizada",CC,C,Fase 1 §4.4
+FI-4,Vía de la pretensión de la madre (art. 414) y forma de computar su plazo de caducidad,PEND,D,Fase 1 §4.4
+FI-5,Asignación anticipada mientras la filiación está en trámite,CC,C,Fase 1 §4.4
+FI-6,Si el acta de compromiso de la DEMUNA equivale a reconocimiento: no se equipara,Regla de no equiparar,A,Fase 1 §4.4
+CO-5,—,—,A,Fase 1 §8.4
+CO-4A,—,—,A,Fase 1 §8.4
+CO-4B,—,—,D,Fase 1 §8.4

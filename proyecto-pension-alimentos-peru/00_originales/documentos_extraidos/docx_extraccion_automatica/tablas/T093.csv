@@ -1,0 +1,9 @@
+ID,Hallazgo,Ajuste propuesto
+H108,"El TUO publicado no está adecuado a la Ley 31715: su art. 19 aún dice 72 horas si el riesgo no puede determinarse, mientras la ley vigente fija 48 horas y un máximo de 48 entre la denuncia y las medidas","El agente usa el texto de la Ley 31715 (F-012). Cierra la verificación pendiente de la fase 0, bloque F"
+H109,Desde el D. Leg. 1703 los servicios se llaman «Centros Emergencia Mujer y Familia» y la defensa pública pasa a la SUNADEP,El agente usa los nombres actuales. Su funcionamiento efectivo es práctica institucional
+H110,"La Plataforma Digital Única de Denuncias está prevista en el reglamento, pero no se verificó su dirección ni su disponibilidad",El agente solo la menciona como canal cuando se verifique (PEND)
+H111,"Cualquier persona puede denunciar a favor de otra, con reserva de identidad",El agente puede orientar a familiares y terceros (R4-14)
+H112,Los niños pueden denunciar sin un adulto,"Regla específica para usuarios menores (R4-15), compatible con H56"
+H113,No se exigen pruebas para denunciar,El agente nunca condiciona la denuncia a tener certificados (R4-19)
+H114,"El informe policial reúne datos y antecedentes del denunciado, y las medidas pueden dictarse antes de oírlo si el riesgo es severo","Orientación neutral para la persona denunciada (R4-17, R4-18)"
+H115,"La Línea 100 es un servicio gratuito de orientación, no un canal de denuncia",El agente no la presenta como denuncia (R4-20)

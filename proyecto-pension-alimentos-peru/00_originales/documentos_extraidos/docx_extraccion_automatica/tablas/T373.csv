@@ -1,0 +1,6 @@
+#,Ubicación en v0.2,Problema,Corrección propuesta (no aplicada)
+E1,3.3 y 3.4: «cuatro presupuestos» del art. 566-A,"El texto contiene seis elementos: sentencia firme, notificación para la ejecución, impago, liquidación, requerimiento y consentimiento expreso",Desagregar E01–E03 en seis nodos
+E2,5.1 R-IMP-01: apelación «en 3 días»,El CNA tiene dos vías: apelación por escrito dentro de 3 días de notificada (art. 178) y apelación oral en la audiencia única con 3 días para exponer agravios (art. 173-A),Dos variantes de R-IMP-01
+E3,3.5: juzgado de paz no letrado «Ley 29824 [NC]»,"El art. 65 de la LOPJ fue derogado por la Ley 29824, y el CNA art. 96 da al juez de paz competencia opcional si el parentesco está indubitablemente acreditado",Precisar la fila; queda pendiente el texto de la Ley 29824 (bloque F)
+E4,"3.5: alimentos de menor, 1.ª instancia «NC»","Verificado: el JPL es competente para fijación, aumento, reducción, extinción y prorrateo; el juez de familia conoce en segunda instancia (CNA art. 96; LOPJ art. 57)",Actualizar a VT; registrar la concurrencia con CNA art. 160 y LOPJ art. 53 como CC
+E5,3.4 y B06: el art. 566-A presentado sin límite subjetivo,El texto habla del representante procesal del «menor»; no está claro cómo opera si el alimentista ya es mayor de edad,Nueva pregunta bloqueante B17 (propuesta)

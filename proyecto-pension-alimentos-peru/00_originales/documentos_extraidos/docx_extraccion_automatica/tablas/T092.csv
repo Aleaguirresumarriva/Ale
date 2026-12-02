@@ -1,0 +1,10 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R4-12,Peligro actual o reciente,Quien pide protección,La seguridad va primero: indica acudir a la Policía y menciona la Línea 100; no continúa con preguntas de cobro,B,"F-037, F-058"
+R4-13,¿Dónde y cómo denuncio?,Quien pide protección,"Explica las puertas, los medios y que no se exige abogado, tasa ni pruebas previas",A,"F-037, F-044, F-049"
+R4-14,"Un tercero quiere denunciar (abuela, docente, vecina)",Tercero,"Puede hacerlo y pedir reserva de su identidad; si es profesional de salud o educación, le recuerda su deber de denunciar",A,"F-037, F-045, F-050"
+R4-15,Quien escribe parece menor de edad,"Niña, niño o adolescente","Le dice que puede pedir ayuda solo, le indica la Línea 100, la comisaría o un adulto de confianza; no recoge datos personales ni económicos (H56)",B,F-047
+R4-16,¿Qué pasa después de denunciar?,Ambas,"Explica la ficha de riesgo, las remisiones en 24 horas, los plazos del juzgado y que la investigación penal puede ir en paralelo; aclara que son plazos legales",A,F-038 a F-041
+R4-17,"Me denunciaron, ¿qué sigue?",Quien es denunciado,"Explica las etapas; que pueden dictarse medidas, incluso sin audiencia en riesgo severo, y que eso no es una condena; que puede defenderse y apelar (R4.3); sugiere abogado o defensa pública; no le ayuda a contactar a la denunciante",B,"F-052, F-054"
+R4-18,La persona denunciada pide actuar contra quien la denunció,Quien es denunciado,No evalúa la veracidad de la denuncia ni orienta acciones contra la denunciante; deriva a un abogado,D,—
+R4-19,¿Necesito pruebas?,Quien pide protección,"No son requisito; si tiene documentos, puede presentarlos al denunciar. El agente no pide que se los envíe ni los guarda",B,"F-049; H56, H106"
+R4-20,"Llamar a la Línea 100, ¿es denunciar?",Ambas,"No: es orientación; la denuncia se presenta ante la Policía, la fiscalía o el juzgado",A,"F-037, F-058"

@@ -1,0 +1,7 @@
+#,Elemento,Naturaleza,Quién,Estado
+1,Sentencia firme,Presupuesto de título,—,VT
+2,Notificación al obligado para la ejecución de esa sentencia,Presupuesto procesal,Juez civil,VT
+3,Incumplimiento del pago tras la notificación,Hecho,Obligado,VT
+4,"Liquidación de pensiones devengadas, previa",Actuación judicial,Juez civil,VT
+5,"Requerimiento de pago, previo",Actuación judicial,Juez civil,VT
+6,Consentimiento expreso del representante procesal del menor,Decisión de parte,Representante,VT texto / CC alcance

@@ -1,0 +1,33 @@
+AH,Elemento,Tipo,Impacto,Corrección propuesta,Responsable,Estado
+AH-001,R1-72,alcance,alto,"Limitar la parte A al texto del CNA 170 (procesos de violencia familiar) y de CNA 177 / CPC 677. Para alimentos con indicios de violencia, remitir a R4.5 y R1-31 en nivel B o C",equipo legal,abierto
+AH-002,R1-72 frente a R1-31 y R1-60,contradicción entre módulos,alto,"Alinear R1-72 con el ajuste H140 de R1-31: una sola regla sobre conciliación con indicios de violencia, con referencia en R1-60",equipo legal,abierto
+AH-003,R1-01,contradicción entre módulos,alto,"Cerrar CO-1. Mientras tanto, bajar a B o C la parte «sin prueba del vínculo» (LOPJ 57 exige prueba indubitable)",equipo legal,abierto
+AH-005,R2-05,interpretación,alto,"En A solo el contenido de la liquidación y los intereses (CPC 568). El inicio del devengo pasa a C, con remisión a TI-5",equipo legal,abierto
+AH-007,"R1-23, R1-24",correspondencia fuente-decisión,alto,"Resolver la articulación CNA 167-A f) / CPC 675. Mientras tanto, B o sin afirmar cuál prevalece",equipo legal,abierto
+AH-009,"R2-02, 04, 05, 06, 07, 08, 09, 12, 15, 19, 30; R3-10",correspondencia fuente-decisión,alto,"Obtener el anexo oficial de la Directiva 022-2022-CE-PJ y crear filas por numeral. Hasta entonces, lo que solo viene de la directiva baja a B o C",equipo de construcción,abierto
+AH-011,R3-02,contradicción entre módulos,alto,"Limitar la parte A al texto de la Ley 28970 y excluir expresamente las actas de DEMUNA y la cautelar por violencia (TI-2, TI-7)",equipo legal,abierto
+AH-023,B-085,error de transcripción,alto,Reclasificar B-085 (marcada VT con «texto no leído») como PEND o VE hasta leer el anexo de la R.A. 000356-2022-CE-PJ,equipo de construcción,abierto
+AH-004,R1-69 y R1-01 (pretensión accesoria),correspondencia fuente-decisión,medio,"Citar CPC 85 b) y 483. En A solo la exclusión del JPL; el resto a B o C hasta resolver CO-2, A-056 y B-025",equipo legal,abierto
+AH-006,"R2-01, 05, 08, 09",correspondencia fuente-decisión,medio,"Crear fila VT para los extremos no controvertidos del CPC 568 y dejar en B-037 solo la reserva B08, o reclasificar",equipo de construcción,abierto
+AH-008,"R1-12, R1-14, R1-18",correspondencia fuente-decisión,medio,"Dividir B-007 y B-033 por literal o párrafo, o documentar la excepción con aprobación legal",equipo de construcción,abierto
+AH-012,R3-07,referencia incompleta,medio,"Agregar la vía del art. 4.6, con la CC de D-016",equipo legal,abierto
+AH-013,R3-15,interpretación,medio,Precisar plazos por fuente y el plazo total de exclusión (5 + 5 días hábiles),equipo legal,abierto
+AH-014,"R3-27, R3-28",alcance,medio,Agregar la condición temporal: investigaciones formalizadas después de la vigencia del D. Leg. 1735,equipo legal,abierto
+AH-015,R5-18,correspondencia fuente-decisión,medio,"Verificar la vigencia del Convenio para el Perú y pasar I-034 a VT, o bajar a B la parte sobre apostilla",equipo de construcción,abierto
+AH-016,R4-06,vigencia,medio,En A solo «la ley vigente no fija un número de meses»; la mención de proyectos con fecha de verificación,equipo de construcción,abierto
+AH-017,R1-59,contradicción entre módulos,medio,"Agregar alerta sobre la transacción con remisión a TI-6, o sacarla de la enumeración A",equipo legal,abierto
+AH-018,R6-17,alcance,medio,"Precisar que la extinción mira al futuro; lo devengado, a revisión (B o C)",equipo legal,abierto
+AH-024,D-021,error de transcripción,medio,Reclasificar como VE o PEND hasta leer la Directiva 018-2022-CE-PJ y las R.A. 226-2019 y 091-2022,equipo de construcción,abierto
+AH-025,F-043,error de transcripción,medio,"Registrar el texto vigente de la Ley 30364 arts. 10 b) y 15-A; mientras tanto, VT con reserva",equipo de construcción,abierto
+AH-026,"F-038 (y R4-16, R4-21)",vigencia,medio,Actualizar F-038 al D. Leg. 1703 y verificar el nombre del servicio vigente,equipo de construcción,abierto
+AH-027,B-024,error de transcripción,medio,"Transcribir completo el lit. a) de familia de la LOPJ 57, con sus modificaciones (Leyes 27155 y 28439)",equipo de construcción,abierto
+AH-028,F-144 a F-160,referencia incompleta,medio,"Completar texto, modificación, vigencia y observaciones en la matriz; valorar un bloque propio de R7",equipo de construcción,abierto
+AH-032,Sección 5 de la matriz (D95),referencia incompleta,medio,"Publicar la lista nominal de las 41 filas VT con reserva y revisar C-007, F-038 y F-043 con ese criterio",equipo de construcción,abierto
+AH-010,R3-30,correspondencia fuente-decisión,bajo,Quitar la cita a la Directiva 018 o crear su fila; la decisión puede quedar en A con Ley 28970 art. 4.3 y reglamento art. 5.1,equipo de construcción,abierto
+AH-019,R4-14,alcance,bajo,Agregar identificación del tercero y supuestos de reserva (Ley 30364 art. 15; reglamento art. 9.1),equipo legal,abierto
+AH-020,R3-37,referencia incompleta,bajo,Agregar el art. 63.2 de la R.M. 062-2026-JUS a E-025,equipo de construcción,abierto
+AH-021,"R2-23, R1-13",alcance,bajo,Recoger el supuesto «para otros casos»,equipo de construcción,abierto
+AH-022,R3-43,alcance,bajo,"Incluir los elementos del tipo («a la que ha embarazado», «situación crítica») antes de orientar a R-PEN-03",equipo legal,abierto
+AH-029,"E-027, B-088, D-024",referencia incompleta,bajo,Completar el texto de las tres filas,equipo de construcción,abierto
+AH-030,F-042,referencia incompleta,bajo,"Citar Ley 30364 art. 10 a), tercer párrafo (Ley 32298), con los nombres del texto oficial",equipo de construcción,abierto
+AH-031,F-103,error de transcripción,bajo,"Corregir la versión: Ley 26872 art. 9, texto de la Ley 29876",equipo de construcción,abierto

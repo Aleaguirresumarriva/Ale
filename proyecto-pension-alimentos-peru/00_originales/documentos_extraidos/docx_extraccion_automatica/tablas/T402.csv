@@ -1,0 +1,10 @@
+Hallazgo,Fundamento,Módulos y rutas,Ajuste propuesto
+H37. La DEMUNA concilia alimentos sin reconocimiento previo del hijo ni del embarazo,C-031,"M10, M02.8; R-AUT-03",R-AUT-03 deja de exigir filiación determinada; se añade como sexta vía a la tabla 8.3
+H38. En la DEMUNA el obligado que vive en el extranjero puede actuar por representante; en los centros no procede sin apoderado con poder expreso,"C-033, C-004","M09, M10; R-AUT-02, R-AUT-03",Regla diferenciada en D05 por mecanismo
+"H39. Ante indicios de delito, la DEMUNA concluye la audiencia, pero puede conciliar alimentos si es lo más favorable al niño; los centros no concilian en violencia familiar","C-034, C-027","M10, M15.3; R-VIO-01",La restricción R-VIO-01 → conciliación se diferencia por mecanismo
+H40. El adolescente de 14 años o más puede conciliar en la DEMUNA,C-033,"M03.3, M10",Variable de perfil en D01
+"H41. El REDAM también se activa con la asignación anticipada impaga, con las actas en ejecución y con devengados del proceso impagos por 3 meses","D-001, D-013","M20.1; R-EJE-05, R-CAU-01",Nuevas relaciones R-CAU-01 → R-EJE-05 y R-EJE-02 → R-EJE-05
+"H42. Si el juez no ordena la inscripción en plazo, la parte puede pedirla directamente al REDAM (Ley 31932), aunque el reglamento dice «solo por mandato judicial»","D-004, D-016",M20.2; R-EJE-05,Variante de la ruta marcada CC; D16 con alerta de plazo
+"H43. En la omisión de asistencia familiar, el juez penal informa al REDAM para la inscripción",D-004,"M20, M21; R-PEN-02 → R-EJE-05",Nueva relación por mandato legal
+H44. El pago se prueba con depósitos en la cuenta o con acta; el pago directo es difícil de acreditar,"D-015, D-022",M25.1; R-FIN-01,Alertas para el obligado en D13 y D22
+H45. La imputación de pagos solo tiene un régimen general (CC arts. 1256 a 1259),D-023,M18.5,B13 sigue abierta; no se aplica el régimen general como regla del agente

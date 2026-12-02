@@ -1,0 +1,4 @@
+ID,Hallazgo,Ajuste propuesto a v0.2
+H57,La conmutación reduce la pena; no libera de inmediato. La excarcelación llega en la nueva fecha de vencimiento,Corregir la expectativa en la vía de conmutación: el agente no debe presentarla como salida inmediata
+H58,"El reglamento prohíbe la conciliación que impida investigar y sancionar la violencia. La ley prohíbe conciliar dentro del proceso por violencia, y el reglamento de conciliación excluye la violencia familiar como materia. Ninguno dice expresamente si la víctima puede conciliar alimentos con el agresor en un centro","Dejar el control de triaje de H53 como bloqueo por defecto, con validación humana del alcance (CC)"
+H59,Condicionar los alimentos para someter a la víctima es violencia económica,"Si el relato combina incumplimiento y control o amenaza, el agente debe ofrecer R-VIO-01, además de las rutas de alimentos"

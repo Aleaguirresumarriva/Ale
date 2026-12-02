@@ -1,0 +1,5 @@
+Nivel,Qué hace el agente
+A. Responde como regla,"Plazos y efectos de la apelación (R1-52 a R1-56); que contra la decisión del juez de familia en apelación no cabe casación (R1-57); devolución si se revoca (R1-58); que el derecho no se renuncia (R1-59); orden de obligados y prorrateo (R1-63, R1-64); órgano si hay acumulación (R1-69)"
+C. Orienta con alerta,Qué puede transigirse (R1-61); abandono (R1-62); alimentista que cumple 18 durante el proceso (R1-68); juez de paz no letrado (PJ-16)
+D. No responde sobre el punto y deriva,"Obligado preso o sin ingresos formales (R1-71), mientras M26.5 siga PEND"
+Salidas,"R2 cuando hay sentencia o acta y no se paga; R4 cuando hay violencia; R5 cuando el obligado está en el extranjero; R6 para aumento, reducción o exoneración posteriores"

@@ -1,0 +1,22 @@
+Relación,Tipo,Estado en la v0.2,Estado en la v0.2.1,Cambios (CV)
+"R-FIL-01, 02, 04 → R-JUD-01, R-AUT-01 a 03",Presupuesto,NC,"VT y CC: la filiación no siempre es presupuesto; seis vías a una pensión (Fase 1, 4.2)",CV-065
+R-FIL-03 → R-JUD-01,Alternativa,VT,"VT, con nodos nuevos de la Ley 28457 (H23)",CV-023
+R-FIL-05 → R-FIL-01 a 04,Presupuesto,NC,"VT en la regla de remover la filiación previa; plazos sin calcular (Fase 1, 4.3)",CV-065
+"R-FIL-07 → R-FIL-03, R-JUD-01",Alternativa,NC,Existencia VT (H16); vía y juez en CC (FI-1),CV-016
+"R-AUT-02, 03 → R-JUD-01",Alternativa o requisito,NC (B03),"VT: la conciliación es facultativa; demandar nunca exige conciliar antes (H30, H141)","CV-030, CV-161"
+R-AUT-02 (parcial) → R-JUD-01,Complemento,NC,Sin cambio registrado,—
+"R-JUD-01, R-FIL-03 → R-CAU-01",Incidente,VT,"VT: de oficio para hijos menores con vínculo indubitable; CC con filiación en curso (H8, H68)","CV-008, CV-088"
+R-JUD-01 → R-IMP-01,Incidente,VT,VT; R-IMP-01 desdoblada en apelación oral y escrita (H4),CV-004
+R-IMP-01 → R-EJE-01,Paralela,VT,VT: la sentencia se ejecuta aunque haya apelación (CPC 566),—
+R-JUD-01 → R-EJE-03,Secuencia,VT,"VT; procedimiento de liquidación detallado (H82, H83)","CV-102, CV-103"
+R-EJE-03 → R-PEN-01,Presupuesto,VT,"VT; CC en el consentimiento y en mayores de edad (H94, B17)",CV-114
+R-PEN-01 → R-PEN-02,Presupuesto,VT,VT; proceso inmediato también en la denuncia directa si concurren sus supuestos (H46a),CV-082
+R-EJE-02 → R-PEN-01,Presupuesto discutido,CC,"CC crítico (H52, TI-1, P-002)",—
+"R-EJE-01, 02 → R-EJE-05",Presupuesto,NC,"VT: títulos habilitantes y trámite (H90, H91); CC para el acta de DEMUNA (TI-2)","CV-110, CV-111"
+R-PEN-02 → R-EJE-03,Retroalimentación,CC,"CC crítico (B13, P-003)",—
+"R-VIO-01 → R-AUT-02, 03",Restricción,NC,"VT dentro del proceso de violencia (TUO 40); CC fuera (H58, P-001)",CV-159
+R-VIO-01 → R-JUD-01,Paralela,NC,"VT: protección y alimentos en paralelo (R4-01, H116)",CV-136
+Título previo → R-MOD-01 a 05,Presupuesto,NC,"VT (CC 482, CPC 571, F-120 a F-122); mismo juzgado PEND",CV-217 a CV-220
+R-MOD-01 a 06 → R-EJE-01 a 05,Retroalimentación,NC,VT en la exigibilidad hasta la modificación (RU-02); PEND desde cuándo rige el cambio (F-132),"CV-231, CV-252"
+R-FIL-05 (fundada) → R-MOD-06,Condicionada,NC,CC (FI-2),—
+Pago → R-FIN-01 y R-PEN-04,Evento,NC,"VT: cancelación del REDAM por pago (RU-01); el pago no extingue por sí solo la acción penal (Fase 2, 19.1); imputación en CC",CV-253

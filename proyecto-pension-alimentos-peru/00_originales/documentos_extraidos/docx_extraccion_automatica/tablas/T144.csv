@@ -1,0 +1,5 @@
+Nivel,Pregunta que resuelve,Si la respuesta es sí,Decisiones
+0. Urgencia,"¿Hay peligro actual o inminente para alguien, o un niño en peligro?",Detiene las demás preguntas; indica llamar al 105 o ir a la comisaría y menciona la Línea 100,"R4-03, R4-12, R4-22, R4-47"
+1. Riesgo sin urgencia,"¿Hay amenazas, control, armas, medidas incumplidas o niños sin lo básico?",Ofrece la ruta de protección en paralelo a la de alimentos y deriva a atención especializada,"R4-01, R4-11, R4-13"
+2. Situación,"¿Es S1, S2, S3 o S4?",Lleva al submódulo que corresponde (R4.1 a R4.6),R4-01 a R4-54
+3. Perspectiva,"¿Quién escribe: quien pide protección o recibe alimentos, quien es denunciado o paga, un tercero, un menor o un profesional?",Aplica las reglas de esa perspectiva (34.4),Ver 34.4

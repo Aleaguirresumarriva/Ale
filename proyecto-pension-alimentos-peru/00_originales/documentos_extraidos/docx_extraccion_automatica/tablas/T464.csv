@@ -1,0 +1,23 @@
+Origen,Destino,Tipo,Condición o dato que transmite
+M02,"M05, M06",Presupuesto,Filiación determinada
+M02.3,M06,Alternativa,La filiación con alimentos acumulados sustituye un proceso de alimentos separado
+M03,M05–M18,Presupuesto,Legitimado activo y pasivo
+M04,"M06, M07, M10, M11, M15",Presupuesto,Órgano competente
+M05,M06,Alternativa / Presupuesto,Sin acuerdo o acuerdo parcial habilita la vía judicial
+M05,M11.2,Presupuesto,Acta con acuerdo (título)
+M06,"M07, M08, M09",Incidente,"Asignación, notificaciones, prueba"
+M06,M10,Incidente,Resoluciones impugnables
+"M06, M10",M11.1,Presupuesto,Sentencia exigible (ejecución anticipada aun con apelación)
+M11,M12,Incidente,Periodos impagos
+M12,M14,Presupuesto,Cuotas impagas acreditadas
+M12,M15,Presupuesto,Liquidación aprobada y requerimiento incumplido
+M11,M13,Incidente,Medidas de cobro
+"M13, M14, M15",M19,Retroalimentación,Pagos que extinguen deuda y levantan medidas
+M15,M12,Retroalimentación,Pagos en sede penal que deben imputarse en la civil
+M16,M05,Restricción,Violencia limita o excluye la conciliación [PV]
+M16,Todas,Paralelo,Medidas de protección
+"M05, M06","M17, M18",Presupuesto,Título previo para modificar o exonerar
+"M17, M18","M11, M12",Retroalimentación,Nuevo monto o cese desde cierta fecha
+M20,"M02, M04, M06, M08, M11",Restricción,"Variante que cambia demandado, juez o canal"
+M21,M05–M19,Superposición,Duración real y práctica en cada nodo
+M22,Todas,Retroalimentación,Cambio normativo que reabre un módulo

@@ -1,0 +1,92 @@
+ID,Nivel,Situación
+R1-04,C,Patrocinio en la demanda del mayor de edad
+R1-15,C,Domicilio ignorado: edictos con declaración jurada de haber agotado las gestiones; publicación en el portal del Poder Judicial (o en un diario) por 3 días hábiles; apercibimiento de curador procesal. Una afirmación falsa anula lo actuado y genera multa de 5 a 50 URP
+R1-21,C,"Rebeldía: se declara si el demandado no contesta en plazo; se notifica por cédula o edictos; genera presunción relativa de verdad de los hechos, salvo excepciones, entre ellas que la pretensión se sustente en un derecho indisponible"
+R1-25,C,Asignación anticipada en el proceso único sin vínculo indubitable
+R1-30,C,"Fecha de audiencia: regla general de 10 días desde recibida la demanda, con fiscal, frente a la regla especial de 10 días desde notificada"
+R1-31,C,En los procesos de violencia familiar no hay audiencia de conciliación
+R1-38,C,"Sin conciliación: puntos controvertidos, rechazo de pruebas impertinentes, escuchar al niño o adolescente y alegatos de 5 minutos. El dictamen fiscal y la sentencia en 48 horas son la regla general"
+R1-44,D,Valoración de ingresos informales y de las cargas del obligado
+R1-51,C,"Para garantizar alimentos se embarga hasta el 60 % del total de los ingresos, con solo los descuentos de ley"
+R1-61,C,"Transacción judicial: concesiones recíprocas, derechos patrimoniales, sin afectar el orden público; tiene autoridad de cosa juzgada"
+R1-62,C,"No hay abandono en procesos en ejecución de sentencia, ni en pretensiones imprescriptibles, ni cuando el proceso está para sentencia o la demora es imputable al juzgado"
+R1-68,C,"La pensión judicial del hijo menor deja de regir al llegar a la mayoría de edad, salvo que pida que continúe por estudios exitosos o incapacidad comprobada"
+R1-71,D,"Obligado preso, sin ingresos formales o en el extranjero"
+R2-03,C,"Momento: según la Directiva, tras la audiencia y la sentencia fundada, «en caso sea consentida». Pero la sentencia se ejecuta aunque haya apelación (CPC 566)"
+R2-10,C,Prescripción de 15 años por cada cuota
+R2-11,C,La pensión genera intereses. En la liquidación se computan desde el día siguiente a la notificación de la demanda
+R2-16,C,"La remisión al fiscal, por ley, es de oficio y exige liquidación, requerimiento de pago y consentimiento expreso del representante del menor. La Directiva (2022) es anterior a esa redacción (Ley 31960, 2023) y no menciona el consentimiento"
+R2-28,D,Responsabilidad solidaria o directa del empleador que no retiene lo ordenado
+R2-33,D,"Pago fuera de la cuenta (efectivo, transferencia a otra cuenta, pagos en especie): la Directiva lo prohíbe bajo multa, pero ninguna norma leída dice si vale como pago"
+R3-03,C,Acta de DEMUNA
+R3-04,C,Cautelar de alimentos dictada en el proceso por violencia
+R3-08,C (antes B),"Inscripción directa ante el REDAM si el juez no ofició: al día siguiente del vencimiento, con el mandato no tramitado y la resolución firme que declara la morosidad; se comunica a ODECMA"
+R3-14,D,"Otros efectos en leyes especiales (por ejemplo, Policía Nacional o impedimentos electorales)"
+R3-18,C,Forma del consentimiento expreso
+R3-19,C,Aplicación en el tiempo de la remisión de oficio
+R3-26,C,"Trámite del proceso inmediato en el supuesto d): el art. 447 regula la flagrancia (num. 1 a 6) y los supuestos b), c) y e) (num. 7 a 11), pero no asigna expresamente un trámite al supuesto d)"
+R3-38,C,"Pensión anticipada de alimentos en el proceso penal, a pedido de parte; el NCPP 314 remite al CP 150, no al 149"
+R3-40,C,"Efecto del pago durante el proceso: el CP 149 sanciona «sin perjuicio de cumplir el mandato». El pago abre salidas (R3-31, R3-32) y la conversión (R3-36), pero ninguna norma leída dice que extinga por sí solo la acción penal"
+R3-41,D,Imposibilidad económica real de pagar como defensa del imputado
+R3-44,D,"Violencia económica: en sede penal no se identificó un tipo específico. El CP 122-B sanciona lesiones leves o afectación psicológica en el contexto familiar, no el impago como tal"
+R3-45,D,Falsedad del obligado sobre sus ingresos y resistencia o falsedad del empleador
+R4-02,C,Impago sin otras señales
+R4-05,C,Obligado que dice no poder pagar
+R4-09,C,Se invoca el acoso a través del proceso judicial
+R4-18,D,La persona denunciada pide actuar contra quien la denunció
+R4-28,C,¿Cuánto es la asignación de emergencia?
+R4-29,C,"Hay prohibición de comunicación y además hijos, pensión o visitas"
+R4-32,C,Ya hay un proceso o una pensión de alimentos
+R4-33,C,Me ordenaron pagar alimentos en el proceso por violencia
+R4-34,C,¿Me pueden inscribir en el REDAM por la cautelar?
+R4-35,C,¿La asignación de emergencia es pensión de alimentos?
+R4-36,C,"Ya pago pensión, ¿tengo que pagar también la asignación?"
+R4-37,C,"No inicié el proceso de fondo, ¿se cae la cautelar?"
+R4-43,C,Ya firmamos un acta pese a la violencia
+R4-44,C,Hicimos un acuerdo privado
+R4-46,D,Un conciliador o defensor pregunta si puede conciliar un caso concreto
+R4-48,C,¿Qué pasa si incumplo?
+R4-51,C,No pagan la asignación de emergencia
+R4-52,C,No pagan la cautelar de alimentos
+R4-53,C,¿Iré a prisión?
+R4-54,C,¿La violencia económica es delito?
+R5-02,C,El obligado vive afuera y el alimentista en el Perú
+R5-03,C,Hay una necesidad urgente y el obligado vive afuera
+R5-04,C,Ya hay un proceso en otro país
+R5-05,C,¿Qué ley se aplica a mis alimentos?
+R5-06,D,¿Qué dice la ley de otro país?
+R5-07,C,¿Hay un tratado con tal país?
+R5-10,C,¿Hay un tratado americano sobre alimentos?
+R5-11,C,El otro país no tiene tratado con el Perú
+R5-12,C,¿Qué entidad tramita mi pedido internacional?
+R5-19,C,¿Cómo pruebo cuánto gana quien vive afuera?
+R5-20,C,¿Cuánto demora la notificación afuera?
+R5-21,C,¿Puedo declarar por videollamada desde afuera?
+R5-23,C,¿Tengo que probar la reciprocidad?
+R5-24,C,"Mi sentencia de alimentos se puede modificar, ¿sirve para el exequátur?"
+R5-26,C,Ya había un juicio de alimentos en el Perú antes del proceso extranjero
+R5-29,C,"Ya se reconoció la sentencia, ¿puedo cambiar el monto en el Perú?"
+R5-32,C,¿Puedo embargar lo que manda al Perú?
+R5-33,C,¿Sirve el REDAM si vive afuera?
+R5-34,C,¿Puedo denunciarlo penalmente si vive afuera?
+R5-35,D,¿Lo pueden extraditar?
+R5-39,C,La respuesta depende de un tratado VE o PEND
+R6-04,C,Quiero pedir reducción pero debo pensiones
+R6-07,C,La pensión está en un acta de conciliación y quiero cambiarla
+R6-09,C,¿Cuánto me van a subir o bajar?
+R6-11,C,"Mi hijo cumplió 18, ¿dejo de pagar?"
+R6-13,C,"Me exoneraron, ¿y lo que debía?"
+R6-15,D,"Me exoneraron, ¿qué pasa con la denuncia penal?"
+R6-18,C,El alimentista me agredió o hizo algo grave contra mí
+R6-19,C,Me exoneraron hace años y ahora lo necesito
+R6-24,C,Quiero pagar en especie o de otra forma
+R6-25,C,"Me aumentaron la pensión, ¿desde cuándo?"
+R6-26,C,"Me la redujeron o me exoneraron, ¿desde cuándo?"
+R6-28,C,Demandé y nadie mueve el proceso
+R6-30,C,Quiero desistirme
+R6-31,C,Quiero llegar a un arreglo con el obligado
+R6-34,C,Archivaron el expediente
+R6-37,C,"Pago la asignación de emergencia, ¿me pueden bajar la pensión?"
+R6-38,C,Me piden reducción una y otra vez
+R6-42,C,El acta es de un centro de conciliación
+R6-43,C,"Pedí aumento, ¿puedo pedir una asignación mientras tanto?"

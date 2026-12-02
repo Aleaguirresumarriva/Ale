@@ -1,0 +1,15 @@
+Relación,Cardinalidad
+"Procedimiento contiene Actividad, Decisión, Evento",1 a N
+Actividad es ejecutada por Actor,N a 1
+Actividad consume y produce Documento,N a N
+Actividad tiene Plazo y Requisito,1 a N
+"Transición une dos nodos (Actividad, Decisión, Evento)",N a 1 (origen) y N a 1 (destino)
+Output produce Estado jurídico,N a 1
+Estado jurídico habilita Ruta,N a N
+Escenario activa Ruta,N a N
+Todo nodo tiene Fundamento,1 a N (mínimo 1)
+"Fundamento cita Artículo, Precedente o Práctica",N a 1
+Artículo pertenece a Norma y tiene versiones,N a 1; 1 a N
+Excepción y Contingencia desvían una Transición,N a 1
+Recurso se interpone contra Documento (resolución),N a 1
+Procedimiento se vincula con Procedimiento,N a N (tabla 6.2)

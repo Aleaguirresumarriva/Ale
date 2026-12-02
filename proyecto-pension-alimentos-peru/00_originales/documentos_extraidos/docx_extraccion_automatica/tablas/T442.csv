@@ -1,0 +1,14 @@
+Etapa,Contenido,Actor principal,Estado,Interacción con la vía civil
+E01 Presupuestos civiles previos,Sentencia firme; liquidación; notificación para la ejecución; impago,Juez civil,VT (art. 566-A),Depende de M17 y M18
+E02 Actuación que habilita la remisión,Requerimiento de pago bajo apercibimiento,Juez civil,VT,Mismo expediente civil
+E03 Consentimiento del representante,El representante procesal del menor consiente expresamente,Representante (decisión de parte),VT,"Si no consiente, la vía penal no se activa por esta ruta"
+E04 Remisión de copias,"Copias certificadas al fiscal provincial penal de turno, de oficio y bajo responsabilidad",Juez civil,VT,—
+E04-b Otras formas de inicio,"¿Denuncia directa de la agraviada, o actas de conciliación como base?","Agraviada, fiscal",NC / CC (bloqueante B06),Por investigar
+E05 Actuación del Ministerio Público,"El fiscal debe solicitar la incoación del proceso inmediato, bajo responsabilidad",Fiscal,VT (NCPP art. 446.1.d),—
+E06 Investigación y vía aplicable,Supuestos en que el proceso inmediato no procede; principio de oportunidad; vía común,"Fiscal, juez de investigación preparatoria",NC,—
+E07 Actuación judicial penal,Audiencia de incoación; juicio inmediato,Juez de investigación preparatoria; juez unipersonal,NC (detalle),—
+E08 Defensas del imputado,"Atipicidad por falta de capacidad económica o de dolo, pago, defectos del requerimiento o de la notificación, prescripción",Defensa,NC; capacidad y dolo como criterio jurisprudencial por verificar,"Los defectos civiles (notificación, liquidación) se trasladan como defensa"
+E09 Terminación anticipada y salidas alternativas,"Principio de oportunidad, acuerdo reparatorio, terminación anticipada, conclusión anticipada","Fiscal, imputado, agraviado, juez",NC,Normalmente condicionadas al pago: imputación por definir
+E10 Sentencia,Condena o absolución; pena; reparación civil; reglas de conducta,Juez penal,NC,¿La reparación civil incluye los devengados o es distinta? (CC)
+E11 Consecuencias y ejecución de la pena,"Pena efectiva o suspendida; revocación por impago; conversión (D. Leg. 1459, vigencia actual NC); conmutación excepcional (D.S. 010-2026-JUS)","Juez de ejecución, INPE, Comisión de Gracias Presidenciales",D.S. 010-2026-JUS: VE; requisitos y plazo: NC,El pago de la deuda civil condiciona beneficios
+E12 Efectos del pago total o parcial,"En cada etapa: antes de la remisión, durante la investigación, antes y después de la sentencia, en ejecución",Todos,NC,"Imputación de pagos: a qué deuda se aplica el pago (devengados civiles, reparación civil, intereses), quién la acredita y en qué expediente"

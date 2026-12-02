@@ -1,0 +1,10 @@
+ID,Criterio,Estado actual
+K1,C1 a C8 aprobados,C1 a C7 aprobados; C8 en revisión
+K2,Ninguna decisión del agente sin nivel,Cumplido (D95)
+K3,Cada fila no VT plena está vinculada a un pendiente o declarada reserva permanente,Pendiente: propuesta en 4.3
+K4,Cada punto crítico tiene validación jurídica o aceptación expresa de seguir en nivel B,Pendiente (AU-04)
+K5,"Cada vacío de cobertura está investigado o declarado fuera del alcance, con el comportamiento del agente definido",Pendiente: decisión en 4.2
+K6,Los pendientes complementarios están listados con dónde buscarlos y no bloquean,Cumplido (C5)
+K7,La fecha de corte está declarada y hay un plan para actualizarla,Corte 01/12/2026; plan en AU-05
+K8,Hay glosario de códigos y guía de lectura,"Glosario en la sección 5; guía en la arquitectura integrada, sección 0"
+K9,La auditoría AU-01 a AU-07 no deja errores críticos abiertos,Pendiente

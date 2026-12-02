@@ -1,0 +1,6 @@
+Código o término,Significado
+AH-###,Hallazgo de auditoría: AH-001 a AH-032 de AU-01 y AU-02 (agente independiente) y AH-033 a AH-044 de AU-03 a AU-07
+A-diseño,"Regla de nivel A que fija el comportamiento del agente (triaje, datos, alertas, fecha de verificación). No es contenido jurídico verificado ni se presenta como tal"
+Nivel provisional,"Nivel rebajado mientras sigue abierta una reserva o un hallazgo. El nivel anterior queda registrado, y recuperarlo exige evidencia documental y una nueva validación trazable (D99)"
+Decisión con dos niveles,"Decisión con extremos de distinto nivel (por ejemplo, «A, C»). El nivel menor gobierna el extremo señalado"
+"X.1 (por ejemplo, R4-06.1)","Decisión derivada de dividir otra, conservando el ID original"

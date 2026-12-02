@@ -1,0 +1,25 @@
+#,Tipo,Corrección,Justificación,Dónde queda en v0.2
+C01,Conceptual,La filiación determinada deja de ser presupuesto general,La Ley 28457 (mod. Ley 30628) permite pedir filiación y alimentos en un mismo proceso ante el juzgado de paz letrado [VT]; existen alimentos del concebido y una posible pretensión alimentaria sin filiación (CC art. 415) [NC],"3.1, M02, rutas R-FIL"
+C02,Conceptual,Se distinguen ocho figuras filiatorias,"Cada una tiene presupuestos, órgano y efectos distintos",M02.1–M02.8
+C03,Normativa,"Se verificó la Ley 30628: competencia del juzgado de paz letrado, allanamiento (art. 2-A) y acumulación",Texto consolidado [VT]; formulario de demanda acumulada aprobado por R.A. 257-2018-CE-PJ [VE],M02.4–M02.5
+C04,Estructural,La conciliación se divide en cinco procedimientos,"Naturaleza, autoridad y efectos distintos; no se presume equivalencia",M08–M12
+C05,Conceptual,Se elimina la hipótesis general «conciliación facultativa»,Debe determinarse por mecanismo y por supuesto; pasa a pregunta bloqueante,B03
+C06,Conceptual,Se retira el mérito ejecutivo presumido del acta de DEMUNA,Ninguna fuente oficial fue consultada; queda como pregunta del módulo de títulos,"M05, B04"
+C07,Estructural,La conciliación judicial es un mecanismo propio,En v0.1 solo aparecía como forma de conclusión; produce un título distinto,"M11, T03"
+C08,Estructural,Se crea el módulo transversal de títulos,Pedido del encargo; evita atribuir efectos genéricos,M05
+C09,Normativa,Asignación anticipada: se corrige la base,"La Ley 31464 la incluye en el auto admisorio (CNA art. 167-A lit. f, remitiendo al CPC art. 675) [VT]; el CNA art. 165 regula la inadmisibilidad",M14
+C10,Normativa,"Se incorporan los arts. 167-A, 170-A, 173-A y 178-A del CNA",La Ley 31464 los incorporó y la v0.1 los omitió [VT],M13
+C11,Normativa,Se corrige el rol del fiscal en el proceso de alimentos,CNA art. 168: no se notifica al fiscal salvo que él haya interpuesto la demanda [VT],"M04, M13"
+C12,Normativa,Notificación digital: se retira la mención a WhatsApp,"El texto habla de correo electrónico y aplicativos de mensajería instantánea, sin nombrar ninguno [VT]",M06
+C13,Normativa,Ley 32006: vigencia diferida y aplicación a procesos en trámite,Entró en vigor a los 30 días hábiles; los procesos en trámite se adecúan en el estado en que se encuentren [VT],"M07, sección 7"
+C14,Conceptual,Se incorpora la Ley 32266,"Añade el numeral 9 del art. 561 CPC: abuelos, tíos o hermanos mayores que cuidan al menor pueden representarlo en ausencia del progenitor con tenencia [VE]",M03
+C15,Estructural,La vía penal es un procedimiento autónomo,"Tiene actores, fases, defensas y consecuencias propias",M21 (12 etapas)
+C16,Conceptual,La remisión al fiscal deja de presentarse como consecuencia directa del impago,"El art. 566-A CPC exige sentencia firme, liquidación, requerimiento y consentimiento expreso del representante procesal del menor [VT]",M21.1–M21.3
+C17,Conceptual,Proceso inmediato: de hipótesis a regla verificada,"NCPP art. 446.1.d: el fiscal debe solicitarlo, bajo responsabilidad, cuando recibe las copias [VT]",M21.5
+C18,Estructural,Protección por violencia (Ley 30364) separada de los delitos conexos,Una es tutela de familia y la otra persecución penal,M15 y M22
+C19,Conceptual,Matriz única de competencia,Las reglas dispersas generaban inconsistencias,3.5
+C20,Integridad,Se elimina la duplicación entre cautelares y coerción,"Medidas antes del título (M14) y después del título (M19), con catálogo común de medidas","M14, M19"
+C21,Método,Ficha de evidencia obligatoria en la capa operativa,Pedido del encargo; impide extrapolar,"3.6, M27"
+C22,Método,Inventario normativo con estados de verificación,Evita presentar resultados de búsqueda como verificación,Sección 7
+C23,Método,"Nuevas entidades de datos (Caso, Expediente, Título, Cuota, Pago, Imputación, Estado de exigibilidad, Revisión humana, entre otras)",Las entidades de v0.1 no representaban varios expedientes ni el ciclo de la deuda,Sección 6
+C24,Integridad,Toda ruta lista todos sus resultados y toda relación su fundamento y estado,"En v0.1 R00 no tenía destino, R01/R04/R29 tenían resultados sin precisar y varias relaciones se presentaban como automáticas",Secciones 5 y 8

@@ -1,0 +1,13 @@
+AH,Elemento,Tipo,Impacto,Corrección,Responsable,Estado
+AH-033,R3-15,correspondencia fuente-decisión,alto,Baja de A a B por apoyarse en D-016 (reserva),construcción,Cerrado (provisional)
+AH-034,R1-03 / P-038,contradicción entre módulos,medio,Baja de A a C,construcción,Cerrado (provisional)
+AH-035,B-087 / R2-24,correspondencia fuente-decisión,medio,B-087 pasa a VE; R2-24 baja de A a B. Criterio de compilaciones oficiales a decidir (D101),construcción / usuaria,Abierto
+AH-036,"R5-13, R5-37, R5-40, R6-44, R6-45",alcance,bajo,Etiqueta A-diseño,construcción,Cerrado
+AH-037,CO-4,referencia incompleta,bajo,"Se divide en CO-4A (A) y CO-4B (D), según Fase 1, 8.1",construcción,Cerrado
+AH-038,P-063,referencia incompleta,medio,Bloqueante provisional; clase a decidir (D101),usuaria,Abierto
+AH-039,P-034,alcance,bajo,Acotar el rango de decisiones afectadas,equipo legal,Abierto
+AH-040,"R2-31, R3-42",contradicción entre módulos,bajo,Se marca el nivel B en la referencia,construcción,Cerrado
+AH-041,15 filas no VT plenas,referencia incompleta,medio,Se crean P-074 y P-075,construcción,Cerrado
+AH-042,"R4, R5",alcance,medio,Revisar la equivalencia de información para el obligado o denunciado,equipo legal,Abierto
+AH-043,P-001 a P-063,referencia incompleta,alto,"Ruta de derivación explícita (tabla por dominio, D101)",usuaria / equipo legal,Abierto
+AH-044,Monitor M28.3,vigencia,bajo,Se agregan los proyectos detectados; PL 9138 y 9609 sin verificar,construcción,Cerrado

@@ -1,0 +1,41 @@
+Código,Institución,Tipo en el mapa,Base normativa a verificar,Por qué importa
+I-A,Derecho sustantivo de alimentos,Transversal,Const. arts. 4 y 6; CC arts. 472–487; CNA arts. 92–97,"Define contenido, criterios de cuantía, orden de obligados, límites y extinción"
+I-B,Filiación y reconocimiento de paternidad,Presupuesto / Ruta independiente,CC arts. 361–417; Ley 28457 (mod. Ley 30628); normas RENIEC,Sin filiación determinada no hay obligado demandable por la vía ordinaria
+I-C,"Patria potestad, representación y legitimación",Transversal,CC arts. 418–423; CNA art. 74; CPC art. 561,"Decide quién demanda, quién cobra y qué puede hacer el adolescente"
+I-D,Conciliación extrajudicial,Alternativa / Presupuesto facultativo,"Ley 26872, D. Leg. 1070, reglamento (D.S. 014-2008-JUS)",Puede producir un título ejecutivo sin juicio; su carácter obligatorio o facultativo en alimentos es [PV]
+I-E,Competencia judicial,Transversal / Presupuesto,"CNA art. 96; CPC arts. 24, 547; LOPJ; Ley 29824",Un error lleva a improcedencia o nulidad
+I-F,Proceso judicial de alimentos,Ruta independiente (núcleo),"CNA arts. 160–182 (proceso único, art. 164-A); CPC arts. 546–572 (sumarísimo)",Produce la sentencia; hay que delimitar qué vía aplica a menores y a mayores
+I-G,Tutela jurisdiccional urgente,Complementario,CPC (tutela anticipada); Ley 30364,Protección antes de la sentencia
+I-H,Asignación anticipada de alimentos,Incidente cautelar,CPC art. 675; CNA art. 165,Pensión provisional desde el inicio del proceso
+I-I,Medidas cautelares,Incidente / Complementario,CPC arts. 608 y ss.; art. 563 (impedimento de salida),Aseguran el cumplimiento futuro
+I-J,Notificaciones y emplazamiento,Transversal procesal,CPC arts. 155–169; CNA (mod. Ley 31464: medios digitales),El emplazamiento válido condiciona todo lo posterior
+I-K,Actividad probatoria,Incidente del proceso,"CPC arts. 188 y ss.; arts. 564–565 (informe de empleador, declaración jurada); Ley 32006","Determina la capacidad económica y, por tanto, el monto"
+I-L,Audiencias y oralidad,Fase del proceso,CNA art. 170 (audiencia única); normas de audiencias virtuales del PJ,"Concentra conciliación, saneamiento, pruebas y sentencia"
+I-M,Sentencias y resoluciones,Hito del proceso,"CNA art. 178; CPC arts. 566, 568","Fija monto, forma, inicio del devengo y liquidación"
+I-N,Impugnaciones y recursos,Incidente / Ruta derivada,CPC arts. 355 y ss.; art. 566 (apelación sin efecto suspensivo); casación (procedencia [CC]),Cambia exigibilidad y firmeza
+I-O,Ejecución de actas de conciliación,Ruta condicionada,CPC art. 688 (títulos ejecutivos) y proceso único de ejecución; Ley 26872 art. 18,Requiere un acta con acuerdo; vía distinta a la ejecución de sentencia
+I-P,Ejecución de resoluciones judiciales,Ruta condicionada,"CPC arts. 566, 566-A, 567, 568, 690-A y ss.",Convierte la sentencia en pago
+I-Q,Liquidación de pensiones devengadas,Incidente de ejecución,CPC arts. 567–568,Cuantifica la deuda; habilita REDAM y vía penal
+I-R,"Embargos, retenciones y coerción",Incidente de ejecución / cautelar,CPC art. 648 inc. 6 (hasta 60 % de ingresos); normas de CTS; art. 563,Mecanismos de cobro forzoso
+I-S,REDAM,Procedimiento condicionado (registral),Ley 28970; D.S. 002-2007-JUS,Sanción reputacional y restricciones; requiere cuotas impagas
+I-T,Omisión a la asistencia familiar,Ruta penal condicionada,CP art. 149; CPC art. 566-A; NCPP art. 446 (Ley 31960),Consecuencia penal; requiere requerimiento judicial previo
+I-U,Procesos penales relacionados,Condicionado / Paralelo,Ley 30364 (violencia económica); CP art. 150; falsedad documental,Rutas penales distintas de la omisión
+I-V,Modificación de la obligación,Ruta independiente posterior,"CC arts. 482, 484; CPC art. 571",Cambios por variación de necesidades o capacidad
+I-W,"Aumento, reducción, prorrateo, exoneración, extinción",Rutas independientes posteriores,"CC arts. 477, 482, 483, 486; CNA art. 95; CPC art. 565-A",Cada una tiene presupuestos y legitimado distintos
+I-X,Cumplimiento y satisfacción,Evento terminal,CC (pago); depósitos judiciales,Distingue exigibilidad de cobro efectivo
+I-Y1,Alimentos del concebido y de la gestante,Ruta anticipada,CNA art. 92; CC arts. 1 y 414,Primera etapa temporal posible
+I-Y2,Obligados subsidiarios,Ruta alternativa,CNA art. 93; CC art. 478,Si el progenitor no puede o no existe
+I-Y3,Filiación con alimentos acumulados,Ruta independiente,Ley 28457 (mod. Ley 30628),Une dos pretensiones en un proceso especial
+I-Y4,Violencia (Ley 30364),Ruta paralela,Ley 30364 y reglamento,Medidas de protección con asignación económica; protocolo de seguridad para el agente
+I-Y5,"Gratuidad, defensa pública y patrocinio",Transversal operativo,CNA art. 164 (sin abogado obligatorio); CPC art. 562; Defensa Pública MINJUSDH,Acceso real al proceso
+I-Y6,Ministerio Público en familia,Transversal,Ley Orgánica del MP; CNA,Intervención como parte o dictaminador [PV]
+I-Y7,"Acumulación con divorcio, tenencia, visitas",Ruta alternativa,CPC art. 483; CNA proceso único,Cambia juez competente y vía
+I-Y8,Elemento internacional,Ruta condicionada,Convenios aplicables [PV]; CPC (exhortos),Domicilio del obligado fuera del país
+I-Y9,Prescripción,Transversal,CC art. 2001 inc. 4; suspensión durante minoría [PV],Decide si los devengados siguen siendo cobrables
+I-Y10,"Conclusión anticipada (conciliación judicial, transacción, allanamiento, desistimiento, abandono)",Incidente,CPC arts. 321–354,Formas de terminar sin sentencia
+I-Y11,Acceso judicial a información económica,Incidente probatorio,Ley 32006; CPC art. 564,Prueba de ingresos sin depender del demandante
+I-Y12,Alimentista mayor de edad,Ruta posterior,"CC arts. 424, 473, 483",Continuidad o extinción al cumplir 18 años
+I-Y13,"Rebeldía, curador procesal, no habido",Incidente,"CPC arts. 61, 165, 458 y ss.",Avance del proceso sin demandado presente
+I-Y14,Justicia de paz no letrada,Alternativa territorial,Ley 29824,Única vía judicial cercana en zonas rurales
+I-Y15,Conversión y conmutación de penas,Condicionado penal,D. Leg. 1459; D.S. 010-2026-JUS,Incentivo de pago para el condenado
+I-Y16,Muerte del obligado y prestaciones sustitutas,Contingencia,CC art. 486; pensiones de orfandad (SNP/SPP),Extinción y fuentes alternativas de ingreso

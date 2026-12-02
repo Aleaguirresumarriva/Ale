@@ -1,0 +1,10 @@
+K,Criterio,Estado,Evidencia o lo que falta
+K1,C1 a C8 aprobados,Cumplido,C1 a C7 por D88 a D94; C8 por D96
+K2,Ninguna decisión del agente sin nivel,Cumplido,318 decisiones con nivel; CO-4 corregida (CV-299); R4-06.1 en C
+K3,Cada fila no VT plena vinculada a un pendiente o en reserva permanente,Cumplido,"41 filas en reserva publicadas (Matriz §7.3); VE, NC y PL en P-055; PEND, CC y EXT en sus pendientes o en P-074 y P-075"
+K4,Cada punto crítico con validación jurídica o aceptación expresa de seguir en B,Pendiente,P-001 a P-006 están en B o menos (11.3); falta la validación o la aceptación expresa
+K5,"Cada vacío investigado o fuera de alcance, con comportamiento definido",Cumplido,"R7 investigado (D98); queja, reposición, nulidad y amparo en nivel D con derivación (CV-274)"
+K6,"Pendientes complementarios listados, con dónde buscarlos, y no bloqueantes",Cumplido con una condición,33 complementarios con fuente o derivación; falta fijar la clase de P-063 (D101)
+K7,Fecha de corte declarada y plan de actualización,Cumplido,Corte 01/12/2026; monitor M28.3 actualizado (11.4); cotejo integral en SPIJ antes de producción
+K8,Glosario de códigos y guía de lectura,Cumplido,"Glosario de la sección 5, ampliado con AH, A-diseño y nivel provisional (CV-304)"
+K9,La auditoría no deja errores críticos abiertos,Pendiente,"No hay decisiones A sobre fuentes no verificadas. Siguen abiertos para el equipo legal seis hallazgos de impacto alto, con medida provisional (AH-001, 002, 003, 005, 007 y 011), y AH-043 (rutas de derivación de P-001 a P-063), que D96 exige para el cierre"

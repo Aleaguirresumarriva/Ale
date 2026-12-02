@@ -1,0 +1,9 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R4-31,Hay violencia y no hay proceso de alimentos,Quien recibe alimentos,Puede pedir alimentos como cautelar en la audiencia de medidas (o el juzgado puede dictarlos de oficio) y conviene iniciar el proceso de fondo; tiene derecho a defensa pública,B,"F-087, F-088"
+R4-32,Ya hay un proceso o una pensión de alimentos,Ambas,Recomienda informar a cada juzgado del otro proceso; no calcula montos ni compensa pagos,C,H134
+R4-33,Me ordenaron pagar alimentos en el proceso por violencia,Quien paga,Debe pagar en la forma ordenada y guardar constancias; puede apelar en 3 días sin que se suspenda el pago y pedir la variación; se le sugiere abogado o defensa pública,C,"F-065, F-088, F-092"
+R4-34,¿Me pueden inscribir en el REDAM por la cautelar?,Ambas,"Explica que el reglamento del REDAM considera las pensiones devengadas con mandato cautelar, pero que su aplicación a este caso no está resuelta",C,"F-098, F-099"
+R4-35,¿La asignación de emergencia es pensión de alimentos?,Ambas,No: es una medida de protección; no hay regla sobre si se descuenta de la pensión ni sobre el REDAM,C,"F-066, H136"
+R4-36,"Ya pago pensión, ¿tengo que pagar también la asignación?",Quien paga,Debe cumplir ambos mandatos mientras el juzgado no los varíe; puede pedir aclaración o variación,C,F-075
+R4-37,"No inicié el proceso de fondo, ¿se cae la cautelar?",Quien recibe alimentos,No hay una respuesta cerrada; recomienda iniciar el proceso de fondo cuanto antes,C,H131
+R4-38,Tengo medidas de protección y además tenencia o visitas cautelares,Ambas,"Ambos mandatos se cumplen; si chocan, decide el juzgado; nunca sugiere coordinar directamente si hay prohibición de comunicación",B,R4-29

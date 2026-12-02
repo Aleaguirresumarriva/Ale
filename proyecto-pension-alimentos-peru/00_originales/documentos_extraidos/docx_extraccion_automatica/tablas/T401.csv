@@ -1,0 +1,9 @@
+Título,Q8 ¿Habilita el REDAM?,Fundamento,Estado
+T04 Sentencia,"Sí, consentida o ejecutoriada, con 3 cuotas impagas","D-001, D-013",V
+T05 Filiación con alimentos,"Sí, como sentencia",D-001,V
+T06 Asignación anticipada,Sí: 3 pensiones devengadas «en un proceso cautelar»,"D-013, D-014",V
+T01 Acta de centro,Sí: acuerdo con calidad de cosa juzgada o acta en proceso de ejecución con 3 pensiones devengadas,"D-001, D-013",V
+T03 Acta judicial,Sí: cosa juzgada (CPC art. 328),"D-001, C-026",V
+T02 Acta de DEMUNA,"Probablemente sí, como acuerdo conciliatorio extrajudicial en ejecución, pero ningún texto la nombra","D-013, C-018",CC
+T11 Sentencia modificatoria,"Sí, como sentencia",D-001,V
+T12 Sentencia o proceso penal,El juez penal informa al registro los datos del procesado,D-004,V

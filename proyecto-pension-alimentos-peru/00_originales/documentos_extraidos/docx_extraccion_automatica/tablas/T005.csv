@@ -1,0 +1,7 @@
+De,Qué aporta a R1,Restricción que se hereda
+"M04, competencia (fase 1)","Juez competente por vía, edad y territorio; acumulación",CO-1 y CO-2 en alerta; CO-4 y CO-5 en derivación
+"M05, títulos (fase 1)","Si ya existe un título, R1 no es la ruta; la sentencia y la conciliación judicial como títulos",TI-5 y TI-6 en alerta
+"M02, filiación (fase 1)",Vías sin filiación previa y acumulación con la Ley 28457,"FI-1, FI-3 y FI-5 en alerta; FI-6 como regla"
+"Capa operativa (fase 1, sección 7)","Canales, formularios, EJE por corte",OP-1 a OP-6; D26 abierta para Loreto
+"Fase 0, bloques C y F",Conciliación y violencia,H52 (bloqueo de la conciliación con el agresor) como punto crítico
+Salidas hacia R2 a R5,Sentencia o acta → R2; incumplimiento → R3; violencia → R4; obligado en el extranjero → R5,Las rutas no se encadenan automáticamente: cada salida se activa por un hecho que el agente pregunta

@@ -1,0 +1,25 @@
+ID,Decisión,Persp.,Fuente,Nivel
+R7-01,"La escritura pública con una obligación alimentaria es título ejecutivo si la obligación es cierta, expresa, exigible y líquida o liquidable",Ambas,"B-041 (inc. 10), F-144",B: sube a A si AU-01 confirma que el CC de B-041 no afecta al inc. 10
+R7-02,"Ese acuerdo no es sentencia ni acta de conciliación. Las normas leídas no lo incluyen para el REDAM, la remisión fiscal del CPC 566-A ni el tipo del CP 149",Ambas,"D-001, B-022, E-001",A
+R7-03,"Si un acuerdo notarial impide o condiciona la demanda judicial, o cómo lo valora el juez: orientar con alerta y derivar",Ambas,Sin norma leída,C
+R7-04,En la separación convencional notarial o municipal el notario no fija alimentos: deben estar resueltos antes por sentencia firme o acta de conciliación,Ambas,"F-145, F-146",B (VE)
+R7-05,Si los alimentos pueden tramitarse como asunto no contencioso notarial,Ambas,F-147,"D: no responder, derivar"
+R7-06,La privación de libertad no aparece en las normas leídas como causa de extinción o suspensión automática; el juez la valora con CC 481. No anticipar reducción ni exoneración,Ambas,A-027,C
+R7-07,El trabajo penitenciario es remunerado y su remuneración solo es embargable de acuerdo a ley (con CPC 648.6). Los porcentajes de distribución quedan pendientes,Al,"F-148, F-149, B-039",B
+R7-08,El interno puede comunicarse con su abogado y su familia; negarse sin justificación a diligencias judiciales es falta grave. La forma de notificarlo en el proceso civil queda pendiente,Ob,F-150,B
+R7-09,Texto de los obligados subsidiarios: CC 479 (pobreza) y CNA 93 (ausencia o paradero desconocido de los padres),Al,"A-026, A-039",A
+R7-10,Si la reclusión o la minoría de edad del progenitor activan a los obligados subsidiarios,Al,"A-026, A-039",C
+R7-11,"Si la reclusión deriva del CP 149: remitir a las decisiones R4 sobre pago, conversión y conmutación",Ob,"E-001, R4",B
+R7-12,"Con el texto vigente del CC 46, el progenitor menor de edad puede demandar y ser parte en el proceso de alimentos a favor de su hijo y conciliar a su favor, sin edad mínima",Ambas,F-152,A
+R7-13,"«Ser parte» comprende, según el texto, su intervención como demandado; falta contraste jurisprudencial. Para otros actos rige la incapacidad general",Ob,F-152,B (JUR-SEC)
+R7-14,Consecuencias penales del incumplimiento de un adolescente,Ob,"F-153, F-154","D: no responder, derivar"
+R7-15,Inscripción de un obligado adolescente en el REDAM,Ambas,D-001; P-068,"D: no responder, derivar"
+R7-16,El embargo procede cuando la pretensión es apreciable en dinero; a favor del niño rige el CNA con el título cautelar del CPC,Al,"B-086, F-160",A
+R7-17,"La medida se pide ante el juez competente para la demanda, antes o dentro del proceso",Al,F-090,A
+R7-18,"Si se ejecuta fuera de proceso, la demanda se interpone dentro de 10 días bajo caducidad; su articulación con la conciliación en alimentos requiere revisión",Al,F-093,B
+R7-19,Requisitos de la solicitud (CPC 610) y criterios del juez (CPC 611),Al,"F-155, F-091",A
+R7-20,"Contracautela: no se halló exención general para el alimentista. CPC 562 exonera de tasas, no de contracautela; la caución juratoria es admisible",Al,"F-156, B-031",B
+R7-21,"Límites: hasta el 60% de los ingresos, con deducción de los descuentos de ley; las pensiones alimentarias son inembargables",Ambas,B-039,A
+R7-22,"Retención sobre créditos o cuentas, con orden electrónica a las entidades financieras",Al,F-159,A
+R7-23,El afectado conoce la medida después de dictada; oposición en 5 días sin efecto suspensivo; puede pedir variación,Ob,"F-094, F-158",B
+R7-24,"Con sentencia favorable, aunque impugnada, procede la medida sin exponer fundamentos ni ofrecer contracautela (CPC 615)",Al,F-157,A

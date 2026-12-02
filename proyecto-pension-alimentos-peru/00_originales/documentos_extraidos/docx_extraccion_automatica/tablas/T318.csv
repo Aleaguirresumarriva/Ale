@@ -1,0 +1,33 @@
+X,Origen,Destino,Tipo,Qué conecta,Fundamento,Estado,Revisión,Pendiente o hallazgo
+X-001,Filiación,Competencia,Presupuesto,El vínculo no condiciona la competencia del JPL; la filiación acumulada (Ley 28457) va al JPL,CNA 96; CPC 547; A-045 a A-052; CO-1,VT; CO-1 en CC atenuada,Coherente,P-019
+X-002,Filiación,Proceso judicial,Presupuesto de una medida,"La asignación anticipada de oficio exige hijo menor con vínculo indubitable; con filiación en trámite, CC",CPC 675; H8; FI-5,VT; CC (FI-5),Coherente,P-030
+X-003,Filiación,Modificación y extinción,Efecto,Impugnación de paternidad fundada y suerte de las pensiones fijadas y devengadas,FI-2; M24.5,CC; JUR-SEC,Abierto,P-027
+X-004,Filiación,Conciliación,Alternativa,La DEMUNA concilia alimentos sin reconocimiento previo (sexta vía); el acta de compromiso no equivale a reconocimiento,H37; FI-6,VT,Coherente,—
+X-005,Títulos,Ejecución,Secuencia,Cada título se ejecuta por su vía (ejecución de resolución judicial o proceso único de ejecución),Matriz de títulos Q5; R2 (7.2); H79,VT,"Coherente, salvo actas de más de 100 URP",P-022
+X-006,Títulos,REDAM,Presupuesto,Títulos habilitantes: sentencia o acuerdo con cosa juzgada y 3 cuotas; acta de DEMUNA y cautelar por violencia discutidas,H90; TI-2; TI-7; H135,VT; CC,Abierto en T02 y T14,P-023
+X-007,Títulos,Vía penal,Presupuesto,La sentencia firme sustenta la remisión; si un acta impaga habilita la vía penal sigue abierto,CPC 566-A; CP 149; TI-1,VT; CC crítico,Abierto,P-002
+X-008,Títulos,Modificación y extinción,Presupuesto,"Solo una pensión fijada (sentencia, acta, acuerdo) puede aumentarse, reducirse o exonerarse; la fuente de la pensión cambia la ruta",CC 482; CPC 571; H228,VT,Coherente,—
+X-009,Competencia,Ejecución,Asignación de órgano,"Ejecuta el juez que conoció; actas hasta 100 URP en el JPL y por encima en el juez civil, en tensión con el CNA 96",CPC 690-B; CNA 96; H81,VT; CC,Tensión,P-022
+X-010,Competencia,Modificación y extinción,Asignación de órgano,"Aumento, reducción, exoneración y prorrateo ante el JPL; si debe ser el mismo juzgado, PEND",CPC 546.1 y 547; CNA 96; F-123,VT; PEND,Coherente con dato pendiente,P-061
+X-011,Proceso judicial,Ejecución,Secuencia y paralela,La sentencia se ejecuta aunque se apele; liquidación con devengados e intereses desde la notificación de la demanda,CPC 566 y 568; CNA 173-A,VT; TI-5 en CC,Coherente,P-007
+X-012,Proceso judicial,Conciliación,Forma de conclusión,Conciliación judicial permitida; intransigibilidad del derecho; abandono discutido,CPC 322 y 323; CC 487; H77; H217,VT; CC,Abierto (abandono),P-012
+X-013,Ejecución,REDAM,Secuencia,Tres cuotas impagas habilitan la inscripción a pedido; cancelación solo con pago (RU-01),"Ley 28970, arts. 1 y 4; reglamento, art. 6",VT; H42b en CC,Coherente,P-006
+X-014,Ejecución,Vía penal,Presupuesto,Remisión de oficio con seis elementos y consentimiento expreso del representante,CPC 566-A; H94; H85,VT; CC (consentimiento y mayores),Abierto en mayores,"P-004, P-037"
+X-015,Ejecución,Vía penal,Retroalimentación,"Imputación de pagos entre devengados, intereses y reparación civil",B13; TI-8; PR-13,CC crítico,Abierto,P-003
+X-016,REDAM,Vía penal,Independencia,Ni la inscripción ni su cancelación son presupuesto o consecuencia del proceso penal; el juez penal solo informa datos al registro,"Ley 28970, art. 4.3; Fase 2, 19.4",VT,Coherente,—
+X-017,Violencia,Proceso judicial,Paralela e interrupción,Protección y alimentos en paralelo; el triaje de violencia interrumpe cualquier ruta,R4-01; H116; H159; RU-03,VT; regla de diseño,Coherente,—
+X-018,Violencia,Conciliación,Restricción,"No se concilia dentro del proceso de violencia; fuera de él, el alcance de la prohibición es discutido","TUO 40; Ley 26872, 7-A h; DNA 43.3; H58",VT; CC crítico,Abierto,P-001
+X-019,Violencia,Títulos,Calificación,"La cautelar de alimentos por violencia es título (T14); la asignación económica de emergencia es medida de protección, no título de alimentos, aunque la matriz de títulos tiene T09 Q1 en V",H136; T09; T14,VT; tensión con la matriz,Tensión,DG-022
+X-020,Violencia,REDAM,Presupuesto discutido,Pensiones devengadas con mandato cautelar en el reglamento frente a «proceso judicial de alimentos» en la ley,H135; TI-7,CC,Abierto,P-023
+X-021,Violencia,Vía penal,Conexión,Incumplir una medida de protección puede configurar el CP 368; no hay delito autónomo de violencia económica,CP 368 (EXT); H154,EXT; VT en la ausencia de tipo autónomo,Coherente con texto pendiente,P-047
+X-022,Violencia,Modificación y extinción,Cruce,Dejar de pagar mientras se pide reducción puede ser violencia económica; pedidos repetidos sin regla específica; indignidad que esconde violencia,H202; H208; H227,VT; sin regla,Coherente,—
+X-023,Internacional,Competencia,Presupuesto,Libro X del CC y CPC 14 que cede ante la regla de alimentos; competencia internacional con reserva,CC 2057 a 2063; H173; R5-02,VT; CC,Abierto,P-016
+X-024,Internacional,Proceso judicial,Notificación,Exhorto por Cancillería o consulado; edictos solo si el domicilio se ignora,CPC 151 a 165; R5-14; R5-15,VT; VE (Convención sobre Exhortos),Coherente con insumo pendiente,P-043
+X-025,Internacional,Ejecución,Secuencia,Embargo de lo que el obligado tenga en el Perú; exequátur para sentencias extranjeras,R5-30; R5-22; CPC 837,"VT; CC (reciprocidad, cosa juzgada)",Abierto en el exequátur,P-018
+X-026,Internacional,REDAM,Efecto,"La inscripción procede, pero sus efectos se canalizan por entidades peruanas","R5-33; reglamento, arts. 9 a 11",VT; nivel C,Coherente,—
+X-027,Internacional,Vía penal,Límite,Contumacia o ausencia: no hay condena en juicio oral; extradición no evaluada por el agente,NCPP 79 y 517; R5-34; R5-35,VT; nivel D (extradición),Coherente con insumo pendiente,P-042
+X-028,Internacional,Modificación y extinción,Cruce,Modificar una sentencia extranjera reconocida no está regulado; el obligado afuera que pide reducción debe estar al día y puede actuar por apoderado,R5-29; R6-39,CC; VT,Abierto en sentencias extranjeras,—
+X-029,Modificación y extinción,Ejecución,Retroalimentación,"La pensión fijada sigue exigible hasta que se modifique; desde cuándo rige el cambio y qué pasa con la deuda anterior, sin regla",RU-02; F-132; H205,VT; PEND; CC,Abierto,"P-008, P-009"
+X-030,Modificación y extinción,REDAM,Efecto,"Ni la reducción, ni la exoneración, ni el archivo cancelan la inscripción",RU-01; F-128,VT,Coherente,—
+X-031,Modificación y extinción,Vía penal,Efecto,Efecto de la exoneración sobre un proceso penal ya iniciado,R6-15,Sin regla; nivel D,Abierto,P-009
+X-032,Modificación y extinción,Conciliación,Cruce,"Las actas de la DEMUNA se reemplazan por nueva conciliación; las de centros, sin regla leída",R6-40; R6-41; F-143,VT; PEND,Abierto en centros,P-013

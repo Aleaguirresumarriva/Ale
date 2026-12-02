@@ -1,0 +1,22 @@
+ID,Pregunta,Tipo,Vínculo
+PJ-01,"¿Qué artículos del Código de los Niños rigen hoy el proceso único de alimentos, en qué redacción y desde cuándo?",N,Base de todo R1
+PJ-02,¿Las reglas de la Ley 31464 alcanzan a los alimentistas mayores de edad que litigan en sumarísimo?,"N, J",CO-3 (resto en CC)
+PJ-03,¿Qué requisitos y anexos son exigibles en la demanda y cuáles permiten declararla inadmisible o improcedente?,"N, P",R1.2
+PJ-04,¿Qué canales de presentación existen sin abogado y qué alcance tienen?,"N, P","OP-1, F1-6"
+PJ-05,¿Qué debe contener el auto admisorio y qué ordena de oficio el juez?,N,R1.3
+PJ-06,¿Cómo se notifica al obligado y qué ocurre si no es hallado?,N,M06
+PJ-07,¿Cuál es el plazo de contestación y qué documentos se exigen al obligado? ¿Qué consecuencias tiene no presentarlos?,N,R1.4
+PJ-08,"¿Qué efectos tiene la rebeldía en alimentos, en particular sobre la presunción de ingresos?","N, J",R1.4
+PJ-09,"¿Cuándo y cómo se fija la asignación anticipada, y es obligatoria o facultativa?","N, J","M14.1, FI-5"
+PJ-10,¿Qué medidas cautelares caben durante el proceso y con qué requisitos?,N,M14.2–14.3
+PJ-11,¿Cómo se desarrolla la audiencia única y qué pasa si una parte no asiste?,N,R1.6
+PJ-12,¿Qué fuentes puede consultar de oficio el juez sobre los ingresos del obligado (Ley 32006)?,N,M07.2
+PJ-13,¿Qué criterios de prueba aplican a los ingresos informales y a las cargas del obligado?,J,M07.3–07.4
+PJ-14,¿Qué contenido mínimo tiene la sentencia y desde cuándo se deben las pensiones?,"N, J",TI-5
+PJ-15,¿Con qué efectos se concede la apelación y se ejecuta la sentencia mientras tanto?,N,"M16.1, M17.2"
+PJ-16,¿Procede la casación en alimentos y qué resuelve el superior respecto del juez de paz?,"N, J","CO-4, CO-5"
+PJ-17,¿Procede el abandono del proceso de alimentos?,"N, J",R1.10
+PJ-18,¿Qué valor tienen la conciliación judicial y la transacción frente a la intransigibilidad del derecho?,"N, J",TI-6
+PJ-19,¿Qué cambia cuando el alimentista cumple 18 años durante el proceso?,"N, J","R1.11, M24.1"
+PJ-20,¿Cómo se tramitan la acumulación con filiación y la pluralidad de alimentistas u obligados?,N,"FI-1, M26"
+PJ-21,"¿Qué señales de violencia obligan a derivar o a adaptar el proceso (conciliación, audiencia)?",N,"R4, H52"

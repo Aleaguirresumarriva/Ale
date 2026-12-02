@@ -1,0 +1,8 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R5-30,"El obligado vive afuera pero tiene bienes, cuentas o ingresos en el Perú",Quien cobra,Pueden embargarse por las rutas de R2,B,45.1
+R5-31,¿Puedo impedir que salga del país?,Quien cobra,"Explica los requisitos del impedimento de salida y que procede aunque venga pagando; si ya está afuera, su efecto no se puede asegurar",B (requisitos); C (si ya salió),I-047
+R5-32,¿Puedo embargar lo que manda al Perú?,Quien cobra,No está regulado; el agente no lo sugiere,C,45.1
+R5-33,¿Sirve el REDAM si vive afuera?,Quien cobra,"Puede inscribirse, pero sus efectos se concentran en entidades peruanas",C,I-050
+R5-34,¿Puedo denunciarlo penalmente si vive afuera?,Quien cobra,"El proceso puede iniciarse, pero si no se presenta no puede ser condenado en el juicio oral; recomienda asesoría",C,I-048
+R5-35,¿Lo pueden extraditar?,Ambas,El agente no evalúa la extradición; deriva,D,I-049
+R5-36,Vivo afuera y quiero ponerme al día,Quien paga,"Debe pagar en la forma que ordenó el juez (por ejemplo, la cuenta judicial de R2) y guardar constancias; puede regularizar con un abogado o apoderado en el Perú",B,R2; I-031

@@ -1,0 +1,28 @@
+ID,Fuente oficial y qué permitió verificar,Estado,Módulo,Ruta,Observaciones,Validación humana
+B-001,NLA-CNA: texto y vigencia al 29/05/2026,VT,M04,"R-JUD-01, R-MOD-01 a 05","Concurre con B-002, B-025 y B-029: CC sobre cuándo conoce el juez de familia en primera instancia",Pendiente
+B-002,NLA-CNA,VT texto / CC alcance,M04,R-JUD-03,La relación con B-001 no se resuelve con la sola lectura,Pendiente
+B-003,NLA-CNA,VT texto / CC alcance,M13,"R-JUD-01, R-JUD-02",Insumo de B01; concurre con CPC art. 546 inc. 1 (B-028),Pendiente
+B-004,NLA-CNA + EP-31464,VT,M13.2,R-JUD-01,—,Pendiente
+B-005,NLA-CNA + TC-Congreso 31464,VT,M13.2,R-JUD-01,Los formularios del PJ son práctica institucional (M27),Pendiente
+B-006,NLA-CNA + EP-31464,VT,M13.3,R-JUD-01,El art. 165 no regula la asignación anticipada,Pendiente
+B-007,NLA-CNA + EP-31464,VT texto / CC sobre su articulación con el CPC art. 675,"M13.4, M14.1","R-JUD-01, R-CAU-01",Ver punto 8.2,Pendiente
+B-008,NLA-CNA + EP-31464,VT,"M13.5, M03.5",R-JUD-01,Requisito crítico para el obligado; remite al CPC art. 565 (B-033),Pendiente
+B-009,NLA-CNA + EP-31464,VT,M13.6,R-JUD-01,Eventos de inconcurrencia para el BPMN,Pendiente
+B-010,NLA-CNA + EP-31464,VT,"M13.7, M16.1, M18.1","R-JUD-01, R-IMP-01, R-EJE-03",Apelación oral (173-A) frente a escrita (178): CC sobre cómo se articulan,Pendiente
+B-011,NLA-CNA + EP-31464,VT,"M16.1, M17.2","R-IMP-01, R-EJE-01","Funda el estado «exigible no firme», junto con el CPC art. 566",Pendiente
+B-012,NLA-CNA,VT,M16.1,R-IMP-01,—,Pendiente
+B-013,NLA-CNA,VT,M13,Todas las judiciales,—,Pendiente
+B-014,SPIJ-CPC + EP-31464,VT,M13,R-JUD-02,—,Pendiente
+B-015,SPIJ-CPC + EP-31464,VT,M16.1,R-IMP-01,—,Pendiente
+B-016,SPIJ-CPC + EP-31464,VT,M16.1,R-IMP-01,—,Pendiente
+B-017,SPIJ-CPC + SPIJ-32266 + TC-Congreso 32266,VT,M03,Todas las de inicio,Ver punto 8.1,Pendiente
+B-018,SPIJ-CPC + TC-Congreso 32006 + El Peruano,VT,M07.2,"R-JUD-01, R-MOD",Complementa el CNA art. 167-A lit. e; el art. 565 remite a un «segundo párrafo» del 564 que cambió de contenido (ver B-033),Pendiente
+B-019,TC-Congreso 32006,VT,"M07.2, M27",—,Su implementación real es dato operativo,Pendiente
+B-020,TC-Congreso 32006 + nota del SPIJ-CPC,VT,M28.2,—,Regla transitoria expresa,Pendiente
+B-021,"SPIJ-CC (art. 481, con nota de derogación) + TC-Congreso 32006",VT,M01.2,—,Pasa al bloque A como criterio de cuantificación,Pendiente
+B-022,SPIJ-31960 + SPIJ-CPC + TC-Congreso 31960,VT,M21 (E01–E04),R-PEN-01,Ver punto 8.3,Pendiente
+B-023,SPIJ-31960,VT (cerrada en 11.1),M21 (E05),R-PEN-02,Cerrada en 11.1: el 446.1.d sigue con el texto de la Ley 31960; el D. Leg. 1735 (12/02/2026) modificó otros literales del 446,Pendiente
+B-024,NLA-LOPJ,VT al corte (SPIJ-LOPJ) / CC con el CNA art. 96 (ver 9.0),M04,"R-JUD-01, R-FIL-02, R-FIL-03, R-IMP-01",Requiere la LOPJ del SPIJ,Pendiente
+B-025,NLA-LOPJ,Ídem / CC sobre la concurrencia con B-024,M04,"R-JUD-03, R-FIL-04",—,Pendiente
+B-026,NLA-LOPJ + nota del SPIJ-CPC sobre la Ley 29824,VT (derogación),M04.5,Variante de justicia de paz de R-JUD-01,La Ley 29824 se verifica en el bloque F,Pendiente
+B-027,El Peruano,VE+ (objeto y artículos clave leídos; reglamento NC),"M04, M27","R-JUD-01, R-FIL-03, R-EJE-02",No permite inferir el mérito ejecutivo de las actas,Pendiente

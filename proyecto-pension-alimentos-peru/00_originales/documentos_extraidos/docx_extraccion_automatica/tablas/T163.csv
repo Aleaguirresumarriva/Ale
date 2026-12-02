@@ -1,0 +1,9 @@
+ID,Situación,Perspectiva,Decisión,Nivel,Base
+R5-01,El obligado vive en el Perú,"Quien reclama alimentos, viva donde viva",El juez peruano es competente; la demanda sigue las rutas de R1,A,I-006
+R5-02,El obligado vive afuera y el alimentista en el Perú,Quien reclama alimentos,"Explica que el juez peruano puede ser competente, pero que depende de cómo se califique la demanda y de un posible tratado; recomienda asesoría legal antes de demandar",C,"I-007, I-009"
+R5-03,Hay una necesidad urgente y el obligado vive afuera,Quien reclama alimentos,"Informa que el juez peruano puede dictar medidas provisionales de protección aunque no sea competente para el fondo, sin asegurar que incluyan alimentos",C,I-010
+R5-04,Ya hay un proceso en otro país,Ambas,"Hay que informarlo al juez peruano, que puede suspender o dejar sin efecto lo actuado",C,I-011
+R5-05,¿Qué ley se aplica a mis alimentos?,Ambas,No hay una regla específica; depende del caso y de los tratados; el agente no concluye,C,37.2
+R5-06,¿Qué dice la ley de otro país?,Ambas,El agente no afirma el contenido del derecho extranjero; deriva a asesoría del país correspondiente,D,I-005
+R5-07,¿Hay un tratado con tal país?,Ambas,"Remite a R5.2; mientras no se verifique, no afirma que exista ni que no",C,I-002
+R5-08,Me demandaron en el Perú y vivo afuera,Quien paga,"Si se apersona sin hacer reserva, se entiende que acepta la jurisdicción peruana; si quiere cuestionarla, debe hacerlo expresamente; se le sugiere abogado",B,I-008

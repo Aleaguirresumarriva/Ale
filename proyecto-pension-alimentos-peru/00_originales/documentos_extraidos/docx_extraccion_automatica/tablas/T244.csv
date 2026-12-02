@@ -1,0 +1,17 @@
+Paso,Pregunta,Si la respuesta es…,Ruta
+0,¿Hay riesgo o violencia?,Sí,Primero R4.7; luego vuelve aquí con los cruces de R6.5 (R6-36 a R6-38)
+1,¿Ya hay una pensión fijada?,No,Fuera de R6: va a R1 (fijación)
+1,¿De dónde viene?,Sentencia peruana,Pasos 2 y 3
+1,,Acta de la DEMUNA,Nueva conciliación en la DEMUNA (R6-40) o vía judicial; anulación solo por juez (R6-41)
+1,,Acta de un centro de conciliación,R6-07 y R6-42 (C)
+1,,Sentencia extranjera reconocida,R5-29 (C)
+2,¿Qué se quiere?,Subir la pensión,"R6-01, R6-02, R6-27, R6-43"
+2,,Bajarla,"R6-03 a R6-05, R6-37"
+2,,"Dejar de pagar (exoneración, hijo con 18 años)","R6-10 a R6-13, R6-19"
+2,,Repartirla entre varios obligados o alimentistas,R6-20 a R6-23
+2,,Pagar de otra forma,R6-24
+2,,Saber desde cuándo rige un cambio,"R6-25, R6-26 (C)"
+2,,"Terminar el proceso, desistirse, arreglar, o saber si la deuda prescribe",R6-28 a R6-34
+2,,Murió una de las partes,"R6-16, R6-17"
+3,¿Alguna parte vive afuera?,Sí,R6-39 y reglas de R5
+Siempre,—,—,Alertas comunes de 60.2

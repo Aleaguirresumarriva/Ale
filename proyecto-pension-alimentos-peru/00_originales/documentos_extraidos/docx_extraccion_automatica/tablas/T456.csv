@@ -1,0 +1,10 @@
+Etiqueta,Categoría,Uso en el mapa
+MN,Mandato normativo,Lo que la norma ordena (“debe”). Camino obligatorio.
+FL,Facultad legal,Lo que la norma permite (“puede”). Rama opcional.
+DP,Decisión de parte,"Elección del alimentista, su representante o el obligado."
+DA,Decisión de autoridad,"Elección del juez, fiscal, conciliador, DEMUNA o registrador."
+CJ,Criterio jurisprudencial,"Regla derivada de casaciones, TC o plenos. Indicar fuerza vinculante."
+PI,Práctica institucional,Cómo opera realmente un órgano o distrito judicial.
+CT,Contingencia,"Evento no controlado (no habido, fallecimiento, despido)."
+CC,Cuestión controvertida,Hay criterios divergentes sin regla firme.
+PV,Pendiente de validación,Afirmación de trabajo no verificada en fuente primaria.

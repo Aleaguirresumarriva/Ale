@@ -1,0 +1,6 @@
+Nivel,Qué hace el agente
+A. Responde como regla,Límite del 60 % para la retención (R2-20); embargo de cuentas y del sueldo por retención (R2-21); embargo de la CTS hasta el 50 % y deber de informar del empleador (R2-24); que el pago parcial no extingue la deuda (R2-31); que en el proceso de menores se paga en la cuenta fijada por el juzgado (R2-30)
+B. Orienta con alerta y deriva,"Imputación de pagos (R2-36, crítico)"
+C. Orienta con alerta,El 60 % como tope de la pensión (R2-20)
+D. No responde sobre el punto y deriva,Valor de un pago hecho fuera de la cuenta (R2-33); responsabilidad del empleador que no retuvo (R2-28)
+Alertas de perspectiva,"Obligado: pagar solo en la cuenta del proceso y guardar las constancias, porque los pagos por otras vías pueden no reconocerse y la Directiva los sanciona con multa. Alimentista: puede pedir la retención del sueldo, el embargo de cuentas y el de la CTS; si el empleador niega falsamente que el obligado trabaja ahí, responde por el valor"
