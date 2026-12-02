@@ -277,6 +277,8 @@ for d in decisiones:
 CURA = os.path.join(RAIZ, '07_modelamiento/curaduria')
 PROBLEMAS = []   # integridad: se informan y detienen la construcción si son graves
 
+def limpio_md(t): return (t or '').replace('**', '')
+
 def filas_tabla(t):
     rows = list(csv.reader(open(os.path.join(DOCX, 'tablas', t + '.csv'), encoding='utf-8', newline='')))
     return rows[0], rows[1:]
@@ -392,6 +394,10 @@ arboles = [arbol('ARB-R4', 'T144', 'Árbol de triaje de violencia (R4.7, §34.1)
 h, rows = filas_tabla('T091')
 arboles.append({'id': 'PUE-R4', 'titulo': 'Puertas de entrada de la denuncia por violencia (R4.2, §24.4)', 'tabla': 'T091', 'tipo': 'puertas',
                 'pasos': [{'paso': r[0], 'pregunta': r[1], 'ramas': [{'si': 'Plazo: ' + r[2], 'destino': 'Remite a: ' + r[3], 'vinculos': []}]} for r in rows], 'origen': org_t('T091')})
+h, rows = filas_tabla('T101')
+arboles.append({'id': 'SEC-R4', 'titulo': 'Ciclo de la medida de protección (R4.3, §26.1)', 'tabla': 'T101', 'tipo': 'secuencia',
+                'pasos': [{'paso': str(k + 1), 'pregunta': r[0] + (' · ' + r[1] if r[1] and r[1] != '—' else ''), 'ramas': [{'si': 'Plazo legal: ' + r[2], 'destino': r[3] + (' (' + r[4] + ')' if r[4] else ''), 'vinculos': []}]} for k, r in enumerate(rows)],
+                'origen': org_t('T101')})
 for a in arboles: a['codigo_es_del_prototipo'] = True
 # R1–R3: orden de la fila en su matriz de ruta (para mostrar, no como secuencia aprobada)
 for t in ('T007', 'T011', 'T015', 'T035', 'T040', 'T048', 'T056', 'T065'):
@@ -448,6 +454,109 @@ for d in decisiones:
     d['actores_procesales'], d['perspectivas'] = ap, pe
 if sin_eq: PROBLEMAS.append(('error', 'Tokens de actor sin equivalencia: %s' % dict(sin_eq)))
 
+
+# =====================================================================
+# Plazos: catálogo extraído de la fuente (sin estimar duraciones reales: OP-5, RU-02)
+# =====================================================================
+NUM = r'(\d{1,3}|un|una|uno|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|quince|veinte|treinta|sesenta|noventa)'
+RX_PZ = re.compile(NUM + r'\s+(días?|horas?|meses|mes|años?|semanas?)(?:\s+(hábiles|naturales|calendario))?', re.I)
+RX_EDAD = re.compile(r'(mayor|menor|edad|cumpl\w*|hasta los|de los|tiene|tenga|años de edad)\W*(de\s+)?$', re.I)
+CUALIT = re.compile(r'en la audiencia|en el día|de inmediato|inmediat|sin plazo|en cualquier momento|al día siguiente|en el acto', re.I)
+def computo(frase):
+    f = frase.lower()
+    if 'hábil' in f: return 'días hábiles (literal)'
+    if 'calendario' in f or 'natural' in f: return 'días calendario (literal)'
+    return 'no especificado en la fuente'
+def caracter(contexto):
+    c = contexto.lower(); out = []
+    for k, v in (('prescri', 'prescripción'), ('caduc', 'caducidad'), ('perentori', 'perentorio'), ('improrrog', 'improrrogable'), ('apela', 'impugnación'), ('apercib', 'con apercibimiento')):
+        if k in c: out.append(v)
+    return out
+EXCLUIDOS = collections.Counter()
+RX_PENA = re.compile(r'\bpena|privativa|prisión|lesión|muerte|desobediencia|resistencia|inhabilita|jornadas|reclusión', re.I)
+def menciones(texto):
+    out = []
+    for m in RX_PZ.finditer(texto or ''):
+        antes = texto[max(0, m.start() - 25):m.start()]
+        cerca = texto[max(0, m.start() - 120):min(len(texto), m.end() + 40)]
+        if m.group(2).lower().startswith('año') and RX_EDAD.search(antes): EXCLUIDOS['edad'] += 1; continue   # edades, no plazos
+        despues = texto[m.end():m.end() + 20]
+        if re.match(r',?\s*todos los días', despues) or re.search(r'atención\s+(las\s+)?$', antes): EXCLUIDOS['horario de atención'] += 1; continue
+        if re.search(r'detención de hasta\s+$|multa de hasta\s+$', antes): EXCLUIDOS['sanción'] += 1; continue
+        u = m.group(2).lower()
+        es_rango = re.search(r'\d+\s*(meses|años)?\s+a\s+$', antes) or (re.match(r'\s+a\s+\d', despues) and u[:3] in ('año', 'mes'))
+        if (u[:3] in ('año', 'mes') and (es_rango or RX_PENA.search(cerca))) or re.match(r'\s*-?\s*multa', despues) or re.match(r'-multa', despues):
+            EXCLUIDOS['pena'] += 1; continue   # penas y días-multa, no plazos
+        a0, b0 = max(0, m.start() - 90), min(len(texto), m.end() + 60)
+        while a0 > 0 and texto[a0 - 1] not in ' .;:(«': a0 -= 1       # no cortar palabras
+        while b0 < len(texto) and texto[b0] not in ' .;:)»': b0 += 1
+        ctx = ('…' if a0 > 0 else '') + texto[a0:b0].strip() + ('…' if b0 < len(texto) else '')
+        out.append({'literal': m.group(0), 'cantidad': m.group(1), 'unidad': m.group(2).lower(), 'computo': computo(m.group(0)), 'contexto': ctx, 'caracter': caracter(ctx)})
+    return out
+
+plazos = []
+def nuevo_pz(**k):
+    k['id'] = 'PZ-%03d' % (len(plazos) + 1); k['codigo_es_del_prototipo'] = True
+    k.setdefault('caracter', caracter(k.get('acto', '') + ' ' + k.get('literal', '')))
+    plazos.append(k); return k
+
+# A. Columnas «Plazo» de las matrices de ruta (R1–R3): ligadas a la decisión por su ID.
+for t in ('T007', 'T011', 'T015', 'T035', 'T048', 'T056'):
+    col = 'Plazo legal' if t in ('T007', 'T011', 'T015') else 'Plazo'
+    for r in tabla(t):
+        v = (r.get(col) or '').strip()
+        if not v or v == '—': continue
+        d = DEC.get(r['ID'])
+        nuevo_pz(literal=v, acto=r.get('Acto o regla', ''), actor=r.get('Actor', ''), consecuencia=r.get('Consecuencia o decisión', r.get('Consecuencia', '')),
+                 base=r.get('Fuente vigente', r.get('Fuente', '')), naturaleza='Plazo legal (columna «%s» de la matriz de ruta)' % col,
+                 computo=computo(v), cualitativo=not RX_PZ.search(v), modulo=d['modulo'] if d else '', etapa=d['etapa'] if d else r.get('Submódulo', ''),
+                 decisiones=[r['ID']], filas=[i for i, mt in ids_en(r.get('Fuente vigente', r.get('Fuente', ''))) if i in MATRIZ],
+                 metodo='explicito', origen=org_t(t, {'fila': r['ID']}))
+
+# B. Tablas específicas de plazos.
+def tabla_pz(t, col_pz, col_acto, col_actor, col_base, col_cons, modulo, etapa, naturaleza, metodo_etapa):
+    h, rows = filas_tabla(t)
+    for r in rows:
+        c = dict(zip(h, r)); v = (c.get(col_pz) or '').strip()
+        if not v or v == '—': continue
+        acto = ' · '.join(c.get(x, '') for x in col_acto if c.get(x))
+        nuevo_pz(literal=v, acto=acto, actor=c.get(col_actor, '') if col_actor else '', consecuencia=c.get(col_cons, '') if col_cons else '', base=c.get(col_base, ''),
+                 naturaleza=naturaleza, computo=computo(v), cualitativo=not RX_PZ.search(v), modulo=modulo, etapa=etapa, etapa_metodo=metodo_etapa,
+                 decisiones=[i for i, mt in ids_en(' '.join(r)) if i in DEC], filas=[i for i, mt in ids_en(' '.join(r)) if i in MATRIZ], metodo='explicito', origen=org_t(t, {'fila': r[0]}))
+tabla_pz('T019', 'Plazo', ['Vía', 'Resolución', 'Efecto'], None, 'Norma', None, 'R1', '', 'Plazo legal para apelar (R1 §5.1, efectos de la apelación)', 'sin etapa explícita (sección de cierre de R1)')
+tabla_pz('T101', 'Plazo legal', ['Etapa'], 'Autoridad', 'Base', 'Qué pasa y con qué consecuencia', 'R4', 'R4.3', 'Plazo legal (§26.1; la fuente advierte que no describe la duración real)', 'seccion_fase2_a_submodulo')
+tabla_pz('T091', 'Plazo legal', ['Puerta', 'Qué hace al recibir'], None, 'Remite a', None, 'R4', 'R4.2', 'Plazo legal (§24.4; la fuente advierte que no describe la duración real)', 'seccion_fase2_a_submodulo')
+tabla_pz('T063', 'Momento y plazos', ['Supuesto'], 'Actores', 'Fuente', 'Excepciones', 'R3', '', 'Momento y plazos del proceso inmediato (ficha H46a, §16.3)', 'sin etapa explícita (ficha consolidada de R3)')
+
+# C. Menciones en el texto de las decisiones (situación y decisión).
+for d in decisiones:
+    for campo in ('situacion', 'decision'):
+        for mm in menciones(limpio_md(d.get(campo, ''))):
+            if any(p['decisiones'] == [d['id']] and mm['literal'] in p['literal'] for p in plazos if p['metodo'] == 'explicito'): continue
+            nuevo_pz(literal=mm['literal'], acto=mm['contexto'], actor=d.get('actor', ''), consecuencia='', base=d.get('fuente', ''), caracter=mm['caracter'],
+                     naturaleza='Plazo mencionado en el texto de la decisión (%s); nivel %s' % (campo, d.get('nivel_actual') or 'sin nivel'),
+                     computo=mm['computo'], cualitativo=False, modulo=d['modulo'], etapa=d['etapa'], decisiones=[d['id']], filas=[], metodo='extraido_del_texto',
+                     origen={'archivo': 'ZIP datos/decisiones.csv (F-008)', 'id': d['id'], 'campo': campo})
+
+# D. Menciones en el extracto de las filas de la matriz (texto normativo).
+for f in matriz:
+    for mm in menciones(f['texto']):
+        nuevo_pz(literal=mm['literal'], acto=mm['contexto'], actor='', consecuencia='', base=f['disposicion'], caracter=mm['caracter'],
+                 naturaleza='Plazo en el extracto de la disposición (%s, estado %s)' % (f['disposicion'], f['clase_estado']),
+                 computo=mm['computo'], cualitativo=False, modulo='', etapa='', decisiones=[], filas=[f['id']], metodo='extraido_del_texto', estado_fila=f['clase_estado'],
+                 origen={'archivo': 'ZIP datos/matriz.csv (F-012)', 'id': f['id'], 'campo': 'texto'})
+
+# Vínculos inversos y propagación a decisiones que citan la fila (marcada).
+for p in plazos:
+    for i in p['decisiones']: DEC[i].setdefault('plazos', []).append({'id': p['id'], 'metodo': p['metodo']})
+    for i in p['filas']: MATRIZ[i].setdefault('plazos', []).append(p['id'])
+for d in decisiones:
+    for r in d['refs_filas']:
+        if r['en_fuente']:
+            for pid in MATRIZ[r['id']].get('plazos', []):
+                if not any(x['id'] == pid for x in d.get('plazos', [])):
+                    d.setdefault('plazos', []).append({'id': pid, 'metodo': 'via_fila_citada', 'fila': r['id']})
+
 # --- recorrido (propuesta curada) ---
 recorrido = json.load(open(os.path.join(CURA, 'recorrido.json'), encoding='utf-8'))
 
@@ -472,12 +581,12 @@ meta = {'generado': datetime.date.today().isoformat(), 'corte_normativo': '01/12
 datos = {'meta': meta, 'leyenda': leyenda, 'restricciones': restricciones, 'modulos_estructurales': mod_est, 'modulos_ruta': mod_ruta, 'submodulos': submodulos,
          'decisiones': decisiones, 'rutas': rutas, 'relaciones': relaciones, 'dependencias': dependencias, 'matriz': matriz, 'pendientes': pendientes, 'hallazgos': hallazgos,
          'cambios': cambios, 'decisiones_usuaria': decisiones_usuaria, 'diagnostico': diagnostico, 'propuestas_c7': propuestas_c7, 'bloqueantes': bloqueantes,
-         'criterios': criterios, 'reglas_unificadas': reglas_unificadas, 'derivacion': derivacion, 'arboles': arboles, 'rutas_etapas': rutas_etapas, 'recorrido': recorrido}
+         'criterios': criterios, 'reglas_unificadas': reglas_unificadas, 'derivacion': derivacion, 'arboles': arboles, 'rutas_etapas': rutas_etapas, 'recorrido': recorrido, 'plazos': plazos}
 
 # ---------- controles de integridad: detienen la construcción si fallan ----------
 TODOS = set()
 for k in ('decisiones', 'rutas', 'relaciones', 'dependencias', 'matriz', 'pendientes', 'hallazgos', 'modulos_estructurales', 'modulos_ruta', 'submodulos', 'restricciones',
-          'cambios', 'decisiones_usuaria', 'diagnostico', 'propuestas_c7', 'bloqueantes', 'criterios', 'reglas_unificadas', 'derivacion', 'arboles', 'rutas_etapas'):
+          'cambios', 'decisiones_usuaria', 'diagnostico', 'propuestas_c7', 'bloqueantes', 'criterios', 'reglas_unificadas', 'derivacion', 'arboles', 'rutas_etapas', 'plazos'):
     ids = [x['id'] for x in datos[k]]
     dup = [i for i, n in collections.Counter(ids).items() if n > 1]
     if dup: PROBLEMAS.append(('error', 'IDs duplicados en %s: %s' % (k, dup)))
@@ -498,6 +607,7 @@ for a in recorrido['aristas']:
 for niv, msg in PROBLEMAS: print('[%s] %s' % (niv.upper(), msg))
 if any(n == 'error' for n, _ in PROBLEMAS):
     sys.exit('Construcción detenida por errores de integridad.')
+meta['plazos_excluidos'] = dict(EXCLUIDOS, criterio='Menciones que expresan edad, pena o días-multa, horario de atención o sanción, no un plazo')
 meta['controles'] = {'avisos': [m for n, m in PROBLEMAS], 'excepciones_documentadas': EXCEPCIONES}
 for k, v in datos.items():
     json.dump(v, open(os.path.join(SALIDA, k + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

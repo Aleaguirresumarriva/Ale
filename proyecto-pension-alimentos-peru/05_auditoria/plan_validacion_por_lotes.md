@@ -1,7 +1,7 @@
 # Plan de validación por lotes
 
 - **Fecha:** 02/12/2026
-- **Registro de seguimiento:** `05_auditoria/validaciones_pendientes.csv` (111 ítems en 10 lotes; cubre los 75 pendientes, los hallazgos abiertos o en reserva y las verificaciones externas del informe final §15.3). Lo genera `generar_lotes.py`.
+- **Registro de seguimiento:** `05_auditoria/validaciones_pendientes.csv` (118 ítems en 11 lotes; cubre los 75 pendientes, los hallazgos abiertos o en reserva y las verificaciones externas del informe final §15.3). Lo genera `generar_lotes.py`.
 - **Orden:** el que sugiere la propia investigación (C5 §5): primero los críticos, luego la vigencia temporal y luego lo internacional. Agregué los hallazgos de impacto alto y las verificaciones documentales de §15.3.
 
 ## Cómo funciona
@@ -33,6 +33,7 @@
 | 8 | Proceso, modificación y ejecución | 10 |
 | 9 | Pendientes complementarios restantes y validación de hallazgos cerrados por construcción | 40 |
 | 10 | Cotejo integral en SPIJ de las filas VT al nuevo corte | 1 (tarea grande) |
+| 11 | Plazos: vacíos detectados al incorporar los plazos (PZV-01 a PZV-07). Se agregaron a mano: `generar_lotes.py` no los regenera | 7 |
 
 ---
 

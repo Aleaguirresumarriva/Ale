@@ -24,6 +24,13 @@
   "Internacional",
   "Modificación y extinción"
  ],
+ "plazos_excluidos": {
+  "sanción": 1,
+  "edad": 14,
+  "pena": 16,
+  "horario de atención": 2,
+  "criterio": "Menciones que expresan edad, pena o días-multa, horario de atención o sanción, no un plazo"
+ },
  "controles": {
   "avisos": [],
   "excepciones_documentadas": {

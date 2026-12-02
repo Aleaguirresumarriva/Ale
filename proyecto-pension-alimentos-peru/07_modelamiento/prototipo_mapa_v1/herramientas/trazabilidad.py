@@ -28,6 +28,7 @@ for d in dec:
     for r in d.get('filas_inferidas', []): fil.append(['vínculo', 'Ficha de decisión', d['id'] + ' → ' + r['id'], 'decisión → fila inferida (MIG-008)', 'ambigua' if r['ambiguo'] else '', r['metodo'], 'norma y artículo: ' + ', '.join(r['normas'])])
 for k, t in (('cambios', 'cambio CV'), ('decisiones_usuaria', 'decisión de la usuaria'), ('diagnostico', 'diagnóstico DG'), ('bloqueantes', 'pregunta bloqueante'), ('criterios', 'criterio de cierre'), ('reglas_unificadas', 'regla unificada'), ('derivacion', 'derivación por dominio (código del prototipo)')):
     for x in L(k): fil.append(['ficha y registro', 'Registros y revisión', x['id'], t, '', 'explicito', o2s(x.get('origen'))])
+for p in L('plazos'): fil.append(['chip y fila', 'Plazos · tarjetas · etapas · fichas', p['id'], 'plazo (código del prototipo): ' + p['literal'], p['computo'], p['metodo'], o2s(p['origen'])])
 with open(sys.argv[2], 'w', newline='', encoding='utf-8') as f:
     w = csv.writer(f); w.writerow(['elemento_visual', 'donde_se_ve', 'id_documental', 'tipo', 'nivel_o_estado', 'metodo_de_vinculo', 'registro_de_origen']); w.writerows(fil)
 print('filas', len(fil))

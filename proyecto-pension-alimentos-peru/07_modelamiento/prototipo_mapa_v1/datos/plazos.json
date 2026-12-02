@@ -1,0 +1,3627 @@
+[
+ {
+  "literal": "Hasta la audiencia única",
+  "acto": "Calificación con omisión subsanable: el juez admite la demanda y da plazo para subsanar hasta la audiencia única. Si falta la partida de nacimiento, el juez la pide a RENIEC o a la municipalidad tras verificar la ficha RENIEC",
+  "actor": "Juez",
+  "consecuencia": "No se rechaza la demanda por defectos subsanables ni por falta de partida",
+  "base": "CNA 165 (Ley 31464)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "R1.2",
+  "decisiones": [
+   "R1-09"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T007",
+   "seccion": "Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",
+   "fila": "R1-09"
+  },
+  "id": "PZ-001",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 días",
+  "acto": "Calificación en el sumarísimo: si es inadmisible, tres días para subsanar, bajo apercibimiento de archivo; resolución inimpugnable. Si es improcedente, devuelve los anexos",
+  "actor": "Juez",
+  "consecuencia": "Riesgo de archivo para el mayor de edad: diferencia crítica con R1-09",
+  "base": "CPC 551",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.2",
+  "decisiones": [
+   "R1-10"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T007",
+   "seccion": "Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",
+   "fila": "R1-10"
+  },
+  "id": "PZ-002",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "con apercibimiento"
+  ]
+ },
+ {
+  "literal": "Hasta la notificación",
+  "acto": "Modificación y ampliación de la demanda solo antes de notificarla",
+  "actor": "Demandante",
+  "consecuencia": "—",
+  "base": "CNA 166",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "R1.2",
+  "decisiones": [
+   "R1-11"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T007",
+   "seccion": "Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",
+   "fila": "R1-11"
+  },
+  "id": "PZ-003",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Audiencia: no posterior a 10 días de notificada la demanda",
+  "acto": "Contenido obligatorio del auto admisorio: requerir la subsanación; apercibir de rebeldía si el demandado no cumple el CPC 565; fijar la audiencia única; ordenar pruebas de oficio; pedir de oficio al empleador información sobre la capacidad económica; dictar la asignación anticipada (CPC 675); y otras medidas, incluido pedir un defensor público para la demandante",
+  "actor": "Juez",
+  "consecuencia": "La asignación anticipada se dicta en el auto, sin pedido aparte (detalle en el bloque B, PJ-09)",
+  "base": "CNA 167-A (Ley 31464)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.3",
+  "decisiones": [
+   "R1-12"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T007",
+   "seccion": "Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",
+   "fila": "R1-12"
+  },
+  "id": "PZ-004",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "con apercibimiento"
+  ]
+ },
+ {
+  "literal": "7 días hábiles (terceros)",
+  "acto": "Acceso de oficio en línea a la planilla del Mintra, a Sunat, a la SBS, a Sunarp y a RENIEC (número de hijos menores). Resolución motivada e inimpugnable. Terceros que pagan al demandado informan en 7 días hábiles, bajo apercibimiento de denuncia",
+  "actor": "Juez; terceros",
+  "consecuencia": "Se aplica también a los procesos iniciados antes de su vigencia, en el estado en que se encuentren",
+  "base": "CPC 564 (Ley 32006, 24/04/2024; vigente a los 30 días hábiles)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.3",
+  "decisiones": [
+   "R1-13"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T007",
+   "seccion": "Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",
+   "fila": "R1-13"
+  },
+  "id": "PZ-005",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "con apercibimiento"
+  ]
+ },
+ {
+  "literal": "3 días hábiles de publicación; emplazamiento de 15 días (en el país) o 25 días (fuera) en el sumarísimo",
+  "acto": "Domicilio ignorado: edictos con declaración jurada de haber agotado las gestiones; publicación en el portal del Poder Judicial (o en un diario) por 3 días hábiles; apercibimiento de curador procesal. Una afirmación falsa anula lo actuado y genera multa de 5 a 50 URP",
+  "actor": "Demandante; juzgado",
+  "consecuencia": "El agente advierte el riesgo de nulidad si se alega un domicilio ignorado sin haberlo buscado",
+  "base": "CPC 165, 167, 435 y 550; CNA 182 (supletoriedad)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.3",
+  "decisiones": [
+   "R1-15"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T007",
+   "seccion": "Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",
+   "fila": "R1-15"
+  },
+  "id": "PZ-006",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "con apercibimiento"
+  ]
+ },
+ {
+  "literal": "5 días",
+  "acto": "Traslado al demandado por 5 días perentorios. La demanda no se pone en conocimiento del fiscal, salvo que él haya promovido la acción",
+  "actor": "Demandado",
+  "consecuencia": "—",
+  "base": "CNA 168 (Ley 31464)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.4",
+  "decisiones": [
+   "R1-16"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T007",
+   "seccion": "Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",
+   "fila": "R1-16"
+  },
+  "id": "PZ-007",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "perentorio"
+  ]
+ },
+ {
+  "literal": "5 y 10 días",
+  "acto": "Contestación en el sumarísimo: 5 días; después, audiencia de saneamiento, pruebas y sentencia dentro de los 10 días",
+  "actor": "Demandado; juez",
+  "consecuencia": "—",
+  "base": "CPC 554",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.4",
+  "decisiones": [
+   "R1-17"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T007",
+   "seccion": "Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",
+   "fila": "R1-17"
+  },
+  "id": "PZ-008",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Con la contestación",
+  "acto": "Anexo obligatorio de la contestación: última declaración jurada del impuesto a la renta o, si no está obligado, certificación jurada de ingresos con firma legalizada. Sin ese anexo, la contestación no se admite",
+  "actor": "Demandado",
+  "consecuencia": "En el proceso único el juez puede dar plazo para subsanar hasta la audiencia; si no se subsana, declara la rebeldía y el proceso continúa (CNA 170-A b, ajuste de 3.1)",
+  "base": "CPC 565; CNA 167-A b) y 168",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "R1.4",
+  "decisiones": [
+   "R1-18"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T007",
+   "seccion": "Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",
+   "fila": "R1-18"
+  },
+  "id": "PZ-009",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Con la contestación",
+  "acto": "Excepciones y defensas previas con la contestación, solo con prueba de actuación inmediata. Tachas y oposiciones probadas y actuadas en la audiencia",
+  "actor": "Demandado",
+  "consecuencia": "—",
+  "base": "CPC 552 y 553; CNA 169",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "R1.4",
+  "decisiones": [
+   "R1-19"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T007",
+   "seccion": "Fase 2. Módulos de ruta > 2. R1, bloque A: de antes de demandar a la contestación > 2.2 Matriz de ruta del bloque A",
+   "fila": "R1-19"
+  },
+  "id": "PZ-010",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "En el auto admisorio",
+  "acto": "El auto admisorio contiene la asignación anticipada a favor del niño o adolescente",
+  "actor": "Juez",
+  "consecuencia": "El alimentista no necesita pedirla",
+  "base": "CNA 167-A f)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "R1.5",
+  "decisiones": [
+   "R1-23"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-23"
+  },
+  "id": "PZ-011",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 días desde la notificación del admisorio",
+  "acto": "Procede a pedido de ascendientes, cónyuge, hijos menores con relación indubitable o hijos mayores en los casos de los arts. 424, 473 y 483 del Código Civil. Con hijos menores e indubitable relación, el juez la da de oficio si no se pidió en 3 días. Se paga por mensualidades adelantadas y se descuenta de la pensión de la sentencia",
+  "actor": "Demandante; juez",
+  "consecuencia": "El mayor de edad debe pedirla",
+  "base": "CPC 675 (Ley 29803)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.5",
+  "decisiones": [
+   "R1-24"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-24"
+  },
+  "id": "PZ-012",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "10 días",
+  "acto": "Fecha de audiencia: regla general de 10 días desde recibida la demanda, con fiscal, frente a la regla especial de 10 días desde notificada",
+  "actor": "Juez",
+  "consecuencia": "Ver 3.2",
+  "base": "CNA 170 (Ley 29990) y 167-A c)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.6",
+  "decisiones": [
+   "R1-30"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-30"
+  },
+  "id": "PZ-013",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "En la audiencia",
+  "acto": "Si el demandado no concurre pese a estar notificado, el juez sentencia en el acto con la prueba actuada",
+  "actor": "Juez",
+  "consecuencia": "Alerta clave para el obligado",
+  "base": "CNA 170-A d) y 171",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "R1.6",
+  "decisiones": [
+   "R1-34"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-34"
+  },
+  "id": "PZ-014",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "En la audiencia",
+  "acto": "Si no concurre ninguna parte y hay prueba suficiente, el juez sentencia por el interés superior del niño",
+  "actor": "Juez",
+  "consecuencia": "La inasistencia de la demandante no archiva el proceso",
+  "base": "CNA 170-A e)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "R1.6",
+  "decisiones": [
+   "R1-35"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-35"
+  },
+  "id": "PZ-015",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "10 días; 3 días",
+  "acto": "Reprogramación por única vez si faltan pruebas, en no más de 10 días. Si la actuación no termina, sigue en días sucesivos, sin exceder 3 días",
+  "actor": "Juez",
+  "consecuencia": "—",
+  "base": "CNA 170-A f) y 172",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.6",
+  "decisiones": [
+   "R1-36"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-36"
+  },
+  "id": "PZ-016",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "5 min; 48 h",
+  "acto": "Sin conciliación: puntos controvertidos, rechazo de pruebas impertinentes, escuchar al niño o adolescente y alegatos de 5 minutos. El dictamen fiscal y la sentencia en 48 horas son la regla general",
+  "actor": "Juez",
+  "consecuencia": "Si el dictamen fiscal subsiste en alimentos: ver 3.2",
+  "base": "CNA 173",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "R1.6",
+  "decisiones": [
+   "R1-38"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-38"
+  },
+  "id": "PZ-017",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "5 días",
+  "acto": "Sumarísimo: excepciones, saneamiento, puntos controvertidos, prueba, fallo oral y sentencia escrita en 5 días. Regula supletoriamente la audiencia de pruebas",
+  "actor": "Juez",
+  "consecuencia": "—",
+  "base": "CPC 555 (Ley 31464) y 557",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.6",
+  "decisiones": [
+   "R1-39"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-39"
+  },
+  "id": "PZ-018",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 días",
+  "acto": "Pruebas de oficio en cualquier estado, por resolución inapelable. Informe social y evaluación psicológica del equipo técnico, al tercer día",
+  "actor": "Juez; equipo técnico",
+  "consecuencia": "—",
+  "base": "CNA 174 y 175",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.7",
+  "decisiones": [
+   "R1-43"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-43"
+  },
+  "id": "PZ-019",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "impugnación"
+  ]
+ },
+ {
+  "literal": "3 días",
+  "acto": "Sentencia oral, en su parte resolutiva o íntegra; si es solo la resolutiva, la íntegra se notifica en 3 días. Ante duda sobre las posibilidades del obligado, favor minoris (CC 481 y 482; CPC 648.6). Ordena liquidar las devengadas. Si las partes están conformes, queda consentida; la apelación puede ser oral en la audiencia, con 3 días para los agravios desde notificada la sentencia íntegra",
+  "actor": "Juez; partes",
+  "consecuencia": "Decisión de apelar o consentir en la propia audiencia",
+  "base": "CNA 173-A",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.8",
+  "decisiones": [
+   "R1-45"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-45"
+  },
+  "id": "PZ-020",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "impugnación"
+  ]
+ },
+ {
+  "literal": "3 días",
+  "acto": "La sentencia de alimentos en el sumarísimo es apelable sin efecto suspensivo, dentro del tercer día",
+  "actor": "Partes",
+  "consecuencia": "Se ejecuta aunque se apele",
+  "base": "CPC 556 (Ley 31464)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.8",
+  "decisiones": [
+   "R1-46"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-46"
+  },
+  "id": "PZ-021",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "impugnación"
+  ]
+ },
+ {
+  "literal": "3 días",
+  "acto": "Liquidación de devengadas e intereses desde el día siguiente a la notificación de la demanda, considerando el cuaderno de asignación anticipada; traslado de 3 días; apelable sin efecto suspensivo",
+  "actor": "Secretario; juez",
+  "consecuencia": "Inicio del devengo por norma. TI-5 sigue en CC por la discusión de la fase 1",
+  "base": "CPC 568",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.8",
+  "decisiones": [
+   "R1-49"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T011",
+   "seccion": "Fase 2. Módulos de ruta > 3. R1, bloque B: de la asignación anticipada a la sentencia > 3.3 Matriz de ruta del bloque B",
+   "fila": "R1-49"
+  },
+  "id": "PZ-022",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "impugnación"
+  ]
+ },
+ {
+  "literal": "3 días",
+  "acto": "Son apelables con efecto suspensivo, en 3 días, el auto que declara inadmisible o improcedente la demanda y la sentencia; pero en alimentos la sentencia se apela sin efecto suspensivo. Lo decidido en la audiencia se apela sin efecto suspensivo y con calidad de diferida",
+  "actor": "Partes",
+  "consecuencia": "La pensión se cobra mientras se apela",
+  "base": "CNA 178 (Ley 31464)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.9",
+  "decisiones": [
+   "R1-52"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T015",
+   "seccion": "Fase 2. Módulos de ruta > 4. R1, bloque C: recursos, formas de conclusión y bifurcaciones > 4.2 Matriz de ruta del bloque C",
+   "fila": "R1-52"
+  },
+  "id": "PZ-023",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "impugnación"
+  ]
+ },
+ {
+  "literal": "3 días",
+  "acto": "Apelación oral en la audiencia, con 3 días para los agravios desde notificada la sentencia íntegra",
+  "actor": "Partes",
+  "consecuencia": "Ver R1-45",
+  "base": "CNA 173-A",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.9",
+  "decisiones": [
+   "R1-53"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T015",
+   "seccion": "Fase 2. Módulos de ruta > 4. R1, bloque C: recursos, formas de conclusión y bifurcaciones > 4.2 Matriz de ruta del bloque C",
+   "fila": "R1-53"
+  },
+  "id": "PZ-024",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "impugnación"
+  ]
+ },
+ {
+  "literal": "3 días",
+  "acto": "La segunda instancia sentencia en la vista de la causa y oraliza el fallo; si el caso es complejo, en 3 días",
+  "actor": "Juez de familia",
+  "consecuencia": "—",
+  "base": "CNA 178-A (Ley 31464)",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.9",
+  "decisiones": [
+   "R1-54"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T015",
+   "seccion": "Fase 2. Módulos de ruta > 4. R1, bloque C: recursos, formas de conclusión y bifurcaciones > 4.2 Matriz de ruta del bloque C",
+   "fila": "R1-54"
+  },
+  "id": "PZ-025",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "En la audiencia",
+  "acto": "Conciliación en la audiencia: el acta tiene efecto de sentencia si no lesiona al niño",
+  "actor": "Partes; juez",
+  "consecuencia": "Salida a M11; con violencia, H52 y R1-31",
+  "base": "CNA 171",
+  "naturaleza": "Plazo legal (columna «Plazo legal» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "R1.10",
+  "decisiones": [
+   "R1-60"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T015",
+   "seccion": "Fase 2. Módulos de ruta > 4. R1, bloque C: recursos, formas de conclusión y bifurcaciones > 4.2 Matriz de ruta del bloque C",
+   "fila": "R1-60"
+  },
+  "id": "PZ-026",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "48 horas",
+  "acto": "Pagos a cuenta: ambas partes deben declarar los pagos parciales con el estado de cuenta del periodo. La temeridad se sanciona con multa. Sin el informe bancario, el juzgado oficia al banco para que lo remita en 48 horas. Si la demandante no tiene cuenta, se liquida de inmediato",
+  "actor": "Partes; juzgado; banco",
+  "consecuencia": "Primer insumo verificado para TI-4B y TI-8",
+  "base": "Directiva 7.5",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R2",
+  "etapa": "R2.2",
+  "decisiones": [
+   "R2-06"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T035",
+   "seccion": "Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.2 Matriz de ruta del bloque B",
+   "fila": "R2-06"
+  },
+  "id": "PZ-027",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 días",
+  "acto": "Observación del obligado: traslado de 3 días, con prueba. El juez puede citar a audiencia; si el demandado no asiste, multa de hasta 2 URP",
+  "actor": "Obligado; juez",
+  "consecuencia": "Si no se acredita la observación, se aprueba la propuesta",
+  "base": "CPC 568; Directiva 7.1 y 7.3",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R2",
+  "etapa": "R2.2",
+  "decisiones": [
+   "R2-08"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T035",
+   "seccion": "Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.2 Matriz de ruta del bloque B",
+   "fila": "R2-08"
+  },
+  "id": "PZ-028",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 días",
+  "acto": "Aprobación: vencidos los 3 días, de oficio o a pedido, sin firma de abogado (formulario, Anexo 2). Es apelable sin efecto suspensivo",
+  "actor": "Juez",
+  "consecuencia": "La liquidación aprobada es título para medidas de ejecución (T07, CPC 716)",
+  "base": "CPC 568 y 716; Directiva 7.4.1",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R2",
+  "etapa": "R2.2",
+  "decisiones": [
+   "R2-09"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T035",
+   "seccion": "Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.2 Matriz de ruta del bloque B",
+   "fila": "R2-09"
+  },
+  "id": "PZ-029",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "impugnación"
+  ]
+ },
+ {
+  "literal": "15 años",
+  "acto": "Prescripción de 15 años por cada cuota",
+  "actor": "—",
+  "consecuencia": "Alerta al liquidar periodos antiguos; la suspensión entre padres e hijos sigue en CC",
+  "base": "CC 2001 inc. 5 y 1994 inc. 4 (A-035, A-036; H19)",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R2",
+  "etapa": "R2.2",
+  "decisiones": [
+   "R2-10"
+  ],
+  "filas": [
+   "A-035",
+   "A-036"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T035",
+   "seccion": "Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.2 Matriz de ruta del bloque B",
+   "fila": "R2-10"
+  },
+  "id": "PZ-030",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "prescripción"
+  ]
+ },
+ {
+  "literal": "5 días",
+  "acto": "Si no se conocen bienes del deudor: requerimiento para que señale bienes libres en 5 días, bajo apercibimiento de ser declarado deudor judicial moroso",
+  "actor": "Ejecutante; juez",
+  "consecuencia": "Registro distinto del REDAM",
+  "base": "CPC 692-A (B-081)",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R2",
+  "etapa": "R2.4",
+  "decisiones": [
+   "R2-17"
+  ],
+  "filas": [
+   "B-081"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T035",
+   "seccion": "Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.2 Matriz de ruta del bloque B",
+   "fila": "R2-17"
+  },
+  "id": "PZ-031",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "con apercibimiento"
+  ]
+ },
+ {
+  "literal": "3 meses",
+  "acto": "También a quien no paga pensiones devengadas durante el proceso si no las cancela en 3 meses desde que son exigibles. El reglamento lo concreta: al menos 3 pensiones adeudadas en un proceso cautelar o en un proceso de ejecución de acuerdos conciliatorios extrajudiciales",
+  "actor": "—",
+  "consecuencia": "Habilita la inscripción con asignación anticipada impaga y con actas en ejecución",
+  "base": "Ley 28970, art. 1; reglamento, art. 2.2 (D-013)",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.1",
+  "decisiones": [
+   "R3-02"
+  ],
+  "filas": [
+   "D-013"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T048",
+   "seccion": "Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.2 Matriz de ruta del bloque A",
+   "fila": "R3-02"
+  },
+  "id": "PZ-032",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 días",
+  "acto": "El juzgado que conoce o conoció la causa, de oficio o a pedido, notifica al obligado para que acredite el pago en 3 días. Si no lo acredita o no responde, ordena la inscripción en el mismo plazo",
+  "actor": "Juez; obligado",
+  "consecuencia": "—",
+  "base": "Ley 28970, art. 4.1; reglamento, art. 5 (D-004, D-015)",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.2",
+  "decisiones": [
+   "R3-05"
+  ],
+  "filas": [
+   "D-004",
+   "D-015"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T048",
+   "seccion": "Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.2 Matriz de ruta del bloque A",
+   "fila": "R3-05"
+  },
+  "id": "PZ-033",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 + 3 días",
+  "acto": "Oficio del juez al registro en 3 días desde que resuelve; el registro inscribe en 3 días",
+  "actor": "Juez; REDAM",
+  "consecuencia": "—",
+  "base": "Ley 28970, art. 4.5",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.2",
+  "decisiones": [
+   "R3-07"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T048",
+   "seccion": "Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.2 Matriz de ruta del bloque A",
+   "fila": "R3-07"
+  },
+  "id": "PZ-034",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Al día siguiente",
+  "acto": "Inscripción directa ante el REDAM si el juez no ofició: al día siguiente del vencimiento, con el mandato no tramitado y la resolución firme que declara la morosidad; se comunica a ODECMA",
+  "actor": "Alimentista; REDAM",
+  "consecuencia": "Ver 12.1",
+  "base": "Ley 28970, art. 4.6 (Ley 31932)",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R3",
+  "etapa": "R3.2",
+  "decisiones": [
+   "R3-08"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T048",
+   "seccion": "Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.2 Matriz de ruta del bloque A",
+   "fila": "R3-08"
+  },
+  "id": "PZ-035",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "5 días",
+  "acto": "Efectos: reporte mensual a la central de riesgos de la SBS y a centrales privadas; información del MTPE, SUNARP y Banco de la Nación en 5 días hábiles; el juzgado remite oficios de retención o embargo en 5 días",
+  "actor": "REDAM; entidades; juzgado",
+  "consecuencia": "El registro alimenta la coerción civil (R2.5)",
+  "base": "Ley 28970, arts. 6, 7 y 9; reglamento, arts. 7 a 11 y 15 (D-006, D-007, D-009, D-017, D-019)",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.3",
+  "decisiones": [
+   "R3-12"
+  ],
+  "filas": [
+   "D-006",
+   "D-007",
+   "D-009",
+   "D-017",
+   "D-019"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T048",
+   "seccion": "Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.2 Matriz de ruta del bloque A",
+   "fila": "R3-12"
+  },
+  "id": "PZ-036",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Verificación semestral",
+  "acto": "Servicio civil y contratación con el Estado: el inscrito solo puede postular, ser designado o contratar si cancela la deuda o autoriza el descuento; las oficinas de personal deben verificar el registro",
+  "actor": "Obligado; Estado",
+  "consecuencia": "Salida práctica para el obligado",
+  "base": "Ley 28970, arts. 8 y 10; reglamento, arts. 12 a 14 (D-008, D-010, D-018)",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R3",
+  "etapa": "R3.3",
+  "decisiones": [
+   "R3-13"
+  ],
+  "filas": [
+   "D-008",
+   "D-010",
+   "D-018"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T048",
+   "seccion": "Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.2 Matriz de ruta del bloque A",
+   "fila": "R3-13"
+  },
+  "id": "PZ-037",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 + 3 + 5 días",
+  "acto": "Cancelación: el deudor puede oponerse o pedir la cancelación en cualquier momento, solo acreditando el pago; el juez resuelve en 3 días y oficia en 3; la exclusión de la SBS y las centrales privadas se hace en 5 días hábiles. El pago se acredita con los comprobantes de depósito en la cuenta o, si no hay cuenta, con el acta del CPC 566",
+  "actor": "Obligado; juez; REDAM",
+  "consecuencia": "Pagar fuera de la cuenta dificulta acreditar el pago (enlaza con R2-33)",
+  "base": "Ley 28970, art. 4.2, 4.4 y 4.5; reglamento, arts. 5.4 y 6 (D-015, D-016, D-022)",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.3",
+  "decisiones": [
+   "R3-15"
+  ],
+  "filas": [
+   "D-015",
+   "D-016",
+   "D-022"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T048",
+   "seccion": "Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.2 Matriz de ruta del bloque A",
+   "fila": "R3-15"
+  },
+  "id": "PZ-038",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "45 o 120 días",
+  "acto": "Denuncia directa: vía común (diligencias preliminares y formalización), con proceso inmediato obligatorio si hay elementos evidentes tras las diligencias (446.1.c) o tras formalizar (446.1.e: 45 días, o 120 si es complejo)",
+  "actor": "Alimentista; fiscal",
+  "consecuencia": "Ver 15.1",
+  "base": "NCPP 446.1.c y e; 447.7 a 447.10 (D. Leg. 1735)",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.6",
+  "decisiones": [
+   "R3-27"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T056",
+   "seccion": "Fase 2. Módulos de ruta > 15. R3, bloque B: remisión al fiscal, tipo penal y vía procesal > 15.2 Matriz de ruta del bloque B",
+   "fila": "R3-27"
+  },
+  "id": "PZ-039",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 + 2 + 3 días hábiles",
+  "acto": "El actor civil puede pedir al fiscal la incoación en el supuesto e); el fiscal resuelve en 3 días hábiles; si deniega, control judicial pedido en 2 días hábiles, en audiencia en 3 días; la decisión es inimpugnable",
+  "actor": "Actor civil; fiscal; juez",
+  "consecuencia": "Herramienta para la alimentista en la denuncia directa",
+  "base": "NCPP 447.11 (D. Leg. 1735)",
+  "naturaleza": "Plazo legal (columna «Plazo» de la matriz de ruta)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.6",
+  "decisiones": [
+   "R3-28"
+  ],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T056",
+   "seccion": "Fase 2. Módulos de ruta > 15. R3, bloque B: remisión al fiscal, tipo penal y vía procesal > 15.2 Matriz de ruta del bloque B",
+   "fila": "R3-28"
+  },
+  "id": "PZ-040",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 días",
+  "acto": "PU · Auto que declara inadmisible o improcedente la demanda · Con efecto suspensivo",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CNA 178, primer párrafo (B-011)",
+  "naturaleza": "Plazo legal para apelar (R1 §5.1, efectos de la apelación)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (sección de cierre de R1)",
+  "decisiones": [],
+  "filas": [
+   "B-011"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T019",
+   "seccion": "Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.1 Efectos de la apelación",
+   "fila": "PU"
+  },
+  "id": "PZ-041",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "En la audiencia",
+  "acto": "PU · Decisiones dictadas en la audiencia · Sin efecto suspensivo, diferidas",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CNA 178, segundo párrafo (B-011)",
+  "naturaleza": "Plazo legal para apelar (R1 §5.1, efectos de la apelación)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (sección de cierre de R1)",
+  "decisiones": [],
+  "filas": [
+   "B-011"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T019",
+   "seccion": "Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.1 Efectos de la apelación",
+   "fila": "PU"
+  },
+  "id": "PZ-042",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Oral en la audiencia, con 3 días para los agravios; o 3 días desde la notificación",
+  "acto": "PU · Sentencia de alimentos · Sin efecto suspensivo",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CNA 178, último párrafo, y 173-A (B-011, B-010)",
+  "naturaleza": "Plazo legal para apelar (R1 §5.1, efectos de la apelación)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (sección de cierre de R1)",
+  "decisiones": [],
+  "filas": [
+   "B-011",
+   "B-010"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T019",
+   "seccion": "Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.1 Efectos de la apelación",
+   "fila": "PU"
+  },
+  "id": "PZ-043",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 días",
+  "acto": "SU · Auto que declara improcedente la demanda, el que declara fundada una excepción o defensa previa · Con efecto suspensivo",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC 556 (B-015)",
+  "naturaleza": "Plazo legal para apelar (R1 §5.1, efectos de la apelación)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (sección de cierre de R1)",
+  "decisiones": [],
+  "filas": [
+   "B-015"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T019",
+   "seccion": "Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.1 Efectos de la apelación",
+   "fila": "SU"
+  },
+  "id": "PZ-044",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 días",
+  "acto": "SU · Sentencia de alimentos · Sin efecto suspensivo",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC 556 (B-015)",
+  "naturaleza": "Plazo legal para apelar (R1 §5.1, efectos de la apelación)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (sección de cierre de R1)",
+  "decisiones": [],
+  "filas": [
+   "B-015"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T019",
+   "seccion": "Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.1 Efectos de la apelación",
+   "fila": "SU"
+  },
+  "id": "PZ-045",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "En la audiencia",
+  "acto": "SU · Demás resoluciones · Sin efecto suspensivo, diferidas",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC 556 (B-015)",
+  "naturaleza": "Plazo legal para apelar (R1 §5.1, efectos de la apelación)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R1",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (sección de cierre de R1)",
+  "decisiones": [],
+  "filas": [
+   "B-015"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T019",
+   "seccion": "Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.1 Efectos de la apelación",
+   "fila": "SU"
+  },
+  "id": "PZ-046",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Tras el traslado de 3 días",
+  "acto": "Ambas · Resolución que aprueba la liquidación de devengadas · Sin efecto suspensivo",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC 568 (B-037)",
+  "naturaleza": "Plazo legal para apelar (R1 §5.1, efectos de la apelación)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (sección de cierre de R1)",
+  "decisiones": [],
+  "filas": [
+   "B-037"
+  ],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T019",
+   "seccion": "Fase 2. Módulos de ruta > 5. Precisiones de cierre y cotejo de R1 > 5.1 Efectos de la apelación",
+   "fila": "Ambas"
+  },
+  "id": "PZ-047",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "24 horas desde que conoce la denuncia si el riesgo está identificado (leve, moderado o severo); 48 horas si no puede determinarse; nunca más de 48 desde la denuncia",
+  "acto": "Emisión",
+  "actor": "Juzgado de familia (o de paz letrado o de paz)",
+  "consecuencia": "Resuelve en audiencia; en riesgo severo puede prescindir de ella con resolución motivada. La audiencia es inaplazable y se hace aunque no se ubique a las partes",
+  "base": "Ley 31715 (art. 16 original); reglamento 35 y 36",
+  "naturaleza": "Plazo legal (§26.1; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.3",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T101",
+   "seccion": "Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.1 Ciclo de vida de la medida de protección",
+   "fila": "Emisión"
+  },
+  "id": "PZ-048",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "En el día (juzgado)",
+  "acto": "Comunicación y ejecución inmediata",
+  "actor": "Juzgado, Policía y otras entidades",
+  "consecuencia": "La medida se ejecuta de inmediato, sea cual sea el riesgo, y se notifica a las partes para que ejerzan su defensa",
+  "base": "Ley 31715; reglamento 37.1 y 37.5",
+  "naturaleza": "Plazo legal (§26.1; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R4",
+  "etapa": "R4.3",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T101",
+   "seccion": "Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.1 Ciclo de vida de la medida de protección",
+   "fila": "Comunicación y ejecución inmediata"
+  },
+  "id": "PZ-049",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Sin plazo fijo",
+  "acto": "Vigencia",
+  "actor": "—",
+  "consecuencia": "Rige mientras persista el riesgo, aunque la investigación o el proceso penal terminen; vale en todo el país y se puede pedir su cumplimiento en cualquier comisaría",
+  "base": "TUO 35",
+  "naturaleza": "Plazo legal (§26.1; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R4",
+  "etapa": "R4.3",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T101",
+   "seccion": "Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.1 Ciclo de vida de la medida de protección",
+   "fila": "Vigencia"
+  },
+  "id": "PZ-050",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Los de la Ley 31715, desde que conoce el cambio",
+  "acto": "Variación",
+  "actor": "Juzgado que la dictó",
+  "consecuencia": "Puede sustituirla, ampliarla o dejarla sin efecto, de oficio o a pedido de parte, por cambio del riesgo, por los informes de ejecución o por la sentencia o el archivo penal; cita a audiencia",
+  "base": "TUO 35; reglamento 41",
+  "naturaleza": "Plazo legal (§26.1; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R4",
+  "etapa": "R4.3",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T101",
+   "seccion": "Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.1 Ciclo de vida de la medida de protección",
+   "fila": "Variación"
+  },
+  "id": "PZ-051",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "3 días para apelar; concesión en 3; elevación en 3 (1 si el riesgo es severo); dictamen fiscal en 5; vista en 3; resolución en 3",
+  "acto": "Apelación",
+  "actor": "Sala de familia",
+  "consecuencia": "Sin efecto suspensivo: la medida se cumple mientras se apela. La sala puede añadir medidas si las considera insuficientes",
+  "base": "TUO 22; reglamento 42 a 44",
+  "naturaleza": "Plazo legal (§26.1; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.3",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T101",
+   "seccion": "Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.1 Ciclo de vida de la medida de protección",
+   "fila": "Apelación"
+  },
+  "id": "PZ-052",
+  "codigo_es_del_prototipo": true,
+  "caracter": [
+   "impugnación"
+  ]
+ },
+ {
+  "literal": "Informe en 15 días (5 si el riesgo es severo); luego cada 6 meses (3 si es severo)",
+  "acto": "Ejecución y supervisión",
+  "actor": "Policía (seguridad personal) y entidades que disponga el juzgado",
+  "consecuencia": "La Policía mantiene un mapa georreferenciado, visita a la víctima e informa a la persona denunciada. El juzgado supervisa; para niños, gestantes, adultos mayores o personas con discapacidad, con su equipo multidisciplinario o con otras entidades",
+  "base": "TUO 36 a 38; reglamento 45 a 47",
+  "naturaleza": "Plazo legal (§26.1; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.3",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T101",
+   "seccion": "Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.1 Ciclo de vida de la medida de protección",
+   "fila": "Ejecución y supervisión"
+  },
+  "id": "PZ-053",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "24 horas",
+  "acto": "Remisión",
+  "actor": "Juzgado de familia",
+  "consecuencia": "Envía el expediente (si la denuncia ingresó directamente) a la fiscalía penal o al juzgado de paz letrado y conserva un cuaderno para seguir las medidas. La fiscalía no puede devolverlo",
+  "base": "TUO 21; reglamento 48 y 49",
+  "naturaleza": "Plazo legal (§26.1; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.3",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T101",
+   "seccion": "Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.1 Ciclo de vida de la medida de protección",
+   "fila": "Remisión"
+  },
+  "id": "PZ-054",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "24 horas para que cualquier entidad lo comunique",
+  "acto": "Incumplimiento (enlace)",
+  "actor": "Juzgado, fiscalía penal",
+  "consecuencia": "El juzgado debe sustituir o ampliar las medidas y comunicar a la fiscalía; incumplir es delito de resistencia o desobediencia a la autoridad (R4.6)",
+  "base": "TUO 21, 38 y 39; reglamento 37.4 y 41.5",
+  "naturaleza": "Plazo legal (§26.1; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.3",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T101",
+   "seccion": "Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.1 Ciclo de vida de la medida de protección",
+   "fila": "Incumplimiento (enlace)"
+  },
+  "id": "PZ-055",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "24 horas",
+  "acto": "Comisaría (cualquier especialidad) · Registra de inmediato, aplica la ficha, patrullaje si el riesgo es severo, comunica al CEM y Familia",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Juzgado de familia (copia) y fiscalía penal (originales)",
+  "naturaleza": "Plazo legal (§24.4; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.2",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T091",
+   "seccion": "Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.4 Mapa de puertas de entrada",
+   "fila": "Comisaría (cualquier especialidad)"
+  },
+  "id": "PZ-056",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "24 horas",
+  "acto": "Fiscalía de familia, penal o mixta · Recibe, aplica la ficha, dispone exámenes, coordina apoyo a la víctima",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Juzgado de familia; la penal sigue investigando",
+  "naturaleza": "Plazo legal (§24.4; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.2",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T091",
+   "seccion": "Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.4 Mapa de puertas de entrada",
+   "fila": "Fiscalía de familia, penal o mixta"
+  },
+  "id": "PZ-057",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "24 o 48 horas desde que conoce la denuncia (R4.3)",
+  "acto": "Juzgado de familia (o de paz letrado o de paz) · Aplica la ficha, cita a audiencia, dicta medidas",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Fiscalía penal si hay delito",
+  "naturaleza": "Plazo legal (§24.4; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.2",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T091",
+   "seccion": "Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.4 Mapa de puertas de entrada",
+   "fila": "Juzgado de familia (o de paz letrado o de paz)"
+  },
+  "id": "PZ-058",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Los de la entidad que recibe",
+  "acto": "Plataforma Digital Única · Canal digital hacia las mismas entidades",
+  "actor": "",
+  "consecuencia": "",
+  "base": "—",
+  "naturaleza": "Plazo legal (§24.4; la fuente advierte que no describe la duración real)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R4",
+  "etapa": "R4.2",
+  "etapa_metodo": "seccion_fase2_a_submodulo",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T091",
+   "seccion": "Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.4 Mapa de puertas de entrada",
+   "fila": "Plataforma Digital Única"
+  },
+  "id": "PZ-059",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "El fiscal debe pedir la incoación al recibir las copias. Trámite y plazos posteriores: sin regla expresa",
+  "acto": "1. Remisión del juez civil (446.1.d)",
+  "actor": "Juez civil; fiscal; juez de investigación preparatoria",
+  "consecuencia": "Las del 446.2 y 446.3, si fueran aplicables (no verificado)",
+  "base": "NCPP 446.1.d; CPC 566-A",
+  "naturaleza": "Momento y plazos del proceso inmediato (ficha H46a, §16.3)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": true,
+  "modulo": "R3",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (ficha consolidada de R3)",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T063",
+   "seccion": "Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto",
+   "fila": "1. Remisión del juez civil (446.1.d)"
+  },
+  "id": "PZ-060",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Requerimiento luego de culminar las diligencias preliminares (447.7). Si se formalizó: incoación obligatoria en 45 días; audiencia en 5 días hábiles; acusación en 3 días hábiles (447.8)",
+  "acto": "2. Denuncia directa con elementos evidentes en las diligencias preliminares (446.1.c)",
+  "actor": "Denunciante; fiscal; juez de investigación preparatoria",
+  "consecuencia": "Casos complejos (fila 5)",
+  "base": "NCPP 446.1.c, 447.7 y 447.8",
+  "naturaleza": "Momento y plazos del proceso inmediato (ficha H46a, §16.3)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (ficha consolidada de R3)",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T063",
+   "seccion": "Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto",
+   "fila": "2. Denuncia directa con elementos evidentes en las diligencias preliminares (446.1.c)"
+  },
+  "id": "PZ-061",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Dentro de los plazos de los numerales 8 y 9 (45 o 120 días desde la formalización)",
+  "acto": "3. Denuncia directa con elementos evidentes tras formalizar (446.1.e)",
+  "actor": "Fiscal; juez de investigación preparatoria",
+  "consecuencia": "Casos complejos (fila 5)",
+  "base": "NCPP 446.1.e; 447.8 y 447.9",
+  "naturaleza": "Momento y plazos del proceso inmediato (ficha H46a, §16.3)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (ficha consolidada de R3)",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T063",
+   "seccion": "Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto",
+   "fila": "3. Denuncia directa con elementos evidentes tras formalizar (446.1.e)"
+  },
+  "id": "PZ-062",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Respuesta del fiscal en 3 días hábiles; si deniega, control pedido en 2 días hábiles; audiencia en 3 días hábiles; decisión inimpugnable; si es fundada, incoación en 3 días hábiles y rigen los numerales 2 a 6 en lo que corresponda",
+  "acto": "4. Solicitud del actor civil (solo en el supuesto 3)",
+  "actor": "Actor civil (la alimentista o su representante); fiscal; juez de investigación preparatoria",
+  "consecuencia": "No cabe en los supuestos 1 y 2",
+  "base": "NCPP 447.11 y 447.12",
+  "naturaleza": "Momento y plazos del proceso inmediato (ficha H46a, §16.3)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (ficha consolidada de R3)",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T063",
+   "seccion": "Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto",
+   "fila": "4. Solicitud del actor civil (solo en el supuesto 3)"
+  },
+  "id": "PZ-063",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Excepción mientras se reúnen los elementos; luego, incoación obligatoria. Plazo de 120 días desde la formalización; audiencia en 10 días hábiles; acusación en 5; juicio inmediato en 7",
+  "acto": "5. Casos complejos",
+  "actor": "Fiscal; juez",
+  "consecuencia": "—",
+  "base": "NCPP 446.2, 447.9 y 447.10",
+  "naturaleza": "Momento y plazos del proceso inmediato (ficha H46a, §16.3)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (ficha consolidada de R3)",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T063",
+   "seccion": "Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto",
+   "fila": "5. Casos complejos"
+  },
+  "id": "PZ-064",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "Flagrancia: audiencia en 48 horas (447.1). Confesión: como c) (447.7 y 447.8)",
+  "acto": "6. Flagrancia o confesión (446.1.a y b)",
+  "actor": "Fiscal; juez",
+  "consecuencia": "—",
+  "base": "NCPP 446.1.a y b; 447",
+  "naturaleza": "Momento y plazos del proceso inmediato (ficha H46a, §16.3)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "",
+  "etapa_metodo": "sin etapa explícita (ficha consolidada de R3)",
+  "decisiones": [],
+  "filas": [],
+  "metodo": "explicito",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T063",
+   "seccion": "Fase 2. Módulos de ruta > 16. Ficha consolidada H46a: proceso inmediato en la omisión a la asistencia familiar > 16.3 Ficha H46a por supuesto",
+   "fila": "6. Flagrancia o confesión (446.1.a y b)"
+  },
+  "id": "PZ-065",
+  "codigo_es_del_prototipo": true,
+  "caracter": []
+ },
+ {
+  "literal": "tres días",
+  "acto": "Calificación en el sumarísimo: si es inadmisible, tres días para subsanar, bajo apercibimiento de archivo; resolución inimpugnable…",
+  "actor": "Juez",
+  "consecuencia": "",
+  "base": "CPC 551 · Vía: SU",
+  "caracter": [
+   "con apercibimiento"
+  ],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (situacion); nivel A",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.2",
+  "decisiones": [
+   "R1-10"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-10",
+   "campo": "situacion"
+  },
+  "id": "PZ-066",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días",
+  "acto": "Contestación en el sumarísimo: 5 días; después, audiencia de saneamiento, pruebas y sentencia dentro…",
+  "actor": "Demandado; juez",
+  "consecuencia": "",
+  "base": "CPC 554 · Vía: SU",
+  "caracter": [],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (situacion); nivel A",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.4",
+  "decisiones": [
+   "R1-17"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-17",
+   "campo": "situacion"
+  },
+  "id": "PZ-067",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "48 horas",
+  "acto": "…escuchar al niño o adolescente y alegatos de 5 minutos. El dictamen fiscal y la sentencia en 48 horas son la regla general",
+  "actor": "Juez",
+  "consecuencia": "",
+  "base": "CNA 173 · Vía: PU",
+  "caracter": [],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (situacion); nivel C",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R1",
+  "etapa": "R1.6",
+  "decisiones": [
+   "R1-38"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R1-38",
+   "campo": "situacion"
+  },
+  "id": "PZ-068",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "7 días hábiles",
+  "acto": "Quien paga al demandado debe informar sus ingresos en 7 días hábiles. Si incumple o informa falsamente, se remiten copias al Ministerio…",
+  "actor": "Empleador o pagador",
+  "consecuencia": "",
+  "base": "CPC 564, último párrafo (B-018)",
+  "caracter": [],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (situacion); nivel A",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "R2",
+  "etapa": "R2.5",
+  "decisiones": [
+   "R2-23"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R2-23",
+   "campo": "situacion"
+  },
+  "id": "PZ-069",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días hábiles",
+  "acto": "…riesgos de la SBS y a centrales privadas; información del MTPE, SUNARP y Banco de la Nación en 5 días hábiles; el juzgado remite oficios de retención o embargo en 5 días",
+  "actor": "REDAM; entidades; juzgado",
+  "consecuencia": "",
+  "base": "Ley 28970, arts. 6, 7 y 9; reglamento, arts. 7 a 11 y 15 (D-006, D-007, D-009, D-017, D-019)",
+  "caracter": [],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (situacion); nivel A",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.3",
+  "decisiones": [
+   "R3-12"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-12",
+   "campo": "situacion"
+  },
+  "id": "PZ-070",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "…o pedir la cancelación en cualquier momento, solo acreditando el pago; el juez resuelve en 3 días y oficia en 3; la exclusión de la SBS y las centrales privadas…",
+  "actor": "Obligado; juez; REDAM",
+  "consecuencia": "",
+  "base": "Ley 28970, art. 4.2, 4.4 y 4.5; reglamento, arts. 5.4 y 6 (D-015, D-016, D-022)",
+  "caracter": [],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (situacion); nivel B",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.3",
+  "decisiones": [
+   "R3-15"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-15",
+   "campo": "situacion"
+  },
+  "id": "PZ-071",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días hábiles",
+  "acto": "…resuelve en 3 días y oficia en 3; la exclusión de la SBS y las centrales privadas se hace en 5 días hábiles. El pago se acredita con los comprobantes de depósito en la…",
+  "actor": "Obligado; juez; REDAM",
+  "consecuencia": "",
+  "base": "Ley 28970, art. 4.2, 4.4 y 4.5; reglamento, arts. 5.4 y 6 (D-015, D-016, D-022)",
+  "caracter": [],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (situacion); nivel B",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.3",
+  "decisiones": [
+   "R3-15"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-15",
+   "campo": "situacion"
+  },
+  "id": "PZ-072",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "45 días",
+  "acto": "…obligatorio si hay elementos evidentes tras las diligencias (446.1.c) o tras formalizar (446.1.e: 45 días, o 120 si es complejo)",
+  "actor": "Alimentista; fiscal",
+  "consecuencia": "",
+  "base": "NCPP 446.1.c y e; 447.7 a 447.10 (D. Leg. 1735)",
+  "caracter": [],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (situacion); nivel B",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.6",
+  "decisiones": [
+   "R3-27"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-27",
+   "campo": "situacion"
+  },
+  "id": "PZ-073",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "2 días hábiles",
+  "acto": "…supuesto e); el fiscal resuelve en 3 días hábiles; si deniega, control judicial pedido en 2 días hábiles, en audiencia en 3 días; la decisión es inimpugnable",
+  "actor": "Actor civil; fiscal; juez",
+  "consecuencia": "",
+  "base": "NCPP 447.11 (D. Leg. 1735)",
+  "caracter": [],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (situacion); nivel B",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "R3",
+  "etapa": "R3.6",
+  "decisiones": [
+   "R3-28"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R3-28",
+   "campo": "situacion"
+  },
+  "id": "PZ-074",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "24 horas",
+  "acto": "Explica la ficha de riesgo, las remisiones en 24 horas, los plazos del juzgado y que la investigación penal puede ir…",
+  "actor": "Ambas",
+  "consecuencia": "",
+  "base": "F-038 a F-041",
+  "caracter": [],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (decision); nivel A",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.2",
+  "decisiones": [
+   "R4-16"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-16",
+   "campo": "decision"
+  },
+  "id": "PZ-075",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "Debe cumplirla de inmediato aunque no esté de acuerdo; puede apelar en 3 días, pero la apelación no la suspende; puede pedir su variación…",
+  "actor": "Quien la recibe",
+  "consecuencia": "",
+  "base": "F-065, F-075, F-078",
+  "caracter": [
+   "impugnación"
+  ],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (decision); nivel B",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.3",
+  "decisiones": [
+   "R4-24"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-24",
+   "campo": "decision"
+  },
+  "id": "PZ-076",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "Debe pagar en la forma ordenada y guardar constancias; puede apelar en 3 días sin que se suspenda el pago y pedir la variación; se le sugiere…",
+  "actor": "Quien paga",
+  "consecuencia": "",
+  "base": "F-065, F-088, F-092",
+  "caracter": [
+   "impugnación"
+  ],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (decision); nivel C",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R4",
+  "etapa": "R4.4",
+  "decisiones": [
+   "R4-33"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R4-33",
+   "campo": "decision"
+  },
+  "id": "PZ-077",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "quince años",
+  "acto": "La acción prescribe a los quince años y puede suspenderse mientras el hijo es menor; el agente no…",
+  "actor": "Quien cobra",
+  "consecuencia": "",
+  "base": "F-136, F-137",
+  "caracter": [
+   "prescripción"
+  ],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (decision); nivel B",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R6",
+  "etapa": "R6.4",
+  "decisiones": [
+   "R6-33"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R6-33",
+   "campo": "decision"
+  },
+  "id": "PZ-078",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "10 días",
+  "acto": "Fuera de proceso, demanda dentro de 10 días bajo caducidad; articulación con la conciliación requiere revisión",
+  "actor": "Al",
+  "consecuencia": "",
+  "base": "CPC 636 (F-093)",
+  "caracter": [
+   "caducidad"
+  ],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (decision); nivel B",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R7",
+  "etapa": "R7.S4",
+  "decisiones": [
+   "R7-18"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-18",
+   "campo": "decision"
+  },
+  "id": "PZ-079",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días",
+  "acto": "El afectado conoce la medida después de dictada; oposición en 5 días sin efecto suspensivo; puede pedir variación",
+  "actor": "Ob",
+  "consecuencia": "",
+  "base": "CPC 637 (F-094); CPC 617 (F-158)",
+  "caracter": [],
+  "naturaleza": "Plazo mencionado en el texto de la decisión (decision); nivel B",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "R7",
+  "etapa": "R7.S4",
+  "decisiones": [
+   "R7-23"
+  ],
+  "filas": [],
+  "metodo": "extraido_del_texto",
+  "origen": {
+   "archivo": "ZIP datos/decisiones.csv (F-008)",
+   "id": "R7-23",
+   "campo": "decision"
+  },
+  "id": "PZ-080",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "300 días",
+  "acto": "El hijo nacido durante el matrimonio o dentro de los 300 días siguientes a su disolución tiene como padre al marido, «salvo…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CC art. 361",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CC art. 361, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "A-001"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "A-001",
+   "campo": "texto"
+  },
+  "id": "PZ-081",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "90 días",
+  "acto": "90 días desde el día siguiente del parto, o desde el regreso si el marido…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CC art. 364",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CC art. 364, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "A-004"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "A-004",
+   "campo": "texto"
+  },
+  "id": "PZ-082",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "90 días",
+  "acto": "…progenitor que no intervino, el hijo, sus descendientes y quien tenga interés legítimo; plazo de 90 días desde que se conoció el acto",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CC arts. 399 y 400",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CC arts. 399 y 400, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "A-011"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "A-011",
+   "campo": "texto"
+  },
+  "id": "PZ-083",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "60 días",
+  "acto": "En los casos del art. 402 o si el padre reconoció: alimentos durante los 60 días anteriores y los 60 posteriores al parto, y gastos del embarazo…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CC art. 414",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CC art. 414, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "A-017"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "A-017",
+   "campo": "texto"
+  },
+  "id": "PZ-084",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "quince años",
+  "acto": "«A los quince años, la acción que proviene de pensión alimenticia»",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CC art. 2001 inc. 5",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CC art. 2001 inc. 5, estado VT-RES)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "A-035"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT-RES",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "A-035",
+   "campo": "texto"
+  },
+  "id": "PZ-085",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "10 días",
+  "acto": "…conformidad con lo establecido en el último párrafo del artículo 85 del Código Procesal Civil»; 10 días para oponerse y absolver los alimentos conforme al CPC art.…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28457, art. 1",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28457, art. 1, estado VT-RES)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "A-045"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT-RES",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "A-045",
+   "campo": "texto"
+  },
+  "id": "PZ-086",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "10 días",
+  "acto": "…oposición no genera declaración si el emplazado se obliga a la prueba; audiencia única en 10 días, con toma de muestras (padre, madre e hijo; o, si el padre no…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28457, art. 2",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28457, art. 2, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "A-046"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "A-046",
+   "campo": "texto"
+  },
+  "id": "PZ-087",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "10 días",
+  "acto": "…el demandado paga el laboratorio acreditado en la audiencia; si no paga, se reprograma en 10 días y, vencido el plazo, se declara la paternidad; el demandante…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28457, art. 2",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28457, art. 2, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "A-046"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "A-046",
+   "campo": "texto"
+  },
+  "id": "PZ-088",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "…paternidad, la resolución que ampara la oposición o el fallo de alimentos son apelables en 3 días; vista de la causa en 10 días y sentencia en no más de 10",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28457, art. 5",
+  "caracter": [
+   "impugnación"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28457, art. 5, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "A-050"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "A-050",
+   "campo": "texto"
+  },
+  "id": "PZ-089",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "10 días",
+  "acto": "…ampara la oposición o el fallo de alimentos son apelables en 3 días; vista de la causa en 10 días y sentencia en no más de 10",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28457, art. 5",
+  "caracter": [
+   "impugnación"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28457, art. 5, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "A-050"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "A-050",
+   "campo": "texto"
+  },
+  "id": "PZ-090",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "10 días",
+  "acto": "…apercibimiento de rebeldía si se incumple el art. 565 CPC; c) audiencia única en no más de 10 días de notificada la demanda; d) prueba de oficio; e) informe del…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CNA, Art. 167-A",
+  "caracter": [
+   "con apercibimiento"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (CNA, Art. 167-A, estado VT-RES)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-007"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT-RES",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-007",
+   "campo": "texto"
+  },
+  "id": "PZ-091",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días",
+  "acto": "Plazo perentorio de 5 días; no se admite la contestación si se incumple el art. 167-A lit…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CNA, Art. 168",
+  "caracter": [
+   "perentorio"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (CNA, Art. 168, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-008"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-008",
+   "campo": "texto"
+  },
+  "id": "PZ-092",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "10 días",
+  "acto": "…sentencia; si no concurre el demandado, sentencia en el acto; una reprogramación de hasta 10 días",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CNA, Art. 170-A",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CNA, Art. 170-A, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-009"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-009",
+   "campo": "texto"
+  },
+  "id": "PZ-093",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "…alimentado; el juez ordena la liquidación de devengados; apelación oral en la audiencia, con 3 días para exponer agravios",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CNA, Art. 173-A",
+  "caracter": [
+   "impugnación"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (CNA, Art. 173-A, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-010"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-010",
+   "campo": "texto"
+  },
+  "id": "PZ-094",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "…inadmisibilidad, la improcedencia y la sentencia son apelables con efecto suspensivo dentro de los 3 días de notificadas; «En el proceso de alimentos, la sentencia es…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CNA, Art. 178",
+  "caracter": [
+   "impugnación"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (CNA, Art. 178, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-011"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-011",
+   "campo": "texto"
+  },
+  "id": "PZ-095",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días",
+  "acto": "…puntos controvertidos y admite pruebas; sentencia oral, con la sentencia escrita íntegra en 5 días",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC, Art. 555",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CPC, Art. 555, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-014"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-014",
+   "campo": "texto"
+  },
+  "id": "PZ-096",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "Regla general con efecto suspensivo en 3 días; «Se exceptúa de esta regla a la sentencia en el proceso de…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC, Art. 556",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CPC, Art. 556, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-015"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-015",
+   "campo": "texto"
+  },
+  "id": "PZ-097",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "7 días hábiles",
+  "acto": "…menores); la resolución que ordena el acceso es inimpugnable; en otros casos, información en 7 días hábiles bajo apercibimiento; copias al MP si hay incumplimiento o falsedad",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC, Art. 564",
+  "caracter": [
+   "con apercibimiento"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (CPC, Art. 564, estado VT)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-018"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-018",
+   "campo": "texto"
+  },
+  "id": "PZ-098",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "30 días hábiles",
+  "acto": "«La presente ley entra en vigor a los 30 días hábiles de su publicación»; los procesos en trámite se adecúan en el…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 32006, 3.ª disposición complementaria final",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 32006, 3.ª disposición complementaria final, estado VT)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-020"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-020",
+   "campo": "texto"
+  },
+  "id": "PZ-099",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "…de la demanda», considerando el cuaderno de asignación anticipada; traslado al obligado por 3 días; el auto es apelable sin efecto suspensivo; las pensiones posteriores…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC art. 568",
+  "caracter": [
+   "impugnación"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (CPC art. 568, estado VT-RES)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-037"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT-RES",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-037",
+   "campo": "texto"
+  },
+  "id": "PZ-100",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "tres días",
+  "acto": "…medida de asignación anticipada, actuando de oficio, de no haber sido requerida dentro de los tres días de notificada la resolución que admite a trámite la demanda…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC art. 675",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CPC art. 675, estado VT-RES)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-040"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT-RES",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-040",
+   "campo": "texto"
+  },
+  "id": "PZ-101",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días",
+  "acto": "5 días para contestar; audiencia de saneamiento, pruebas y sentencia…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC art. 554",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CPC art. 554, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-045"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-045",
+   "campo": "texto"
+  },
+  "id": "PZ-102",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "10 días",
+  "acto": "5 días para contestar; audiencia de saneamiento, pruebas y sentencia dentro de los 10 días siguientes, bajo responsabilidad",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC art. 554",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CPC art. 554, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "B-045"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "B-045",
+   "campo": "texto"
+  },
+  "id": "PZ-103",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "15 días calendario",
+  "acto": "Entró en vigor 15 días calendario después de la norma que adecuó el reglamento",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 31165",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 31165, estado VE)",
+  "computo": "días calendario (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "C-016"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VE",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "C-016",
+   "campo": "texto"
+  },
+  "id": "PZ-104",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días hábiles",
+  "acto": "Invitación en 3 días hábiles desde la calificación; al menos 3 días hábiles entre invitación…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento DEMUNA, art. 38",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento DEMUNA, art. 38, estado VT)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "C-032"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "C-032",
+   "campo": "texto"
+  },
+  "id": "PZ-105",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días hábiles",
+  "acto": "Invitación en 3 días hábiles desde la calificación; al menos 3 días hábiles entre invitación y audiencia; segunda invitación si alguien…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento DEMUNA, art. 38",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento DEMUNA, art. 38, estado VT)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "C-032"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "C-032",
+   "campo": "texto"
+  },
+  "id": "PZ-106",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "30 días calendario",
+  "acto": "…alguien falta; concluye si una parte falta a la segunda o ambas a la primera; audiencia de hasta 30 días calendario, prorrogables; audiencia virtual con requisitos mínimos",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento DEMUNA, art. 38",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento DEMUNA, art. 38, estado VT)",
+  "computo": "días calendario (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "C-032"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "C-032",
+   "campo": "texto"
+  },
+  "id": "PZ-107",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "un día",
+  "acto": "…parte puede representarse con poder por acta ante el secretario general del centro, hasta un día hábil antes de la audiencia",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento, arts. 20 y 21",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento, arts. 20 y 21, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "C-041"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "C-041",
+   "campo": "texto"
+  },
+  "id": "PZ-108",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 meses",
+  "acto": "…calidad de cosa juzgada»; también quien no pague pensiones devengadas durante el proceso en 3 meses desde que son exigibles",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28970, art. 1",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28970, art. 1, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-001"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-001",
+   "campo": "texto"
+  },
+  "id": "PZ-109",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "De oficio o a pedido, el juez notifica al obligado para que acredite el pago en 3 días y ordena la inscripción si no lo hace; oposición o cancelación…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28970, art. 4",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28970, art. 4, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-004"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-004",
+   "campo": "texto"
+  },
+  "id": "PZ-110",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "…asistencia familiar, «el juez penal informa» al registro para la inscripción; oficio al registro en 3 días. 4.6: si el juez no ordena en ese plazo, la parte puede pedir…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28970, art. 4",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28970, art. 4, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-004"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-004",
+   "campo": "texto"
+  },
+  "id": "PZ-111",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días hábiles",
+  "acto": "…transferencias) y Banco de la Nación (abonos) informan sobre los inscritos, a pedido del PJ, en 5 días hábiles",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28970, art. 7",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28970, art. 7, estado VT)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-007"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-007",
+   "campo": "texto"
+  },
+  "id": "PZ-112",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días",
+  "acto": "Recibida la comunicación, el juzgado remite en 5 días el oficio de retención o embargo, exonerado de tasas",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28970, art. 9",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28970, art. 9, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-009"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-009",
+   "campo": "texto"
+  },
+  "id": "PZ-113",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 años",
+  "acto": "…inscrito con 3 cuotas impagas, salvo cancelación o autorización de descuento; vigencia de 5 años renovables",
+  "actor": "",
+  "consecuencia": "",
+  "base": "D.U. 012-2020, art. 4 lit. d (nota del SPIJ a la Ley 28970)",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (D.U. 012-2020, art. 4 lit. d (nota del SPIJ a la Ley 28970), estado VE)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-012"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VE",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-012",
+   "campo": "texto"
+  },
+  "id": "PZ-114",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "1 día",
+  "acto": "De oficio o a pedido; notificación al obligado en 1 día hábil; 3 días hábiles para acreditar el pago; orden en 3 días…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento REDAM, art. 5",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento REDAM, art. 5, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-015"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-015",
+   "campo": "texto"
+  },
+  "id": "PZ-115",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días hábiles",
+  "acto": "De oficio o a pedido; notificación al obligado en 1 día hábil; 3 días hábiles para acreditar el pago; orden en 3 días hábiles. 5.4: el pago…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento REDAM, art. 5",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento REDAM, art. 5, estado VT)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-015"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-015",
+   "campo": "texto"
+  },
+  "id": "PZ-116",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días hábiles",
+  "acto": "…notificación al obligado en 1 día hábil; 3 días hábiles para acreditar el pago; orden en 3 días hábiles. 5.4: el pago se acredita con los comprobantes de depósito en…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento REDAM, art. 5",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento REDAM, art. 5, estado VT)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-015"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-015",
+   "campo": "texto"
+  },
+  "id": "PZ-117",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días hábiles",
+  "acto": "…produce por mandato judicial»; cancelación en cualquier momento acreditando el pago; plazos de 3 días hábiles; exclusión en la SBS y centrales privadas en 5 días hábiles",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento REDAM, art. 6",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento REDAM, art. 6, estado VT-RES)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-016"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT-RES",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-016",
+   "campo": "texto"
+  },
+  "id": "PZ-118",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días hábiles",
+  "acto": "…acreditando el pago; plazos de 3 días hábiles; exclusión en la SBS y centrales privadas en 5 días hábiles",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento REDAM, art. 6",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento REDAM, art. 6, estado VT-RES)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-016"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT-RES",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-016",
+   "campo": "texto"
+  },
+  "id": "PZ-119",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días hábiles",
+  "acto": "SBS y centrales privadas mensualmente; MTPE, SUNARP y Banco de la Nación en 5 días hábiles",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento REDAM, arts. 7 a 11",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento REDAM, arts. 7 a 11, estado VT)",
+  "computo": "días hábiles (literal)",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "D-017"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "D-017",
+   "campo": "texto"
+  },
+  "id": "PZ-120",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "24 horas",
+  "acto": "El juzgado de familia resuelve medidas de protección o cautelares en 24 horas si hay riesgo identificado y en 48 horas si no puede determinarse…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 31715, art. 16 de la Ley 30364 (numeración original)",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 31715, art. 16 de la Ley 30364 (numeración original), estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-012"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-012",
+   "campo": "texto"
+  },
+  "id": "PZ-121",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "48 horas",
+  "acto": "…familia resuelve medidas de protección o cautelares en 24 horas si hay riesgo identificado y en 48 horas si no puede determinarse; entre la denuncia y las medidas no…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 31715, art. 16 de la Ley 30364 (numeración original)",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 31715, art. 16 de la Ley 30364 (numeración original), estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-012"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-012",
+   "campo": "texto"
+  },
+  "id": "PZ-122",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "48 horas",
+  "acto": "…48 horas si no puede determinarse; entre la denuncia y las medidas no pueden pasar más de 48 horas",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 31715, art. 16 de la Ley 30364 (numeración original)",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 31715, art. 16 de la Ley 30364 (numeración original), estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-012"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-012",
+   "campo": "texto"
+  },
+  "id": "PZ-123",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "24 horas",
+  "acto": "…patrullaje; comunica los hechos al MIMP para la atención en los Centros Emergencia Mujer; en 24 horas remite copias a la fiscalía penal y al juzgado de familia a…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "TUO art. 16 (original 15-A)",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (TUO art. 16 (original 15-A), estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-038"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-038",
+   "campo": "texto"
+  },
+  "id": "PZ-124",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "24 horas",
+  "acto": "La fiscalía aplica la ficha, dispone exámenes y remite en 24 horas al juzgado de familia pidiendo medidas; la fiscalía penal sigue…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "TUO art. 17 (original 15-B)",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (TUO art. 17 (original 15-B), estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-039"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-039",
+   "campo": "texto"
+  },
+  "id": "PZ-125",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "24 horas",
+  "acto": "El informe policial va en 24 horas, en copia al juzgado y en original a la fiscalía penal. Incluye…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento art. 24",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento art. 24, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-052"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-052",
+   "campo": "texto"
+  },
+  "id": "PZ-126",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "24 horas",
+  "acto": "…denuncia, aplica la ficha, coordina con apoyo a víctimas, CEM y defensa pública, y remite en 24 horas al juzgado",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento art. 28",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento art. 28, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-053"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-053",
+   "campo": "texto"
+  },
+  "id": "PZ-127",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "48 horas",
+  "acto": "Plazos de 24 y 48 horas; audiencia salvo riesgo severo; comunicación en el día; ejecución…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 31715, art. 16 original (TUO 19)",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 31715, art. 16 original (TUO 19), estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-062"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-062",
+   "campo": "texto"
+  },
+  "id": "PZ-128",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 días",
+  "acto": "Apelación en la audiencia o en 3 días, sin efecto suspensivo, con los plazos de 26.1",
+  "actor": "",
+  "consecuencia": "",
+  "base": "TUO art. 22",
+  "caracter": [
+   "impugnación"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (TUO art. 22, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-065"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-065",
+   "campo": "texto"
+  },
+  "id": "PZ-129",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "24 horas",
+  "acto": "Informes de ejecución y periódicos; las entidades que conozcan un incumplimiento lo comunican en 24 horas",
+  "actor": "",
+  "consecuencia": "",
+  "base": "TUO art. 38",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (TUO art. 38, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-071"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-071",
+   "campo": "texto"
+  },
+  "id": "PZ-130",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "24 horas",
+  "acto": "Comunicación a las entidades en 24 horas; la Policía ejecuta lo relativo a la seguridad personal; el…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento arts. 45 y 45-A",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento arts. 45 y 45-A, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-080"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-080",
+   "campo": "texto"
+  },
+  "id": "PZ-131",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "24 horas",
+  "acto": "Remisión en 24 horas; la fiscalía y el juzgado de paz letrado no pueden devolver…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Reglamento arts. 48 a 50",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Reglamento arts. 48 a 50, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-083"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-083",
+   "campo": "texto"
+  },
+  "id": "PZ-132",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "10 días",
+  "acto": "Cautelar ejecutada antes del proceso: demanda en 10 días; si no, caduca de pleno derecho",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC art. 636",
+  "caracter": [
+   "caducidad"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (CPC art. 636, estado VT-RES)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-093"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT-RES",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-093",
+   "campo": "texto"
+  },
+  "id": "PZ-133",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "5 días",
+  "acto": "Oposición de la parte afectada en 5 días, sin suspender la ejecución",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC art. 637",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (CPC art. 637, estado VT-RES)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-094"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT-RES",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-094",
+   "campo": "texto"
+  },
+  "id": "PZ-134",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "3 meses",
+  "acto": "…o actas, o por pensiones devengadas durante el proceso judicial de alimentos no pagadas en 3 meses",
+  "actor": "",
+  "consecuencia": "",
+  "base": "Ley 28970, art. 1",
+  "caracter": [],
+  "naturaleza": "Plazo en el extracto de la disposición (Ley 28970, art. 1, estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-098"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-098",
+   "campo": "texto"
+  },
+  "id": "PZ-135",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "quince años",
+  "acto": "Prescripción de quince años de la acción que proviene de pensión alimenticia",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CC 2001.5 (Ley 30179)",
+  "caracter": [
+   "prescripción"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (CC 2001.5 (Ley 30179), estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-136"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-136",
+   "campo": "texto"
+  },
+  "id": "PZ-136",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "literal": "tres días",
+  "acto": "El secretario liquida sobre la propuesta de las partes; traslado al obligado por tres días; con o sin contestación resuelve el juez; apelable sin efecto…",
+  "actor": "",
+  "consecuencia": "",
+  "base": "CPC art. 568 (extremos no controvertidos)",
+  "caracter": [
+   "impugnación"
+  ],
+  "naturaleza": "Plazo en el extracto de la disposición (CPC art. 568 (extremos no controvertidos), estado VT)",
+  "computo": "no especificado en la fuente",
+  "cualitativo": false,
+  "modulo": "",
+  "etapa": "",
+  "decisiones": [],
+  "filas": [
+   "F-161"
+  ],
+  "metodo": "extraido_del_texto",
+  "estado_fila": "VT",
+  "origen": {
+   "archivo": "ZIP datos/matriz.csv (F-012)",
+   "id": "F-161",
+   "campo": "texto"
+  },
+  "id": "PZ-137",
+  "codigo_es_del_prototipo": true
+ }
+]

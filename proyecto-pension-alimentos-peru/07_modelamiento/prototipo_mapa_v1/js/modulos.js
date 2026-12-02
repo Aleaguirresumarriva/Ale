@@ -4,7 +4,7 @@
   const M = window.MAPA;
   const { D, idx, esc, limpio, sellosDecision, decisionesDe, etapasDe, distribucion, ORDEN_NIVEL, NOMBRE_NIVEL, actorDe } = M;
   const plegadas = new Set();
-  let modoCarriles = '', escala = 1, numerar = false;
+  let modoCarriles = '', escala = 1, numerar = false, soloPlazos = false;
 
   const METODO = {
     explicito: null,
@@ -18,8 +18,11 @@
   M.METODO_ETAPA = METODO;
 
   function tarjeta(d, f) {
-    const ok = f.pasa(d);
-    const pz = d.matriz_ruta && d.matriz_ruta.plazo && d.matriz_ruta.plazo !== '—' ? `<span class="etq" title="Plazo según la matriz de ruta">plazo: ${esc(d.matriz_ruta.plazo)}</span>` : '';
+    const ok = f.pasa(d) && (!soloPlazos || (d.plazos || []).length > 0);
+    const pzs = M.plazosDe(d);
+    const propios = pzs.filter((x) => x.metodo !== 'via_fila_citada');
+    const pz = propios.length ? M.plazoChip(propios[0].reg, propios.length > 1 ? `<span class="etq plazo">+${propios.length - 1}</span>` : '') :
+      (pzs.length ? `<span class="etq plazo inferido" title="Plazos en las filas de la matriz que cita la decisión">⏱ ${pzs.length} en filas citadas</span>` : '');
     const alertas = [];
     if (d.provisional) alertas.push(`<span class="etq warn" title="Nivel provisional">provisional · antes ${esc(d.nivel_anterior)}</span>`);
     if (d.nivel_compuesto) alertas.push('<span class="etq" title="Nivel compuesto: el menor gobierna el extremo señalado">compuesto</span>');
@@ -76,6 +79,8 @@
       (Object.keys(cx.fuera).length + cx.rutas.length + cx.deps.length ? '' : '<span class="muted">ninguna referencia explícita a otros módulos</span>') + '</div>' +
       `<div class="fila"><label>Carriles <select id="carriles"><option value="">Sin carriles (columnas por etapa)</option><option value="literal">Actor literal de la fuente</option><option value="procesal">Actor procesal (propuesta)</option><option value="perspectiva">Perspectiva (propuesta)</option></select></label>` +
       `<label title="Solo R1 a R3 tienen matriz de ruta"><input type="checkbox" id="numerar" ${numerar ? 'checked' : ''}> Numerar según la matriz de ruta</label>` +
+      `<label><input type="checkbox" id="soloPlazos" ${soloPlazos ? 'checked' : ''}> Resaltar decisiones con plazo</label>` +
+      `<button type="button" class="btn" data-acc="plazos">⏱ Plazos de ${esc(mod.id)}</button>` +
       '<button type="button" class="btn" data-acc="plegar">Plegar todo</button><button type="button" class="btn" data-acc="desplegar">Desplegar todo</button>' +
       '<button type="button" class="btn" data-acc="menos" aria-label="Reducir">−</button><button type="button" class="btn" data-acc="mas" aria-label="Ampliar">+</button></div>';
     principal.appendChild(cab);
@@ -83,6 +88,7 @@
       const b = e.target.closest('[data-mod]'); if (b) return ctx.irModulo(b.dataset.mod);
       const a = e.target.closest('[data-ir]'); if (a) { e.preventDefault(); return ctx.abrir(a.dataset.ir); }
       const acc = e.target.closest('[data-acc]'); if (!acc) return;
+      if (acc.dataset.acc === 'plazos') { M.filtrarPlazosPorModulo(modId); return ctx.ir('plazos'); }
       const etapas = etapasDe(modId);
       if (acc.dataset.acc === 'plegar') etapas.forEach((s) => plegadas.add(s.id));
       if (acc.dataset.acc === 'desplegar') etapas.forEach((s) => plegadas.delete(s.id));
@@ -93,6 +99,7 @@
     const selC = cab.querySelector('#carriles'); selC.value = modoCarriles;
     selC.addEventListener('change', (e) => { modoCarriles = e.target.value; dibujar(); });
     cab.querySelector('#numerar').addEventListener('change', (e) => { numerar = e.target.checked; dibujar(); });
+    cab.querySelector('#soloPlazos').addEventListener('change', (e) => { soloPlazos = e.target.checked; dibujar(); });
 
     const wrap = document.createElement('div'); wrap.className = 'tablero-wrap'; principal.appendChild(wrap);
     function dibujar() {
@@ -106,6 +113,9 @@
           return `<section class="etapa${plegadas.has(s.id) ? ' plegada' : ''}" aria-label="${esc(s.id)}">` +
             `<button type="button" class="etapa-cab" data-etapa="${esc(s.id)}" aria-expanded="${!plegadas.has(s.id)}"><span><span class="id">${esc(s.id.replace(/^R3\.C:/, 'R3 · '))}</span> <b>${esc(s.nombre)}</b></span><span class="muted">${dd.length}</span></button>` +
             `<div class="etapa-desc">${esc(s.contenido || '')}${s.sin_submodulo ? '<div class="metodo">Sin submódulo R3.x en la fuente.</div>' : ''}${met ? `<div class="metodo">${esc(met)}</div>` : ''}` +
+            (() => { const pe = M.plazosEtapa(s.id), np = dd.filter((d) => (d.plazos || []).some((x) => x.metodo !== 'via_fila_citada')).length;
+              return (pe.length ? `<div class="plazos-etapa"><b>Plazos de la etapa</b> (${esc(pe[0].origen.tabla)}): ${pe.map((p) => `<a href="#" data-ir="${p.id}">${M.plazoChip(p)}</a>`).join(' ')}</div>` : '') +
+                (np ? `<div class="muted" style="font-size:11.5px">⏱ ${np} decisión(es) con plazo propio</div>` : ''); })() +
             (cands.length ? `<div class="cands">Rutas candidatas <span class="etq inferido">propuesta</span> ${cands.map((x) => `<a href="#" data-ir="${x.id}" class="id" title="${x.n_evidencias} evidencia(s)">${esc(x.ruta)}</a>`).join(' ')}</div>` : '') +
             `<div><a href="#" data-ir="${esc(s.id)}">Ficha de la etapa</a></div></div>` +
             `<div class="tarjetas">${dd.length ? dd.map((d) => tarjeta(d, filtro)).join('') : '<span class="nodoc">Sin decisiones asignadas en la fuente.</span>'}</div></section>`;

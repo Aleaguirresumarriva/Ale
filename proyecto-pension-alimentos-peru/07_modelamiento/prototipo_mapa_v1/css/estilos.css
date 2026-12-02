@@ -316,3 +316,15 @@ details.sec[open] > summary::after { content: "−"; }
 
 .nota-vista .cuerpo-nota { display: grid; gap: 6px; margin-bottom: 4px; }
 .nota-vista .cuerpo-nota p { margin: 0; }
+
+/* ---------- plazos ---------- */
+.etq.plazo { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); font-variant-numeric: tabular-nums; white-space: normal; }
+.etq.plazo.cualitativo { border-style: dashed; }
+.etq.plazo.inferido { border-style: dashed; background: transparent; }
+.banda-plazos { border: 1px solid var(--accent); background: var(--accent-soft); border-radius: var(--r); padding: 8px 10px; font-size: 13px; }
+.banda-plazos b { color: var(--accent); }
+.filtros-plazos { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; font-size: 13px; }
+.filtros-plazos select, .filtros-plazos input { padding: 4px 6px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg); max-width: 260px; }
+.grupo-plazos h3 { margin: 10px 0 6px; font-size: 14px; }
+.plazos-etapa { font-size: 11.5px; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.plazos-etapa a { text-decoration: none; }

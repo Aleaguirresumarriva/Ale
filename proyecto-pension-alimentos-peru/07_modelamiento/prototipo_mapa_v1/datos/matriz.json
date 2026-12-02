@@ -19,7 +19,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "A-001"
-  }
+  },
+  "plazos": [
+   "PZ-081"
+  ]
  },
  {
   "id": "A-002",
@@ -83,7 +86,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "A-004"
-  }
+  },
+  "plazos": [
+   "PZ-082"
+  ]
  },
  {
   "id": "A-005",
@@ -234,7 +240,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "A-011"
-  }
+  },
+  "plazos": [
+   "PZ-083"
+  ]
  },
  {
   "id": "A-012",
@@ -365,7 +374,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "A-017"
-  }
+  },
+  "plazos": [
+   "PZ-084"
+  ]
  },
  {
   "id": "A-018",
@@ -782,7 +794,11 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "A-035"
-  }
+  },
+  "plazos": [
+   "PZ-030",
+   "PZ-085"
+  ]
  },
  {
   "id": "A-036",
@@ -810,6 +826,9 @@
     "id": "P-015",
     "metodo": "explicito"
    }
+  ],
+  "plazos": [
+   "PZ-030"
   ]
  },
  {
@@ -1022,7 +1041,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "A-045"
-  }
+  },
+  "plazos": [
+   "PZ-086"
+  ]
  },
  {
   "id": "A-046",
@@ -1044,7 +1066,11 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "A-046"
-  }
+  },
+  "plazos": [
+   "PZ-087",
+   "PZ-088"
+  ]
  },
  {
   "id": "A-047",
@@ -1130,7 +1156,11 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "A-050"
-  }
+  },
+  "plazos": [
+   "PZ-089",
+   "PZ-090"
+  ]
  },
  {
   "id": "A-051",
@@ -1543,7 +1573,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "B-007"
-  }
+  },
+  "plazos": [
+   "PZ-091"
+  ]
  },
  {
   "id": "B-008",
@@ -1569,6 +1602,9 @@
   },
   "inferida_desde": [
    "R1-16"
+  ],
+  "plazos": [
+   "PZ-092"
   ]
  },
  {
@@ -1592,7 +1628,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "B-009"
-  }
+  },
+  "plazos": [
+   "PZ-093"
+  ]
  },
  {
   "id": "B-010",
@@ -1615,7 +1654,11 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "B-010"
-  }
+  },
+  "plazos": [
+   "PZ-043",
+   "PZ-094"
+  ]
  },
  {
   "id": "B-011",
@@ -1641,6 +1684,12 @@
   },
   "inferida_desde": [
    "R1-52"
+  ],
+  "plazos": [
+   "PZ-041",
+   "PZ-042",
+   "PZ-043",
+   "PZ-095"
   ]
  },
  {
@@ -1714,6 +1763,9 @@
   },
   "inferida_desde": [
    "R1-39"
+  ],
+  "plazos": [
+   "PZ-096"
   ]
  },
  {
@@ -1739,6 +1791,12 @@
   },
   "inferida_desde": [
    "R1-46"
+  ],
+  "plazos": [
+   "PZ-044",
+   "PZ-045",
+   "PZ-046",
+   "PZ-097"
   ]
  },
  {
@@ -1817,6 +1875,9 @@
   "inferida_desde": [
    "R1-13",
    "R3-45"
+  ],
+  "plazos": [
+   "PZ-098"
   ]
  },
  {
@@ -1863,7 +1924,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "B-020"
-  }
+  },
+  "plazos": [
+   "PZ-099"
+  ]
  },
  {
   "id": "B-021",
@@ -2285,6 +2349,10 @@
    "R2-08",
    "R2-09",
    "R2-11"
+  ],
+  "plazos": [
+   "PZ-047",
+   "PZ-100"
   ]
  },
  {
@@ -2368,6 +2436,9 @@
    "R1-25",
    "R2-05",
    "R6-43"
+  ],
+  "plazos": [
+   "PZ-101"
   ]
  },
  {
@@ -2480,6 +2551,10 @@
   },
   "inferida_desde": [
    "R1-17"
+  ],
+  "plazos": [
+   "PZ-102",
+   "PZ-103"
   ]
  },
  {
@@ -3256,7 +3331,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "B-081"
-  }
+  },
+  "plazos": [
+   "PZ-031"
+  ]
  },
  {
   "id": "B-082",
@@ -3779,7 +3857,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "C-016"
-  }
+  },
+  "plazos": [
+   "PZ-104"
+  ]
  },
  {
   "id": "C-017",
@@ -4150,7 +4231,12 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "C-032"
-  }
+  },
+  "plazos": [
+   "PZ-105",
+   "PZ-106",
+   "PZ-107"
+  ]
  },
  {
   "id": "C-033",
@@ -4354,7 +4440,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "C-041"
-  }
+  },
+  "plazos": [
+   "PZ-108"
+  ]
  },
  {
   "id": "C-042",
@@ -4423,6 +4512,9 @@
   },
   "inferida_desde": [
    "R3-03"
+  ],
+  "plazos": [
+   "PZ-109"
   ]
  },
  {
@@ -4499,6 +4591,11 @@
    "R3-08",
    "R3-09",
    "R3-42"
+  ],
+  "plazos": [
+   "PZ-033",
+   "PZ-110",
+   "PZ-111"
   ]
  },
  {
@@ -4548,6 +4645,9 @@
   },
   "inferida_desde": [
    "R3-08"
+  ],
+  "plazos": [
+   "PZ-036"
   ]
  },
  {
@@ -4570,7 +4670,11 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-007"
-  }
+  },
+  "plazos": [
+   "PZ-036",
+   "PZ-112"
+  ]
  },
  {
   "id": "D-008",
@@ -4591,7 +4695,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-008"
-  }
+  },
+  "plazos": [
+   "PZ-037"
+  ]
  },
  {
   "id": "D-009",
@@ -4612,7 +4719,11 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-009"
-  }
+  },
+  "plazos": [
+   "PZ-036",
+   "PZ-113"
+  ]
  },
  {
   "id": "D-010",
@@ -4634,7 +4745,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-010"
-  }
+  },
+  "plazos": [
+   "PZ-037"
+  ]
  },
  {
   "id": "D-011",
@@ -4680,7 +4794,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-012"
-  }
+  },
+  "plazos": [
+   "PZ-114"
+  ]
  },
  {
   "id": "D-013",
@@ -4702,7 +4819,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-013"
-  }
+  },
+  "plazos": [
+   "PZ-032"
+  ]
  },
  {
   "id": "D-014",
@@ -4746,7 +4866,14 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-015"
-  }
+  },
+  "plazos": [
+   "PZ-033",
+   "PZ-038",
+   "PZ-115",
+   "PZ-116",
+   "PZ-117"
+  ]
  },
  {
   "id": "D-016",
@@ -4768,7 +4895,12 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-016"
-  }
+  },
+  "plazos": [
+   "PZ-038",
+   "PZ-118",
+   "PZ-119"
+  ]
  },
  {
   "id": "D-017",
@@ -4789,7 +4921,11 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-017"
-  }
+  },
+  "plazos": [
+   "PZ-036",
+   "PZ-120"
+  ]
  },
  {
   "id": "D-018",
@@ -4810,7 +4946,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-018"
-  }
+  },
+  "plazos": [
+   "PZ-037"
+  ]
  },
  {
   "id": "D-019",
@@ -4831,7 +4970,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "D-019"
-  }
+  },
+  "plazos": [
+   "PZ-036"
+  ]
  },
  {
   "id": "D-020",
@@ -4915,6 +5057,9 @@
   "inferida_desde": [
    "R1-47",
    "R2-03"
+  ],
+  "plazos": [
+   "PZ-038"
   ]
  },
  {
@@ -5934,6 +6079,11 @@
     "id": "P-056",
     "metodo": "explicito"
    }
+  ],
+  "plazos": [
+   "PZ-121",
+   "PZ-122",
+   "PZ-123"
   ]
  },
  {
@@ -6483,6 +6633,9 @@
     "id": "AH-026",
     "metodo": "explicito"
    }
+  ],
+  "plazos": [
+   "PZ-124"
   ]
  },
  {
@@ -6502,7 +6655,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "F-039"
-  }
+  },
+  "plazos": [
+   "PZ-125"
+  ]
  },
  {
   "id": "F-040",
@@ -6774,7 +6930,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "F-052"
-  }
+  },
+  "plazos": [
+   "PZ-126"
+  ]
  },
  {
   "id": "F-053",
@@ -6793,7 +6952,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "F-053"
-  }
+  },
+  "plazos": [
+   "PZ-127"
+  ]
  },
  {
   "id": "F-054",
@@ -6991,7 +7153,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "F-062"
-  }
+  },
+  "plazos": [
+   "PZ-128"
+  ]
  },
  {
   "id": "F-063",
@@ -7048,7 +7213,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "F-065"
-  }
+  },
+  "plazos": [
+   "PZ-129"
+  ]
  },
  {
   "id": "F-066",
@@ -7168,6 +7336,9 @@
   },
   "inferida_desde": [
    "R2-24"
+  ],
+  "plazos": [
+   "PZ-130"
   ]
  },
  {
@@ -7339,7 +7510,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "F-080"
-  }
+  },
+  "plazos": [
+   "PZ-131"
+  ]
  },
  {
   "id": "F-081",
@@ -7396,7 +7570,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "F-083"
-  }
+  },
+  "plazos": [
+   "PZ-132"
+  ]
  },
  {
   "id": "F-084",
@@ -7604,7 +7781,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "F-093"
-  }
+  },
+  "plazos": [
+   "PZ-133"
+  ]
  },
  {
   "id": "F-094",
@@ -7623,7 +7803,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "F-094"
-  }
+  },
+  "plazos": [
+   "PZ-134"
+  ]
  },
  {
   "id": "F-095",
@@ -7715,6 +7898,9 @@
   },
   "inferida_desde": [
    "R3-03"
+  ],
+  "plazos": [
+   "PZ-135"
   ]
  },
  {
@@ -8522,7 +8708,10 @@
   "origen": {
    "archivo": "ZIP datos/matriz.csv + matriz.json (F-012, F-013)",
    "id": "F-136"
-  }
+  },
+  "plazos": [
+   "PZ-136"
+  ]
  },
  {
   "id": "F-137",
@@ -10412,6 +10601,9 @@
    "R2-08",
    "R2-09",
    "R2-11"
+  ],
+  "plazos": [
+   "PZ-137"
   ]
  },
  {

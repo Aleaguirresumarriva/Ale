@@ -13,7 +13,7 @@ Prototipo visual y navegable de la investigación v0.2.1 (corte 01/12/2026, cier
 
    y abra `http://localhost:8000`.
 
-Enlaces directos (se pueden guardar como marcadores): `#recorrido` (vista inicial), `#arboles-ARB-R4`, `#arboles-ARB-R5`, `#arboles-ARB-R6`, `#arboles-PUE-R4`, `#registros-D`, `#registros-CV`, `#registros-RE`, `#registros-REV`, `#panorama-rutas`, `#panorama-modulos`, `#panorama-dominios`, `#modulo-R1` … `#modulo-R7`, `#modulo-F1`, `#indice`, `#nodo-R1-03` (para R4-06.1, `#nodo-R4-06-1`).
+Enlaces directos (se pueden guardar como marcadores): `#recorrido` (vista inicial), `#arboles-ARB-R4`, `#arboles-ARB-R5`, `#arboles-ARB-R6`, `#arboles-PUE-R4`, `#arboles-SEC-R4`, `#plazos`, `#registros-D`, `#registros-CV`, `#registros-RE`, `#registros-REV`, `#panorama-rutas`, `#panorama-modulos`, `#panorama-dominios`, `#modulo-R1` … `#modulo-R7`, `#modulo-F1`, `#indice`, `#nodo-R1-03` (para R4-06.1, `#nodo-R4-06-1`).
 
 ## Qué contiene
 
@@ -21,6 +21,7 @@ Enlaces directos (se pueden guardar como marcadores): `#recorrido` (vista inicia
 | --- | --- | --- |
 | **Recorrido** (nueva, inicial) | Esqueleto del recorrido de un caso: diagnóstico, triaje de violencia (paso 0), ¿hay título?, constitución del título, ejecución, REDAM y vía penal, modificación, cierre; R4, R5 y R7 como paralelas o transversales. **Propuesta pendiente de aprobación** | `07_modelamiento/curaduria/recorrido.json`: cada paso y flecha cita su tabla o sección (RU-03, T002, T005, T144, T205, T244, T286, T287, T297, T318, T319) |
 | **Árboles** (nueva) | Los árboles de decisión documentados: triaje de violencia (R4.7), triaje internacional (R5.6), triaje de R6 y puertas de entrada de la denuncia (R4.2) | DOCX T144, T205, T244, T091 |
+| **Plazos** (nueva) | Catálogo de 137 plazos con su origen, cómputo y carácter, agrupado por módulo y etapa, con filtros. También aparecen en las tarjetas, en la cabecera de cada etapa, en las fichas y en el recorrido | Matrices de ruta (T007, T011, T015, T035, T048, T056), T019, T063, T091, T101 y el texto de decisiones y filas de la matriz |
 | **Registros y revisión** (nueva) | D1–D103, CV-001–CV-308, DG-001–DG-038, B01–B17, K1–K9, RU-01–RU-03, derivación por dominio, propuesta rutas ↔ etapas y las marcas de revisión | DOCX T428 y texto, ZIP `registro_cambios.json`, T277, T293, T302, T268, T311, T322, T325, T326, T328, T267, T348, T350, T292, T316 |
 | Panorama › Rutas y relaciones | Las 41 rutas del catálogo v0.2 por familia de código y las 21 relaciones documentadas, con su estado en la v0.2.1 | DOCX T288, T446, T447 (v0.2 §5) y T319 (C6 §3) |
 | Panorama › Módulos | Módulos de ruta R1–R7 y Fase 1 con su distribución por nivel; módulos M00–M28 por bloque, con los módulos de ruta que los declaran | DOCX T286, T287, T297 |
@@ -46,6 +47,7 @@ prototipo_mapa_v1/
 ├── js/modulos.js              Vista por módulos y carriles
 ├── js/ficha.js                Fichas de cada tipo de elemento
 ├── js/recorrido.js            Recorrido, árboles y registros (v1)
+├── js/plazos.js               Vista de plazos
 ├── js/app.js                  Navegación, búsqueda, filtros, índice
 ├── datos/                     GENERADO: no editar a mano
 │   ├── datos.js               Todos los conjuntos en un solo archivo (lo que carga la página)
@@ -83,11 +85,13 @@ Cada registro conserva su ID original y un campo `origen` (archivo, tabla `T###`
 | `division_de_R4-06` | R4-06.1 se ubica en la etapa de R4-06 (CV-287) |
 | `inferido_norma_articulo` | Fila candidata con la misma norma y artículo que cita la decisión (MIG-008); `ambiguo` si la norma y el artículo tienen varias filas |
 | `cadena_documental` | Ruta ↔ etapa: una decisión de la etapa cita una fila cuyo «módulo / ruta» nombra la ruta, o la etapa y la fila comparten un submódulo de la v0.2 |
+| `extraido_del_texto` | Plazo encontrado en el texto de una decisión o de una fila de la matriz; se excluyen las menciones que expresan edad, pena o días-multa, horario de atención o sanción |
+| `via_fila_citada` | Plazo de una fila de la matriz que la decisión cita por ID |
 | `curado_con_fundamento` | Paso o conexión del recorrido escrito a mano, con su cita a la tabla o sección |
 
 **Controles de integridad.** `construir_datos.py` detiene la construcción si hay ID duplicados, vínculos a ID inexistentes, vínculos sin método, o pasos del recorrido sin fundamento o con enlaces rotos. Excepciones documentadas: CO-4 y TI-4, que solo existen divididas.
 
-Códigos creados por el prototipo (marcados en la interfaz como «código del prototipo»): `RC-00`–`RC-13` y `RCX-01`–`RCX-19` (recorrido), `ARB-R4`, `ARB-R5`, `ARB-R6`, `PUE-R4` (árboles), `RE-001`… (rutas ↔ etapas), `DER-01`–`DER-06` (derivación por dominio), `REL-01`–`REL-21` (filas de las relaciones entre rutas), `EV-TITULO` y `EV-PAGO` (eventos que la fuente usa como origen de relaciones), `RA-01`–`RA-14` (restricciones 1 a 14 del agente), `R7.S1`–`R7.S4` (supuestos de R7), `F1` y `F1.CO`/`F1.TI`/`F1.FI`/`F1.OP` (agrupación de la Fase 1).
+Códigos creados por el prototipo (marcados en la interfaz como «código del prototipo»): `RC-00`–`RC-13` y `RCX-01`–`RCX-19` (recorrido), `ARB-R4`, `ARB-R5`, `ARB-R6`, `PUE-R4` (árboles), `RE-001`… (rutas ↔ etapas), `PZ-001`… (plazos), `SEC-R4` (ciclo de la medida de protección), `DER-01`–`DER-06` (derivación por dominio), `REL-01`–`REL-21` (filas de las relaciones entre rutas), `EV-TITULO` y `EV-PAGO` (eventos que la fuente usa como origen de relaciones), `RA-01`–`RA-14` (restricciones 1 a 14 del agente), `R7.S1`–`R7.S4` (supuestos de R7), `F1` y `F1.CO`/`F1.TI`/`F1.FI`/`F1.OP` (agrupación de la Fase 1).
 
 Reglas de presentación:
 - **Color de nivel:** el nivel más cauteloso presente gobierna el color (restricción 6); el texto literal del nivel se muestra siempre. Por eso las barras de distribución no coinciden con el conteo oficial por nivel principal (A 123, B 92, C 87, D 16).

@@ -905,5 +905,118 @@
    "seccion": "Fase 2. Módulos de ruta > 24. R4.2: denuncia y autoridades (investigación) > 24.4 Mapa de puertas de entrada"
   },
   "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "SEC-R4",
+  "titulo": "Ciclo de la medida de protección (R4.3, §26.1)",
+  "tabla": "T101",
+  "tipo": "secuencia",
+  "pasos": [
+   {
+    "paso": "1",
+    "pregunta": "Emisión · Juzgado de familia (o de paz letrado o de paz)",
+    "ramas": [
+     {
+      "si": "Plazo legal: 24 horas desde que conoce la denuncia si el riesgo está identificado (leve, moderado o severo); 48 horas si no puede determinarse; nunca más de 48 desde la denuncia",
+      "destino": "Resuelve en audiencia; en riesgo severo puede prescindir de ella con resolución motivada. La audiencia es inaplazable y se hace aunque no se ubique a las partes (Ley 31715 (art. 16 original); reglamento 35 y 36)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "2",
+    "pregunta": "Comunicación y ejecución inmediata · Juzgado, Policía y otras entidades",
+    "ramas": [
+     {
+      "si": "Plazo legal: En el día (juzgado)",
+      "destino": "La medida se ejecuta de inmediato, sea cual sea el riesgo, y se notifica a las partes para que ejerzan su defensa (Ley 31715; reglamento 37.1 y 37.5)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "3",
+    "pregunta": "Notificación a la persona denunciada · Policía o juzgado",
+    "ramas": [
+     {
+      "si": "Plazo legal: —",
+      "destino": "Si asiste a la audiencia, queda notificada en el acto. Si la Policía le entrega el texto íntegro de la resolución, la notificación se convalida (CPC 172) (Reglamento 35.4 y 47.1.5)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "4",
+    "pregunta": "Vigencia",
+    "ramas": [
+     {
+      "si": "Plazo legal: Sin plazo fijo",
+      "destino": "Rige mientras persista el riesgo, aunque la investigación o el proceso penal terminen; vale en todo el país y se puede pedir su cumplimiento en cualquier comisaría (TUO 35)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "5",
+    "pregunta": "Variación · Juzgado que la dictó",
+    "ramas": [
+     {
+      "si": "Plazo legal: Los de la Ley 31715, desde que conoce el cambio",
+      "destino": "Puede sustituirla, ampliarla o dejarla sin efecto, de oficio o a pedido de parte, por cambio del riesgo, por los informes de ejecución o por la sentencia o el archivo penal; cita a audiencia (TUO 35; reglamento 41)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "6",
+    "pregunta": "Apelación · Sala de familia",
+    "ramas": [
+     {
+      "si": "Plazo legal: 3 días para apelar; concesión en 3; elevación en 3 (1 si el riesgo es severo); dictamen fiscal en 5; vista en 3; resolución en 3",
+      "destino": "Sin efecto suspensivo: la medida se cumple mientras se apela. La sala puede añadir medidas si las considera insuficientes (TUO 22; reglamento 42 a 44)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "7",
+    "pregunta": "Ejecución y supervisión · Policía (seguridad personal) y entidades que disponga el juzgado",
+    "ramas": [
+     {
+      "si": "Plazo legal: Informe en 15 días (5 si el riesgo es severo); luego cada 6 meses (3 si es severo)",
+      "destino": "La Policía mantiene un mapa georreferenciado, visita a la víctima e informa a la persona denunciada. El juzgado supervisa; para niños, gestantes, adultos mayores o personas con discapacidad, con su equipo multidisciplinario o con otras entidades (TUO 36 a 38; reglamento 45 a 47)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "8",
+    "pregunta": "Remisión · Juzgado de familia",
+    "ramas": [
+     {
+      "si": "Plazo legal: 24 horas",
+      "destino": "Envía el expediente (si la denuncia ingresó directamente) a la fiscalía penal o al juzgado de paz letrado y conserva un cuaderno para seguir las medidas. La fiscalía no puede devolverlo (TUO 21; reglamento 48 y 49)",
+      "vinculos": []
+     }
+    ]
+   },
+   {
+    "paso": "9",
+    "pregunta": "Incumplimiento (enlace) · Juzgado, fiscalía penal",
+    "ramas": [
+     {
+      "si": "Plazo legal: 24 horas para que cualquier entidad lo comunique",
+      "destino": "El juzgado debe sustituir o ampliar las medidas y comunicar a la fiscalía; incumplir es delito de resistencia o desobediencia a la autoridad (R4.6) (TUO 21, 38 y 39; reglamento 37.4 y 41.5)",
+      "vinculos": []
+     }
+    ]
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T101",
+   "seccion": "Fase 2. Módulos de ruta > 26. R4.3: proceso de protección (investigación) > 26.1 Ciclo de vida de la medida de protección"
+  },
+  "codigo_es_del_prototipo": true
  }
 ]

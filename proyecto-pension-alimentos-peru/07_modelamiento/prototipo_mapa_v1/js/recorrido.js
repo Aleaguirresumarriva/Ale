@@ -68,6 +68,9 @@
       const tl = lineas(n.titulo, n.tipo === 'pregunta' ? 20 : 26, 3);
       tl.forEach((l, k) => { const t = el('text', { class: 'nom', x: W / 2, y: H / 2 - (tl.length - 1) * 8 + k * 16 + 4, 'text-anchor': 'middle' }, ng); t.textContent = l; });
       const c = el('text', { class: 'cod', x: n.tipo === 'pregunta' ? W / 2 : 8, y: n.tipo === 'pregunta' ? H + 14 : 13, 'text-anchor': n.tipo === 'pregunta' ? 'middle' : 'start' }, ng); c.textContent = n.id;
+      const modsN = n.enlaces.filter((e) => idx.modruta[e]);
+      const nPz = D.plazos.filter((pz) => modsN.includes(pz.modulo)).length;
+      if (nPz) { const tb = el('text', { class: 'cod', x: n.tipo === 'pregunta' ? W / 2 : W - 8, y: n.tipo === 'pregunta' ? -6 : H - 8, 'text-anchor': n.tipo === 'pregunta' ? 'middle' : 'end' }, ng); tb.textContent = '⏱ ' + nPz + ' plazos'; }
       const marca = M.revision.de(n.id); if (marca) el('circle', { class: 'punto-rev ' + marca.estado, cx: W - 8, cy: 8, r: 5 }, ng);
       ng.addEventListener('click', () => ctx.abrir(n.id));
       ng.addEventListener('keydown', (e) => { if (e.key === 'Enter') ctx.abrir(n.id); });

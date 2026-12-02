@@ -71,6 +71,7 @@
   D.criterios.forEach((r) => corpus.push({ id: r.id, tipo: 'Criterio de cierre', t: r.criterio, x: [r.id, r.criterio].join(' ') }));
   D.reglas_unificadas.forEach((r) => corpus.push({ id: r.id, tipo: 'Regla unificada', t: r.regla, x: [r.id, r.regla].join(' ') }));
   D.arboles.forEach((r) => corpus.push({ id: r.id, tipo: 'Árbol', t: r.titulo, x: [r.id, r.titulo].join(' ') }));
+  D.plazos.forEach((r) => corpus.push({ id: r.id, tipo: 'Plazo', t: r.literal + ' · ' + limpio(r.acto), x: [r.id, r.literal, r.acto, r.base].join(' ') }));
   D.recorrido.nodos.forEach((r) => corpus.push({ id: r.id, tipo: 'Recorrido', t: r.titulo, x: [r.id, r.titulo, r.texto].join(' ') }));
   const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   corpus.forEach((c) => { c.n = norm(c.x); c.ni = norm(c.id); });
@@ -158,6 +159,7 @@
     ctx.marcarSeleccion = () => {};
     if (v === 'recorrido') M.recorrido(lienzo, ctx);
     else if (v.startsWith('arboles')) M.arboles(lienzo, ctx, v.slice(8));
+    else if (v === 'plazos') M.vistaPlazos(lienzo, ctx);
     else if (v.startsWith('registros')) M.registros(lienzo, ctx, v.slice(10));
     else if (v.startsWith('panorama')) M.panorama(lienzo, ctx, v.split('-')[1] || 'rutas');
     else if (v.startsWith('modulo')) M.modulos(lienzo, ctx, v.slice(7) || estado.filtros.modulo || 'R1', filtro);
@@ -167,7 +169,7 @@
   function desdeHash() {
     const h = decodeURIComponent(location.hash.slice(1));
     if (h.startsWith('nodo-')) { const id = h.slice(5).replace(/^(R4-06)-1$/, '$1.1'); const o = M.obtener(id); if (o) { if (o.tipo === 'decision') estado.vista = 'modulo-' + o.reg.modulo; render(); abrir(id); return; } }
-    estado.vista = /^(recorrido|panorama(-\w+)?|modulo-[\w]+|indice|arboles(-[\w-]+)?|registros(-\w+)?)$/.test(h) ? h : 'recorrido';
+    estado.vista = /^(recorrido|panorama(-\w+)?|modulo-[\w]+|indice|plazos|arboles(-[\w-]+)?|registros(-\w+)?)$/.test(h) ? h : 'recorrido';
     render();
   }
   document.querySelectorAll('.vistas [data-vista]').forEach((b) => { b.onclick = () => ir(b.dataset.vista === 'modulo' ? 'modulo-' + (estado.filtros.modulo || 'R1') : b.dataset.vista === 'panorama' ? 'panorama-rutas' : b.dataset.vista === 'arboles' ? 'arboles-ARB-R4' : b.dataset.vista === 'registros' ? 'registros-D' : b.dataset.vista); });

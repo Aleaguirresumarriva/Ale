@@ -1759,7 +1759,13 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-001",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-10",
@@ -1830,7 +1836,17 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-002",
+    "metodo": "explicito"
+   },
+   {
+    "id": "PZ-066",
+    "metodo": "extraido_del_texto"
+   }
+  ]
  },
  {
   "id": "R1-11",
@@ -1896,7 +1912,13 @@
   "actores_procesales": [
    "Parte: demandante"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-003",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-12",
@@ -1958,7 +1980,13 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-004",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-13",
@@ -2036,7 +2064,13 @@
    "Órgano jurisdiccional",
    "Tercero"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-005",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-14",
@@ -2192,7 +2226,13 @@
    "Parte: demandante",
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-006",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-16",
@@ -2258,7 +2298,13 @@
   "actores_procesales": [
    "Parte: demandado"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-007",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-17",
@@ -2325,7 +2371,17 @@
    "Parte: demandado",
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-008",
+    "metodo": "explicito"
+   },
+   {
+    "id": "PZ-067",
+    "metodo": "extraido_del_texto"
+   }
+  ]
  },
  {
   "id": "R1-18",
@@ -2397,7 +2453,13 @@
   "actores_procesales": [
    "Parte: demandado"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-009",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-19",
@@ -2465,7 +2527,13 @@
   "actores_procesales": [
    "Parte: demandado"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-010",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-20",
@@ -2726,7 +2794,13 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-011",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-24",
@@ -2808,7 +2882,13 @@
    "Parte: demandante",
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-012",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-25",
@@ -3265,7 +3345,13 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-013",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-31",
@@ -3561,7 +3647,13 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-014",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-35",
@@ -3617,7 +3709,13 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-015",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-36",
@@ -3683,7 +3781,13 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-016",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-37",
@@ -3805,7 +3909,17 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-017",
+    "metodo": "explicito"
+   },
+   {
+    "id": "PZ-068",
+    "metodo": "extraido_del_texto"
+   }
+  ]
  },
  {
   "id": "R1-39",
@@ -3880,7 +3994,13 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-018",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-40",
@@ -4153,7 +4273,13 @@
    "Órgano jurisdiccional",
    "Auxiliar jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-019",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-44",
@@ -4268,6 +4394,12 @@
   ],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-020",
+    "metodo": "explicito"
+   }
   ]
  },
  {
@@ -4336,6 +4468,12 @@
   ],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-021",
+    "metodo": "explicito"
+   }
   ]
  },
  {
@@ -4567,7 +4705,13 @@
    "Auxiliar jurisdiccional",
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-022",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-50",
@@ -4775,6 +4919,12 @@
   ],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-023",
+    "metodo": "explicito"
+   }
   ]
  },
  {
@@ -4838,6 +4988,12 @@
   ],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-024",
+    "metodo": "explicito"
+   }
   ]
  },
  {
@@ -4894,7 +5050,13 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-025",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R1-55",
@@ -5382,6 +5544,12 @@
   ],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-026",
+    "metodo": "explicito"
+   }
   ]
  },
  {
@@ -6452,6 +6620,23 @@
   ],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-043",
+    "metodo": "via_fila_citada",
+    "fila": "B-010"
+   },
+   {
+    "id": "PZ-094",
+    "metodo": "via_fila_citada",
+    "fila": "B-010"
+   },
+   {
+    "id": "PZ-137",
+    "metodo": "via_fila_citada",
+    "fila": "F-161"
+   }
   ]
  },
  {
@@ -6902,6 +7087,12 @@
   ],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-027",
+    "metodo": "explicito"
+   }
   ]
  },
  {
@@ -7074,6 +7265,12 @@
   ],
   "perspectivas": [
    "Lado obligado"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-028",
+    "metodo": "explicito"
+   }
   ]
  },
  {
@@ -7170,7 +7367,13 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-029",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R2-10",
@@ -7234,7 +7437,18 @@
    "seccion": "Fase 2. Módulos de ruta > 8. R2, bloque B: liquidación, intereses y requerimiento > 8.2 Matriz de ruta del bloque B"
   },
   "actores_procesales": [],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-030",
+    "metodo": "explicito"
+   },
+   {
+    "id": "PZ-085",
+    "metodo": "via_fila_citada",
+    "fila": "A-035"
+   }
+  ]
  },
  {
   "id": "R2-11",
@@ -7737,7 +7951,13 @@
    "Parte: ejecutante",
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-031",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R2-18",
@@ -8156,7 +8376,18 @@
   "actores_procesales": [
    "Tercero obligado a colaborar"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-069",
+    "metodo": "extraido_del_texto"
+   },
+   {
+    "id": "PZ-098",
+    "metodo": "via_fila_citada",
+    "fila": "B-018"
+   }
+  ]
  },
  {
   "id": "R2-24",
@@ -8811,6 +9042,13 @@
   ],
   "perspectivas": [
    "Lado obligado"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-038",
+    "metodo": "via_fila_citada",
+    "fila": "D-022"
+   }
   ]
  },
  {
@@ -9125,7 +9363,14 @@
    "seccion": "Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.2 Matriz de ruta del bloque A"
   },
   "actores_procesales": [],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-109",
+    "metodo": "via_fila_citada",
+    "fila": "D-001"
+   }
+  ]
  },
  {
   "id": "R3-02",
@@ -9190,7 +9435,13 @@
    "seccion": "Fase 2. Módulos de ruta > 12. R3, bloque A: REDAM > 12.2 Matriz de ruta del bloque A"
   },
   "actores_procesales": [],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-032",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R3-03",
@@ -9455,6 +9706,42 @@
   ],
   "perspectivas": [
    "Lado obligado"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-033",
+    "metodo": "explicito"
+   },
+   {
+    "id": "PZ-110",
+    "metodo": "via_fila_citada",
+    "fila": "D-004"
+   },
+   {
+    "id": "PZ-111",
+    "metodo": "via_fila_citada",
+    "fila": "D-004"
+   },
+   {
+    "id": "PZ-038",
+    "metodo": "via_fila_citada",
+    "fila": "D-015"
+   },
+   {
+    "id": "PZ-115",
+    "metodo": "via_fila_citada",
+    "fila": "D-015"
+   },
+   {
+    "id": "PZ-116",
+    "metodo": "via_fila_citada",
+    "fila": "D-015"
+   },
+   {
+    "id": "PZ-117",
+    "metodo": "via_fila_citada",
+    "fila": "D-015"
+   }
   ]
  },
  {
@@ -9614,7 +9901,13 @@
    "Órgano jurisdiccional",
    "Registro o entidad pública"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-034",
+    "metodo": "explicito"
+   }
+  ]
  },
  {
   "id": "R3-08",
@@ -9708,6 +10001,12 @@
   ],
   "perspectivas": [
    "Lado alimentista"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-035",
+    "metodo": "explicito"
+   }
   ]
  },
  {
@@ -10023,7 +10322,32 @@
    "Registro o entidad pública",
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-036",
+    "metodo": "explicito"
+   },
+   {
+    "id": "PZ-070",
+    "metodo": "extraido_del_texto"
+   },
+   {
+    "id": "PZ-112",
+    "metodo": "via_fila_citada",
+    "fila": "D-007"
+   },
+   {
+    "id": "PZ-113",
+    "metodo": "via_fila_citada",
+    "fila": "D-009"
+   },
+   {
+    "id": "PZ-120",
+    "metodo": "via_fila_citada",
+    "fila": "D-017"
+   }
+  ]
  },
  {
   "id": "R3-13",
@@ -10097,6 +10421,12 @@
   ],
   "perspectivas": [
    "Lado obligado"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-037",
+    "metodo": "explicito"
+   }
   ]
  },
  {
@@ -10247,6 +10577,50 @@
   ],
   "perspectivas": [
    "Lado obligado"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-038",
+    "metodo": "explicito"
+   },
+   {
+    "id": "PZ-071",
+    "metodo": "extraido_del_texto"
+   },
+   {
+    "id": "PZ-072",
+    "metodo": "extraido_del_texto"
+   },
+   {
+    "id": "PZ-033",
+    "metodo": "via_fila_citada",
+    "fila": "D-015"
+   },
+   {
+    "id": "PZ-115",
+    "metodo": "via_fila_citada",
+    "fila": "D-015"
+   },
+   {
+    "id": "PZ-116",
+    "metodo": "via_fila_citada",
+    "fila": "D-015"
+   },
+   {
+    "id": "PZ-117",
+    "metodo": "via_fila_citada",
+    "fila": "D-015"
+   },
+   {
+    "id": "PZ-118",
+    "metodo": "via_fila_citada",
+    "fila": "D-016"
+   },
+   {
+    "id": "PZ-119",
+    "metodo": "via_fila_citada",
+    "fila": "D-016"
+   }
   ]
  },
  {
@@ -11052,6 +11426,16 @@
   ],
   "perspectivas": [
    "Lado alimentista"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-039",
+    "metodo": "explicito"
+   },
+   {
+    "id": "PZ-073",
+    "metodo": "extraido_del_texto"
+   }
   ]
  },
  {
@@ -11131,7 +11515,17 @@
    "Ministerio Público",
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-040",
+    "metodo": "explicito"
+   },
+   {
+    "id": "PZ-074",
+    "metodo": "extraido_del_texto"
+   }
+  ]
  },
  {
   "id": "R3-29",
@@ -11266,7 +11660,24 @@
   "actores_procesales": [
    "Órgano jurisdiccional"
   ],
-  "perspectivas": []
+  "perspectivas": [],
+  "plazos": [
+   {
+    "id": "PZ-033",
+    "metodo": "via_fila_citada",
+    "fila": "D-004"
+   },
+   {
+    "id": "PZ-110",
+    "metodo": "via_fila_citada",
+    "fila": "D-004"
+   },
+   {
+    "id": "PZ-111",
+    "metodo": "via_fila_citada",
+    "fila": "D-004"
+   }
+  ]
  },
  {
   "id": "R3-31",
@@ -13424,6 +13835,17 @@
   "actores_procesales": [],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-075",
+    "metodo": "extraido_del_texto"
+   },
+   {
+    "id": "PZ-124",
+    "metodo": "via_fila_citada",
+    "fila": "F-038"
+   }
   ]
  },
  {
@@ -13479,6 +13901,13 @@
   "actores_procesales": [],
   "perspectivas": [
    "Lado denunciado"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-126",
+    "metodo": "via_fila_citada",
+    "fila": "F-052"
+   }
   ]
  },
  {
@@ -13684,6 +14113,13 @@
   "actores_procesales": [],
   "perspectivas": [
    "Lado víctima o protegido"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-128",
+    "metodo": "via_fila_citada",
+    "fila": "F-062"
+   }
   ]
  },
  {
@@ -13744,6 +14180,13 @@
   "actores_procesales": [],
   "perspectivas": [
    "Lado víctima o protegido"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-130",
+    "metodo": "via_fila_citada",
+    "fila": "F-071"
+   }
   ]
  },
  {
@@ -13854,6 +14297,17 @@
   "actores_procesales": [],
   "perspectivas": [
    "Lado denunciado"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-076",
+    "metodo": "extraido_del_texto"
+   },
+   {
+    "id": "PZ-129",
+    "metodo": "via_fila_citada",
+    "fila": "F-065"
+   }
   ]
  },
  {
@@ -14332,6 +14786,17 @@
   "actores_procesales": [],
   "perspectivas": [
    "Lado obligado"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-077",
+    "metodo": "extraido_del_texto"
+   },
+   {
+    "id": "PZ-129",
+    "metodo": "via_fila_citada",
+    "fila": "F-065"
+   }
   ]
  },
  {
@@ -14393,6 +14858,13 @@
   "actores_procesales": [],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-135",
+    "metodo": "via_fila_citada",
+    "fila": "F-098"
+   }
   ]
  },
  {
@@ -19406,6 +19878,17 @@
   "actores_procesales": [],
   "perspectivas": [
    "Lado alimentista"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-078",
+    "metodo": "extraido_del_texto"
+   },
+   {
+    "id": "PZ-136",
+    "metodo": "via_fila_citada",
+    "fila": "F-136"
+   }
   ]
  },
  {
@@ -20186,6 +20669,13 @@
   "actores_procesales": [],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-109",
+    "metodo": "via_fila_citada",
+    "fila": "D-001"
+   }
   ]
  },
  {
@@ -20906,6 +21396,13 @@
   "actores_procesales": [],
   "perspectivas": [
    "Ambas partes"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-109",
+    "metodo": "via_fila_citada",
+    "fila": "D-001"
+   }
   ]
  },
  {
@@ -21070,6 +21567,17 @@
   "actores_procesales": [],
   "perspectivas": [
    "Lado alimentista"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-079",
+    "metodo": "extraido_del_texto"
+   },
+   {
+    "id": "PZ-133",
+    "metodo": "via_fila_citada",
+    "fila": "F-093"
+   }
   ]
  },
  {
@@ -21357,6 +21865,17 @@
   "actores_procesales": [],
   "perspectivas": [
    "Lado obligado"
+  ],
+  "plazos": [
+   {
+    "id": "PZ-080",
+    "metodo": "extraido_del_texto"
+   },
+   {
+    "id": "PZ-134",
+    "metodo": "via_fila_citada",
+    "fila": "F-094"
+   }
   ]
  },
  {
