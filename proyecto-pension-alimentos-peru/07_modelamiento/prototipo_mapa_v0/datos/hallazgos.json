@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "AH-001",
+  "auditoria": "AU-01",
+  "elemento": "R1-72",
+  "tipo": "alcance",
+  "descripcion": "La decisión afirma en nivel A, para «Ambas» vías del proceso de alimentos, que ante indicios de violencia no hay audiencia de conciliación. El CNA art. 170, segundo párrafo (texto de la Ley 29990, vigente), dice: «En los procesos de violencia familiar no hay audiencia de conciliación». La regla se refiere a los procesos de violencia, no al proceso de alimentos. El CPC 677 (segundo párrafo) solo ordena medidas de cese. La decisión amplía el alcance del texto.",
+  "impacto": "alto",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Reformular R1-72: limitar la afirmación A al texto (sin conciliación en procesos de violencia familiar; medidas de cese del CNA 177 y CPC 677). Para el proceso de alimentos con indicios de violencia, remitir a R4.5 / R1-31 con nivel B o C.",
+  "estado_cierre": "Abierto para el equipo legal (con bajada provisional)",
+  "fuente_consultada": "SPIJ CNA art. 170 (Ley 29990), arts. 171 y 177; SPIJ CPC art. 677",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-001"
+  },
+  "vinculos": [
+   {
+    "id": "R1-72",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-002",
+  "auditoria": "AU-01",
+  "elemento": "R1-72 frente a R1-31 y R1-60",
+  "tipo": "contradicción entre módulos",
+  "descripcion": "R1-31 (nivel C, ajuste H140/CV-264) precisa que el CNA 170 «no prohíbe por sí la conciliación en el proceso de alimentos». R1-72 (nivel A) mantiene la lectura contraria, y R1-60 (A) dice que en la audiencia única se invita a conciliar (CNA 171). Las tres decisiones no son coherentes entre sí.",
+  "impacto": "alto",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Alinear R1-72 con el ajuste H140 de R1-31 y dejar una sola regla para la conciliación con indicios de violencia, con referencia cruzada en R1-60.",
+  "estado_cierre": "Abierto para el equipo legal (con bajada provisional)",
+  "fuente_consultada": "decisiones_v021.json (R1-31, R1-60, R1-72); SPIJ CNA arts. 170 y 171",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-002"
+  },
+  "vinculos": [
+   {
+    "id": "R1-72",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-31",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-60",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-003",
+  "auditoria": "AU-01",
+  "elemento": "R1-01",
+  "tipo": "contradicción entre módulos",
+  "descripcion": "R1-01 (A) afirma que el juez de paz letrado conoce los alimentos «sin importar cuantía, edad ni prueba del vínculo». Esto coincide con el CNA art. 96 (texto de la Quinta DF de la Ley 29824, vigente desde abril de 2012). Pero el TUO de la LOPJ, art. 57, «En materia de familia», lit. a), sigue diciendo que el JPL conoce los alimentos «siempre que exista prueba indubitable del vínculo familiar y no estén acumuladas a otras pretensiones; en caso contrario, son competentes los Juzgados de Familia». Es la controversia CO-1, que el registro de decisiones mantiene como «CC, atenuada» con nivel C. Además, la propia R1-01 registra «VT (CO-1 atenuada)». Una regla A no puede apoyarse en un punto que otro módulo trata como controvertido.",
+  "impacto": "alto",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Que el equipo legal cierre CO-1 (por ejemplo, con el criterio de ley posterior y especial) y deje constancia. Mientras tanto, bajar a B o C la parte «sin prueba del vínculo» de R1-01, o separarla en otra decisión.",
+  "estado_cierre": "Abierto para el equipo legal (con bajada provisional)",
+  "fuente_consultada": "SPIJ CNA art. 96 (Ley 29824); SPIJ TUO LOPJ art. 57 (materia de familia, lit. a; Leyes 27155 y 28439); decisiones_v021.json (CO-1)",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-003"
+  },
+  "vinculos": [
+   {
+    "id": "R1-01",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-004",
+  "auditoria": "AU-01",
+  "elemento": "R1-69 (y la frase sobre la pretensión accesoria de R1-01)",
+  "tipo": "correspondencia fuente-decisión",
+  "descripcion": "Ni el CNA 96 ni el CPC 547 dicen qué juez conoce cuando los alimentos son accesorios: el CNA 96 solo excluye al JPL («salvo que la pretensión alimentaria se proponga accesoriamente»). La afirmación «conoce el juez especializado» sale del CPC art. 85, último párrafo, lit. b) (Ley 30293: «órgano jurisdiccional de mayor grado»), del CPC 483 (acumulación en separación y divorcio) y de la LOPJ art. 53 c). Esas filas (A-056 y B-025) son VT con reserva, y la concurrencia está en CO-2 (CC). Que esto «abra la casación» (R1-69) es una inferencia que no está en ninguna fuente citada.",
+  "impacto": "medio",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Citar CPC 85 (lit. b) y CPC 483. Mantener en A solo la exclusión del JPL. Lo relativo al juez especializado y a la casación pasa a B o C hasta que se resuelvan CO-2 y las reservas de A-056 y B-025.",
+  "estado_cierre": "Abierto para el equipo legal (con bajada provisional)",
+  "fuente_consultada": "SPIJ CNA art. 96; SPIJ CPC arts. 85, 483 y 547; SPIJ TUO LOPJ art. 53",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-004"
+  },
+  "vinculos": [
+   {
+    "id": "R1-69",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-01",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-005",
+  "auditoria": "AU-01",
+  "elemento": "R2-05",
+  "tipo": "interpretación",
+  "descripcion": "La situación afirma en A: «Devengo e intereses desde el día siguiente a la notificación de la demanda». El CPC 568 (texto original, vigente) dice: liquidación «de las pensiones devengadas y de los intereses computados a partir del día siguiente de la notificación de la demanda». Si esa fecha rige también el devengo es justamente la controversia B08 / TI-5 (CC, nivel C), que la propia decisión reconoce («Inicio del devengo: TI-5 sigue en CC»). El agente afirma en A lo que el registro deja abierto.",
+  "impacto": "alto",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Separar R2-05: en A solo el contenido de la liquidación y el cómputo de intereses; el inicio del devengo va en C, remitiendo a TI-5.",
+  "estado_cierre": "Abierto para el equipo legal (con bajada provisional)",
+  "fuente_consultada": "SPIJ CPC art. 568; matriz B-037; decisiones_v021.json (TI-5)",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-005"
+  },
+  "vinculos": [
+   {
+    "id": "R2-05",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-006",
+  "auditoria": "AU-01",
+  "elemento": "R2-01, R2-05, R2-08, R2-09",
+  "tipo": "correspondencia fuente-decisión",
+  "descripcion": "Estas decisiones A se apoyan en el CPC 568. La única fila de la matriz para ese artículo es B-037, «VT texto / CC», que según D95 es VT con reserva. Esto incumple la regla vigente (en nivel A, solo filas VT). El texto citado coincide con el SPIJ.",
+  "impacto": "medio",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Crear una fila VT para los extremos del CPC 568 que no están en controversia (secretario, traslado de 3 días, apelación sin efecto suspensivo) y dejar en B-037 solo la reserva B08. O bien reclasificar las decisiones.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "SPIJ CPC art. 568; matriz B-037; documento vivo sección 1 (definición de VT con reserva)",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-006"
+  },
+  "vinculos": [
+   {
+    "id": "R2-01",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-05",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-08",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-09",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-007",
+  "auditoria": "AU-01",
+  "elemento": "R1-23, R1-24",
+  "tipo": "correspondencia fuente-decisión",
+  "descripcion": "R1-23 (CNA 167-A f: la asignación anticipada «en el auto admisorio»; «el alimentista no necesita pedirla») y R1-24 (CPC 675: procede a pedido de parte, y de oficio si no se pide en 3 días) se apoyan en B-007 y B-040. Ambas filas son VT con reserva por la CC sobre cómo se articulan entre sí (punto 8.2). Las decisiones afirman en A justo el punto controvertido: si la asignación se otorga siempre en el auto o solo si no se pidió en 3 días.",
+  "impacto": "alto",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Resolver la articulación CNA 167-A f) / CPC 675. Mientras tanto, R1-23 y R1-24 pasan a B, o se redactan sin afirmar cuál regla prevalece.",
+  "estado_cierre": "Abierto para el equipo legal (con bajada provisional)",
+  "fuente_consultada": "SPIJ CNA art. 167-A (Ley 31464); SPIJ CPC art. 675 (Ley 29803); matriz B-007 y B-040",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-007"
+  },
+  "vinculos": [
+   {
+    "id": "R1-23",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-24",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-008",
+  "auditoria": "AU-01",
+  "elemento": "R1-12, R1-14, R1-18",
+  "tipo": "correspondencia fuente-decisión",
+  "descripcion": "Estas decisiones A citan el CNA 167-A, cuya única fila es B-007 (VT con reserva), y R1-18 cita además el CPC 565 (B-033, VT con reserva: la remisión al «segundo párrafo del 564» quedó desfasada con la Ley 32006). Los extremos afirmados (contenido del auto, notificación y anexo de la contestación) coinciden con el SPIJ y no son el punto controvertido. Aun así, formalmente se apoyan en filas que la regla no permite usar en nivel A.",
+  "impacto": "medio",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Dividir B-007 y B-033 en filas por literal o párrafo, de modo que los extremos sin controversia queden en VT, o documentar la excepción con aprobación del equipo legal.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "SPIJ CNA arts. 167-A y 168; SPIJ CPC arts. 564 (Ley 32006) y 565; matriz B-007 y B-033",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-008"
+  },
+  "vinculos": [
+   {
+    "id": "R1-12",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-14",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-18",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-009",
+  "auditoria": "AU-01",
+  "elemento": "R2-02, R2-04, R2-05, R2-06, R2-07, R2-08, R2-09, R2-12, R2-15, R2-19, R2-30, R3-10",
+  "tipo": "correspondencia fuente-decisión",
+  "descripcion": "Once decisiones A citan numerales concretos de la Directiva 022-2022-CE-PJ (6.1 a 6.3, 7.1 a 7.8, Anexos 1 y 2) y afirman reglas como: no se requiere firma de abogado, oficio al banco en 48 horas, multa de hasta 2 URP, cuenta del Banco de la Nación, notificación por medios masivos e INTERLEG. La única fila de la matriz para esa directiva (B-085) dice «Existencia confirmada en El Peruano; texto no leído» y es VT con reserva («versiones posteriores PEND»). La página oficial de El Peruano (R.A. 000356-2022-CE-PJ, 29/09/2022: «Ejecución de sentencias de pensión de alimentos para niñas, niños y adolescentes», versión 001) solo contiene la resolución, no el anexo. El portal pj.gob.pe no respondió. El auditor no pudo verificar ninguno de los numerales citados.",
+  "impacto": "alto",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Obtener el texto oficial de la directiva (anexo) y de sus versiones posteriores, si las hay, y crear filas por numeral. Hasta entonces, las reglas que solo vienen de la directiva bajan a B o C (práctica institucional) y conservan en A solo lo que dice el CPC.",
+  "estado_cierre": "En reserva con medida provisional (texto leído; P-071)",
+  "fuente_consultada": "El Peruano, busquedas.elperuano.pe/dispositivo/NL/2115371-1 (solo la resolución); pj.gob.pe sin respuesta (robots.txt inaccesible); matriz B-085",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-009"
+  },
+  "vinculos": [
+   {
+    "id": "R2-02",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-04",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-05",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-06",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-07",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-08",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-09",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-12",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-15",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-19",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-30",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-10",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-010",
+  "auditoria": "AU-01",
+  "elemento": "R3-30",
+  "tipo": "correspondencia fuente-decisión",
+  "descripcion": "R3-30 cita la «Directiva 018, 6.4». La fila D-021 (R.A. 226-2019, R.A. 091-2022 y Directiva 018-2022-CE-PJ) solo registra los títulos según las concordancias del SPIJ («Solo títulos») y es VT con reserva. El núcleo de la decisión (el juez penal informa al REDAM) sí está en la Ley 28970, art. 4.3, que es VT.",
+  "impacto": "bajo",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Quitar la cita a la Directiva 018 o leer su texto y crear la fila correspondiente. La decisión puede quedar en A con base solo en la Ley 28970, art. 4.3, y el reglamento, art. 5.1.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "SPIJ Ley 28970 art. 4.3; SPIJ D.S. 008-2019-JUS art. 5.1; matriz D-021",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-010"
+  },
+  "vinculos": [
+   {
+    "id": "R3-30",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-011",
+  "auditoria": "AU-01",
+  "elemento": "R3-02",
+  "tipo": "contradicción entre módulos",
+  "descripcion": "R3-02 (A) afirma que el reglamento del REDAM «habilita la inscripción con asignación anticipada impaga y con actas en ejecución». Pero TI-2 («si el acta de DEMUNA habilita el REDAM», CC, nivel C) y TI-7 («REDAM para la cautelar de alimentos por violencia», CC, nivel C) siguen abiertas, y F-099 (mismos arts. 2.2 y 4.1 del reglamento) es VT con reserva por su aplicación a la cautelar de violencia. Además, la Ley 28970, art. 1, solo habla de devengadas «durante el proceso judicial de alimentos»; el D.S. 008-2019-JUS, art. 2.2, amplía a «un proceso cautelar o un proceso de ejecución de acuerdos conciliatorios extrajudiciales». Formulado así, el agente afirmaría en A lo que TI-2 y TI-7 dejan en C.",
+  "impacto": "alto",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Limitar la parte A al texto («al menos tres pensiones devengadas en un proceso cautelar o de ejecución de acuerdos conciliatorios extrajudiciales») y excluir de forma expresa las actas de DEMUNA y la cautelar por violencia, que remiten a TI-2 y TI-7 en nivel C. Que el equipo legal valore si el reglamento puede ampliar la ley.",
+  "estado_cierre": "Abierto para el equipo legal (con bajada provisional)",
+  "fuente_consultada": "SPIJ Ley 28970 art. 1; SPIJ D.S. 008-2019-JUS arts. 2.2 y 4.1; decisiones_v021.json (TI-2, TI-7); matriz F-099",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-011"
+  },
+  "vinculos": [
+   {
+    "id": "R3-02",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-012",
+  "auditoria": "AU-01",
+  "elemento": "R3-07",
+  "tipo": "referencia incompleta",
+  "descripcion": "R3-07 describe solo la vía de oficio del juez al registro (3 + 3 días). Omite el art. 4.6 de la Ley 28970, incorporado por la Ley 31932 (14/11/2023): si el juez no ordena la inscripción en el plazo, la parte interesada puede pedirla directamente al REDAM al día siguiente, adjuntando el mandato no tramitado y la resolución consentida, con aviso a la ODECMA. La fila D-004 sí registra ese numeral. La omisión le quita a la alimentista una herramienta vigente.",
+  "impacto": "medio",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Añadir a R3-07 (o a una decisión nueva) la vía del art. 4.6. Tener en cuenta la CC de D-016 (el reglamento dice «solo por mandato judicial»).",
+  "estado_cierre": "Abierto para el equipo legal",
+  "fuente_consultada": "SPIJ Ley 28970 arts. 4.5 y 4.6 (Ley 31932); matriz D-004 y D-016",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-012"
+  },
+  "vinculos": [
+   {
+    "id": "R3-07",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-013",
+  "auditoria": "AU-01",
+  "elemento": "R3-15",
+  "tipo": "interpretación",
+  "descripcion": "R3-15 dice que el juez «resuelve en 3 días y oficia en 3» y que la exclusión en la SBS y las centrales privadas «se hace en 5 días hábiles». Según la Ley 28970 (arts. 4.4 y 4.5, D. Leg. 1377), el juez resuelve en 3 días y oficia en 3. Pero el D.S. 008-2019-JUS, art. 6.2, dice que resuelve en 3 días hábiles y «oficia su decisión al REDAM en un (1) día hábil». El art. 6.4 dice que el Poder Judicial comunica a la SBS y a las centrales dentro de 5 días hábiles, y que estas actualizan en otros 5. La exclusión efectiva puede tardar hasta 10 días hábiles. La decisión también se apoya en D-016 (VT con reserva).",
+  "impacto": "medio",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Precisar los plazos por fuente (ley y reglamento) y el plazo total de exclusión (5 + 5 días hábiles). Resolver la reserva de D-016 o citar solo la ley y F-128.",
+  "estado_cierre": "Abierto para el equipo legal",
+  "fuente_consultada": "SPIJ Ley 28970 arts. 4.2, 4.4 y 4.5; SPIJ D.S. 008-2019-JUS arts. 6.2 a 6.4",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-013"
+  },
+  "vinculos": [
+   {
+    "id": "R3-15",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-014",
+  "auditoria": "AU-01",
+  "elemento": "R3-27, R3-28",
+  "tipo": "alcance",
+  "descripcion": "Las decisiones presentan como regla general el proceso inmediato obligatorio tras formalizar (446.1.e; 447.8 y 447.9: 45 o 120 días) y el control a pedido del actor civil (447.11), ambos del D. Leg. 1735 (12/02/2026). Las notas oficiales de esas modificaciones dicen: «Los casos con formalizaciones de investigación preparatoria en curso a la entrada en vigencia del citado Decreto Legislativo, no se adecúan». Las decisiones no recogen esa limitación temporal; la fila E-027 sí la menciona.",
+  "impacto": "medio",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Añadir a R3-27 y R3-28 la condición temporal: solo aplica a investigaciones formalizadas después de la entrada en vigencia del D. Leg. 1735.",
+  "estado_cierre": "Abierto para el equipo legal",
+  "fuente_consultada": "SPIJ NCPP arts. 446.1.e y 447.7 a 447.12 (D. Leg. 1735, 3.ª DCM)",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-014"
+  },
+  "vinculos": [
+   {
+    "id": "R3-27",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-28",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-015",
+  "auditoria": "AU-01",
+  "elemento": "R5-18",
+  "tipo": "correspondencia fuente-decisión",
+  "descripcion": "R5-18 (A) se apoya en I-034 (Convenio de la Apostilla, «VT; EXT (fecha de vigencia)»), que es VT con reserva. La parte sobre la traducción sí coincide con el CPC 241 (I-032, VT: «traducción oficial o de perito»).",
+  "impacto": "medio",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Verificar en fuente oficial la fecha de vigencia del Convenio para el Perú y pasar I-034 a VT, o bajar a B la parte sobre la apostilla.",
+  "estado_cierre": "En reserva con medida provisional (R5-18 en B; P-072)",
+  "fuente_consultada": "SPIJ CPC art. 241 (Ley 26807); matriz I-032 e I-034",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-015"
+  },
+  "vinculos": [
+   {
+    "id": "R5-18",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-016",
+  "auditoria": "AU-01",
+  "elemento": "R4-06",
+  "tipo": "vigencia",
+  "descripcion": "R4-06 (A) afirma que «la ley no fija un número de meses» y que «los proyectos que lo proponen no están vigentes», apoyándose en F-023 (VT) y F-035 (PL 9138/2024-CR y 9609/2024-CR). La primera parte coincide con la Ley 30364, art. 8 d) 3 (Ley 30862), que no fija meses. La segunda depende del estado de los proyectos al 01/12/2026, que el auditor no pudo confirmar en fuentes oficiales. Una fila PL no es VT.",
+  "impacto": "medio",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Mantener en A solo «la ley vigente no fija un número de meses» (Ley 30364, art. 8 d). La mención a los proyectos debe llevar fecha de verificación y revisarse periódicamente en leyes.congreso.gob.pe y El Peruano.",
+  "estado_cierre": "En reserva con medida provisional (R4-06 dividida)",
+  "fuente_consultada": "SPIJ Ley 30364 art. 8 d) (Ley 30862); búsqueda en busquedas.elperuano.pe y leyes.congreso.gob.pe sin norma publicada identificada",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-016"
+  },
+  "vinculos": [
+   {
+    "id": "R4-06",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-017",
+  "auditoria": "AU-01",
+  "elemento": "R1-59",
+  "tipo": "contradicción entre módulos",
+  "descripcion": "R1-59 (A) incluye la transacción entre las formas de concluir el proceso de alimentos con pronunciamiento sobre el fondo (CPC 322). Solo advierte que no cabe la renuncia. El CC 487 declara el derecho alimentario «intransigible», y TI-6 (valor de la transacción frente a la intransigibilidad, CC, nivel C) está abierta. A-033 (CC 487) es VT con reserva precisamente por esa tensión (H10).",
+  "impacto": "medio",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Añadir a R1-59 la alerta sobre la transacción con remisión a TI-6, o sacar la transacción de la enumeración A.",
+  "estado_cierre": "Abierto para el equipo legal (con bajada provisional)",
+  "fuente_consultada": "SPIJ CPC art. 322; SPIJ CC art. 487; decisiones_v021.json (TI-6)",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-017"
+  },
+  "vinculos": [
+   {
+    "id": "R1-59",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-018",
+  "auditoria": "AU-01",
+  "elemento": "R6-17",
+  "tipo": "alcance",
+  "descripcion": "R6-17 (A) responde a quien paga: «La obligación se extingue; los herederos del alimentista pagan los gastos funerarios». El CC 486 dispone que la obligación «se extingue por la muerte del obligado o del alimentista, sin perjuicio de lo dispuesto en el Artículo 728». El texto no dice nada sobre las pensiones devengadas y no pagadas antes de la muerte. La respuesta, sin esa precisión, puede leerse como extinción de la deuda acumulada.",
+  "impacto": "medio",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Precisar que la extinción mira al futuro y que lo ya devengado queda para la revisión legal (B o C), o confirmar el criterio con el equipo legal.",
+  "estado_cierre": "Abierto para el equipo legal (con bajada provisional)",
+  "fuente_consultada": "SPIJ CC arts. 486 y 728",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-018"
+  },
+  "vinculos": [
+   {
+    "id": "R6-17",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-019",
+  "auditoria": "AU-01",
+  "elemento": "R4-14",
+  "tipo": "alcance",
+  "descripcion": "R4-14 dice que un tercero «puede [denunciar] y pedir reserva de su identidad». La Ley 30364, art. 15, en el texto de la Ley 31715, exige «el único requisito de que el denunciante sea debidamente identificado por la autoridad», con reserva del nombre «en los casos establecidos por ley» o por «causas razonables». La reserva no es a simple pedido, y la decisión no menciona el deber de identificarse.",
+  "impacto": "bajo",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Añadir que el tercero debe identificarse ante la autoridad y que la reserva procede en los supuestos legales o por causa razonable (Ley 30364, art. 15; reglamento, art. 9.1).",
+  "estado_cierre": "Abierto para el equipo legal",
+  "fuente_consultada": "SPIJ Ley 30364 art. 15 (Ley 31715); SPIJ D.S. 009-2016-MIMP art. 9.1 (D.S. 009-2023-MIMP)",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-019"
+  },
+  "vinculos": [
+   {
+    "id": "R4-14",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-020",
+  "auditoria": "AU-01",
+  "elemento": "R3-37",
+  "tipo": "referencia incompleta",
+  "descripcion": "R3-37 afirma que «la recomendación de la Comisión no vincula». Esa regla está en el Reglamento Interno aprobado por la R.M. 062-2026-JUS, art. 63.2 («no vincula al presidente de la República»), que no figura entre los artículos citados en E-025 (2 c, 37.2 y 67.2). El resto de la decisión coincide con el D.S. 010-2026-JUS (arts. 3 y 1.ª DCF) y con el art. 67.2.",
+  "impacto": "bajo",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Añadir el art. 63.2 de la R.M. 062-2026-JUS a E-025.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "SPIJ D.S. 010-2026-JUS; SPIJ R.M. 062-2026-JUS arts. 37.2, 63.2 y 67.2",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-020"
+  },
+  "vinculos": [
+   {
+    "id": "R3-37",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-021",
+  "auditoria": "AU-01",
+  "elemento": "R2-23, R1-13",
+  "tipo": "alcance",
+  "descripcion": "R2-23 presenta como deber general del pagador informar en 7 días hábiles. El CPC 564, último párrafo (Ley 32006), lo limita: «Para otros casos, esta información es exigida al obligado al pago de la retribución», es decir, cuando la información no se obtiene en línea. R1-13 repite la regla sin la condición.",
+  "impacto": "bajo",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Recoger el supuesto «para otros casos» en R2-23 y R1-13.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "SPIJ CPC art. 564 (Ley 32006)",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-021"
+  },
+  "vinculos": [
+   {
+    "id": "R2-23",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-13",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-022",
+  "auditoria": "AU-01",
+  "elemento": "R3-43",
+  "tipo": "alcance",
+  "descripcion": "R3-43 caracteriza el abandono de mujer gestante como delito que no exige una sentencia previa, pero omite los elementos del tipo. El CP 150 exige que se abandone «a una mujer en gestación, a la que ha embarazado y que se halla en situación crítica».",
+  "impacto": "bajo",
+  "responsable": "equipo legal",
+  "correccion_propuesta": "Incluir los elementos del tipo («a la que ha embarazado» y «situación crítica») antes de orientar hacia la ruta R-PEN-03.",
+  "estado_cierre": "Abierto para el equipo legal",
+  "fuente_consultada": "SPIJ CP art. 150",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-022"
+  },
+  "vinculos": [
+   {
+    "id": "R3-43",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-023",
+  "auditoria": "AU-02",
+  "elemento": "B-085",
+  "tipo": "error de transcripción",
+  "descripcion": "El estado registrado es «VT (texto); versiones posteriores PEND», pero el texto de la propia fila dice «Existencia confirmada en El Peruano; texto no leído». Un estado VT (verificado en el texto oficial) no es compatible con un texto no leído. Esto hace que la fila parezca apta como soporte (con reserva) de once decisiones A (ver AH-009).",
+  "impacto": "alto",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Reclasificar B-085 como PEND (texto no leído) o VE hasta leer el anexo oficial de la R.A. 000356-2022-CE-PJ.",
+  "estado_cierre": "En reserva con medida provisional (texto leído; P-071)",
+  "fuente_consultada": "El Peruano, R.A. 000356-2022-CE-PJ (solo resolución); matriz B-085",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-023"
+  },
+  "vinculos": [
+   {
+    "id": "B-085",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-024",
+  "auditoria": "AU-02",
+  "elemento": "D-021",
+  "tipo": "error de transcripción",
+  "descripcion": "Es el mismo patrón de B-085: el estado es «VT (texto); versiones posteriores PEND», pero el contenido registrado es «Solo títulos (concordancias del SPIJ)» y la vigencia es NC. La fila sostiene la cita «Directiva 018, 6.4» de R3-30.",
+  "impacto": "medio",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Reclasificar D-021 como VE o PEND hasta leer el texto de la Directiva 018-2022-CE-PJ y de las R.A. 226-2019 y 091-2022.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "Nota de concordancias del SPIJ en la Ley 28970; matriz D-021",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-024"
+  },
+  "vinculos": [
+   {
+    "id": "D-021",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-025",
+  "auditoria": "AU-02",
+  "elemento": "F-043",
+  "tipo": "error de transcripción",
+  "descripcion": "F-043 está en VT, pero su texto dice que el D. Leg. 1703 «modifica los arts. 10 y 15-A de la ley (texto no leído)». En el SPIJ, el D. Leg. 1703 (2.ª DCM) cambió el art. 10 b) (asistencia jurídica; defensa pública a cargo de la Superintendencia de Defensa Pública y Acceso a la Justicia) y el segundo párrafo del art. 15-A («Centros Emergencia Mujer y Familia»).",
+  "impacto": "medio",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Leer y registrar el texto vigente de los arts. 10 b) y 15-A de la Ley 30364. Mientras no se haga, F-043 queda como VT con reserva.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "SPIJ Ley 30364 arts. 10 b) y 15-A (D. Leg. 1703, 24/01/2026)",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-025"
+  },
+  "vinculos": [
+   {
+    "id": "F-043",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-026",
+  "auditoria": "AU-02",
+  "elemento": "F-038 (y R4-16, que la usa)",
+  "tipo": "vigencia",
+  "descripcion": "F-038 (TUO art. 16, original 15-A) está en VT, pero su texto conserva la redacción anterior («comunica los hechos al MIMP para la atención en los Centros Emergencia Mujer») y su observación dice «Modificación del D. Leg. 1703 no leída». El texto vigente del segundo párrafo del art. 15-A (D. Leg. 1703) es: «para la atención de la víctima en los Centros Emergencia Mujer y Familia; de ser el caso, cuando este centro no pueda brindar el servicio, comunica a la Superintendencia de Defensa Pública y Acceso a la Justicia». El plazo de 24 horas que usa R4-16 no cambió.",
+  "impacto": "medio",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Actualizar el texto de F-038 al D. Leg. 1703 y verificar que R4-16 y R4-21 nombren el servicio vigente.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "SPIJ Ley 30364 art. 15-A (D. Leg. 1703); SPIJ TUO Ley 30364 art. 16",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-026"
+  },
+  "vinculos": [
+   {
+    "id": "F-038",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R4-16",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-027",
+  "auditoria": "AU-02",
+  "elemento": "B-024",
+  "tipo": "error de transcripción",
+  "descripcion": "El texto de la fila (LOPJ art. 57) omite la condición que da origen a CO-1. En el SPIJ, la parte «En materia de familia», lit. a), dice: el JPL conoce los alimentos «siempre que exista prueba indubitable del vínculo familiar y no estén acumuladas a otras pretensiones en la demanda; en caso contrario, son competentes los Juzgados de Familia». También dice que se tramitan «en la vía del proceso único» y «sin intervención del Fiscal». Sin esa condición, la fila no muestra por qué es controvertida.",
+  "impacto": "medio",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Transcribir completo el lit. a) de la materia de familia del art. 57 de la LOPJ, con la historia de modificaciones (Leyes 27155 y 28439).",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "SPIJ TUO LOPJ art. 57 (a0fd9ad3-H759647.txt)",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-027"
+  },
+  "vinculos": [
+   {
+    "id": "B-024",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-028",
+  "auditoria": "AU-02",
+  "elemento": "F-144 a F-160 (17 filas de la sección 6)",
+  "tipo": "referencia incompleta",
+  "descripcion": "Las 17 filas agregadas en la sección 6 de la matriz (incluidas F-152, F-155, F-157, F-159 y F-160, que sostienen las decisiones A de R7) no tienen texto, modificación ni observaciones; solo remiten a «ver Fase 2 (continuación) §63.4». Por eso la matriz no permite cotejar la fila con la decisión. Además, se numeraron en el bloque F (violencia) aunque tratan materias de R7 (cautelares del CPC, CC 46, Código de Ejecución Penal). En el SPIJ, el contenido que usan las decisiones de R7 coincide (CC 46, Ley 31945; CPC 610, 615 y 657; CNA 176 y 177), y la fila F-153 se describe bien en la Fase 2 (CP 20.2: Ley 32330 declarada inconstitucional, STC publicada el 23/01/2026).",
+  "impacto": "medio",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Completar texto, modificación, vigencia y observaciones de F-144 a F-160 en la matriz y valorar si conviene renumerarlas en un bloque propio de R7.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "matriz_v021.json; documento vivo, sección 6 y Fase 2 (continuación) §63.4; SPIJ CC art. 46, CPC arts. 610, 615 y 657, CNA arts. 176 y 177, CP art. 20",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-028"
+  },
+  "vinculos": [
+   {
+    "id": "F-144",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-160",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-145",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-146",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-147",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-148",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-149",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-150",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-151",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-152",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-153",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-154",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-155",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-156",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-157",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-158",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "F-159",
+    "metodo": "expandido_rango"
+   }
+  ]
+ },
+ {
+  "id": "AH-029",
+  "auditoria": "AU-02",
+  "elemento": "E-027, B-088, D-024",
+  "tipo": "referencia incompleta",
+  "descripcion": "Son filas con el texto vacío. E-027 (NCPP 446.1.c y e; 447.7 a 447.11, D. Leg. 1735) está en VT y sostiene R3-27 y R3-28; B-088 y D-024 están en VE.",
+  "impacto": "bajo",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Completar el texto de las tres filas.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "matriz_v021.json; SPIJ NCPP arts. 446 y 447",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-029"
+  },
+  "vinculos": [
+   {
+    "id": "E-027",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-088",
+    "metodo": "explicito"
+   },
+   {
+    "id": "D-024",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-030",
+  "auditoria": "AU-02",
+  "elemento": "F-042",
+  "tipo": "referencia incompleta",
+  "descripcion": "La fila cita el «TUO art. 10.a, tercer párrafo». Ese párrafo no está en el TUO (D.S. 004-2020-MIMP): lo incorporó la Ley 32298 (11/04/2025) en el art. 10 a) de la Ley 30364. Además, el texto oficial nombra al Programa «Aurora» y a la Red Alivia Perú (Conadis); la fila dice «Warmi Ñan».",
+  "impacto": "bajo",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Citar la Ley 30364, art. 10 a), tercer párrafo (Ley 32298) y transcribir los nombres como figuran en el texto oficial, con una nota sobre la denominación actual del programa si se quiere usar.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "SPIJ Ley 30364 art. 10 a) (Ley 32298)",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-030"
+  },
+  "vinculos": [
+   {
+    "id": "F-042",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-031",
+  "auditoria": "AU-02",
+  "elemento": "F-103",
+  "tipo": "error de transcripción",
+  "descripcion": "La fila atribuye el texto vigente de la Ley 26872, art. 9, al D. Leg. 1070. Según el SPIJ, el texto vigente viene de la Ley 29876 (05/06/2012); el lit. j) se añadió por la Ley 30514. El contenido (la conciliación es facultativa en alimentos) es correcto.",
+  "impacto": "bajo",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Corregir la referencia de versión: Ley 26872, art. 9, texto de la Ley 29876.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "SPIJ Ley 26872 art. 9",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-031"
+  },
+  "vinculos": [
+   {
+    "id": "F-103",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-032",
+  "auditoria": "AU-02",
+  "elemento": "Documento vivo, sección 5 (D95)",
+  "tipo": "referencia incompleta",
+  "descripcion": "D95 fija en 41 las filas «VT con reserva» y dice que prevalece sobre la tabla de la sección 2, que conserva el estado anterior. Pero no publica la lista de las 41 filas. El auditor la reconstruyó aplicando la definición de la sección 1 («Texto verificado, con CC, PEND, EXT o VE en el alcance, la aplicación o versiones posteriores») a los estados del JSON, y obtuvo exactamente 41: A-018, A-029, A-033, A-035, A-036, A-045, A-054, A-056, B-002, B-003, B-007, B-024, B-025, B-033, B-037, B-040, B-041, B-085, C-004, C-015, C-020, C-021, D-016, D-021, D-023, F-057, F-072, F-084, F-093, F-094, F-099, F-101, F-107, I-007, I-009, I-010, I-013, I-014, I-015, I-034 e I-042. Sin lista oficial, la regla para el nivel A no se puede aplicar ni auditar de forma reproducible. Además, hay filas fuera de la lista con lectura parcial o texto no leído que siguen en VT (C-007 «parte leída», F-038, F-043).",
+  "impacto": "medio",
+  "responsable": "equipo de construcción de la matriz",
+  "correccion_propuesta": "Publicar en la matriz la lista nominal de las 41 filas (columna de estado normalizado) y revisar C-007, F-038 y F-043 con el mismo criterio.",
+  "estado_cierre": "Cerrado por construcción; pendiente validación del equipo legal",
+  "fuente_consultada": "documento vivo 4. Matriz maestra (secciones 1, 5 y 6); matriz_v021.json",
+  "etapa": "AU-01/AU-02 (agente independiente)",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-032"
+  },
+  "vinculos": []
+ },
+ {
+  "id": "AH-033",
+  "elemento": "R3-15",
+  "tipo": "correspondencia fuente-decisión",
+  "impacto": "alto",
+  "correccion_propuesta": "Baja de A a B por apoyarse en D-016 (reserva)",
+  "responsable": "construcción",
+  "estado_cierre": "Cerrado (provisional)",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-033"
+  },
+  "vinculos": [
+   {
+    "id": "R3-15",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-034",
+  "elemento": "R1-03 / P-038",
+  "tipo": "contradicción entre módulos",
+  "impacto": "medio",
+  "correccion_propuesta": "Baja de A a C",
+  "responsable": "construcción",
+  "estado_cierre": "Cerrado (provisional)",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-034"
+  },
+  "vinculos": [
+   {
+    "id": "R1-03",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-038",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-035",
+  "elemento": "B-087 / R2-24",
+  "tipo": "correspondencia fuente-decisión",
+  "impacto": "medio",
+  "correccion_propuesta": "B-087 a VE; R2-24 de A a B; compilaciones de El Peruano = VE (D101)",
+  "responsable": "construcción / usuaria",
+  "estado_cierre": "Cerrado (D101)",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-035"
+  },
+  "vinculos": [
+   {
+    "id": "B-087",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R2-24",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-036",
+  "elemento": "R5-13, R5-37, R5-40, R6-44, R6-45",
+  "tipo": "alcance",
+  "impacto": "bajo",
+  "correccion_propuesta": "Etiqueta A-diseño",
+  "responsable": "construcción",
+  "estado_cierre": "Cerrado",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-036"
+  },
+  "vinculos": [
+   {
+    "id": "R5-13",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-37",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-40",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-44",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-45",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-037",
+  "elemento": "CO-4",
+  "tipo": "referencia incompleta",
+  "impacto": "bajo",
+  "correccion_propuesta": "CO-4A (A) y CO-4B (D)",
+  "responsable": "construcción",
+  "estado_cierre": "Cerrado",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-037"
+  },
+  "vinculos": [
+   {
+    "id": "CO-4",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-038",
+  "elemento": "P-063",
+  "tipo": "referencia incompleta",
+  "impacto": "medio",
+  "correccion_propuesta": "Clase bloqueante (D101)",
+  "responsable": "usuaria",
+  "estado_cierre": "Cerrado (D101)",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-038"
+  },
+  "vinculos": [
+   {
+    "id": "P-063",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-039",
+  "elemento": "P-034",
+  "tipo": "alcance",
+  "impacto": "bajo",
+  "correccion_propuesta": "Acotar el rango de decisiones afectadas",
+  "responsable": "equipo legal",
+  "estado_cierre": "Abierto",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-039"
+  },
+  "vinculos": [
+   {
+    "id": "P-034",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-040",
+  "elemento": "R2-31, R3-42",
+  "tipo": "contradicción entre módulos",
+  "impacto": "bajo",
+  "correccion_propuesta": "Nivel B marcado en la referencia",
+  "responsable": "construcción",
+  "estado_cierre": "Cerrado",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-040"
+  },
+  "vinculos": [
+   {
+    "id": "R2-31",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R3-42",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-041",
+  "elemento": "15 filas no VT plenas",
+  "tipo": "referencia incompleta",
+  "impacto": "medio",
+  "correccion_propuesta": "P-074 y P-075",
+  "responsable": "construcción",
+  "estado_cierre": "Cerrado",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-041"
+  },
+  "vinculos": []
+ },
+ {
+  "id": "AH-042",
+  "elemento": "R4, R5",
+  "tipo": "alcance",
+  "impacto": "medio",
+  "correccion_propuesta": "Revisar equivalencia de información para obligado o denunciado",
+  "responsable": "equipo legal",
+  "estado_cierre": "Abierto",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-042"
+  },
+  "vinculos": []
+ },
+ {
+  "id": "AH-043",
+  "elemento": "P-001 a P-063",
+  "tipo": "referencia incompleta",
+  "impacto": "alto",
+  "correccion_propuesta": "Rutas de derivación por dominio (D101, CV-306)",
+  "responsable": "usuaria / equipo legal",
+  "estado_cierre": "Cerrado (D101)",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-043"
+  },
+  "vinculos": [
+   {
+    "id": "P-001",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-063",
+    "metodo": "explicito"
+   }
+  ]
+ },
+ {
+  "id": "AH-044",
+  "elemento": "Monitor M28.3",
+  "tipo": "vigencia",
+  "impacto": "bajo",
+  "correccion_propuesta": "Proyectos agregados; PL 9138 y 9609 sin verificar",
+  "responsable": "construcción",
+  "estado_cierre": "Cerrado",
+  "etapa": "AU-03 a AU-07",
+  "origen": {
+   "archivo": "ZIP datos/hallazgos_auditoria.json (F-011)",
+   "id": "AH-044"
+  },
+  "vinculos": []
+ }
+]

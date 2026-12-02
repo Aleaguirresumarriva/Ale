@@ -1,0 +1,27 @@
+{
+ "generado": "2026-12-02",
+ "corte_normativo": "01/12/2026",
+ "version_fuente": "v0.2.1 (D103, CV-308)",
+ "aviso": "Representación visual de la investigación existente. No constituye una nueva validación jurídica.",
+ "sha256_fuentes": {
+  "ZIP datos/decisiones.csv": "650690abfc04c928982e353594db7a49cd722fafad4ea1df7751e4c3e442469a",
+  "ZIP datos/matriz.csv": "4cd1cd38ffa68c25b3e3eb92a1ff77153037ce4faf118b116b42f182afd903fb",
+  "ZIP datos/matriz.json": "e35fab36a91de507a7e55a92ede6992ce64d76db2fd3a83f56c942edbf65125c",
+  "ZIP datos/pendientes.json": "02fac973e2b8201d55ddd6a22d75a0ac69208c6fd071cacc63b79dbbea7b49a3",
+  "ZIP datos/hallazgos_auditoria.json": "4bf22298da04eedd08e4ce63d993f654874c8156830e3fddde4aaf9d0221b260",
+  "ZIP restricciones_agente.md": "4f0f597d4137ad039e2175955f79c8c367b8638dfb4118d10636aa0abdbafb52"
+ },
+ "dominios_c6": [
+  "Competencia",
+  "Filiación",
+  "Títulos",
+  "Proceso judicial",
+  "Conciliación",
+  "Ejecución",
+  "REDAM",
+  "Vía penal",
+  "Violencia",
+  "Internacional",
+  "Modificación y extinción"
+ ]
+}

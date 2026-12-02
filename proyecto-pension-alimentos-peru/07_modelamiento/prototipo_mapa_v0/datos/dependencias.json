@@ -1,0 +1,1071 @@
+[
+ {
+  "id": "X-001",
+  "origen_dominio": "Filiación",
+  "destino_dominio": "Competencia",
+  "tipo": "Presupuesto",
+  "que_conecta": "El vínculo no condiciona la competencia del JPL; la filiación acumulada (Ley 28457) va al JPL",
+  "fundamento": "CNA 96; CPC 547; A-045 a A-052; CO-1",
+  "estado": "VT; CO-1 en CC atenuada",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "P-019",
+  "vinculos": [
+   {
+    "id": "A-045",
+    "metodo": "explicito"
+   },
+   {
+    "id": "A-052",
+    "metodo": "explicito"
+   },
+   {
+    "id": "CO-1",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-019",
+    "metodo": "explicito"
+   },
+   {
+    "id": "A-046",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "A-047",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "A-048",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "A-049",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "A-050",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "A-051",
+    "metodo": "expandido_rango"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-001"
+  }
+ },
+ {
+  "id": "X-002",
+  "origen_dominio": "Filiación",
+  "destino_dominio": "Proceso judicial",
+  "tipo": "Presupuesto de una medida",
+  "que_conecta": "La asignación anticipada de oficio exige hijo menor con vínculo indubitable; con filiación en trámite, CC",
+  "fundamento": "CPC 675; H8; FI-5",
+  "estado": "VT; CC (FI-5)",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "P-030",
+  "vinculos": [
+   {
+    "id": "FI-5",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-030",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-002"
+  }
+ },
+ {
+  "id": "X-003",
+  "origen_dominio": "Filiación",
+  "destino_dominio": "Modificación y extinción",
+  "tipo": "Efecto",
+  "que_conecta": "Impugnación de paternidad fundada y suerte de las pensiones fijadas y devengadas",
+  "fundamento": "FI-2; M24.5",
+  "estado": "CC; JUR-SEC",
+  "revision": "Abierto",
+  "pendiente_o_hallazgo": "P-027",
+  "vinculos": [
+   {
+    "id": "FI-2",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-027",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-003"
+  }
+ },
+ {
+  "id": "X-004",
+  "origen_dominio": "Filiación",
+  "destino_dominio": "Conciliación",
+  "tipo": "Alternativa",
+  "que_conecta": "La DEMUNA concilia alimentos sin reconocimiento previo (sexta vía); el acta de compromiso no equivale a reconocimiento",
+  "fundamento": "H37; FI-6",
+  "estado": "VT",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "—",
+  "vinculos": [
+   {
+    "id": "FI-6",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-004"
+  }
+ },
+ {
+  "id": "X-005",
+  "origen_dominio": "Títulos",
+  "destino_dominio": "Ejecución",
+  "tipo": "Secuencia",
+  "que_conecta": "Cada título se ejecuta por su vía (ejecución de resolución judicial o proceso único de ejecución)",
+  "fundamento": "Matriz de títulos Q5; R2 (7.2); H79",
+  "estado": "VT",
+  "revision": "Coherente, salvo actas de más de 100 URP",
+  "pendiente_o_hallazgo": "P-022",
+  "vinculos": [
+   {
+    "id": "P-022",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-005"
+  }
+ },
+ {
+  "id": "X-006",
+  "origen_dominio": "Títulos",
+  "destino_dominio": "REDAM",
+  "tipo": "Presupuesto",
+  "que_conecta": "Títulos habilitantes: sentencia o acuerdo con cosa juzgada y 3 cuotas; acta de DEMUNA y cautelar por violencia discutidas",
+  "fundamento": "H90; TI-2; TI-7; H135",
+  "estado": "VT; CC",
+  "revision": "Abierto en T02 y T14",
+  "pendiente_o_hallazgo": "P-023",
+  "vinculos": [
+   {
+    "id": "TI-2",
+    "metodo": "explicito"
+   },
+   {
+    "id": "TI-7",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-023",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-006"
+  }
+ },
+ {
+  "id": "X-007",
+  "origen_dominio": "Títulos",
+  "destino_dominio": "Vía penal",
+  "tipo": "Presupuesto",
+  "que_conecta": "La sentencia firme sustenta la remisión; si un acta impaga habilita la vía penal sigue abierto",
+  "fundamento": "CPC 566-A; CP 149; TI-1",
+  "estado": "VT; CC crítico",
+  "revision": "Abierto",
+  "pendiente_o_hallazgo": "P-002",
+  "vinculos": [
+   {
+    "id": "TI-1",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-002",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-007"
+  }
+ },
+ {
+  "id": "X-008",
+  "origen_dominio": "Títulos",
+  "destino_dominio": "Modificación y extinción",
+  "tipo": "Presupuesto",
+  "que_conecta": "Solo una pensión fijada (sentencia, acta, acuerdo) puede aumentarse, reducirse o exonerarse; la fuente de la pensión cambia la ruta",
+  "fundamento": "CC 482; CPC 571; H228",
+  "estado": "VT",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "—",
+  "vinculos": [],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-008"
+  }
+ },
+ {
+  "id": "X-009",
+  "origen_dominio": "Competencia",
+  "destino_dominio": "Ejecución",
+  "tipo": "Asignación de órgano",
+  "que_conecta": "Ejecuta el juez que conoció; actas hasta 100 URP en el JPL y por encima en el juez civil, en tensión con el CNA 96",
+  "fundamento": "CPC 690-B; CNA 96; H81",
+  "estado": "VT; CC",
+  "revision": "Tensión",
+  "pendiente_o_hallazgo": "P-022",
+  "vinculos": [
+   {
+    "id": "P-022",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-009"
+  }
+ },
+ {
+  "id": "X-010",
+  "origen_dominio": "Competencia",
+  "destino_dominio": "Modificación y extinción",
+  "tipo": "Asignación de órgano",
+  "que_conecta": "Aumento, reducción, exoneración y prorrateo ante el JPL; si debe ser el mismo juzgado, PEND",
+  "fundamento": "CPC 546.1 y 547; CNA 96; F-123",
+  "estado": "VT; PEND",
+  "revision": "Coherente con dato pendiente",
+  "pendiente_o_hallazgo": "P-061",
+  "vinculos": [
+   {
+    "id": "F-123",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-061",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-010"
+  }
+ },
+ {
+  "id": "X-011",
+  "origen_dominio": "Proceso judicial",
+  "destino_dominio": "Ejecución",
+  "tipo": "Secuencia y paralela",
+  "que_conecta": "La sentencia se ejecuta aunque se apele; liquidación con devengados e intereses desde la notificación de la demanda",
+  "fundamento": "CPC 566 y 568; CNA 173-A",
+  "estado": "VT; TI-5 en CC",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "P-007",
+  "vinculos": [
+   {
+    "id": "P-007",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-011"
+  }
+ },
+ {
+  "id": "X-012",
+  "origen_dominio": "Proceso judicial",
+  "destino_dominio": "Conciliación",
+  "tipo": "Forma de conclusión",
+  "que_conecta": "Conciliación judicial permitida; intransigibilidad del derecho; abandono discutido",
+  "fundamento": "CPC 322 y 323; CC 487; H77; H217",
+  "estado": "VT; CC",
+  "revision": "Abierto (abandono)",
+  "pendiente_o_hallazgo": "P-012",
+  "vinculos": [
+   {
+    "id": "P-012",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-012"
+  }
+ },
+ {
+  "id": "X-013",
+  "origen_dominio": "Ejecución",
+  "destino_dominio": "REDAM",
+  "tipo": "Secuencia",
+  "que_conecta": "Tres cuotas impagas habilitan la inscripción a pedido; cancelación solo con pago (RU-01)",
+  "fundamento": "Ley 28970, arts. 1 y 4; reglamento, art. 6",
+  "estado": "VT; H42b en CC",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "P-006",
+  "vinculos": [
+   {
+    "id": "P-006",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-013"
+  }
+ },
+ {
+  "id": "X-014",
+  "origen_dominio": "Ejecución",
+  "destino_dominio": "Vía penal",
+  "tipo": "Presupuesto",
+  "que_conecta": "Remisión de oficio con seis elementos y consentimiento expreso del representante",
+  "fundamento": "CPC 566-A; H94; H85",
+  "estado": "VT; CC (consentimiento y mayores)",
+  "revision": "Abierto en mayores",
+  "pendiente_o_hallazgo": "P-004, P-037",
+  "vinculos": [
+   {
+    "id": "P-004",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-037",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-014"
+  }
+ },
+ {
+  "id": "X-015",
+  "origen_dominio": "Ejecución",
+  "destino_dominio": "Vía penal",
+  "tipo": "Retroalimentación",
+  "que_conecta": "Imputación de pagos entre devengados, intereses y reparación civil",
+  "fundamento": "B13; TI-8; PR-13",
+  "estado": "CC crítico",
+  "revision": "Abierto",
+  "pendiente_o_hallazgo": "P-003",
+  "vinculos": [
+   {
+    "id": "TI-8",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-003",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-015"
+  }
+ },
+ {
+  "id": "X-016",
+  "origen_dominio": "REDAM",
+  "destino_dominio": "Vía penal",
+  "tipo": "Independencia",
+  "que_conecta": "Ni la inscripción ni su cancelación son presupuesto o consecuencia del proceso penal; el juez penal solo informa datos al registro",
+  "fundamento": "Ley 28970, art. 4.3; Fase 2, 19.4",
+  "estado": "VT",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "—",
+  "vinculos": [],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-016"
+  }
+ },
+ {
+  "id": "X-017",
+  "origen_dominio": "Violencia",
+  "destino_dominio": "Proceso judicial",
+  "tipo": "Paralela e interrupción",
+  "que_conecta": "Protección y alimentos en paralelo; el triaje de violencia interrumpe cualquier ruta",
+  "fundamento": "R4-01; H116; H159; RU-03",
+  "estado": "VT; regla de diseño",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "—",
+  "vinculos": [
+   {
+    "id": "R4-01",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-017"
+  }
+ },
+ {
+  "id": "X-018",
+  "origen_dominio": "Violencia",
+  "destino_dominio": "Conciliación",
+  "tipo": "Restricción",
+  "que_conecta": "No se concilia dentro del proceso de violencia; fuera de él, el alcance de la prohibición es discutido",
+  "fundamento": "TUO 40; Ley 26872, 7-A h; DNA 43.3; H58",
+  "estado": "VT; CC crítico",
+  "revision": "Abierto",
+  "pendiente_o_hallazgo": "P-001",
+  "vinculos": [
+   {
+    "id": "P-001",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-018"
+  }
+ },
+ {
+  "id": "X-019",
+  "origen_dominio": "Violencia",
+  "destino_dominio": "Títulos",
+  "tipo": "Calificación",
+  "que_conecta": "La cautelar de alimentos por violencia es título (T14); la asignación económica de emergencia es medida de protección, no título de alimentos, aunque la matriz de títulos tiene T09 Q1 en V",
+  "fundamento": "H136; T09; T14",
+  "estado": "VT; tensión con la matriz",
+  "revision": "Tensión",
+  "pendiente_o_hallazgo": "DG-022",
+  "vinculos": [],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-019"
+  }
+ },
+ {
+  "id": "X-020",
+  "origen_dominio": "Violencia",
+  "destino_dominio": "REDAM",
+  "tipo": "Presupuesto discutido",
+  "que_conecta": "Pensiones devengadas con mandato cautelar en el reglamento frente a «proceso judicial de alimentos» en la ley",
+  "fundamento": "H135; TI-7",
+  "estado": "CC",
+  "revision": "Abierto",
+  "pendiente_o_hallazgo": "P-023",
+  "vinculos": [
+   {
+    "id": "TI-7",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-023",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-020"
+  }
+ },
+ {
+  "id": "X-021",
+  "origen_dominio": "Violencia",
+  "destino_dominio": "Vía penal",
+  "tipo": "Conexión",
+  "que_conecta": "Incumplir una medida de protección puede configurar el CP 368; no hay delito autónomo de violencia económica",
+  "fundamento": "CP 368 (EXT); H154",
+  "estado": "EXT; VT en la ausencia de tipo autónomo",
+  "revision": "Coherente con texto pendiente",
+  "pendiente_o_hallazgo": "P-047",
+  "vinculos": [
+   {
+    "id": "P-047",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-021"
+  }
+ },
+ {
+  "id": "X-022",
+  "origen_dominio": "Violencia",
+  "destino_dominio": "Modificación y extinción",
+  "tipo": "Cruce",
+  "que_conecta": "Dejar de pagar mientras se pide reducción puede ser violencia económica; pedidos repetidos sin regla específica; indignidad que esconde violencia",
+  "fundamento": "H202; H208; H227",
+  "estado": "VT; sin regla",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "—",
+  "vinculos": [],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-022"
+  }
+ },
+ {
+  "id": "X-023",
+  "origen_dominio": "Internacional",
+  "destino_dominio": "Competencia",
+  "tipo": "Presupuesto",
+  "que_conecta": "Libro X del CC y CPC 14 que cede ante la regla de alimentos; competencia internacional con reserva",
+  "fundamento": "CC 2057 a 2063; H173; R5-02",
+  "estado": "VT; CC",
+  "revision": "Abierto",
+  "pendiente_o_hallazgo": "P-016",
+  "vinculos": [
+   {
+    "id": "R5-02",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-016",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-023"
+  }
+ },
+ {
+  "id": "X-024",
+  "origen_dominio": "Internacional",
+  "destino_dominio": "Proceso judicial",
+  "tipo": "Notificación",
+  "que_conecta": "Exhorto por Cancillería o consulado; edictos solo si el domicilio se ignora",
+  "fundamento": "CPC 151 a 165; R5-14; R5-15",
+  "estado": "VT; VE (Convención sobre Exhortos)",
+  "revision": "Coherente con insumo pendiente",
+  "pendiente_o_hallazgo": "P-043",
+  "vinculos": [
+   {
+    "id": "R5-14",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-15",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-043",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-024"
+  }
+ },
+ {
+  "id": "X-025",
+  "origen_dominio": "Internacional",
+  "destino_dominio": "Ejecución",
+  "tipo": "Secuencia",
+  "que_conecta": "Embargo de lo que el obligado tenga en el Perú; exequátur para sentencias extranjeras",
+  "fundamento": "R5-30; R5-22; CPC 837",
+  "estado": "VT; CC (reciprocidad, cosa juzgada)",
+  "revision": "Abierto en el exequátur",
+  "pendiente_o_hallazgo": "P-018",
+  "vinculos": [
+   {
+    "id": "R5-30",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-22",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-018",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-025"
+  }
+ },
+ {
+  "id": "X-026",
+  "origen_dominio": "Internacional",
+  "destino_dominio": "REDAM",
+  "tipo": "Efecto",
+  "que_conecta": "La inscripción procede, pero sus efectos se canalizan por entidades peruanas",
+  "fundamento": "R5-33; reglamento, arts. 9 a 11",
+  "estado": "VT; nivel C",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "—",
+  "vinculos": [
+   {
+    "id": "R5-33",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-026"
+  }
+ },
+ {
+  "id": "X-027",
+  "origen_dominio": "Internacional",
+  "destino_dominio": "Vía penal",
+  "tipo": "Límite",
+  "que_conecta": "Contumacia o ausencia: no hay condena en juicio oral; extradición no evaluada por el agente",
+  "fundamento": "NCPP 79 y 517; R5-34; R5-35",
+  "estado": "VT; nivel D (extradición)",
+  "revision": "Coherente con insumo pendiente",
+  "pendiente_o_hallazgo": "P-042",
+  "vinculos": [
+   {
+    "id": "R5-34",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R5-35",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-042",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-027"
+  }
+ },
+ {
+  "id": "X-028",
+  "origen_dominio": "Internacional",
+  "destino_dominio": "Modificación y extinción",
+  "tipo": "Cruce",
+  "que_conecta": "Modificar una sentencia extranjera reconocida no está regulado; el obligado afuera que pide reducción debe estar al día y puede actuar por apoderado",
+  "fundamento": "R5-29; R6-39",
+  "estado": "CC; VT",
+  "revision": "Abierto en sentencias extranjeras",
+  "pendiente_o_hallazgo": "—",
+  "vinculos": [
+   {
+    "id": "R5-29",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-39",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-028"
+  }
+ },
+ {
+  "id": "X-029",
+  "origen_dominio": "Modificación y extinción",
+  "destino_dominio": "Ejecución",
+  "tipo": "Retroalimentación",
+  "que_conecta": "La pensión fijada sigue exigible hasta que se modifique; desde cuándo rige el cambio y qué pasa con la deuda anterior, sin regla",
+  "fundamento": "RU-02; F-132; H205",
+  "estado": "VT; PEND; CC",
+  "revision": "Abierto",
+  "pendiente_o_hallazgo": "P-008, P-009",
+  "vinculos": [
+   {
+    "id": "F-132",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-008",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-009",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-029"
+  }
+ },
+ {
+  "id": "X-030",
+  "origen_dominio": "Modificación y extinción",
+  "destino_dominio": "REDAM",
+  "tipo": "Efecto",
+  "que_conecta": "Ni la reducción, ni la exoneración, ni el archivo cancelan la inscripción",
+  "fundamento": "RU-01; F-128",
+  "estado": "VT",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "—",
+  "vinculos": [
+   {
+    "id": "F-128",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-030"
+  }
+ },
+ {
+  "id": "X-031",
+  "origen_dominio": "Modificación y extinción",
+  "destino_dominio": "Vía penal",
+  "tipo": "Efecto",
+  "que_conecta": "Efecto de la exoneración sobre un proceso penal ya iniciado",
+  "fundamento": "R6-15",
+  "estado": "Sin regla; nivel D",
+  "revision": "Abierto",
+  "pendiente_o_hallazgo": "P-009",
+  "vinculos": [
+   {
+    "id": "R6-15",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-009",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-031"
+  }
+ },
+ {
+  "id": "X-032",
+  "origen_dominio": "Modificación y extinción",
+  "destino_dominio": "Conciliación",
+  "tipo": "Cruce",
+  "que_conecta": "Las actas de la DEMUNA se reemplazan por nueva conciliación; las de centros, sin regla leída",
+  "fundamento": "R6-40; R6-41; F-143",
+  "estado": "VT; PEND",
+  "revision": "Abierto en centros",
+  "pendiente_o_hallazgo": "P-013",
+  "vinculos": [
+   {
+    "id": "R6-40",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R6-41",
+    "metodo": "explicito"
+   },
+   {
+    "id": "F-143",
+    "metodo": "explicito"
+   },
+   {
+    "id": "P-013",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T318",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias",
+   "id": "X-032"
+  }
+ },
+ {
+  "id": "X-033",
+  "origen_dominio": "R7",
+  "destino_dominio": "",
+  "tipo": "Dependencia de R7",
+  "que_conecta": "R7-02 depende de D-001 (REDAM), B-022 (CPC 566-A) y E-001 (CP 149): la escritura pública no habilita R2, R3 ni R4",
+  "fundamento": "",
+  "estado": "Coherente",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "",
+  "vinculos": [
+   {
+    "id": "R7-02",
+    "metodo": "explicito"
+   },
+   {
+    "id": "D-001",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-022",
+    "metodo": "explicito"
+   },
+   {
+    "id": "E-001",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T323",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98)",
+   "id": "X-033"
+  }
+ },
+ {
+  "id": "X-034",
+  "origen_dominio": "R7",
+  "destino_dominio": "",
+  "tipo": "Dependencia de R7",
+  "que_conecta": "R7-01 depende de B-041, cuyo estado es «VT texto / CC»: queda en B hasta que AU-01 lo despeje",
+  "fundamento": "",
+  "estado": "Abierta",
+  "revision": "Abierta",
+  "pendiente_o_hallazgo": "",
+  "vinculos": [
+   {
+    "id": "R7-01",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-041",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T323",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98)",
+   "id": "X-034"
+  }
+ },
+ {
+  "id": "X-035",
+  "origen_dominio": "R7",
+  "destino_dominio": "",
+  "tipo": "Dependencia de R7",
+  "que_conecta": "R7-06 y R7-10 con R5/R6 (reducción y exoneración) y con H231 y H232 (no anticipar efectos)",
+  "fundamento": "",
+  "estado": "Coherente",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "",
+  "vinculos": [
+   {
+    "id": "R7-06",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R7-10",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T323",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98)",
+   "id": "X-035"
+  }
+ },
+ {
+  "id": "X-036",
+  "origen_dominio": "R7",
+  "destino_dominio": "",
+  "tipo": "Dependencia de R7",
+  "que_conecta": "R7-12 y R7-13 (CC 46, Ley 31945) con M03.3 y con cualquier referencia anterior al texto del D. Leg. 1377 (H237)",
+  "fundamento": "",
+  "estado": "Abierta hasta AU-01",
+  "revision": "Abierta hasta AU-01",
+  "pendiente_o_hallazgo": "",
+  "vinculos": [
+   {
+    "id": "R7-12",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R7-13",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T323",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98)",
+   "id": "X-036"
+  }
+ },
+ {
+  "id": "X-037",
+  "origen_dominio": "R7",
+  "destino_dominio": "",
+  "tipo": "Dependencia de R7",
+  "que_conecta": "R7-14 (adolescente) con R4: el CP 149 no se aplica al menor de 18; régimen D. Leg. 1348 PEND",
+  "fundamento": "",
+  "estado": "Abierta",
+  "revision": "Abierta",
+  "pendiente_o_hallazgo": "",
+  "vinculos": [
+   {
+    "id": "R7-14",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T323",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98)",
+   "id": "X-037"
+  }
+ },
+ {
+  "id": "X-038",
+  "origen_dominio": "R7",
+  "destino_dominio": "",
+  "tipo": "Dependencia de R7",
+  "que_conecta": "R7-16 a R7-24 con R1 (cautelares, R1-27), R2 (retención y límites) y R4 (triaje de violencia, CNA 177)",
+  "fundamento": "",
+  "estado": "Coherente",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "",
+  "vinculos": [
+   {
+    "id": "R7-16",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R7-24",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R1-27",
+    "metodo": "explicito"
+   },
+   {
+    "id": "R7-17",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-18",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-19",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-20",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-21",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-22",
+    "metodo": "expandido_rango"
+   },
+   {
+    "id": "R7-23",
+    "metodo": "expandido_rango"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T323",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98)",
+   "id": "X-038"
+  }
+ },
+ {
+  "id": "X-039",
+  "origen_dominio": "R7",
+  "destino_dominio": "",
+  "tipo": "Dependencia de R7",
+  "que_conecta": "R7-20 (contracautela) con B-031 (exoneración de tasas): no son equivalentes",
+  "fundamento": "",
+  "estado": "Coherente",
+  "revision": "Coherente",
+  "pendiente_o_hallazgo": "",
+  "vinculos": [
+   {
+    "id": "R7-20",
+    "metodo": "explicito"
+   },
+   {
+    "id": "B-031",
+    "metodo": "explicito"
+   }
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T323",
+   "seccion": "6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98)",
+   "id": "X-039"
+  }
+ }
+]

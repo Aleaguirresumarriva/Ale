@@ -1,0 +1,657 @@
+[
+ {
+  "id": "M00",
+  "bloque": "Entrada",
+  "nombre": "Diagnóstico y clasificación",
+  "submodulos_v02": [
+   "00.1 Perfil y perspectiva",
+   "00.2 Estado del caso (expedientes y títulos existentes)",
+   "00.3 Riesgo y derivación"
+  ],
+  "donde_se_investigo": "Triajes de R4.7, R5.6 y R6.6; datos (H56, 34.5, 47.4)",
+  "n_cambios_cv": "0",
+  "cubierto_por": [],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M00"
+  }
+ },
+ {
+  "id": "M01",
+  "bloque": "Fundamentos",
+  "nombre": "Derecho sustantivo de alimentos",
+  "submodulos_v02": [
+   "01.1 Titularidad y contenido",
+   "01.2 Criterios de cuantía",
+   "01.3 Orden de obligados",
+   "01.4 Límites",
+   "01.5 Prescripción"
+  ],
+  "donde_se_investigo": "Fase 0 (bloque A); R1 (CC 481); R6 (CC 482 a 487)",
+  "n_cambios_cv": "2",
+  "cubierto_por": [
+   "R7"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M01"
+  }
+ },
+ {
+  "id": "M02",
+  "bloque": "Fundamentos",
+  "nombre": "Filiación y vínculo",
+  "submodulos_v02": [
+   "02.1 Filiación determinada",
+   "02.2 Reconocimiento voluntario",
+   "02.3 Declaración judicial por la vía general",
+   "02.4 Proceso especial Ley 28457",
+   "02.5 Acumulación de alimentos",
+   "02.6 Impugnación de paternidad",
+   "02.7 Inscripción controvertida",
+   "02.8 Pretensión alimentaria sin filiación (CC art. 415)"
+  ],
+  "donde_se_investigo": "Fase 1 §4",
+  "n_cambios_cv": "1",
+  "cubierto_por": [
+   "F1"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M02"
+  }
+ },
+ {
+  "id": "M03",
+  "bloque": "Fundamentos",
+  "nombre": "Legitimación y representación",
+  "submodulos_v02": [
+   "03.1 Progenitor con tenencia",
+   "03.2 Otros representantes (Ley 32266)",
+   "03.3 Adolescente",
+   "03.4 Alimentista mayor de edad",
+   "03.5 Ministerio Público"
+  ],
+  "donde_se_investigo": "R1",
+  "n_cambios_cv": "1",
+  "cubierto_por": [
+   "R1",
+   "R7"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M03"
+  }
+ },
+ {
+  "id": "M04",
+  "bloque": "Estructural",
+  "nombre": "Órganos y matriz de competencia",
+  "submodulos_v02": [
+   "04.1 Catálogo de órganos",
+   "04.2 Matriz por pretensión e instancia",
+   "04.3 Competencia territorial",
+   "04.4 Acumulación",
+   "04.5 Justicia de paz",
+   "04.6 Internacional"
+  ],
+  "donde_se_investigo": "Fase 1 §2; R1; R5.1 (04.6)",
+  "n_cambios_cv": "41",
+  "cubierto_por": [
+   "R5",
+   "F1"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M04"
+  }
+ },
+ {
+  "id": "M05",
+  "bloque": "Estructural",
+  "nombre": "Títulos y obligaciones",
+  "submodulos_v02": [
+   "05.1 Catálogo T01–T13",
+   "05.2 Matriz de las 10 preguntas",
+   "05.3 Concurrencia de títulos sobre un mismo periodo"
+  ],
+  "donde_se_investigo": "Fase 1 §3; R2 §7",
+  "n_cambios_cv": "1",
+  "cubierto_por": [
+   "F1"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M05"
+  }
+ },
+ {
+  "id": "M06",
+  "bloque": "Estructural",
+  "nombre": "Notificación y emplazamiento",
+  "submodulos_v02": [
+   "06.1 Domicilio",
+   "06.2 Medios electrónicos (CNA art. 167-A)",
+   "06.3 Edictos y curador",
+   "06.4 No habido",
+   "06.5 Extranjero"
+  ],
+  "donde_se_investigo": "R1; R5.3 (06.5)",
+  "n_cambios_cv": "36",
+  "cubierto_por": [
+   "R1",
+   "R5",
+   "R7"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M06"
+  }
+ },
+ {
+  "id": "M07",
+  "bloque": "Estructural",
+  "nombre": "Prueba y capacidad económica",
+  "submodulos_v02": [
+   "07.1 Necesidades",
+   "07.2 Acceso de oficio en línea (Ley 32006)",
+   "07.3 Ingresos informales",
+   "07.4 Cargas del obligado"
+  ],
+  "donde_se_investigo": "R1; R5.3",
+  "n_cambios_cv": "2",
+  "cubierto_por": [
+   "R1",
+   "R7"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M07"
+  }
+ },
+ {
+  "id": "M08",
+  "bloque": "Constitución del título",
+  "nombre": "Acuerdo privado",
+  "submodulos_v02": [
+   "08.1 Forma",
+   "08.2 Valor probatorio",
+   "08.3 Conversión en título"
+  ],
+  "donde_se_investigo": "Fase 0 (H10); Fase 1 §3 (títulos)",
+  "n_cambios_cv": "0",
+  "cubierto_por": [
+   "R7"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M08"
+  }
+ },
+ {
+  "id": "M09",
+  "bloque": "Constitución del título",
+  "nombre": "Conciliación extrajudicial en centros",
+  "submodulos_v02": [
+   "09.1 Procedibilidad",
+   "09.2 Procedimiento",
+   "09.3 Resultados",
+   "09.4 Acta y defectos"
+  ],
+  "donde_se_investigo": "Fase 0 (bloque C); R4.5; R6.5",
+  "n_cambios_cv": "0",
+  "cubierto_por": [],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M09"
+  }
+ },
+ {
+  "id": "M10",
+  "bloque": "Constitución del título",
+  "nombre": "Conciliación ante DEMUNA",
+  "submodulos_v02": [
+   "10.1 Competencia",
+   "10.2 Procedimiento",
+   "10.3 Acta y efectos"
+  ],
+  "donde_se_investigo": "Fase 0; Fase 1 (TI-3, FI-6); R4.5; R6.5",
+  "n_cambios_cv": "0",
+  "cubierto_por": [],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M10"
+  }
+ },
+ {
+  "id": "M11",
+  "bloque": "Constitución del título",
+  "nombre": "Conciliación judicial",
+  "submodulos_v02": [
+   "11.1 Oportunidad",
+   "11.2 Aprobación",
+   "11.3 Efectos"
+  ],
+  "donde_se_investigo": "R1 §4; R6.4",
+  "n_cambios_cv": "1",
+  "cubierto_por": [
+   "R1"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M11"
+  }
+ },
+ {
+  "id": "M12",
+  "bloque": "Constitución del título",
+  "nombre": "Otros mecanismos",
+  "submodulos_v02": [
+   "12.1 Juez de paz",
+   "12.2 Transacción judicial",
+   "12.3 Acuerdo notarial"
+  ],
+  "donde_se_investigo": "Fase 0; R1; R6.3",
+  "n_cambios_cv": "2",
+  "cubierto_por": [
+   "R7"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M12"
+  }
+ },
+ {
+  "id": "M13",
+  "bloque": "Constitución del título",
+  "nombre": "Proceso judicial de alimentos",
+  "submodulos_v02": [
+   "13.1 Vía aplicable",
+   "13.2 Demanda (CNA art. 164-A)",
+   "13.3 Calificación",
+   "13.4 Auto admisorio (art. 167-A)",
+   "13.5 Contestación (art. 168) y rebeldía",
+   "13.6 Audiencia única (art. 170-A)",
+   "13.7 Sentencia",
+   "13.8 Conclusión anticipada"
+  ],
+  "donde_se_investigo": "R1",
+  "n_cambios_cv": "7",
+  "cubierto_por": [
+   "R1"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M13"
+  }
+ },
+ {
+  "id": "M14",
+  "bloque": "Constitución del título",
+  "nombre": "Tutela anticipada y cautelar",
+  "submodulos_v02": [
+   "14.1 Asignación anticipada",
+   "14.2 Embargo preventivo",
+   "14.3 Impedimento de salida",
+   "14.4 Cautelar fuera de proceso"
+  ],
+  "donde_se_investigo": "R1 (14.1); R4.4 (cautelar por violencia); R5.5 (14.3)",
+  "n_cambios_cv": "1",
+  "cubierto_por": [
+   "R1",
+   "R7"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M14"
+  }
+ },
+ {
+  "id": "M15",
+  "bloque": "Constitución del título",
+  "nombre": "Protección por violencia (Ley 30364)",
+  "submodulos_v02": [
+   "15.1 Medidas con contenido económico",
+   "15.2 Coexistencia con el proceso de alimentos",
+   "15.3 Límites a la conciliación"
+  ],
+  "donde_se_investigo": "R4",
+  "n_cambios_cv": "62",
+  "cubierto_por": [
+   "R4"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M15"
+  }
+ },
+ {
+  "id": "M16",
+  "bloque": "Control",
+  "nombre": "Impugnación y medios de defensa",
+  "submodulos_v02": [
+   "16.1 Apelación (efectos verificados)",
+   "16.2 Queja, reposición, nulidad",
+   "16.3 Casación",
+   "16.4 Amparo"
+  ],
+  "donde_se_investigo": "R1 §4; R2 (defensas)",
+  "n_cambios_cv": "3",
+  "cubierto_por": [
+   "R1"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M16"
+  }
+ },
+ {
+  "id": "M17",
+  "bloque": "Ejecución civil",
+  "nombre": "Ejecución de títulos",
+  "submodulos_v02": [
+   "17.1 Por tipo de título (según M05)",
+   "17.2 Ejecución pese a la apelación",
+   "17.3 Forma de pago y depósitos"
+  ],
+  "donde_se_investigo": "R2; Fase 1 §3",
+  "n_cambios_cv": "5",
+  "cubierto_por": [
+   "R2",
+   "R7",
+   "F1"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M17"
+  }
+ },
+ {
+  "id": "M18",
+  "bloque": "Ejecución civil",
+  "nombre": "Liquidación e imputación de pagos",
+  "submodulos_v02": [
+   "18.1 Cómputo (CNA art. 173-A)",
+   "18.2 Observación",
+   "18.3 Aprobación",
+   "18.4 Intereses",
+   "18.5 Imputación de pagos (civiles y penales)"
+  ],
+  "donde_se_investigo": "R2",
+  "n_cambios_cv": "3",
+  "cubierto_por": [
+   "R2"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M18"
+  }
+ },
+ {
+  "id": "M19",
+  "bloque": "Ejecución civil",
+  "nombre": "Coerción posterior al título",
+  "submodulos_v02": [
+   "19.1 Retención",
+   "19.2 Embargo ejecutivo",
+   "19.3 Beneficios laborales",
+   "19.4 Responsabilidad del empleador"
+  ],
+  "donde_se_investigo": "R2; R5.5",
+  "n_cambios_cv": "2",
+  "cubierto_por": [
+   "R2",
+   "R7"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M19"
+  }
+ },
+ {
+  "id": "M20",
+  "bloque": "Ejecución civil",
+  "nombre": "REDAM",
+  "submodulos_v02": [
+   "20.1 Títulos habilitantes",
+   "20.2 Procedimiento",
+   "20.3 Efectos",
+   "20.4 Cancelación"
+  ],
+  "donde_se_investigo": "R3; R5.5; R6",
+  "n_cambios_cv": "6",
+  "cubierto_por": [
+   "R3",
+   "R7"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M20"
+  }
+ },
+ {
+  "id": "M21",
+  "bloque": "Penal",
+  "nombre": "Omisión a la asistencia familiar",
+  "submodulos_v02": [
+   "E01–E12 (sección 3.4)"
+  ],
+  "donde_se_investigo": "R3; R4.6; R5.5",
+  "n_cambios_cv": "6",
+  "cubierto_por": [
+   "R3",
+   "R7"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M21"
+  }
+ },
+ {
+  "id": "M22",
+  "bloque": "Penal",
+  "nombre": "Otros delitos conexos",
+  "submodulos_v02": [
+   "22.1 Violencia económica (penal)",
+   "22.2 Falsedad en la declaración de ingresos",
+   "22.3 Abandono de gestante",
+   "22.4 Resistencia o falsedad del empleador"
+  ],
+  "donde_se_investigo": "R3; R4.6",
+  "n_cambios_cv": "63",
+  "cubierto_por": [
+   "R3",
+   "R4"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M22"
+  }
+ },
+ {
+  "id": "M23",
+  "bloque": "Dinámica",
+  "nombre": "Modificación",
+  "submodulos_v02": [
+   "23.1 Aumento",
+   "23.2 Reducción",
+   "23.3 Prorrateo",
+   "23.4 Forma",
+   "23.5 Requisito de estar al día",
+   "23.6 Modificación de títulos no judiciales"
+  ],
+  "donde_se_investigo": "R6.1; R6.3",
+  "n_cambios_cv": "34",
+  "cubierto_por": [
+   "R6"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M23"
+  }
+ },
+ {
+  "id": "M24",
+  "bloque": "Dinámica",
+  "nombre": "Exoneración y extinción",
+  "submodulos_v02": [
+   "24.1 Mayoría de edad",
+   "24.2 Estudios",
+   "24.3 Muerte",
+   "24.4 Cese de la necesidad",
+   "24.5 Efecto de la impugnación de paternidad",
+   "24.6 Suerte de los devengados"
+  ],
+  "donde_se_investigo": "R6.2",
+  "n_cambios_cv": "34",
+  "cubierto_por": [
+   "R6"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M24"
+  }
+ },
+ {
+  "id": "M25",
+  "bloque": "Dinámica",
+  "nombre": "Cumplimiento y cierre",
+  "submodulos_v02": [
+   "25.1 Prueba del pago",
+   "25.2 Levantamiento de medidas",
+   "25.3 Salida del REDAM",
+   "25.4 Efectos penales",
+   "25.5 Archivo"
+  ],
+  "donde_se_investigo": "R2 (25.1, 25.2); R3 (25.3, 25.4); R6.4 (25.5)",
+  "n_cambios_cv": "38",
+  "cubierto_por": [
+   "R2",
+   "R3",
+   "R6"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M25"
+  }
+ },
+ {
+  "id": "M26",
+  "bloque": "Transversal",
+  "nombre": "Escenarios especiales",
+  "submodulos_v02": [
+   "26.1 Pluralidad de alimentistas",
+   "26.2 Pluralidad de obligados",
+   "26.3 Subsidiarios",
+   "26.4 Concebido y gestante",
+   "26.5 Obligado sin ingresos formales, preso, adolescente o fallecido",
+   "26.6 Internacional"
+  ],
+  "donde_se_investigo": "R6.3 (26.1, 26.2); R5 (26.6); R1",
+  "n_cambios_cv": "36",
+  "cubierto_por": [
+   "R5"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M26"
+  }
+ },
+ {
+  "id": "M27",
+  "bloque": "Transversal",
+  "nombre": "Capa operativa",
+  "submodulos_v02": [
+   "27.1 Ficha de evidencia",
+   "27.2 Duración real",
+   "27.3 Formularios y canales",
+   "27.4 Costos",
+   "27.5 Variación territorial"
+  ],
+  "donde_se_investigo": "Fase 1 §1 y §7 (insumos PEND)",
+  "n_cambios_cv": "0",
+  "cubierto_por": [
+   "F1"
+  ],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M27"
+  }
+ },
+ {
+  "id": "M28",
+  "bloque": "Transversal",
+  "nombre": "Monitor normativo y de verificación",
+  "submodulos_v02": [
+   "28.1 Inventario de referencias (sección 7)",
+   "28.2 Versiones y transitoriedad",
+   "28.3 Proyectos de ley",
+   "28.4 Jurisprudencia nueva"
+  ],
+  "donde_se_investigo": "Fase 0 (D22: monitor sin desarrollo)",
+  "n_cambios_cv": "0",
+  "cubierto_por": [],
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T286",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos",
+   "id": "M28"
+  }
+ }
+]

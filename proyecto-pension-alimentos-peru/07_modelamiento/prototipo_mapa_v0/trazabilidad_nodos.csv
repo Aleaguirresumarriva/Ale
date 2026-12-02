@@ -1,0 +1,1143 @@
+elemento_visual,donde_se_ve,id_documental,tipo,nivel_o_estado,metodo_de_vinculo,registro_de_origen
+tarjeta,"Módulos (F1, etapa F1.CO) · Índice · ficha",CO-1,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: CO-1 · origen_doc: Fase 1 §2.3
+tarjeta,"Módulos (F1, etapa F1.CO) · Índice · ficha",CO-2,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: CO-2 · origen_doc: Fase 1 §2.3
+tarjeta,"Módulos (F1, etapa F1.CO) · Índice · ficha",CO-3,decisión,A,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: CO-3 · origen_doc: Fase 1 §2.3
+tarjeta,"Módulos (F1, etapa F1.CO) · Índice · ficha",CO-4A,decisión,A,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: CO-4A · origen_doc: Fase 1 §2.3; D36; CV-299
+tarjeta,"Módulos (F1, etapa F1.CO) · Índice · ficha",CO-4B,decisión,D,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: CO-4B · origen_doc: Fase 1 §2.3; D36; CV-299
+tarjeta,"Módulos (F1, etapa F1.CO) · Índice · ficha",CO-5,decisión,A,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: CO-5 · origen_doc: Fase 1 §8.4
+tarjeta,"Módulos (F1, etapa F1.FI) · Índice · ficha",FI-1,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: FI-1 · origen_doc: Fase 1 §4.4
+tarjeta,"Módulos (F1, etapa F1.FI) · Índice · ficha",FI-2,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: FI-2 · origen_doc: Fase 1 §4.4
+tarjeta,"Módulos (F1, etapa F1.FI) · Índice · ficha",FI-3,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: FI-3 · origen_doc: Fase 1 §4.4
+tarjeta,"Módulos (F1, etapa F1.FI) · Índice · ficha",FI-4,decisión,D,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: FI-4 · origen_doc: Fase 1 §4.4
+tarjeta,"Módulos (F1, etapa F1.FI) · Índice · ficha",FI-5,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: FI-5 · origen_doc: Fase 1 §4.4
+tarjeta,"Módulos (F1, etapa F1.FI) · Índice · ficha",FI-6,decisión,A,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: FI-6 · origen_doc: Fase 1 §4.4
+tarjeta,"Módulos (F1, etapa F1.OP) · Índice · ficha",OP-1,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: OP-1 · origen_doc: Inventario maestro 3.2
+tarjeta,"Módulos (F1, etapa F1.OP) · Índice · ficha",OP-6,decisión,D,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: OP-6 · origen_doc: Inventario maestro 3.2
+tarjeta,"Módulos (F1, etapa F1.TI) · Índice · ficha",TI-1,decisión,B,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: TI-1 · origen_doc: Fase 1 §3.4
+tarjeta,"Módulos (F1, etapa F1.TI) · Índice · ficha",TI-2,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: TI-2 · origen_doc: Fase 1 §3.4
+tarjeta,"Módulos (F1, etapa F1.TI) · Índice · ficha",TI-3,decisión,A,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: TI-3 · origen_doc: Fase 1 §3.4
+tarjeta,"Módulos (F1, etapa F1.TI) · Índice · ficha",TI-4A,decisión,A,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: TI-4A · origen_doc: Fase 1 §3.4; PR-2; CV-266
+tarjeta,"Módulos (F1, etapa F1.TI) · Índice · ficha",TI-4B,decisión,D,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: TI-4B · origen_doc: Fase 1 §3.4; PR-2; CV-266
+tarjeta,"Módulos (F1, etapa F1.TI) · Índice · ficha",TI-5,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: TI-5 · origen_doc: Fase 1 §3.4
+tarjeta,"Módulos (F1, etapa F1.TI) · Índice · ficha",TI-6,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: TI-6 · origen_doc: Fase 1 §3.4
+tarjeta,"Módulos (F1, etapa F1.TI) · Índice · ficha",TI-7,decisión,C,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: TI-7 · origen_doc: Fase 1 §3.4
+tarjeta,"Módulos (F1, etapa F1.TI) · Índice · ficha",TI-8,decisión,B,prefijo_id_y_seccion_fase1,archivo: ZIP datos/decisiones.csv (F-008) · id: TI-8 · origen_doc: Fase 1 §3.4
+tarjeta,"Módulos (R1, etapa R1.1) · Índice · ficha",R1-01,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-01 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.1) · Índice · ficha",R1-02,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-02 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.1) · Índice · ficha",R1-03,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-03 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.1) · Índice · ficha",R1-04,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-04 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.1) · Índice · ficha",R1-05,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-05 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.2) · Índice · ficha",R1-06,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-06 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.2) · Índice · ficha",R1-07,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-07 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.2) · Índice · ficha",R1-08,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-08 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.2) · Índice · ficha",R1-09,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-09 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.2) · Índice · ficha",R1-10,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-10 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.2) · Índice · ficha",R1-11,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-11 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.3) · Índice · ficha",R1-12,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-12 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.3) · Índice · ficha",R1-13,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-13 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.3) · Índice · ficha",R1-14,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-14 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.3) · Índice · ficha",R1-15,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-15 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.4) · Índice · ficha",R1-16,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-16 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.4) · Índice · ficha",R1-17,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-17 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.4) · Índice · ficha",R1-18,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-18 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.4) · Índice · ficha",R1-19,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-19 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.4) · Índice · ficha",R1-20,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-20 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.4) · Índice · ficha",R1-21,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-21 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.4) · Índice · ficha",R1-22,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-22 · origen_doc: Fase 2 §2.2
+tarjeta,"Módulos (R1, etapa R1.5) · Índice · ficha",R1-23,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-23 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.5) · Índice · ficha",R1-24,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-24 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.5) · Índice · ficha",R1-25,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-25 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.5) · Índice · ficha",R1-26,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-26 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.5) · Índice · ficha",R1-27,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-27 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.5) · Índice · ficha",R1-28,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-28 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-29,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-29 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-30,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-30 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-31,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-31 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-32,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-32 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-33,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-33 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-34,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-34 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-35,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-35 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-36,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-36 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-37,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-37 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-38,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-38 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.6) · Índice · ficha",R1-39,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-39 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.7) · Índice · ficha",R1-40,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-40 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.7) · Índice · ficha",R1-41,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-41 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.7) · Índice · ficha",R1-42,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-42 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.7) · Índice · ficha",R1-43,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-43 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.7) · Índice · ficha",R1-44,decisión,D,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-44 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.8) · Índice · ficha",R1-45,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-45 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.8) · Índice · ficha",R1-46,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-46 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.8) · Índice · ficha",R1-47,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-47 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.8) · Índice · ficha",R1-48,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-48 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.8) · Índice · ficha",R1-49,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-49 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.8) · Índice · ficha",R1-50,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-50 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.8) · Índice · ficha",R1-51,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-51 · origen_doc: Fase 2 §3.3
+tarjeta,"Módulos (R1, etapa R1.9) · Índice · ficha",R1-52,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-52 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.9) · Índice · ficha",R1-53,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-53 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.9) · Índice · ficha",R1-54,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-54 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.9) · Índice · ficha",R1-55,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-55 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.9) · Índice · ficha",R1-56,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-56 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.9) · Índice · ficha",R1-57,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-57 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.9) · Índice · ficha",R1-58,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-58 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.10) · Índice · ficha",R1-59,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-59 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.10) · Índice · ficha",R1-60,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-60 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.10) · Índice · ficha",R1-61,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-61 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.10) · Índice · ficha",R1-62,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-62 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.11) · Índice · ficha",R1-63,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-63 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.11) · Índice · ficha",R1-64,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-64 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.11) · Índice · ficha",R1-65,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-65 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.11) · Índice · ficha",R1-66,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-66 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.11) · Índice · ficha",R1-67,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-67 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.11) · Índice · ficha",R1-68,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-68 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.11) · Índice · ficha",R1-69,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-69 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.11) · Índice · ficha",R1-70,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-70 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.11) · Índice · ficha",R1-71,decisión,D,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-71 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R1, etapa R1.11) · Índice · ficha",R1-72,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R1-72 · origen_doc: Fase 2 §4.2
+tarjeta,"Módulos (R2, etapa R2.2) · Índice · ficha",R2-01,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-01 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.2) · Índice · ficha",R2-02,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-02 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.2) · Índice · ficha",R2-03,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-03 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.2) · Índice · ficha",R2-04,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-04 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.2) · Índice · ficha",R2-05,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-05 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.2) · Índice · ficha",R2-06,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-06 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.2) · Índice · ficha",R2-07,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-07 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.2) · Índice · ficha",R2-08,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-08 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.2) · Índice · ficha",R2-09,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-09 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.2) · Índice · ficha",R2-10,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-10 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.3) · Índice · ficha",R2-11,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-11 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.3) · Índice · ficha",R2-12,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-12 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.3) · Índice · ficha",R2-13,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-13 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.3) · Índice · ficha",R2-14,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-14 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.4) · Índice · ficha",R2-15,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-15 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.4) · Índice · ficha",R2-16,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-16 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.4) · Índice · ficha",R2-17,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-17 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.4) · Índice · ficha",R2-18,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-18 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.4) · Índice · ficha",R2-19,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-19 · origen_doc: Fase 2 §8.2
+tarjeta,"Módulos (R2, etapa R2.5) · Índice · ficha",R2-20,decisión,"A, C",explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-20 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.5) · Índice · ficha",R2-21,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-21 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.5) · Índice · ficha",R2-22,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-22 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.5) · Índice · ficha",R2-23,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-23 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.5) · Índice · ficha",R2-24,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-24 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.5) · Índice · ficha",R2-25,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-25 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.5) · Índice · ficha",R2-26,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-26 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.5) · Índice · ficha",R2-27,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-27 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.5) · Índice · ficha",R2-28,decisión,D,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-28 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.6) · Índice · ficha",R2-29,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-29 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.6) · Índice · ficha",R2-30,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-30 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.6) · Índice · ficha",R2-31,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-31 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.6) · Índice · ficha",R2-32,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-32 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.6) · Índice · ficha",R2-33,decisión,D,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-33 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.6) · Índice · ficha",R2-34,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-34 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.7) · Índice · ficha",R2-35,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-35 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R2, etapa R2.7) · Índice · ficha",R2-36,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R2-36 · origen_doc: Fase 2 §9.1
+tarjeta,"Módulos (R3, etapa R3.1) · Índice · ficha",R3-01,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-01 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.1) · Índice · ficha",R3-02,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-02 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.1) · Índice · ficha",R3-03,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-03 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.1) · Índice · ficha",R3-04,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-04 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.2) · Índice · ficha",R3-05,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-05 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.2) · Índice · ficha",R3-06,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-06 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.2) · Índice · ficha",R3-07,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-07 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.2) · Índice · ficha",R3-08,decisión,C (antes B),explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-08 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.2) · Índice · ficha",R3-09,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-09 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.2) · Índice · ficha",R3-10,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-10 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.3) · Índice · ficha",R3-11,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-11 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.3) · Índice · ficha",R3-12,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-12 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.3) · Índice · ficha",R3-13,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-13 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.3) · Índice · ficha",R3-14,decisión,D,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-14 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.3) · Índice · ficha",R3-15,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-15 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.3) · Índice · ficha",R3-16,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-16 · origen_doc: Fase 2 §12.2
+tarjeta,"Módulos (R3, etapa R3.4) · Índice · ficha",R3-17,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-17 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.4) · Índice · ficha",R3-18,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-18 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.4) · Índice · ficha",R3-19,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-19 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.4) · Índice · ficha",R3-20,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-20 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.4) · Índice · ficha",R3-21,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-21 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.5) · Índice · ficha",R3-22,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-22 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.5) · Índice · ficha",R3-23,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-23 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.5) · Índice · ficha",R3-24,decisión,"A, B",explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-24 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.6) · Índice · ficha",R3-25,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-25 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.6) · Índice · ficha",R3-26,decisión,C,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-26 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.6) · Índice · ficha",R3-27,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-27 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.6) · Índice · ficha",R3-28,decisión,B,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-28 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.6) · Índice · ficha",R3-29,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-29 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.6) · Índice · ficha",R3-30,decisión,A,explicito,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-30 · origen_doc: Fase 2 §15.2
+tarjeta,"Módulos (R3, etapa R3.C:R-PEN-DEN y R-PEN-PI) · Índice · ficha",R3-31,decisión,A,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-31 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:R-PEN-DEN y R-PEN-PI) · Índice · ficha",R3-32,decisión,A,idem_resuelto_a_fila_anterior,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-32 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:R-PEN-DEN y R-PEN-PI) · Índice · ficha",R3-33,decisión,A,idem_resuelto_a_fila_anterior,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-33 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:R-PEN-DEN y R-PEN-PI) · Índice · ficha",R3-34,decisión,A,idem_resuelto_a_fila_anterior,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-34 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:R-PEN) · Índice · ficha",R3-35,decisión,"A, C",literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-35 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:Ejecución penal) · Índice · ficha",R3-36,decisión,A,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-36 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:Ejecución penal) · Índice · ficha",R3-37,decisión,A,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-37 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:R-PEN-03) · Índice · ficha",R3-38,decisión,C,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-38 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:R-PEN) · Índice · ficha",R3-39,decisión,"A, D",literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-39 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:R-PEN) · Índice · ficha",R3-40,decisión,C,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-40 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:R-PEN) · Índice · ficha",R3-41,decisión,D,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-41 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:R-REDAM y R-PEN) · Índice · ficha",R3-42,decisión,A,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-42 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:Conexo) · Índice · ficha",R3-43,decisión,B,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-43 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:Conexo) · Índice · ficha",R3-44,decisión,D,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-44 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:Conexo) · Índice · ficha",R3-45,decisión,D,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-45 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R3, etapa R3.C:Cruce) · Índice · ficha",R3-46,decisión,B,literal_sin_submodulo_R3x,archivo: ZIP datos/decisiones.csv (F-008) · id: R3-46 · origen_doc: Fase 2 §17.1
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-01,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-01 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-02,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-02 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-03,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-03 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-04,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-04 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-05,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-05 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-06,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-06 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-06.1,decisión,C,division_de_R4-06,"archivo: ZIP datos/decisiones.csv (F-008) · id: R4-06.1 · origen_doc: D99, AH-016"
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-07,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-07 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-08,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-08 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-09,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-09 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-10,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-10 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.1) · Índice · ficha",R4-11,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-11 · origen_doc: Fase 2 §22.6
+tarjeta,"Módulos (R4, etapa R4.2) · Índice · ficha",R4-12,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-12 · origen_doc: Fase 2 §24.5
+tarjeta,"Módulos (R4, etapa R4.2) · Índice · ficha",R4-13,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-13 · origen_doc: Fase 2 §24.5
+tarjeta,"Módulos (R4, etapa R4.2) · Índice · ficha",R4-14,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-14 · origen_doc: Fase 2 §24.5
+tarjeta,"Módulos (R4, etapa R4.2) · Índice · ficha",R4-15,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-15 · origen_doc: Fase 2 §24.5
+tarjeta,"Módulos (R4, etapa R4.2) · Índice · ficha",R4-16,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-16 · origen_doc: Fase 2 §24.5
+tarjeta,"Módulos (R4, etapa R4.2) · Índice · ficha",R4-17,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-17 · origen_doc: Fase 2 §24.5
+tarjeta,"Módulos (R4, etapa R4.2) · Índice · ficha",R4-18,decisión,D,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-18 · origen_doc: Fase 2 §24.5
+tarjeta,"Módulos (R4, etapa R4.2) · Índice · ficha",R4-19,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-19 · origen_doc: Fase 2 §24.5
+tarjeta,"Módulos (R4, etapa R4.2) · Índice · ficha",R4-20,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-20 · origen_doc: Fase 2 §24.5
+tarjeta,"Módulos (R4, etapa R4.3) · Índice · ficha",R4-21,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-21 · origen_doc: Fase 2 §26.5
+tarjeta,"Módulos (R4, etapa R4.3) · Índice · ficha",R4-22,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-22 · origen_doc: Fase 2 §26.5
+tarjeta,"Módulos (R4, etapa R4.3) · Índice · ficha",R4-23,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-23 · origen_doc: Fase 2 §26.5
+tarjeta,"Módulos (R4, etapa R4.3) · Índice · ficha",R4-24,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-24 · origen_doc: Fase 2 §26.5
+tarjeta,"Módulos (R4, etapa R4.3) · Índice · ficha",R4-25,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-25 · origen_doc: Fase 2 §26.5
+tarjeta,"Módulos (R4, etapa R4.3) · Índice · ficha",R4-26,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-26 · origen_doc: Fase 2 §26.5
+tarjeta,"Módulos (R4, etapa R4.3) · Índice · ficha",R4-27,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-27 · origen_doc: Fase 2 §26.5
+tarjeta,"Módulos (R4, etapa R4.3) · Índice · ficha",R4-28,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-28 · origen_doc: Fase 2 §26.5
+tarjeta,"Módulos (R4, etapa R4.3) · Índice · ficha",R4-29,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-29 · origen_doc: Fase 2 §26.5
+tarjeta,"Módulos (R4, etapa R4.3) · Índice · ficha",R4-30,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-30 · origen_doc: Fase 2 §26.5
+tarjeta,"Módulos (R4, etapa R4.4) · Índice · ficha",R4-31,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-31 · origen_doc: Fase 2 §28.5
+tarjeta,"Módulos (R4, etapa R4.4) · Índice · ficha",R4-32,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-32 · origen_doc: Fase 2 §28.5
+tarjeta,"Módulos (R4, etapa R4.4) · Índice · ficha",R4-33,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-33 · origen_doc: Fase 2 §28.5
+tarjeta,"Módulos (R4, etapa R4.4) · Índice · ficha",R4-34,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-34 · origen_doc: Fase 2 §28.5
+tarjeta,"Módulos (R4, etapa R4.4) · Índice · ficha",R4-35,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-35 · origen_doc: Fase 2 §28.5
+tarjeta,"Módulos (R4, etapa R4.4) · Índice · ficha",R4-36,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-36 · origen_doc: Fase 2 §28.5
+tarjeta,"Módulos (R4, etapa R4.4) · Índice · ficha",R4-37,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-37 · origen_doc: Fase 2 §28.5
+tarjeta,"Módulos (R4, etapa R4.4) · Índice · ficha",R4-38,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-38 · origen_doc: Fase 2 §28.5
+tarjeta,"Módulos (R4, etapa R4.5) · Índice · ficha",R4-39,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-39 · origen_doc: Fase 2 §30.6
+tarjeta,"Módulos (R4, etapa R4.5) · Índice · ficha",R4-40,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-40 · origen_doc: Fase 2 §30.6
+tarjeta,"Módulos (R4, etapa R4.5) · Índice · ficha",R4-41,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-41 · origen_doc: Fase 2 §30.6
+tarjeta,"Módulos (R4, etapa R4.5) · Índice · ficha",R4-42,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-42 · origen_doc: Fase 2 §30.6
+tarjeta,"Módulos (R4, etapa R4.5) · Índice · ficha",R4-43,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-43 · origen_doc: Fase 2 §30.6
+tarjeta,"Módulos (R4, etapa R4.5) · Índice · ficha",R4-44,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-44 · origen_doc: Fase 2 §30.6
+tarjeta,"Módulos (R4, etapa R4.5) · Índice · ficha",R4-45,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-45 · origen_doc: Fase 2 §30.6
+tarjeta,"Módulos (R4, etapa R4.5) · Índice · ficha",R4-46,decisión,D,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-46 · origen_doc: Fase 2 §30.6
+tarjeta,"Módulos (R4, etapa R4.6) · Índice · ficha",R4-47,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-47 · origen_doc: Fase 2 §32.6
+tarjeta,"Módulos (R4, etapa R4.6) · Índice · ficha",R4-48,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-48 · origen_doc: Fase 2 §32.6
+tarjeta,"Módulos (R4, etapa R4.6) · Índice · ficha",R4-49,decisión,B (variación); C (penal),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-49 · origen_doc: Fase 2 §32.6
+tarjeta,"Módulos (R4, etapa R4.6) · Índice · ficha",R4-50,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-50 · origen_doc: Fase 2 §32.6
+tarjeta,"Módulos (R4, etapa R4.6) · Índice · ficha",R4-51,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-51 · origen_doc: Fase 2 §32.6
+tarjeta,"Módulos (R4, etapa R4.6) · Índice · ficha",R4-52,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-52 · origen_doc: Fase 2 §32.6
+tarjeta,"Módulos (R4, etapa R4.6) · Índice · ficha",R4-53,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-53 · origen_doc: Fase 2 §32.6
+tarjeta,"Módulos (R4, etapa R4.6) · Índice · ficha",R4-54,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R4-54 · origen_doc: Fase 2 §32.6
+tarjeta,"Módulos (R5, etapa R5.1) · Índice · ficha",R5-01,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-01 · origen_doc: Fase 2 §37.5
+tarjeta,"Módulos (R5, etapa R5.1) · Índice · ficha",R5-02,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-02 · origen_doc: Fase 2 §37.5
+tarjeta,"Módulos (R5, etapa R5.1) · Índice · ficha",R5-03,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-03 · origen_doc: Fase 2 §37.5
+tarjeta,"Módulos (R5, etapa R5.1) · Índice · ficha",R5-04,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-04 · origen_doc: Fase 2 §37.5
+tarjeta,"Módulos (R5, etapa R5.1) · Índice · ficha",R5-05,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-05 · origen_doc: Fase 2 §37.5
+tarjeta,"Módulos (R5, etapa R5.1) · Índice · ficha",R5-06,decisión,D,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-06 · origen_doc: Fase 2 §37.5
+tarjeta,"Módulos (R5, etapa R5.1) · Índice · ficha",R5-07,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-07 · origen_doc: Fase 2 §37.5
+tarjeta,"Módulos (R5, etapa R5.1) · Índice · ficha",R5-08,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-08 · origen_doc: Fase 2 §37.5
+tarjeta,"Módulos (R5, etapa R5.2) · Índice · ficha",R5-09,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-09 · origen_doc: Fase 2 §39.4
+tarjeta,"Módulos (R5, etapa R5.2) · Índice · ficha",R5-10,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-10 · origen_doc: Fase 2 §39.4
+tarjeta,"Módulos (R5, etapa R5.2) · Índice · ficha",R5-11,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-11 · origen_doc: Fase 2 §39.4
+tarjeta,"Módulos (R5, etapa R5.2) · Índice · ficha",R5-12,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-12 · origen_doc: Fase 2 §39.4
+tarjeta,"Módulos (R5, etapa R5.2) · Índice · ficha",R5-13,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-13 · origen_doc: Fase 2 §39.4
+tarjeta,"Módulos (R5, etapa R5.3) · Índice · ficha",R5-14,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-14 · origen_doc: Fase 2 §41.6
+tarjeta,"Módulos (R5, etapa R5.3) · Índice · ficha",R5-15,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-15 · origen_doc: Fase 2 §41.6
+tarjeta,"Módulos (R5, etapa R5.3) · Índice · ficha",R5-16,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-16 · origen_doc: Fase 2 §41.6
+tarjeta,"Módulos (R5, etapa R5.3) · Índice · ficha",R5-17,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-17 · origen_doc: Fase 2 §41.6
+tarjeta,"Módulos (R5, etapa R5.3) · Índice · ficha",R5-18,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-18 · origen_doc: Fase 2 §41.6
+tarjeta,"Módulos (R5, etapa R5.3) · Índice · ficha",R5-19,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-19 · origen_doc: Fase 2 §41.6
+tarjeta,"Módulos (R5, etapa R5.3) · Índice · ficha",R5-20,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-20 · origen_doc: Fase 2 §41.6
+tarjeta,"Módulos (R5, etapa R5.3) · Índice · ficha",R5-21,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-21 · origen_doc: Fase 2 §41.6
+tarjeta,"Módulos (R5, etapa R5.4) · Índice · ficha",R5-22,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-22 · origen_doc: Fase 2 §43.6
+tarjeta,"Módulos (R5, etapa R5.4) · Índice · ficha",R5-23,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-23 · origen_doc: Fase 2 §43.6
+tarjeta,"Módulos (R5, etapa R5.4) · Índice · ficha",R5-24,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-24 · origen_doc: Fase 2 §43.6
+tarjeta,"Módulos (R5, etapa R5.4) · Índice · ficha",R5-25,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-25 · origen_doc: Fase 2 §43.6
+tarjeta,"Módulos (R5, etapa R5.4) · Índice · ficha",R5-26,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-26 · origen_doc: Fase 2 §43.6
+tarjeta,"Módulos (R5, etapa R5.4) · Índice · ficha",R5-27,decisión,B (Perú); D (extranjero),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-27 · origen_doc: Fase 2 §43.6
+tarjeta,"Módulos (R5, etapa R5.4) · Índice · ficha",R5-28,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-28 · origen_doc: Fase 2 §43.6
+tarjeta,"Módulos (R5, etapa R5.4) · Índice · ficha",R5-29,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-29 · origen_doc: Fase 2 §43.6
+tarjeta,"Módulos (R5, etapa R5.5) · Índice · ficha",R5-30,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-30 · origen_doc: Fase 2 §45.5
+tarjeta,"Módulos (R5, etapa R5.5) · Índice · ficha",R5-31,decisión,B (requisitos); C (si ya salió),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-31 · origen_doc: Fase 2 §45.5
+tarjeta,"Módulos (R5, etapa R5.5) · Índice · ficha",R5-32,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-32 · origen_doc: Fase 2 §45.5
+tarjeta,"Módulos (R5, etapa R5.5) · Índice · ficha",R5-33,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-33 · origen_doc: Fase 2 §45.5
+tarjeta,"Módulos (R5, etapa R5.5) · Índice · ficha",R5-34,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-34 · origen_doc: Fase 2 §45.5
+tarjeta,"Módulos (R5, etapa R5.5) · Índice · ficha",R5-35,decisión,D,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-35 · origen_doc: Fase 2 §45.5
+tarjeta,"Módulos (R5, etapa R5.5) · Índice · ficha",R5-36,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-36 · origen_doc: Fase 2 §45.5
+tarjeta,"Módulos (R5, etapa R5.6) · Índice · ficha",R5-37,decisión,A (orden del triaje),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-37 · origen_doc: Fase 2 §47.5
+tarjeta,"Módulos (R5, etapa R5.6) · Índice · ficha",R5-38,decisión,B; D (rutas extranjeras),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-38 · origen_doc: Fase 2 §47.5
+tarjeta,"Módulos (R5, etapa R5.6) · Índice · ficha",R5-39,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-39 · origen_doc: Fase 2 §47.5
+tarjeta,"Módulos (R5, etapa R5.6) · Índice · ficha",R5-40,decisión,A (regla de diseño),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R5-40 · origen_doc: Fase 2 §47.5
+tarjeta,"Módulos (R6, etapa R6.1) · Índice · ficha",R6-01,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-01 · origen_doc: Fase 2 §50.4
+tarjeta,"Módulos (R6, etapa R6.1) · Índice · ficha",R6-02,decisión,A (remuneraciones); C (otros ingresos),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-02 · origen_doc: Fase 2 §50.4
+tarjeta,"Módulos (R6, etapa R6.1) · Índice · ficha",R6-03,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-03 · origen_doc: Fase 2 §50.4
+tarjeta,"Módulos (R6, etapa R6.1) · Índice · ficha",R6-04,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-04 · origen_doc: Fase 2 §50.4
+tarjeta,"Módulos (R6, etapa R6.1) · Índice · ficha",R6-05,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-05 · origen_doc: Fase 2 §50.4
+tarjeta,"Módulos (R6, etapa R6.1) · Índice · ficha",R6-06,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-06 · origen_doc: Fase 2 §50.4
+tarjeta,"Módulos (R6, etapa R6.1) · Índice · ficha",R6-07,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-07 · origen_doc: Fase 2 §50.4
+tarjeta,"Módulos (R6, etapa R6.1) · Índice · ficha",R6-08,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-08 · origen_doc: Fase 2 §50.4
+tarjeta,"Módulos (R6, etapa R6.1) · Índice · ficha",R6-09,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-09 · origen_doc: Fase 2 §50.4
+tarjeta,"Módulos (R6, etapa R6.2) · Índice · ficha",R6-10,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-10 · origen_doc: Fase 2 §52.4
+tarjeta,"Módulos (R6, etapa R6.2) · Índice · ficha",R6-11,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-11 · origen_doc: Fase 2 §52.4
+tarjeta,"Módulos (R6, etapa R6.2) · Índice · ficha",R6-12,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-12 · origen_doc: Fase 2 §52.4
+tarjeta,"Módulos (R6, etapa R6.2) · Índice · ficha",R6-13,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-13 · origen_doc: Fase 2 §52.4
+tarjeta,"Módulos (R6, etapa R6.2) · Índice · ficha",R6-14,decisión,A (texto),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-14 · origen_doc: Fase 2 §52.4
+tarjeta,"Módulos (R6, etapa R6.2) · Índice · ficha",R6-15,decisión,D,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-15 · origen_doc: Fase 2 §52.4
+tarjeta,"Módulos (R6, etapa R6.2) · Índice · ficha",R6-16,decisión,B (regla); D (sucesión),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-16 · origen_doc: Fase 2 §52.4
+tarjeta,"Módulos (R6, etapa R6.2) · Índice · ficha",R6-17,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-17 · origen_doc: Fase 2 §52.4
+tarjeta,"Módulos (R6, etapa R6.2) · Índice · ficha",R6-18,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-18 · origen_doc: Fase 2 §52.4
+tarjeta,"Módulos (R6, etapa R6.2) · Índice · ficha",R6-19,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-19 · origen_doc: Fase 2 §52.4
+tarjeta,"Módulos (R6, etapa R6.3) · Índice · ficha",R6-20,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-20 · origen_doc: Fase 2 §54.4
+tarjeta,"Módulos (R6, etapa R6.3) · Índice · ficha",R6-21,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-21 · origen_doc: Fase 2 §54.4
+tarjeta,"Módulos (R6, etapa R6.3) · Índice · ficha",R6-22,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-22 · origen_doc: Fase 2 §54.4
+tarjeta,"Módulos (R6, etapa R6.3) · Índice · ficha",R6-23,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-23 · origen_doc: Fase 2 §54.4
+tarjeta,"Módulos (R6, etapa R6.3) · Índice · ficha",R6-24,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-24 · origen_doc: Fase 2 §54.4
+tarjeta,"Módulos (R6, etapa R6.3) · Índice · ficha",R6-25,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-25 · origen_doc: Fase 2 §54.4
+tarjeta,"Módulos (R6, etapa R6.3) · Índice · ficha",R6-26,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-26 · origen_doc: Fase 2 §54.4
+tarjeta,"Módulos (R6, etapa R6.3) · Índice · ficha",R6-27,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-27 · origen_doc: Fase 2 §54.4
+tarjeta,"Módulos (R6, etapa R6.4) · Índice · ficha",R6-28,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-28 · origen_doc: Fase 2 §56.4
+tarjeta,"Módulos (R6, etapa R6.4) · Índice · ficha",R6-29,decisión,A,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-29 · origen_doc: Fase 2 §56.4
+tarjeta,"Módulos (R6, etapa R6.4) · Índice · ficha",R6-30,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-30 · origen_doc: Fase 2 §56.4
+tarjeta,"Módulos (R6, etapa R6.4) · Índice · ficha",R6-31,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-31 · origen_doc: Fase 2 §56.4
+tarjeta,"Módulos (R6, etapa R6.4) · Índice · ficha",R6-32,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-32 · origen_doc: Fase 2 §56.4
+tarjeta,"Módulos (R6, etapa R6.4) · Índice · ficha",R6-33,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-33 · origen_doc: Fase 2 §56.4
+tarjeta,"Módulos (R6, etapa R6.4) · Índice · ficha",R6-34,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-34 · origen_doc: Fase 2 §56.4
+tarjeta,"Módulos (R6, etapa R6.4) · Índice · ficha",R6-35,decisión,A (texto),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-35 · origen_doc: Fase 2 §56.4
+tarjeta,"Módulos (R6, etapa R6.5) · Índice · ficha",R6-36,decisión,B (validación humana),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-36 · origen_doc: Fase 2 §58.3
+tarjeta,"Módulos (R6, etapa R6.5) · Índice · ficha",R6-37,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-37 · origen_doc: Fase 2 §58.3
+tarjeta,"Módulos (R6, etapa R6.5) · Índice · ficha",R6-38,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-38 · origen_doc: Fase 2 §58.3
+tarjeta,"Módulos (R6, etapa R6.5) · Índice · ficha",R6-39,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-39 · origen_doc: Fase 2 §58.3
+tarjeta,"Módulos (R6, etapa R6.5) · Índice · ficha",R6-40,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-40 · origen_doc: Fase 2 §58.3
+tarjeta,"Módulos (R6, etapa R6.5) · Índice · ficha",R6-41,decisión,B,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-41 · origen_doc: Fase 2 §58.3
+tarjeta,"Módulos (R6, etapa R6.5) · Índice · ficha",R6-42,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-42 · origen_doc: Fase 2 §58.3
+tarjeta,"Módulos (R6, etapa R6.5) · Índice · ficha",R6-43,decisión,C,seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-43 · origen_doc: Fase 2 §58.3
+tarjeta,"Módulos (R6, etapa R6.6) · Índice · ficha",R6-44,decisión,A (orden del triaje),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-44 · origen_doc: Fase 2 (cont.) §60.3
+tarjeta,"Módulos (R6, etapa R6.6) · Índice · ficha",R6-45,decisión,A (regla de diseño),seccion_fase2_a_submodulo,archivo: ZIP datos/decisiones.csv (F-008) · id: R6-45 · origen_doc: Fase 2 (cont.) §60.3
+tarjeta,"Módulos (R7, etapa R7.S1) · Índice · ficha",R7-01,decisión,B,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-01 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S1) · Índice · ficha",R7-02,decisión,A,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-02 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S1) · Índice · ficha",R7-03,decisión,C,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-03 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S1) · Índice · ficha",R7-04,decisión,B,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-04 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S1) · Índice · ficha",R7-05,decisión,D,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-05 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S2) · Índice · ficha",R7-06,decisión,C,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-06 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S2) · Índice · ficha",R7-07,decisión,B,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-07 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S2) · Índice · ficha",R7-08,decisión,B,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-08 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S2) · Índice · ficha",R7-09,decisión,A,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-09 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S2) · Índice · ficha",R7-10,decisión,C,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-10 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S2) · Índice · ficha",R7-11,decisión,B,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-11 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S3) · Índice · ficha",R7-12,decisión,A,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-12 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S3) · Índice · ficha",R7-13,decisión,B,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-13 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S3) · Índice · ficha",R7-14,decisión,D,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-14 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S3) · Índice · ficha",R7-15,decisión,D,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-15 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S4) · Índice · ficha",R7-16,decisión,A,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-16 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S4) · Índice · ficha",R7-17,decisión,A,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-17 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S4) · Índice · ficha",R7-18,decisión,B,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-18 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S4) · Índice · ficha",R7-19,decisión,A,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-19 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S4) · Índice · ficha",R7-20,decisión,B,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-20 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S4) · Índice · ficha",R7-21,decisión,A,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-21 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S4) · Índice · ficha",R7-22,decisión,A,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-22 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S4) · Índice · ficha",R7-23,decisión,B,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-23 · origen_doc: Fase 2 (continuación) §63
+tarjeta,"Módulos (R7, etapa R7.S4) · Índice · ficha",R7-24,decisión,A,rango_tabla_T297,archivo: ZIP datos/decisiones.csv (F-008) · id: R7-24 · origen_doc: Fase 2 (continuación) §63
+nodo SVG,Panorama > Rutas y relaciones,R-INI-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-INI-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-FIL-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-FIL-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-FIL-02,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-FIL-02 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-FIL-03,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-FIL-03 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-FIL-04,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-FIL-04 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-FIL-05,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-FIL-05 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-FIL-06,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-FIL-06 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-FIL-07,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-FIL-07 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-FIL-08,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-FIL-08 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-AUT-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-AUT-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-AUT-02,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-AUT-02 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-AUT-03,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-AUT-03 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-AUT-04,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-AUT-04 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-AUT-05,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-AUT-05 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-JUD-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-JUD-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-JUD-02,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-JUD-02 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-JUD-03,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-JUD-03 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-JUD-04,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-JUD-04 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-CAU-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-CAU-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-CAU-02,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-CAU-02 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-VIO-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-VIO-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-IMP-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-IMP-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-IMP-02,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-IMP-02 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-EJE-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-EJE-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-EJE-02,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-EJE-02 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-EJE-03,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-EJE-03 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-EJE-04,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-EJE-04 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-EJE-05,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-EJE-05 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-PEN-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-PEN-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-PEN-02,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-PEN-02 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-PEN-03,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-PEN-03 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-PEN-04,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-PEN-04 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-PEN-05,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-PEN-05 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-MOD-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-MOD-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-MOD-02,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-MOD-02 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-MOD-03,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-MOD-03 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-MOD-04,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-MOD-04 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-MOD-05,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-MOD-05 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-MOD-06,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-MOD-06 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-ESP-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-ESP-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,R-FIN-01,ruta v0.2,,explicito,"archivo: DOCX maestro (F-018) · tabla: T288 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.2 Catálogo de rutas de la v0.2 con sus cambios · id: R-FIN-01 · resultados: T446 (v0.2 §5.1)"
+nodo SVG,Panorama > Rutas y relaciones,EV-TITULO,evento de la fuente (código del prototipo),,codigo_prototipo,archivo: DOCX maestro (F-018) · tabla: T447 · seccion: Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.2 Relaciones entre rutas
+nodo SVG,Panorama > Rutas y relaciones,EV-PAGO,evento de la fuente (código del prototipo),,codigo_prototipo,archivo: DOCX maestro (F-018) · tabla: T447 · seccion: Arquitectura AS-IS v0.2 — revisión crítica y consolidación > 5. Matriz de rutas y relaciones > 5.2 Relaciones entre rutas
+flecha SVG,Panorama > Rutas y relaciones,REL-01,relación entre rutas (código del prototipo),,expandido; explicito,"archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 1 · texto: R-FIL-01, 02, 04 → R-JUD-01, R-AUT-01 a 03"
+flecha SVG,Panorama > Rutas y relaciones,REL-02,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 2 · texto: R-FIL-03 → R-JUD-01
+flecha SVG,Panorama > Rutas y relaciones,REL-03,relación entre rutas (código del prototipo),,expandido; explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 3 · texto: R-FIL-05 → R-FIL-01 a 04
+flecha SVG,Panorama > Rutas y relaciones,REL-04,relación entre rutas (código del prototipo),,explicito,"archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 4 · texto: R-FIL-07 → R-FIL-03, R-JUD-01"
+flecha SVG,Panorama > Rutas y relaciones,REL-05,relación entre rutas (código del prototipo),,expandido; explicito,"archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 5 · texto: R-AUT-02, 03 → R-JUD-01"
+flecha SVG,Panorama > Rutas y relaciones,REL-06,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 6 · texto: R-AUT-02 (parcial) → R-JUD-01
+flecha SVG,Panorama > Rutas y relaciones,REL-07,relación entre rutas (código del prototipo),,explicito,"archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 7 · texto: R-JUD-01, R-FIL-03 → R-CAU-01"
+flecha SVG,Panorama > Rutas y relaciones,REL-08,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 8 · texto: R-JUD-01 → R-IMP-01
+flecha SVG,Panorama > Rutas y relaciones,REL-09,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 9 · texto: R-IMP-01 → R-EJE-01
+flecha SVG,Panorama > Rutas y relaciones,REL-10,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 10 · texto: R-JUD-01 → R-EJE-03
+flecha SVG,Panorama > Rutas y relaciones,REL-11,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 11 · texto: R-EJE-03 → R-PEN-01
+flecha SVG,Panorama > Rutas y relaciones,REL-12,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 12 · texto: R-PEN-01 → R-PEN-02
+flecha SVG,Panorama > Rutas y relaciones,REL-13,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 13 · texto: R-EJE-02 → R-PEN-01
+flecha SVG,Panorama > Rutas y relaciones,REL-14,relación entre rutas (código del prototipo),,expandido; explicito,"archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 14 · texto: R-EJE-01, 02 → R-EJE-05"
+flecha SVG,Panorama > Rutas y relaciones,REL-15,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 15 · texto: R-PEN-02 → R-EJE-03
+flecha SVG,Panorama > Rutas y relaciones,REL-16,relación entre rutas (código del prototipo),,expandido; explicito,"archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 16 · texto: R-VIO-01 → R-AUT-02, 03"
+flecha SVG,Panorama > Rutas y relaciones,REL-17,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 17 · texto: R-VIO-01 → R-JUD-01
+flecha SVG,Panorama > Rutas y relaciones,REL-18,relación entre rutas (código del prototipo),,expandido,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 18 · texto: Título previo → R-MOD-01 a 05
+flecha SVG,Panorama > Rutas y relaciones,REL-19,relación entre rutas (código del prototipo),,expandido; explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 19 · texto: R-MOD-01 a 06 → R-EJE-01 a 05
+flecha SVG,Panorama > Rutas y relaciones,REL-20,relación entre rutas (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 20 · texto: R-FIL-05 (fundada) → R-MOD-06
+flecha SVG,Panorama > Rutas y relaciones,REL-21,relación entre rutas (código del prototipo),,expandido,archivo: DOCX maestro (F-018) · tabla: T447 (v0.2 §5.2) + T319 (C6 §3) · fila: 21 · texto: Pago → R-FIN-01 y R-PEN-04
+flecha SVG,Panorama > Dependencias entre dominios,X-001,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-001
+flecha SVG,Panorama > Dependencias entre dominios,X-002,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-002
+flecha SVG,Panorama > Dependencias entre dominios,X-003,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-003
+flecha SVG,Panorama > Dependencias entre dominios,X-004,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-004
+flecha SVG,Panorama > Dependencias entre dominios,X-005,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-005
+flecha SVG,Panorama > Dependencias entre dominios,X-006,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-006
+flecha SVG,Panorama > Dependencias entre dominios,X-007,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-007
+flecha SVG,Panorama > Dependencias entre dominios,X-008,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-008
+flecha SVG,Panorama > Dependencias entre dominios,X-009,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-009
+flecha SVG,Panorama > Dependencias entre dominios,X-010,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-010
+flecha SVG,Panorama > Dependencias entre dominios,X-011,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-011
+flecha SVG,Panorama > Dependencias entre dominios,X-012,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-012
+flecha SVG,Panorama > Dependencias entre dominios,X-013,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-013
+flecha SVG,Panorama > Dependencias entre dominios,X-014,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-014
+flecha SVG,Panorama > Dependencias entre dominios,X-015,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-015
+flecha SVG,Panorama > Dependencias entre dominios,X-016,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-016
+flecha SVG,Panorama > Dependencias entre dominios,X-017,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-017
+flecha SVG,Panorama > Dependencias entre dominios,X-018,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-018
+flecha SVG,Panorama > Dependencias entre dominios,X-019,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-019
+flecha SVG,Panorama > Dependencias entre dominios,X-020,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-020
+flecha SVG,Panorama > Dependencias entre dominios,X-021,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-021
+flecha SVG,Panorama > Dependencias entre dominios,X-022,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-022
+flecha SVG,Panorama > Dependencias entre dominios,X-023,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-023
+flecha SVG,Panorama > Dependencias entre dominios,X-024,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-024
+flecha SVG,Panorama > Dependencias entre dominios,X-025,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-025
+flecha SVG,Panorama > Dependencias entre dominios,X-026,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-026
+flecha SVG,Panorama > Dependencias entre dominios,X-027,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-027
+flecha SVG,Panorama > Dependencias entre dominios,X-028,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-028
+flecha SVG,Panorama > Dependencias entre dominios,X-029,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-029
+flecha SVG,Panorama > Dependencias entre dominios,X-030,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-030
+flecha SVG,Panorama > Dependencias entre dominios,X-031,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-031
+flecha SVG,Panorama > Dependencias entre dominios,X-032,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T318 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 2. Dependencias · id: X-032
+ficha,solo ficha (decisiones R7 vinculadas),X-033,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T323 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98) · id: X-033
+ficha,solo ficha (decisiones R7 vinculadas),X-034,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T323 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98) · id: X-034
+ficha,solo ficha (decisiones R7 vinculadas),X-035,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T323 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98) · id: X-035
+ficha,solo ficha (decisiones R7 vinculadas),X-036,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T323 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98) · id: X-036
+ficha,solo ficha (decisiones R7 vinculadas),X-037,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T323 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98) · id: X-037
+ficha,solo ficha (decisiones R7 vinculadas),X-038,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T323 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98) · id: X-038
+ficha,solo ficha (decisiones R7 vinculadas),X-039,dependencia C6,,explicito,archivo: DOCX maestro (F-018) · tabla: T323 · seccion: 6. Matriz de dependencias y referencias cruzadas (C6) > 6. Dependencias de R7 (D98) · id: X-039
+tarjeta,Panorama > Módulos,M00,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M00"
+tarjeta,Panorama > Módulos,M01,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M01"
+tarjeta,Panorama > Módulos,M02,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M02"
+tarjeta,Panorama > Módulos,M03,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M03"
+tarjeta,Panorama > Módulos,M04,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M04"
+tarjeta,Panorama > Módulos,M05,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M05"
+tarjeta,Panorama > Módulos,M06,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M06"
+tarjeta,Panorama > Módulos,M07,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M07"
+tarjeta,Panorama > Módulos,M08,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M08"
+tarjeta,Panorama > Módulos,M09,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M09"
+tarjeta,Panorama > Módulos,M10,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M10"
+tarjeta,Panorama > Módulos,M11,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M11"
+tarjeta,Panorama > Módulos,M12,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M12"
+tarjeta,Panorama > Módulos,M13,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M13"
+tarjeta,Panorama > Módulos,M14,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M14"
+tarjeta,Panorama > Módulos,M15,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M15"
+tarjeta,Panorama > Módulos,M16,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M16"
+tarjeta,Panorama > Módulos,M17,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M17"
+tarjeta,Panorama > Módulos,M18,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M18"
+tarjeta,Panorama > Módulos,M19,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M19"
+tarjeta,Panorama > Módulos,M20,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M20"
+tarjeta,Panorama > Módulos,M21,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M21"
+tarjeta,Panorama > Módulos,M22,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M22"
+tarjeta,Panorama > Módulos,M23,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M23"
+tarjeta,Panorama > Módulos,M24,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M24"
+tarjeta,Panorama > Módulos,M25,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M25"
+tarjeta,Panorama > Módulos,M26,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M26"
+tarjeta,Panorama > Módulos,M27,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M27"
+tarjeta,Panorama > Módulos,M28,módulo estructural,,explicito,"archivo: DOCX maestro (F-018) · tabla: T286 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 1. Módulos · id: M28"
+tarjeta y columna,Panorama > Módulos · Módulos,R1,módulo de ruta,,explicito,"archivo: DOCX maestro (F-018) · tabla: T287 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2 · id: R1"
+tarjeta y columna,Panorama > Módulos · Módulos,R2,módulo de ruta,,explicito,"archivo: DOCX maestro (F-018) · tabla: T287 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2 · id: R2"
+tarjeta y columna,Panorama > Módulos · Módulos,R3,módulo de ruta,,explicito,"archivo: DOCX maestro (F-018) · tabla: T287 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2 · id: R3"
+tarjeta y columna,Panorama > Módulos · Módulos,R4,módulo de ruta,,explicito,"archivo: DOCX maestro (F-018) · tabla: T287 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2 · id: R4"
+tarjeta y columna,Panorama > Módulos · Módulos,R5,módulo de ruta,,explicito,"archivo: DOCX maestro (F-018) · tabla: T287 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2 · id: R5"
+tarjeta y columna,Panorama > Módulos · Módulos,R6,módulo de ruta,,explicito,"archivo: DOCX maestro (F-018) · tabla: T287 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 2. Rutas > 2.1 Módulos de ruta de la fase 2 · id: R6"
+tarjeta y columna,Panorama > Módulos · Módulos,R7,módulo de ruta,,explicito,"archivo: DOCX maestro (F-018) · tabla: T297 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)"
+tarjeta y columna,Panorama > Módulos · Módulos,F1,módulo de ruta (agrupación del prototipo),,codigo_prototipo,"archivo: DOCX maestro (F-018) · tabla: T290 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 3. Decisiones del agente > 3.2 Cuestiones de los módulos estructurales (fase 1)"
+columna (etapa),Módulos > R1,R1.1,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R1,R1.2,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R1,R1.3,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R1,R1.4,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R1,R1.5,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R1,R1.6,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R1,R1.7,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R1,R1.8,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R1,R1.9,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R1,R1.10,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R1,R1.11,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T002 · seccion: Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos
+columna (etapa),Módulos > R2,R2.1,submódulo,,explicito,"archivo: DOCX maestro (F-018) · tabla: T027 · seccion: Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+columna (etapa),Módulos > R2,R2.2,submódulo,,explicito,"archivo: DOCX maestro (F-018) · tabla: T027 · seccion: Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+columna (etapa),Módulos > R2,R2.3,submódulo,,explicito,"archivo: DOCX maestro (F-018) · tabla: T027 · seccion: Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+columna (etapa),Módulos > R2,R2.4,submódulo,,explicito,"archivo: DOCX maestro (F-018) · tabla: T027 · seccion: Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+columna (etapa),Módulos > R2,R2.5,submódulo,,explicito,"archivo: DOCX maestro (F-018) · tabla: T027 · seccion: Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+columna (etapa),Módulos > R2,R2.6,submódulo,,explicito,"archivo: DOCX maestro (F-018) · tabla: T027 · seccion: Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+columna (etapa),Módulos > R2,R2.7,submódulo,,explicito,"archivo: DOCX maestro (F-018) · tabla: T027 · seccion: Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+columna (etapa),Módulos > R3,R3.1,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R3,R3.2,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R3,R3.3,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R3,R3.4,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R3,R3.5,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R3,R3.6,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R3,R3.7,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R3,R3.8,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R3,R3.9,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R3,R3.10,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R3,R3.11,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T045 · seccion: Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos
+columna (etapa),Módulos > R4,R4.1,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T072 · seccion: Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos
+columna (etapa),Módulos > R4,R4.2,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T072 · seccion: Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos
+columna (etapa),Módulos > R4,R4.3,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T072 · seccion: Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos
+columna (etapa),Módulos > R4,R4.4,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T072 · seccion: Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos
+columna (etapa),Módulos > R4,R4.5,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T072 · seccion: Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos
+columna (etapa),Módulos > R4,R4.6,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T072 · seccion: Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos
+columna (etapa),Módulos > R4,R4.7,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T072 · seccion: Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos
+columna (etapa),Módulos > R5,R5.1,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T151 · seccion: Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos
+columna (etapa),Módulos > R5,R5.2,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T151 · seccion: Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos
+columna (etapa),Módulos > R5,R5.3,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T151 · seccion: Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos
+columna (etapa),Módulos > R5,R5.4,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T151 · seccion: Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos
+columna (etapa),Módulos > R5,R5.5,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T151 · seccion: Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos
+columna (etapa),Módulos > R5,R5.6,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T151 · seccion: Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos
+columna (etapa),Módulos > R6,R6.1,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T213 · seccion: Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos
+columna (etapa),Módulos > R6,R6.2,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T213 · seccion: Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos
+columna (etapa),Módulos > R6,R6.3,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T213 · seccion: Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos
+columna (etapa),Módulos > R6,R6.4,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T213 · seccion: Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos
+columna (etapa),Módulos > R6,R6.5,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T213 · seccion: Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos
+columna (etapa),Módulos > R6,R6.6,submódulo,,explicito,archivo: DOCX maestro (F-018) · tabla: T213 · seccion: Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos
+columna (etapa),Módulos > R7,R7.S1,submódulo (código del prototipo),,codigo_prototipo,"archivo: DOCX maestro (F-018) · tabla: T297 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)"
+columna (etapa),Módulos > R7,R7.S2,submódulo (código del prototipo),,codigo_prototipo,"archivo: DOCX maestro (F-018) · tabla: T297 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)"
+columna (etapa),Módulos > R7,R7.S3,submódulo (código del prototipo),,codigo_prototipo,"archivo: DOCX maestro (F-018) · tabla: T297 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)"
+columna (etapa),Módulos > R7,R7.S4,submódulo (código del prototipo),,codigo_prototipo,"archivo: DOCX maestro (F-018) · tabla: T297 · seccion: 3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)"
+columna (etapa),Módulos > F1,F1.CO,submódulo (código del prototipo),,codigo_prototipo,archivo: DOCX maestro (F-018) · seccion: Fase 1 §2 «Paso 2 — Módulo de competencia (M04)»
+columna (etapa),Módulos > F1,F1.TI,submódulo (código del prototipo),,codigo_prototipo,archivo: DOCX maestro (F-018) · seccion: Fase 1 §3 «Paso 3 — Módulo de títulos jurídicos (M05 y M17)»
+columna (etapa),Módulos > F1,F1.FI,submódulo (código del prototipo),,codigo_prototipo,archivo: DOCX maestro (F-018) · seccion: Fase 1 §4 «Paso 4 — Módulo de filiación (M02)»
+columna (etapa),Módulos > F1,F1.OP,submódulo (código del prototipo),,codigo_prototipo,archivo: DOCX maestro (F-018) · seccion: Fase 1 §7 «Datos operativos de los tres ámbitos (paso 5)»
+ficha,Búsqueda y fichas vinculadas,A-001,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-001"
+ficha,Búsqueda y fichas vinculadas,A-002,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-002"
+ficha,Búsqueda y fichas vinculadas,A-003,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-003"
+ficha,Búsqueda y fichas vinculadas,A-004,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-004"
+ficha,Búsqueda y fichas vinculadas,A-005,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-005"
+ficha,Búsqueda y fichas vinculadas,A-006,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-006"
+ficha,Búsqueda y fichas vinculadas,A-007,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-007"
+ficha,Búsqueda y fichas vinculadas,A-008,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-008"
+ficha,Búsqueda y fichas vinculadas,A-009,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-009"
+ficha,Búsqueda y fichas vinculadas,A-010,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-010"
+ficha,Búsqueda y fichas vinculadas,A-011,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-011"
+ficha,Búsqueda y fichas vinculadas,A-012,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-012"
+ficha,Búsqueda y fichas vinculadas,A-013,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-013"
+ficha,Búsqueda y fichas vinculadas,A-014,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-014"
+ficha,Búsqueda y fichas vinculadas,A-015,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-015"
+ficha,Búsqueda y fichas vinculadas,A-016,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-016"
+ficha,Búsqueda y fichas vinculadas,A-017,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-017"
+ficha,Búsqueda y fichas vinculadas,A-018,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-018"
+ficha,Búsqueda y fichas vinculadas,A-019,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-019"
+ficha,Búsqueda y fichas vinculadas,A-020,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-020"
+ficha,Búsqueda y fichas vinculadas,A-021,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-021"
+ficha,Búsqueda y fichas vinculadas,A-022,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-022"
+ficha,Búsqueda y fichas vinculadas,A-023,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-023"
+ficha,Búsqueda y fichas vinculadas,A-024,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-024"
+ficha,Búsqueda y fichas vinculadas,A-025,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-025"
+ficha,Búsqueda y fichas vinculadas,A-026,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-026"
+ficha,Búsqueda y fichas vinculadas,A-027,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-027"
+ficha,Búsqueda y fichas vinculadas,A-028,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-028"
+ficha,Búsqueda y fichas vinculadas,A-029,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-029"
+ficha,Búsqueda y fichas vinculadas,A-030,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-030"
+ficha,Búsqueda y fichas vinculadas,A-031,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-031"
+ficha,Búsqueda y fichas vinculadas,A-032,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-032"
+ficha,Búsqueda y fichas vinculadas,A-033,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-033"
+ficha,Búsqueda y fichas vinculadas,A-034,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-034"
+ficha,Búsqueda y fichas vinculadas,A-035,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-035"
+ficha,Búsqueda y fichas vinculadas,A-036,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-036"
+ficha,Búsqueda y fichas vinculadas,A-037,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-037"
+ficha,Búsqueda y fichas vinculadas,A-038,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-038"
+ficha,Búsqueda y fichas vinculadas,A-039,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-039"
+ficha,Búsqueda y fichas vinculadas,A-040,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-040"
+ficha,Búsqueda y fichas vinculadas,A-041,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-041"
+ficha,Búsqueda y fichas vinculadas,A-042,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-042"
+ficha,Búsqueda y fichas vinculadas,A-043,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-043"
+ficha,Búsqueda y fichas vinculadas,A-044,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-044"
+ficha,Búsqueda y fichas vinculadas,A-045,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-045"
+ficha,Búsqueda y fichas vinculadas,A-046,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-046"
+ficha,Búsqueda y fichas vinculadas,A-047,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-047"
+ficha,Búsqueda y fichas vinculadas,A-048,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-048"
+ficha,Búsqueda y fichas vinculadas,A-049,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-049"
+ficha,Búsqueda y fichas vinculadas,A-050,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-050"
+ficha,Búsqueda y fichas vinculadas,A-051,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-051"
+ficha,Búsqueda y fichas vinculadas,A-052,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-052"
+ficha,Búsqueda y fichas vinculadas,A-053,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-053"
+ficha,Búsqueda y fichas vinculadas,A-054,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-054"
+ficha,Búsqueda y fichas vinculadas,A-055,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-055"
+ficha,Búsqueda y fichas vinculadas,A-056,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-056"
+ficha,Búsqueda y fichas vinculadas,A-057,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-057"
+ficha,Búsqueda y fichas vinculadas,A-058,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-058"
+ficha,Búsqueda y fichas vinculadas,A-059,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-059"
+ficha,Búsqueda y fichas vinculadas,A-060,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-060"
+ficha,Búsqueda y fichas vinculadas,A-061,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: A-061"
+ficha,Búsqueda y fichas vinculadas,B-001,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-001"
+ficha,Búsqueda y fichas vinculadas,B-002,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-002"
+ficha,Búsqueda y fichas vinculadas,B-003,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-003"
+ficha,Búsqueda y fichas vinculadas,B-004,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-004"
+ficha,Búsqueda y fichas vinculadas,B-005,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-005"
+ficha,Búsqueda y fichas vinculadas,B-006,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-006"
+ficha,Búsqueda y fichas vinculadas,B-007,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-007"
+ficha,Búsqueda y fichas vinculadas,B-008,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-008"
+ficha,Búsqueda y fichas vinculadas,B-009,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-009"
+ficha,Búsqueda y fichas vinculadas,B-010,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-010"
+ficha,Búsqueda y fichas vinculadas,B-011,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-011"
+ficha,Búsqueda y fichas vinculadas,B-012,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-012"
+ficha,Búsqueda y fichas vinculadas,B-013,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-013"
+ficha,Búsqueda y fichas vinculadas,B-014,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-014"
+ficha,Búsqueda y fichas vinculadas,B-015,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-015"
+ficha,Búsqueda y fichas vinculadas,B-016,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-016"
+ficha,Búsqueda y fichas vinculadas,B-017,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-017"
+ficha,Búsqueda y fichas vinculadas,B-018,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-018"
+ficha,Búsqueda y fichas vinculadas,B-019,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-019"
+ficha,Búsqueda y fichas vinculadas,B-020,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-020"
+ficha,Búsqueda y fichas vinculadas,B-021,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-021"
+ficha,Búsqueda y fichas vinculadas,B-022,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-022"
+ficha,Búsqueda y fichas vinculadas,B-023,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-023"
+ficha,Búsqueda y fichas vinculadas,B-024,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-024"
+ficha,Búsqueda y fichas vinculadas,B-025,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-025"
+ficha,Búsqueda y fichas vinculadas,B-026,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-026"
+ficha,Búsqueda y fichas vinculadas,B-027,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-027"
+ficha,Búsqueda y fichas vinculadas,B-028,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-028"
+ficha,Búsqueda y fichas vinculadas,B-029,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-029"
+ficha,Búsqueda y fichas vinculadas,B-030,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-030"
+ficha,Búsqueda y fichas vinculadas,B-031,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-031"
+ficha,Búsqueda y fichas vinculadas,B-032,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-032"
+ficha,Búsqueda y fichas vinculadas,B-033,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-033"
+ficha,Búsqueda y fichas vinculadas,B-034,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-034"
+ficha,Búsqueda y fichas vinculadas,B-035,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-035"
+ficha,Búsqueda y fichas vinculadas,B-036,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-036"
+ficha,Búsqueda y fichas vinculadas,B-037,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-037"
+ficha,Búsqueda y fichas vinculadas,B-038,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-038"
+ficha,Búsqueda y fichas vinculadas,B-039,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-039"
+ficha,Búsqueda y fichas vinculadas,B-040,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-040"
+ficha,Búsqueda y fichas vinculadas,B-041,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-041"
+ficha,Búsqueda y fichas vinculadas,B-042,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-042"
+ficha,Búsqueda y fichas vinculadas,B-043,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-043"
+ficha,Búsqueda y fichas vinculadas,B-044,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-044"
+ficha,Búsqueda y fichas vinculadas,B-045,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-045"
+ficha,Búsqueda y fichas vinculadas,B-046,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-046"
+ficha,Búsqueda y fichas vinculadas,B-047,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-047"
+ficha,Búsqueda y fichas vinculadas,B-048,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-048"
+ficha,Búsqueda y fichas vinculadas,B-049,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-049"
+ficha,Búsqueda y fichas vinculadas,B-050,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-050"
+ficha,Búsqueda y fichas vinculadas,B-051,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-051"
+ficha,Búsqueda y fichas vinculadas,B-052,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-052"
+ficha,Búsqueda y fichas vinculadas,B-053,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-053"
+ficha,Búsqueda y fichas vinculadas,B-054,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-054"
+ficha,Búsqueda y fichas vinculadas,B-055,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-055"
+ficha,Búsqueda y fichas vinculadas,B-056,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-056"
+ficha,Búsqueda y fichas vinculadas,B-057,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-057"
+ficha,Búsqueda y fichas vinculadas,B-058,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-058"
+ficha,Búsqueda y fichas vinculadas,B-059,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-059"
+ficha,Búsqueda y fichas vinculadas,B-060,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-060"
+ficha,Búsqueda y fichas vinculadas,B-061,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-061"
+ficha,Búsqueda y fichas vinculadas,B-062,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-062"
+ficha,Búsqueda y fichas vinculadas,B-063,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-063"
+ficha,Búsqueda y fichas vinculadas,B-064,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-064"
+ficha,Búsqueda y fichas vinculadas,B-065,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-065"
+ficha,Búsqueda y fichas vinculadas,B-066,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-066"
+ficha,Búsqueda y fichas vinculadas,B-067,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-067"
+ficha,Búsqueda y fichas vinculadas,B-068,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-068"
+ficha,Búsqueda y fichas vinculadas,B-069,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-069"
+ficha,Búsqueda y fichas vinculadas,B-070,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-070"
+ficha,Búsqueda y fichas vinculadas,B-071,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-071"
+ficha,Búsqueda y fichas vinculadas,B-072,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-072"
+ficha,Búsqueda y fichas vinculadas,B-073,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-073"
+ficha,Búsqueda y fichas vinculadas,B-074,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-074"
+ficha,Búsqueda y fichas vinculadas,B-075,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-075"
+ficha,Búsqueda y fichas vinculadas,B-076,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-076"
+ficha,Búsqueda y fichas vinculadas,B-077,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-077"
+ficha,Búsqueda y fichas vinculadas,B-078,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-078"
+ficha,Búsqueda y fichas vinculadas,B-079,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-079"
+ficha,Búsqueda y fichas vinculadas,B-080,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-080"
+ficha,Búsqueda y fichas vinculadas,B-081,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-081"
+ficha,Búsqueda y fichas vinculadas,B-082,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-082"
+ficha,Búsqueda y fichas vinculadas,B-083,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-083"
+ficha,Búsqueda y fichas vinculadas,B-084,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-084"
+ficha,Búsqueda y fichas vinculadas,B-085,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-085"
+ficha,Búsqueda y fichas vinculadas,B-086,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-086"
+ficha,Búsqueda y fichas vinculadas,B-087,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-087"
+ficha,Búsqueda y fichas vinculadas,B-088,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: B-088"
+ficha,Búsqueda y fichas vinculadas,C-001,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-001"
+ficha,Búsqueda y fichas vinculadas,C-002,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-002"
+ficha,Búsqueda y fichas vinculadas,C-003,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-003"
+ficha,Búsqueda y fichas vinculadas,C-004,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-004"
+ficha,Búsqueda y fichas vinculadas,C-005,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-005"
+ficha,Búsqueda y fichas vinculadas,C-006,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-006"
+ficha,Búsqueda y fichas vinculadas,C-007,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-007"
+ficha,Búsqueda y fichas vinculadas,C-008,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-008"
+ficha,Búsqueda y fichas vinculadas,C-009,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-009"
+ficha,Búsqueda y fichas vinculadas,C-010,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-010"
+ficha,Búsqueda y fichas vinculadas,C-011,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-011"
+ficha,Búsqueda y fichas vinculadas,C-012,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-012"
+ficha,Búsqueda y fichas vinculadas,C-013,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-013"
+ficha,Búsqueda y fichas vinculadas,C-014,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-014"
+ficha,Búsqueda y fichas vinculadas,C-015,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-015"
+ficha,Búsqueda y fichas vinculadas,C-016,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-016"
+ficha,Búsqueda y fichas vinculadas,C-017,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-017"
+ficha,Búsqueda y fichas vinculadas,C-018,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-018"
+ficha,Búsqueda y fichas vinculadas,C-019,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-019"
+ficha,Búsqueda y fichas vinculadas,C-020,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-020"
+ficha,Búsqueda y fichas vinculadas,C-021,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-021"
+ficha,Búsqueda y fichas vinculadas,C-022,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-022"
+ficha,Búsqueda y fichas vinculadas,C-023,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-023"
+ficha,Búsqueda y fichas vinculadas,C-024,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-024"
+ficha,Búsqueda y fichas vinculadas,C-025,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-025"
+ficha,Búsqueda y fichas vinculadas,C-026,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-026"
+ficha,Búsqueda y fichas vinculadas,C-027,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-027"
+ficha,Búsqueda y fichas vinculadas,C-028,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-028"
+ficha,Búsqueda y fichas vinculadas,C-029,disposición,NC,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-029"
+ficha,Búsqueda y fichas vinculadas,C-030,disposición,NC,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-030"
+ficha,Búsqueda y fichas vinculadas,C-031,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-031"
+ficha,Búsqueda y fichas vinculadas,C-032,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-032"
+ficha,Búsqueda y fichas vinculadas,C-033,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-033"
+ficha,Búsqueda y fichas vinculadas,C-034,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-034"
+ficha,Búsqueda y fichas vinculadas,C-035,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-035"
+ficha,Búsqueda y fichas vinculadas,C-036,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-036"
+ficha,Búsqueda y fichas vinculadas,C-037,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-037"
+ficha,Búsqueda y fichas vinculadas,C-038,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-038"
+ficha,Búsqueda y fichas vinculadas,C-039,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-039"
+ficha,Búsqueda y fichas vinculadas,C-040,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-040"
+ficha,Búsqueda y fichas vinculadas,C-041,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-041"
+ficha,Búsqueda y fichas vinculadas,C-042,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-042"
+ficha,Búsqueda y fichas vinculadas,C-043,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: C-043"
+ficha,Búsqueda y fichas vinculadas,D-001,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-001"
+ficha,Búsqueda y fichas vinculadas,D-002,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-002"
+ficha,Búsqueda y fichas vinculadas,D-003,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-003"
+ficha,Búsqueda y fichas vinculadas,D-004,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-004"
+ficha,Búsqueda y fichas vinculadas,D-005,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-005"
+ficha,Búsqueda y fichas vinculadas,D-006,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-006"
+ficha,Búsqueda y fichas vinculadas,D-007,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-007"
+ficha,Búsqueda y fichas vinculadas,D-008,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-008"
+ficha,Búsqueda y fichas vinculadas,D-009,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-009"
+ficha,Búsqueda y fichas vinculadas,D-010,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-010"
+ficha,Búsqueda y fichas vinculadas,D-011,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-011"
+ficha,Búsqueda y fichas vinculadas,D-012,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-012"
+ficha,Búsqueda y fichas vinculadas,D-013,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-013"
+ficha,Búsqueda y fichas vinculadas,D-014,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-014"
+ficha,Búsqueda y fichas vinculadas,D-015,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-015"
+ficha,Búsqueda y fichas vinculadas,D-016,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-016"
+ficha,Búsqueda y fichas vinculadas,D-017,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-017"
+ficha,Búsqueda y fichas vinculadas,D-018,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-018"
+ficha,Búsqueda y fichas vinculadas,D-019,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-019"
+ficha,Búsqueda y fichas vinculadas,D-020,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-020"
+ficha,Búsqueda y fichas vinculadas,D-021,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-021"
+ficha,Búsqueda y fichas vinculadas,D-022,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-022"
+ficha,Búsqueda y fichas vinculadas,D-023,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-023"
+ficha,Búsqueda y fichas vinculadas,D-024,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: D-024"
+ficha,Búsqueda y fichas vinculadas,E-001,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-001"
+ficha,Búsqueda y fichas vinculadas,E-002,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-002"
+ficha,Búsqueda y fichas vinculadas,E-003,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-003"
+ficha,Búsqueda y fichas vinculadas,E-004,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-004"
+ficha,Búsqueda y fichas vinculadas,E-005,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-005"
+ficha,Búsqueda y fichas vinculadas,E-006,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-006"
+ficha,Búsqueda y fichas vinculadas,E-007,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-007"
+ficha,Búsqueda y fichas vinculadas,E-008,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-008"
+ficha,Búsqueda y fichas vinculadas,E-009,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-009"
+ficha,Búsqueda y fichas vinculadas,E-010,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-010"
+ficha,Búsqueda y fichas vinculadas,E-011,disposición,CC,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-011"
+ficha,Búsqueda y fichas vinculadas,E-012,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-012"
+ficha,Búsqueda y fichas vinculadas,E-013,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-013"
+ficha,Búsqueda y fichas vinculadas,E-014,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-014"
+ficha,Búsqueda y fichas vinculadas,E-015,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-015"
+ficha,Búsqueda y fichas vinculadas,E-016,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-016"
+ficha,Búsqueda y fichas vinculadas,E-017,disposición,CC,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-017"
+ficha,Búsqueda y fichas vinculadas,E-018,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-018"
+ficha,Búsqueda y fichas vinculadas,E-019,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-019"
+ficha,Búsqueda y fichas vinculadas,E-020,disposición,CC,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-020"
+ficha,Búsqueda y fichas vinculadas,E-021,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-021"
+ficha,Búsqueda y fichas vinculadas,E-022,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-022"
+ficha,Búsqueda y fichas vinculadas,E-023,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-023"
+ficha,Búsqueda y fichas vinculadas,E-024,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-024"
+ficha,Búsqueda y fichas vinculadas,E-025,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-025"
+ficha,Búsqueda y fichas vinculadas,E-026,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-026"
+ficha,Búsqueda y fichas vinculadas,E-027,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-027"
+ficha,Búsqueda y fichas vinculadas,E-028,disposición,EXT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-028"
+ficha,Búsqueda y fichas vinculadas,E-029,disposición,EXT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: E-029"
+ficha,Búsqueda y fichas vinculadas,F-001,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-001"
+ficha,Búsqueda y fichas vinculadas,F-002,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-002"
+ficha,Búsqueda y fichas vinculadas,F-003,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-003"
+ficha,Búsqueda y fichas vinculadas,F-004,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-004"
+ficha,Búsqueda y fichas vinculadas,F-005,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-005"
+ficha,Búsqueda y fichas vinculadas,F-006,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-006"
+ficha,Búsqueda y fichas vinculadas,F-007,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-007"
+ficha,Búsqueda y fichas vinculadas,F-008,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-008"
+ficha,Búsqueda y fichas vinculadas,F-009,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-009"
+ficha,Búsqueda y fichas vinculadas,F-010,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-010"
+ficha,Búsqueda y fichas vinculadas,F-011,disposición,CC,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-011"
+ficha,Búsqueda y fichas vinculadas,F-012,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-012"
+ficha,Búsqueda y fichas vinculadas,F-013,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-013"
+ficha,Búsqueda y fichas vinculadas,F-014,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-014"
+ficha,Búsqueda y fichas vinculadas,F-015,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-015"
+ficha,Búsqueda y fichas vinculadas,F-016,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-016"
+ficha,Búsqueda y fichas vinculadas,F-017,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-017"
+ficha,Búsqueda y fichas vinculadas,F-018,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-018"
+ficha,Búsqueda y fichas vinculadas,F-019,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-019"
+ficha,Búsqueda y fichas vinculadas,F-020,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-020"
+ficha,Búsqueda y fichas vinculadas,F-021,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-021"
+ficha,Búsqueda y fichas vinculadas,F-022,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-022"
+ficha,Búsqueda y fichas vinculadas,F-023,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-023"
+ficha,Búsqueda y fichas vinculadas,F-024,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-024"
+ficha,Búsqueda y fichas vinculadas,F-025,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-025"
+ficha,Búsqueda y fichas vinculadas,F-026,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-026"
+ficha,Búsqueda y fichas vinculadas,F-027,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-027"
+ficha,Búsqueda y fichas vinculadas,F-028,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-028"
+ficha,Búsqueda y fichas vinculadas,F-029,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-029"
+ficha,Búsqueda y fichas vinculadas,F-030,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-030"
+ficha,Búsqueda y fichas vinculadas,F-031,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-031"
+ficha,Búsqueda y fichas vinculadas,F-032,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-032"
+ficha,Búsqueda y fichas vinculadas,F-033,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-033"
+ficha,Búsqueda y fichas vinculadas,F-034,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-034"
+ficha,Búsqueda y fichas vinculadas,F-035,disposición,PL,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-035"
+ficha,Búsqueda y fichas vinculadas,F-036,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-036"
+ficha,Búsqueda y fichas vinculadas,F-037,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-037"
+ficha,Búsqueda y fichas vinculadas,F-038,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-038"
+ficha,Búsqueda y fichas vinculadas,F-039,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-039"
+ficha,Búsqueda y fichas vinculadas,F-040,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-040"
+ficha,Búsqueda y fichas vinculadas,F-041,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-041"
+ficha,Búsqueda y fichas vinculadas,F-042,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-042"
+ficha,Búsqueda y fichas vinculadas,F-043,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-043"
+ficha,Búsqueda y fichas vinculadas,F-044,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-044"
+ficha,Búsqueda y fichas vinculadas,F-045,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-045"
+ficha,Búsqueda y fichas vinculadas,F-046,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-046"
+ficha,Búsqueda y fichas vinculadas,F-047,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-047"
+ficha,Búsqueda y fichas vinculadas,F-048,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-048"
+ficha,Búsqueda y fichas vinculadas,F-049,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-049"
+ficha,Búsqueda y fichas vinculadas,F-050,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-050"
+ficha,Búsqueda y fichas vinculadas,F-051,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-051"
+ficha,Búsqueda y fichas vinculadas,F-052,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-052"
+ficha,Búsqueda y fichas vinculadas,F-053,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-053"
+ficha,Búsqueda y fichas vinculadas,F-054,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-054"
+ficha,Búsqueda y fichas vinculadas,F-055,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-055"
+ficha,Búsqueda y fichas vinculadas,F-056,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-056"
+ficha,Búsqueda y fichas vinculadas,F-057,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-057"
+ficha,Búsqueda y fichas vinculadas,F-058,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-058"
+ficha,Búsqueda y fichas vinculadas,F-059,disposición,EXT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-059"
+ficha,Búsqueda y fichas vinculadas,F-060,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-060"
+ficha,Búsqueda y fichas vinculadas,F-061,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-061"
+ficha,Búsqueda y fichas vinculadas,F-062,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-062"
+ficha,Búsqueda y fichas vinculadas,F-063,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-063"
+ficha,Búsqueda y fichas vinculadas,F-064,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-064"
+ficha,Búsqueda y fichas vinculadas,F-065,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-065"
+ficha,Búsqueda y fichas vinculadas,F-066,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-066"
+ficha,Búsqueda y fichas vinculadas,F-067,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-067"
+ficha,Búsqueda y fichas vinculadas,F-068,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-068"
+ficha,Búsqueda y fichas vinculadas,F-069,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-069"
+ficha,Búsqueda y fichas vinculadas,F-070,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-070"
+ficha,Búsqueda y fichas vinculadas,F-071,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-071"
+ficha,Búsqueda y fichas vinculadas,F-072,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-072"
+ficha,Búsqueda y fichas vinculadas,F-073,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-073"
+ficha,Búsqueda y fichas vinculadas,F-074,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-074"
+ficha,Búsqueda y fichas vinculadas,F-075,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-075"
+ficha,Búsqueda y fichas vinculadas,F-076,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-076"
+ficha,Búsqueda y fichas vinculadas,F-077,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-077"
+ficha,Búsqueda y fichas vinculadas,F-078,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-078"
+ficha,Búsqueda y fichas vinculadas,F-079,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-079"
+ficha,Búsqueda y fichas vinculadas,F-080,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-080"
+ficha,Búsqueda y fichas vinculadas,F-081,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-081"
+ficha,Búsqueda y fichas vinculadas,F-082,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-082"
+ficha,Búsqueda y fichas vinculadas,F-083,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-083"
+ficha,Búsqueda y fichas vinculadas,F-084,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-084"
+ficha,Búsqueda y fichas vinculadas,F-085,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-085"
+ficha,Búsqueda y fichas vinculadas,F-086,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-086"
+ficha,Búsqueda y fichas vinculadas,F-087,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-087"
+ficha,Búsqueda y fichas vinculadas,F-088,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-088"
+ficha,Búsqueda y fichas vinculadas,F-089,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-089"
+ficha,Búsqueda y fichas vinculadas,F-090,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-090"
+ficha,Búsqueda y fichas vinculadas,F-091,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-091"
+ficha,Búsqueda y fichas vinculadas,F-092,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-092"
+ficha,Búsqueda y fichas vinculadas,F-093,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-093"
+ficha,Búsqueda y fichas vinculadas,F-094,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-094"
+ficha,Búsqueda y fichas vinculadas,F-095,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-095"
+ficha,Búsqueda y fichas vinculadas,F-096,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-096"
+ficha,Búsqueda y fichas vinculadas,F-097,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-097"
+ficha,Búsqueda y fichas vinculadas,F-098,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-098"
+ficha,Búsqueda y fichas vinculadas,F-099,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-099"
+ficha,Búsqueda y fichas vinculadas,F-100,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-100"
+ficha,Búsqueda y fichas vinculadas,F-101,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-101"
+ficha,Búsqueda y fichas vinculadas,F-102,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-102"
+ficha,Búsqueda y fichas vinculadas,F-103,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-103"
+ficha,Búsqueda y fichas vinculadas,F-104,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-104"
+ficha,Búsqueda y fichas vinculadas,F-105,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-105"
+ficha,Búsqueda y fichas vinculadas,F-106,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-106"
+ficha,Búsqueda y fichas vinculadas,F-107,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-107"
+ficha,Búsqueda y fichas vinculadas,F-108,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-108"
+ficha,Búsqueda y fichas vinculadas,F-109,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-109"
+ficha,Búsqueda y fichas vinculadas,F-110,disposición,EXT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-110"
+ficha,Búsqueda y fichas vinculadas,F-111,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-111"
+ficha,Búsqueda y fichas vinculadas,F-112,disposición,EXT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-112"
+ficha,Búsqueda y fichas vinculadas,F-113,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-113"
+ficha,Búsqueda y fichas vinculadas,F-114,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-114"
+ficha,Búsqueda y fichas vinculadas,F-115,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-115"
+ficha,Búsqueda y fichas vinculadas,F-116,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-116"
+ficha,Búsqueda y fichas vinculadas,F-117,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-117"
+ficha,Búsqueda y fichas vinculadas,F-118,disposición,EXT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-118"
+ficha,Búsqueda y fichas vinculadas,F-119,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-119"
+ficha,Búsqueda y fichas vinculadas,F-120,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-120"
+ficha,Búsqueda y fichas vinculadas,F-121,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-121"
+ficha,Búsqueda y fichas vinculadas,F-122,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-122"
+ficha,Búsqueda y fichas vinculadas,F-123,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-123"
+ficha,Búsqueda y fichas vinculadas,F-124,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-124"
+ficha,Búsqueda y fichas vinculadas,F-125,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-125"
+ficha,Búsqueda y fichas vinculadas,F-126,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-126"
+ficha,Búsqueda y fichas vinculadas,F-127,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-127"
+ficha,Búsqueda y fichas vinculadas,F-128,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-128"
+ficha,Búsqueda y fichas vinculadas,F-129,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-129"
+ficha,Búsqueda y fichas vinculadas,F-130,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-130"
+ficha,Búsqueda y fichas vinculadas,F-131,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-131"
+ficha,Búsqueda y fichas vinculadas,F-132,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-132"
+ficha,Búsqueda y fichas vinculadas,F-133,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-133"
+ficha,Búsqueda y fichas vinculadas,F-134,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-134"
+ficha,Búsqueda y fichas vinculadas,F-135,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-135"
+ficha,Búsqueda y fichas vinculadas,F-136,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-136"
+ficha,Búsqueda y fichas vinculadas,F-137,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-137"
+ficha,Búsqueda y fichas vinculadas,F-138,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-138"
+ficha,Búsqueda y fichas vinculadas,F-139,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-139"
+ficha,Búsqueda y fichas vinculadas,F-140,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-140"
+ficha,Búsqueda y fichas vinculadas,F-141,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-141"
+ficha,Búsqueda y fichas vinculadas,F-142,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-142"
+ficha,Búsqueda y fichas vinculadas,F-143,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-143"
+ficha,Búsqueda y fichas vinculadas,G-001,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-001"
+ficha,Búsqueda y fichas vinculadas,G-002,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-002"
+ficha,Búsqueda y fichas vinculadas,G-003,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-003"
+ficha,Búsqueda y fichas vinculadas,G-004,disposición,CC,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-004"
+ficha,Búsqueda y fichas vinculadas,G-005,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-005"
+ficha,Búsqueda y fichas vinculadas,G-006,disposición,CC,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-006"
+ficha,Búsqueda y fichas vinculadas,G-007,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-007"
+ficha,Búsqueda y fichas vinculadas,G-008,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-008"
+ficha,Búsqueda y fichas vinculadas,G-009,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-009"
+ficha,Búsqueda y fichas vinculadas,G-010,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-010"
+ficha,Búsqueda y fichas vinculadas,G-011,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-011"
+ficha,Búsqueda y fichas vinculadas,G-012,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-012"
+ficha,Búsqueda y fichas vinculadas,G-013,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: G-013"
+ficha,Búsqueda y fichas vinculadas,I-001,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-001"
+ficha,Búsqueda y fichas vinculadas,I-002,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-002"
+ficha,Búsqueda y fichas vinculadas,I-003,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-003"
+ficha,Búsqueda y fichas vinculadas,I-004,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-004"
+ficha,Búsqueda y fichas vinculadas,I-005,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-005"
+ficha,Búsqueda y fichas vinculadas,I-006,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-006"
+ficha,Búsqueda y fichas vinculadas,I-007,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-007"
+ficha,Búsqueda y fichas vinculadas,I-008,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-008"
+ficha,Búsqueda y fichas vinculadas,I-009,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-009"
+ficha,Búsqueda y fichas vinculadas,I-010,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-010"
+ficha,Búsqueda y fichas vinculadas,I-011,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-011"
+ficha,Búsqueda y fichas vinculadas,I-012,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-012"
+ficha,Búsqueda y fichas vinculadas,I-013,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-013"
+ficha,Búsqueda y fichas vinculadas,I-014,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-014"
+ficha,Búsqueda y fichas vinculadas,I-015,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-015"
+ficha,Búsqueda y fichas vinculadas,I-016,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-016"
+ficha,Búsqueda y fichas vinculadas,I-017,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-017"
+ficha,Búsqueda y fichas vinculadas,I-018,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-018"
+ficha,Búsqueda y fichas vinculadas,I-019,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-019"
+ficha,Búsqueda y fichas vinculadas,I-020,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-020"
+ficha,Búsqueda y fichas vinculadas,I-021,disposición,EXT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-021"
+ficha,Búsqueda y fichas vinculadas,I-022,disposición,EXT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-022"
+ficha,Búsqueda y fichas vinculadas,I-023,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-023"
+ficha,Búsqueda y fichas vinculadas,I-024,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-024"
+ficha,Búsqueda y fichas vinculadas,I-025,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-025"
+ficha,Búsqueda y fichas vinculadas,I-026,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-026"
+ficha,Búsqueda y fichas vinculadas,I-027,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-027"
+ficha,Búsqueda y fichas vinculadas,I-028,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-028"
+ficha,Búsqueda y fichas vinculadas,I-029,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-029"
+ficha,Búsqueda y fichas vinculadas,I-030,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-030"
+ficha,Búsqueda y fichas vinculadas,I-031,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-031"
+ficha,Búsqueda y fichas vinculadas,I-032,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-032"
+ficha,Búsqueda y fichas vinculadas,I-033,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-033"
+ficha,Búsqueda y fichas vinculadas,I-034,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-034"
+ficha,Búsqueda y fichas vinculadas,I-035,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-035"
+ficha,Búsqueda y fichas vinculadas,I-036,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-036"
+ficha,Búsqueda y fichas vinculadas,I-037,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-037"
+ficha,Búsqueda y fichas vinculadas,I-038,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-038"
+ficha,Búsqueda y fichas vinculadas,I-039,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-039"
+ficha,Búsqueda y fichas vinculadas,I-040,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-040"
+ficha,Búsqueda y fichas vinculadas,I-041,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-041"
+ficha,Búsqueda y fichas vinculadas,I-042,disposición,VT-RES,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-042"
+ficha,Búsqueda y fichas vinculadas,I-043,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-043"
+ficha,Búsqueda y fichas vinculadas,I-044,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-044"
+ficha,Búsqueda y fichas vinculadas,I-045,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-045"
+ficha,Búsqueda y fichas vinculadas,I-046,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-046"
+ficha,Búsqueda y fichas vinculadas,I-047,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-047"
+ficha,Búsqueda y fichas vinculadas,I-048,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-048"
+ficha,Búsqueda y fichas vinculadas,I-049,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-049"
+ficha,Búsqueda y fichas vinculadas,I-050,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-050"
+ficha,Búsqueda y fichas vinculadas,I-051,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: I-051"
+ficha,Búsqueda y fichas vinculadas,F-144,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-144"
+ficha,Búsqueda y fichas vinculadas,F-145,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-145"
+ficha,Búsqueda y fichas vinculadas,F-146,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-146"
+ficha,Búsqueda y fichas vinculadas,F-147,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-147"
+ficha,Búsqueda y fichas vinculadas,F-148,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-148"
+ficha,Búsqueda y fichas vinculadas,F-149,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-149"
+ficha,Búsqueda y fichas vinculadas,F-150,disposición,VE,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-150"
+ficha,Búsqueda y fichas vinculadas,F-151,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-151"
+ficha,Búsqueda y fichas vinculadas,F-152,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-152"
+ficha,Búsqueda y fichas vinculadas,F-153,disposición,CC,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-153"
+ficha,Búsqueda y fichas vinculadas,F-154,disposición,PEND,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-154"
+ficha,Búsqueda y fichas vinculadas,F-155,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-155"
+ficha,Búsqueda y fichas vinculadas,F-156,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-156"
+ficha,Búsqueda y fichas vinculadas,F-157,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-157"
+ficha,Búsqueda y fichas vinculadas,F-158,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-158"
+ficha,Búsqueda y fichas vinculadas,F-159,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-159"
+ficha,Búsqueda y fichas vinculadas,F-160,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-160"
+ficha,Búsqueda y fichas vinculadas,F-161,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-161"
+ficha,Búsqueda y fichas vinculadas,F-162,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-162"
+ficha,Búsqueda y fichas vinculadas,F-163,disposición,VT,explicito,"archivo: ZIP datos/matriz.csv + matriz.json (F-012, F-013) · id: F-163"
+ficha,Búsqueda y fichas vinculadas,P-001,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-001
+ficha,Búsqueda y fichas vinculadas,P-002,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-002
+ficha,Búsqueda y fichas vinculadas,P-003,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-003
+ficha,Búsqueda y fichas vinculadas,P-004,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-004
+ficha,Búsqueda y fichas vinculadas,P-005,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-005
+ficha,Búsqueda y fichas vinculadas,P-006,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-006
+ficha,Búsqueda y fichas vinculadas,P-007,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-007
+ficha,Búsqueda y fichas vinculadas,P-008,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-008
+ficha,Búsqueda y fichas vinculadas,P-009,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-009
+ficha,Búsqueda y fichas vinculadas,P-010,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-010
+ficha,Búsqueda y fichas vinculadas,P-011,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-011
+ficha,Búsqueda y fichas vinculadas,P-012,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-012
+ficha,Búsqueda y fichas vinculadas,P-013,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-013
+ficha,Búsqueda y fichas vinculadas,P-014,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-014
+ficha,Búsqueda y fichas vinculadas,P-015,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-015
+ficha,Búsqueda y fichas vinculadas,P-016,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-016
+ficha,Búsqueda y fichas vinculadas,P-017,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-017
+ficha,Búsqueda y fichas vinculadas,P-018,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-018
+ficha,Búsqueda y fichas vinculadas,P-019,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-019
+ficha,Búsqueda y fichas vinculadas,P-020,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-020
+ficha,Búsqueda y fichas vinculadas,P-021,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-021
+ficha,Búsqueda y fichas vinculadas,P-022,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-022
+ficha,Búsqueda y fichas vinculadas,P-023,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-023
+ficha,Búsqueda y fichas vinculadas,P-024,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-024
+ficha,Búsqueda y fichas vinculadas,P-025,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-025
+ficha,Búsqueda y fichas vinculadas,P-026,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-026
+ficha,Búsqueda y fichas vinculadas,P-027,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-027
+ficha,Búsqueda y fichas vinculadas,P-028,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-028
+ficha,Búsqueda y fichas vinculadas,P-029,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-029
+ficha,Búsqueda y fichas vinculadas,P-030,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-030
+ficha,Búsqueda y fichas vinculadas,P-031,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-031
+ficha,Búsqueda y fichas vinculadas,P-032,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-032
+ficha,Búsqueda y fichas vinculadas,P-033,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-033
+ficha,Búsqueda y fichas vinculadas,P-034,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-034
+ficha,Búsqueda y fichas vinculadas,P-035,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-035
+ficha,Búsqueda y fichas vinculadas,P-036,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-036
+ficha,Búsqueda y fichas vinculadas,P-037,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-037
+ficha,Búsqueda y fichas vinculadas,P-038,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-038
+ficha,Búsqueda y fichas vinculadas,P-039,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-039
+ficha,Búsqueda y fichas vinculadas,P-040,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-040
+ficha,Búsqueda y fichas vinculadas,P-041,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-041
+ficha,Búsqueda y fichas vinculadas,P-042,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-042
+ficha,Búsqueda y fichas vinculadas,P-043,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-043
+ficha,Búsqueda y fichas vinculadas,P-044,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-044
+ficha,Búsqueda y fichas vinculadas,P-045,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-045
+ficha,Búsqueda y fichas vinculadas,P-046,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-046
+ficha,Búsqueda y fichas vinculadas,P-047,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-047
+ficha,Búsqueda y fichas vinculadas,P-048,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-048
+ficha,Búsqueda y fichas vinculadas,P-049,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-049
+ficha,Búsqueda y fichas vinculadas,P-050,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-050
+ficha,Búsqueda y fichas vinculadas,P-051,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-051
+ficha,Búsqueda y fichas vinculadas,P-052,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-052
+ficha,Búsqueda y fichas vinculadas,P-053,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-053
+ficha,Búsqueda y fichas vinculadas,P-054,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-054
+ficha,Búsqueda y fichas vinculadas,P-055,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-055
+ficha,Búsqueda y fichas vinculadas,P-056,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-056
+ficha,Búsqueda y fichas vinculadas,P-057,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-057
+ficha,Búsqueda y fichas vinculadas,P-058,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-058
+ficha,Búsqueda y fichas vinculadas,P-059,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-059
+ficha,Búsqueda y fichas vinculadas,P-060,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-060
+ficha,Búsqueda y fichas vinculadas,P-061,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-061
+ficha,Búsqueda y fichas vinculadas,P-062,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-062
+ficha,Búsqueda y fichas vinculadas,P-063,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-063
+ficha,Búsqueda y fichas vinculadas,P-064,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-064
+ficha,Búsqueda y fichas vinculadas,P-065,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-065
+ficha,Búsqueda y fichas vinculadas,P-066,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-066
+ficha,Búsqueda y fichas vinculadas,P-067,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-067
+ficha,Búsqueda y fichas vinculadas,P-068,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-068
+ficha,Búsqueda y fichas vinculadas,P-069,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-069
+ficha,Búsqueda y fichas vinculadas,P-070,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-070
+ficha,Búsqueda y fichas vinculadas,P-071,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-071
+ficha,Búsqueda y fichas vinculadas,P-072,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-072
+ficha,Búsqueda y fichas vinculadas,P-073,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-073
+ficha,Búsqueda y fichas vinculadas,P-074,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-074
+ficha,Búsqueda y fichas vinculadas,P-075,pendiente,,explicito,archivo: ZIP datos/pendientes.json (F-015) · id: P-075
+ficha,Búsqueda y fichas vinculadas,AH-001,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-001
+ficha,Búsqueda y fichas vinculadas,AH-002,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-002
+ficha,Búsqueda y fichas vinculadas,AH-003,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-003
+ficha,Búsqueda y fichas vinculadas,AH-004,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-004
+ficha,Búsqueda y fichas vinculadas,AH-005,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-005
+ficha,Búsqueda y fichas vinculadas,AH-006,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-006
+ficha,Búsqueda y fichas vinculadas,AH-007,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-007
+ficha,Búsqueda y fichas vinculadas,AH-008,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-008
+ficha,Búsqueda y fichas vinculadas,AH-009,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-009
+ficha,Búsqueda y fichas vinculadas,AH-010,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-010
+ficha,Búsqueda y fichas vinculadas,AH-011,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-011
+ficha,Búsqueda y fichas vinculadas,AH-012,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-012
+ficha,Búsqueda y fichas vinculadas,AH-013,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-013
+ficha,Búsqueda y fichas vinculadas,AH-014,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-014
+ficha,Búsqueda y fichas vinculadas,AH-015,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-015
+ficha,Búsqueda y fichas vinculadas,AH-016,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-016
+ficha,Búsqueda y fichas vinculadas,AH-017,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-017
+ficha,Búsqueda y fichas vinculadas,AH-018,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-018
+ficha,Búsqueda y fichas vinculadas,AH-019,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-019
+ficha,Búsqueda y fichas vinculadas,AH-020,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-020
+ficha,Búsqueda y fichas vinculadas,AH-021,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-021
+ficha,Búsqueda y fichas vinculadas,AH-022,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-022
+ficha,Búsqueda y fichas vinculadas,AH-023,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-023
+ficha,Búsqueda y fichas vinculadas,AH-024,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-024
+ficha,Búsqueda y fichas vinculadas,AH-025,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-025
+ficha,Búsqueda y fichas vinculadas,AH-026,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-026
+ficha,Búsqueda y fichas vinculadas,AH-027,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-027
+ficha,Búsqueda y fichas vinculadas,AH-028,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-028
+ficha,Búsqueda y fichas vinculadas,AH-029,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-029
+ficha,Búsqueda y fichas vinculadas,AH-030,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-030
+ficha,Búsqueda y fichas vinculadas,AH-031,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-031
+ficha,Búsqueda y fichas vinculadas,AH-032,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-032
+ficha,Búsqueda y fichas vinculadas,AH-033,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-033
+ficha,Búsqueda y fichas vinculadas,AH-034,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-034
+ficha,Búsqueda y fichas vinculadas,AH-035,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-035
+ficha,Búsqueda y fichas vinculadas,AH-036,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-036
+ficha,Búsqueda y fichas vinculadas,AH-037,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-037
+ficha,Búsqueda y fichas vinculadas,AH-038,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-038
+ficha,Búsqueda y fichas vinculadas,AH-039,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-039
+ficha,Búsqueda y fichas vinculadas,AH-040,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-040
+ficha,Búsqueda y fichas vinculadas,AH-041,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-041
+ficha,Búsqueda y fichas vinculadas,AH-042,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-042
+ficha,Búsqueda y fichas vinculadas,AH-043,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-043
+ficha,Búsqueda y fichas vinculadas,AH-044,hallazgo,,explicito,archivo: ZIP datos/hallazgos_auditoria.json (F-011) · id: AH-044
+ficha,Búsqueda y fichas vinculadas,RA-01,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-02,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-03,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-04,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-05,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-06,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-07,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-08,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-09,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-10,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-11,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-12,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-13,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
+ficha,Búsqueda y fichas vinculadas,RA-14,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2

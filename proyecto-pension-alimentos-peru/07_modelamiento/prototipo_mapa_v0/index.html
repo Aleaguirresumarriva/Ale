@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mapa AS-IS de alimentos</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<div class="app">
+  <header class="barra">
+    <div class="marca"><b>Mapa AS-IS · Pensión de alimentos (Perú)</b><span>Prototipo v0 · representación de la investigación v0.2.1, sin validación jurídica nueva</span></div>
+    <nav class="vistas" aria-label="Vistas">
+      <button type="button" data-vista="panorama" aria-pressed="true">Panorama</button>
+      <button type="button" data-vista="modulo" aria-pressed="false">Módulos</button>
+      <button type="button" data-vista="indice" aria-pressed="false">Índice de decisiones</button>
+    </nav>
+    <div class="busqueda" role="search">
+      <input id="buscar" type="search" placeholder="Buscar por ID o texto (R1-03, REDAM, CPC 566-A…)" aria-label="Buscar" autocomplete="off">
+      <div id="resultados" class="resultados" hidden></div>
+    </div>
+    <button type="button" class="btn" id="inicio">Vista general</button>
+  </header>
+  <div class="filtros" id="filtros" hidden>
+    <span class="titulo">Filtros</span>
+    <label>Módulo <select id="f-modulo"></select></label>
+    <label>Actor o perspectiva <select id="f-actor"></select></label>
+    <span class="grupo" id="f-niveles" aria-label="Niveles"></span>
+    <button type="button" class="btn" id="f-limpiar">Quitar filtros</button>
+  </div>
+  <main class="cuerpo" id="cuerpo">
+    <div class="lienzo" id="lienzo"></div>
+    <aside class="ficha" id="ficha" hidden aria-label="Ficha del elemento"></aside>
+  </main>
+  <footer class="leyenda" id="leyenda" aria-label="Leyenda"></footer>
+</div>
+<script src="datos/datos.js"></script>
+<script src="js/base.js"></script>
+<script src="js/panorama.js"></script>
+<script src="js/modulos.js"></script>
+<script src="js/ficha.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

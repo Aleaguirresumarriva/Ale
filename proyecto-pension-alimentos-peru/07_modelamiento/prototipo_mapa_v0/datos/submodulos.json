@@ -1,0 +1,682 @@
+[
+ {
+  "id": "R1.1",
+  "modulo": "R1",
+  "nombre": "Antes de demandar",
+  "contenido": "Vía según la edad del alimentista; legitimación y representación (progenitor, otros representantes, adolescente, mayor de edad, Ministerio Público); patrocinio o formulario sin abogado; gratuidad; relación con títulos previos (si ya hay acta o sentencia, R1 no es la ruta: se va a R2 o a modificación)",
+  "cubre_v021": "M13.1, M03",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R1.2",
+  "modulo": "R1",
+  "nombre": "Demanda y calificación",
+  "contenido": "Requisitos y anexos; formulario oficial; canales de presentación; admisibilidad, inadmisibilidad e improcedencia; subsanación",
+  "cubre_v021": "M13.2, M13.3",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R1.3",
+  "modulo": "R1",
+  "nombre": "Auto admisorio y emplazamiento",
+  "contenido": "Contenido del auto; notificación por domicilio y medios electrónicos; edictos y curador; obligado no habido",
+  "cubre_v021": "M13.4, M06",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R1.4",
+  "modulo": "R1",
+  "nombre": "Contestación y conducta del demandado",
+  "contenido": "Plazo; requisitos y documentos exigidos al obligado; defensas y excepciones; allanamiento; rebeldía y sus efectos",
+  "cubre_v021": "M13.5",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R1.5",
+  "modulo": "R1",
+  "nombre": "Asignación anticipada y medidas dentro del proceso",
+  "contenido": "Oportunidad, de oficio o a pedido; cuantía; relación con la filiación en trámite (FI-5); embargo e impedimento de salida mientras se tramita el proceso",
+  "cubre_v021": "M14.1–14.3",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R1.6",
+  "modulo": "R1",
+  "nombre": "Audiencia única",
+  "contenido": "Saneamiento, conciliación, puntos controvertidos, actuación y alegatos; inasistencia de las partes; sentencia en audiencia",
+  "cubre_v021": "M13.6, M11",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R1.7",
+  "modulo": "R1",
+  "nombre": "Prueba",
+  "contenido": "Necesidades; capacidad económica y acceso de oficio a información (Ley 32006); ingresos informales; cargas y otros alimentistas; carga de la prueba",
+  "cubre_v021": "M07",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R1.8",
+  "modulo": "R1",
+  "nombre": "Sentencia",
+  "contenido": "Contenido; fijación en porcentaje o en monto; desde cuándo se debe (TI-5); ejecución inmediata",
+  "cubre_v021": "M13.7",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R1.9",
+  "modulo": "R1",
+  "nombre": "Recursos",
+  "contenido": "Apelación (plazo, efectos, órgano); queja, reposición y nulidad; casación (CO-4); apelación de lo resuelto por el juez de paz (CO-5)",
+  "cubre_v021": "M16",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R1.10",
+  "modulo": "R1",
+  "nombre": "Formas especiales de conclusión",
+  "contenido": "Conciliación judicial; transacción (TI-6); desistimiento; abandono; conclusión anticipada",
+  "cubre_v021": "M11, M12.2, M13.8",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R1.11",
+  "modulo": "R1",
+  "nombre": "Bifurcaciones y escenarios",
+  "contenido": "Acumulación con filiación (Ley 28457); acumulación con tenencia u otras pretensiones; pluralidad de alimentistas u obligados; alimentista que cumple 18 años durante el proceso; gestante y concebido; obligado preso, sin ingresos formales o en el extranjero; indicios de violencia",
+  "cubre_v021": "M02.5, M04.4, M26",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T002",
+   "seccion": "Fase 2. Módulos de ruta > 1. Plan de investigación de R1: proceso judicial de alimentos > 1.2 Submódulos"
+  }
+ },
+ {
+  "id": "R2.1",
+  "modulo": "R2",
+  "nombre": "Títulos de ejecución",
+  "contenido": "Por cada título T01 a T14: exigibilidad, mérito ejecutivo, órgano competente, vía de ejecución, defensas del ejecutado y mecanismos de cumplimiento. Parte de la matriz de la fase 1 y completa las celdas que allí quedaron sin verificar",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T027",
+   "seccion": "Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+  }
+ },
+ {
+  "id": "R2.2",
+  "modulo": "R2",
+  "nombre": "Liquidación de devengados",
+  "contenido": "Propuesta de las partes, cómputo, traslado, observación, aprobación y apelación; relación con la asignación anticipada",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T027",
+   "seccion": "Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+  }
+ },
+ {
+  "id": "R2.3",
+  "modulo": "R2",
+  "nombre": "Intereses y actualización",
+  "contenido": "Interés legal, actualización del valor y liquidación por la entidad financiera",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T027",
+   "seccion": "Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+  }
+ },
+ {
+  "id": "R2.4",
+  "modulo": "R2",
+  "nombre": "Requerimiento de pago",
+  "contenido": "Requerimiento, apercibimientos y su vínculo con la remisión al fiscal (salida a R3)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T027",
+   "seccion": "Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+  }
+ },
+ {
+  "id": "R2.5",
+  "modulo": "R2",
+  "nombre": "Medidas de ejecución",
+  "contenido": "Retención de remuneraciones, embargo, límites de embargabilidad, beneficios laborales, responsabilidad del empleador, garantía, impedimento de salida",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T027",
+   "seccion": "Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+  }
+ },
+ {
+  "id": "R2.6",
+  "modulo": "R2",
+  "nombre": "Pagos",
+  "contenido": "Cuenta de ahorros, depósitos y órdenes de pago, pago en efectivo con acta, prueba del pago",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T027",
+   "seccion": "Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+  }
+ },
+ {
+  "id": "R2.7",
+  "modulo": "R2",
+  "nombre": "Imputación",
+  "contenido": "Imputación de pagos parciales (B13, TI-8, crítico)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T027",
+   "seccion": "Fase 2. Módulos de ruta > 6. Plan de R2: ejecución y cobro > 6.2 Submódulos, en el orden que pediste"
+  }
+ },
+ {
+  "id": "R3.1",
+  "modulo": "R3",
+  "nombre": "REDAM: títulos y presupuestos",
+  "contenido": "Qué títulos habilitan la inscripción y con cuántas cuotas impagas; acta de DEMUNA (TI-2); cautelar por violencia (TI-7); asignación anticipada",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R3.2",
+  "modulo": "R3",
+  "nombre": "REDAM: procedimiento",
+  "contenido": "Pedido de parte o actuación de oficio, requerimiento previo, plazos, juez que ordena y certificados; inscripción directa frente al reglamento (H42, crítico)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R3.3",
+  "modulo": "R3",
+  "nombre": "REDAM: efectos y cancelación",
+  "contenido": "Restricciones (centrales de riesgo, Estado, licencias y otras), comunicaciones, prueba del pago y salida del registro",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R3.4",
+  "modulo": "R3",
+  "nombre": "Remisión de copias al fiscal",
+  "contenido": "Los seis elementos del CPC 566-A; consentimiento expreso del representante (R2-16, H85); transitoriedad (H15); alimentistas mayores de edad (B17, crítico)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R3.5",
+  "modulo": "R3",
+  "nombre": "Denuncia directa y tipo penal",
+  "contenido": "Elementos del delito de omisión a la asistencia familiar (CP 149); exigencia de una resolución judicial; actas impagas (H52, crítico); agravantes",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R3.6",
+  "modulo": "R3",
+  "nombre": "Vía procesal penal",
+  "contenido": "Proceso inmediato obligatorio solo en la remisión (H46); vía común en la denuncia directa; actores (fiscal, juez de investigación preparatoria, defensa)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R3.7",
+  "modulo": "R3",
+  "nombre": "Salidas alternativas",
+  "contenido": "Principio de oportunidad, acuerdo reparatorio (solo tipo base) y terminación anticipada (H47); reparación civil",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R3.8",
+  "modulo": "R3",
+  "nombre": "Pena y ejecución",
+  "contenido": "Reserva del fallo, suspensión, conversión automática con pago íntegro y revocación (H49), conmutación especial (H50, H57), y la regla de no afirmar que el pago sea condición legal (H48)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R3.9",
+  "modulo": "R3",
+  "nombre": "Defensas y extinción",
+  "contenido": "Pago, imposibilidad de pagar, prescripción duplicada, efectos penales del pago (M25.4)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R3.10",
+  "modulo": "R3",
+  "nombre": "Delitos conexos",
+  "contenido": "Abandono de gestante (CP 150, R-PEN-03), violencia económica en sede penal, falsedad en la declaración de ingresos, resistencia o falsedad del empleador (M22)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R3.11",
+  "modulo": "R3",
+  "nombre": "Salidas y cruces",
+  "contenido": "Salida del REDAM (M25.3), imputación de pagos penales y civiles (TI-8), cruce con R4 cuando el impago se usa para someter",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T045",
+   "seccion": "Fase 2. Módulos de ruta > 11. Plan de R3: REDAM y vía penal > 11.2 Submódulos"
+  }
+ },
+ {
+  "id": "R4.1",
+  "modulo": "R4",
+  "nombre": "Definiciones y supuestos",
+  "contenido": "Violencia económica o patrimonial y demás formas en la Ley 30364; sujetos protegidos; cuándo el impago o el control de recursos encaja y cuándo no",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T072",
+   "seccion": "Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos"
+  }
+ },
+ {
+  "id": "R4.2",
+  "modulo": "R4",
+  "nombre": "Denuncia y autoridades",
+  "contenido": "Policía, Ministerio Público, juzgados de familia (o mixtos o de paz letrados), Centros Emergencia Mujer, línea de atención; quién puede denunciar; ficha de valoración del riesgo",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T072",
+   "seccion": "Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos"
+  }
+ },
+ {
+  "id": "R4.3",
+  "modulo": "R4",
+  "nombre": "Proceso de protección",
+  "contenido": "Plazos de la etapa de protección; audiencia; medidas de protección con contenido económico (incluida la asignación económica de emergencia, T09)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T072",
+   "seccion": "Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos"
+  }
+ },
+ {
+  "id": "R4.4",
+  "modulo": "R4",
+  "nombre": "Medidas cautelares y articulación con las rutas de alimentos",
+  "contenido": "Cautelares de alimentos en el proceso por violencia (T14); duración hasta la sentencia de fondo; relación con R1 (proceso de alimentos), R2 (ejecución) y R3 (REDAM, TI-7)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T072",
+   "seccion": "Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos"
+  }
+ },
+ {
+  "id": "R4.5",
+  "modulo": "R4",
+  "nombre": "Límites a la conciliación",
+  "contenido": "Prohibiciones en la ley, en los reglamentos de conciliación y de justicia de paz y en el CNA 170; alcance (H58, crítico)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T072",
+   "seccion": "Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos"
+  }
+ },
+ {
+  "id": "R4.6",
+  "modulo": "R4",
+  "nombre": "Incumplimiento de medidas y vía penal",
+  "contenido": "Desobediencia a la medida de protección (CP 368, EXT); agresiones del CP 122-B; si existe un tipo penal de violencia económica (pendiente de R3)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T072",
+   "seccion": "Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos"
+  }
+ },
+ {
+  "id": "R4.7",
+  "modulo": "R4",
+  "nombre": "Triaje del agente",
+  "contenido": "Señales que el agente pregunta, prioridad de la seguridad, derivación inmediata, protección de datos sensibles (H56) y perspectiva del obligado cuando es él quien denuncia",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T072",
+   "seccion": "Fase 2. Módulos de ruta > 20. Plan de R4: violencia y mecanismos de protección > 20.2 Submódulos"
+  }
+ },
+ {
+  "id": "R5.1",
+  "modulo": "R5",
+  "nombre": "Competencia y ley aplicable",
+  "contenido": "Cuándo es competente el juez peruano y qué ley rige los alimentos con elementos extranjeros (Libro X del CC, CNA y CPC)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T151",
+   "seccion": "Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos"
+  }
+ },
+ {
+  "id": "R5.2",
+  "modulo": "R5",
+  "nombre": "Tratados y cooperación",
+  "contenido": "Qué tratados sobre alimentos obligan al Perú, con qué países, y qué autoridad central o vía consular interviene. Cada tratado solo se usa si se verifica su ratificación y vigencia para el Perú",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T151",
+   "seccion": "Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos"
+  }
+ },
+ {
+  "id": "R5.3",
+  "modulo": "R5",
+  "nombre": "Proceso con una parte en el extranjero",
+  "contenido": "Notificación en el extranjero (exhortos y otras vías), representación, prueba de ingresos de quien vive afuera",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T151",
+   "seccion": "Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos"
+  }
+ },
+ {
+  "id": "R5.4",
+  "modulo": "R5",
+  "nombre": "Reconocimiento y ejecución",
+  "contenido": "Exequátur de sentencias extranjeras de alimentos en el Perú y requisitos para ejecutar una peruana afuera",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T151",
+   "seccion": "Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos"
+  }
+ },
+ {
+  "id": "R5.5",
+  "modulo": "R5",
+  "nombre": "Cobro con el obligado afuera",
+  "contenido": "Embargo de bienes e ingresos en el Perú, impedimento de salida del país, REDAM, vía penal y sus límites cuando el obligado no está en el país",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T151",
+   "seccion": "Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos"
+  }
+ },
+ {
+  "id": "R5.6",
+  "modulo": "R5",
+  "nombre": "Triaje y decisiones del agente",
+  "contenido": "Señales para detectar un caso internacional, derivación y decisiones para el alimentista y para el obligado, sea quien sea el que viva afuera",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T151",
+   "seccion": "Fase 2. Módulos de ruta > 35. Plan de R5: casos internacionales > 35.2 Submódulos"
+  }
+ },
+ {
+  "id": "R6.1",
+  "modulo": "R6",
+  "nombre": "Aumento y reducción",
+  "contenido": "Quién puede pedirlo, ante qué juez, qué debe cambiar y qué se prueba",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T213",
+   "seccion": "Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos"
+  }
+ },
+ {
+  "id": "R6.2",
+  "modulo": "R6",
+  "nombre": "Exoneración y extinción",
+  "contenido": "Mayoría de edad, estudios, falta de necesidad, imposibilidad del obligado, muerte; qué pasa con la deuda ya generada",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T213",
+   "seccion": "Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos"
+  }
+ },
+ {
+  "id": "R6.3",
+  "modulo": "R6",
+  "nombre": "Prorrateo, cambio de forma y vigencia de la nueva pensión",
+  "contenido": "Varios obligados o varios alimentistas; pago en especie; desde cuándo rige lo modificado (T11)",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T213",
+   "seccion": "Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos"
+  }
+ },
+ {
+  "id": "R6.4",
+  "modulo": "R6",
+  "nombre": "Archivo y fin del proceso",
+  "contenido": "Archivo por inactividad o abandono en alimentos; conclusión; efectos sobre la ejecución y la deuda",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T213",
+   "seccion": "Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos"
+  }
+ },
+ {
+  "id": "R6.5",
+  "modulo": "R6",
+  "nombre": "Cruces",
+  "contenido": "Con violencia (R4), con el obligado o el alimentista afuera (R5-29), con REDAM y vía penal (R3), con actas de conciliación",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T213",
+   "seccion": "Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos"
+  }
+ },
+ {
+  "id": "R6.6",
+  "modulo": "R6",
+  "nombre": "Triaje y cierre de R6",
+  "contenido": "Árbol de entrada, conteo por nivel, pendientes",
+  "cubre_v021": "",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T213",
+   "seccion": "Fase 2. Módulos de ruta > 48. R6: dinámica de la pensión (plan) > 48.1 Submódulos propuestos"
+  }
+ },
+ {
+  "id": "R7.S1",
+  "modulo": "R7",
+  "nombre": "Acuerdo notarial",
+  "contenido": "Decisiones R7-01 a R7-05; módulos M12.3, M08, M17",
+  "cubre_v021": "M12.3, M08, M17",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T297",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)"
+  },
+  "rango": "R7-01 a R7-05",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "R7.S2",
+  "modulo": "R7",
+  "nombre": "Obligado privado de libertad",
+  "contenido": "Decisiones R7-06 a R7-11; módulos M01.3, M06, M07, M19, M21",
+  "cubre_v021": "M01.3, M06, M07, M19, M21",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T297",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)"
+  },
+  "rango": "R7-06 a R7-11",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "R7.S3",
+  "modulo": "R7",
+  "nombre": "Obligado adolescente",
+  "contenido": "Decisiones R7-12 a R7-15; módulos M03.3, M20, M21",
+  "cubre_v021": "M03.3, M20, M21",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T297",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)"
+  },
+  "rango": "R7-12 a R7-15",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "R7.S4",
+  "modulo": "R7",
+  "nombre": "Embargo preventivo",
+  "contenido": "Decisiones R7-16 a R7-24; módulos M14.2, M14.4, M19",
+  "cubre_v021": "M14.2, M14.4, M19",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "tabla": "T297",
+   "seccion": "3. Inventario maestro de módulos, rutas y decisiones (C3) > 7. R7: supuestos especiales (D98, CV-278)"
+  },
+  "rango": "R7-16 a R7-24",
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "F1.CO",
+  "modulo": "F1",
+  "nombre": "Competencia (CO)",
+  "contenido": "Cuestiones CO de la fase 1",
+  "cubre_v021": "M04",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "seccion": "Fase 1 §2 «Paso 2 — Módulo de competencia (M04)»"
+  },
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "F1.TI",
+  "modulo": "F1",
+  "nombre": "Títulos jurídicos (TI)",
+  "contenido": "Cuestiones TI de la fase 1",
+  "cubre_v021": "M05 y M17",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "seccion": "Fase 1 §3 «Paso 3 — Módulo de títulos jurídicos (M05 y M17)»"
+  },
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "F1.FI",
+  "modulo": "F1",
+  "nombre": "Filiación (FI)",
+  "contenido": "Cuestiones FI de la fase 1",
+  "cubre_v021": "M02",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "seccion": "Fase 1 §4 «Paso 4 — Módulo de filiación (M02)»"
+  },
+  "codigo_es_del_prototipo": true
+ },
+ {
+  "id": "F1.OP",
+  "modulo": "F1",
+  "nombre": "Capa operativa (OP)",
+  "contenido": "Cuestiones OP de la fase 1",
+  "cubre_v021": "M27",
+  "origen": {
+   "archivo": "DOCX maestro (F-018)",
+   "seccion": "Fase 1 §7 «Datos operativos de los tres ámbitos (paso 5)»"
+  },
+  "codigo_es_del_prototipo": true
+ }
+]
