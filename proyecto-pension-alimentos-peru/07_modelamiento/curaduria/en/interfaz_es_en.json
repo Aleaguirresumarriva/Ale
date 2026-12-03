@@ -1,0 +1,1797 @@
+{
+ "_nota": "Diccionario de la interfaz (español → inglés) para la copia en inglés. Solo textos de interfaz; los datos de la investigación se tratan aparte.",
+ "pares": [
+  [
+   "Mapa AS-IS · Pensión de alimentos (Perú)",
+   "AS-IS Map · Child Support (Peru)"
+  ],
+  [
+   "Prototipo v1 · representación de la investigación v0.2.1, sin validación jurídica nueva",
+   "Prototype v1 · representation of research v0.2.1, no new legal validation"
+  ],
+  [
+   "Mapa AS-IS de alimentos",
+   "Child Support AS-IS Map"
+  ],
+  [
+   "Mapa AS-IS alimentos (Perú)",
+   "Child Support AS-IS Map (Peru)"
+  ],
+  [
+   ">Recorrido<",
+   ">Flow<"
+  ],
+  [
+   ">Caso<",
+   ">Case<"
+  ],
+  [
+   ">Panorama<",
+   ">Overview<"
+  ],
+  [
+   ">Módulos<",
+   ">Modules<"
+  ],
+  [
+   ">Árboles<",
+   ">Trees<"
+  ],
+  [
+   ">Plazos<",
+   ">Deadlines<"
+  ],
+  [
+   ">Documentos<",
+   ">Documents<"
+  ],
+  [
+   ">Índice<",
+   ">Index<"
+  ],
+  [
+   "Registros y revisión",
+   "Records and review"
+  ],
+  [
+   "Buscar por ID o texto (R1-03, REDAM, CPC 566-A…)",
+   "Search by ID or text (R1-03, REDAM, CPC 566-A…)"
+  ],
+  [
+   "aria-label=\"Buscar\"",
+   "aria-label=\"Search\""
+  ],
+  [
+   "Vista general",
+   "Overview home"
+  ],
+  [
+   ">Filtros<",
+   ">Filters<"
+  ],
+  [
+   "Módulo <select",
+   "Module <select"
+  ],
+  [
+   "Actor literal <select",
+   "Literal actor <select"
+  ],
+  [
+   "Perspectiva (propuesta) <select",
+   "Perspective (proposal) <select"
+  ],
+  [
+   "Quitar filtros",
+   "Clear filters"
+  ],
+  [
+   "aria-label=\"Ficha del elemento\"",
+   "aria-label=\"Item card\""
+  ],
+  [
+   "aria-label=\"Leyenda\"",
+   "aria-label=\"Legend\""
+  ],
+  [
+   "aria-label=\"Vistas\"",
+   "aria-label=\"Views\""
+  ],
+  [
+   "aria-label=\"Niveles\"",
+   "aria-label=\"Levels\""
+  ],
+  [
+   "'<option value=\"\">Todos</option>'",
+   "'<option value=\"\">All</option>'"
+  ],
+  [
+   "'<option value=\"\">Todas</option>'",
+   "'<option value=\"\">All</option>'"
+  ],
+  [
+   "<option value=\"\">Todos</option>",
+   "<option value=\"\">All</option>"
+  ],
+  [
+   "'(no indicado)'",
+   "'(not stated)'"
+  ],
+  [
+   "No se encontró datos/datos.js. Ejecute herramientas/construir_datos.py.",
+   "datos/datos.js not found. Run the build script."
+  ],
+  [
+   "NOMBRE_NIVEL = { A_juridica: 'A jurídica', A_diseno: 'A-diseño', B: 'B', C: 'C', D: 'D', sin_nivel: 'Sin nivel' }",
+   "NOMBRE_NIVEL = { A_juridica: 'A legal', A_diseno: 'A-design', B: 'B', C: 'C', D: 'D', sin_nivel: 'No level' }"
+  ],
+  [
+   "CLAVE_REV = 'mapa-alimentos-revision-v1'",
+   "CLAVE_REV = 'mapa-alimentos-revision-v1-en'"
+  ],
+  [
+   "ETQ_REV = { correcto: 'Correcto', dudoso: 'Dudoso', error: 'Error' }",
+   "ETQ_REV = { correcto: 'Correct', dudoso: 'Doubtful', error: 'Error' }"
+  ],
+  [
+   "proyecto: 'Mapa AS-IS alimentos (Perú)'",
+   "proyecto: 'Child Support AS-IS Map (Peru)'"
+  ],
+  [
+   "'VT o coherente'",
+   "'VT or consistent'"
+  ],
+  [
+   "VT o coherente</span>",
+   "VT or consistent</span>"
+  ],
+  [
+   "CC, abierta o en tensión</span>",
+   "CC, open or in tension</span>"
+  ],
+  [
+   "PEND, VE o EXT</span>",
+   "PEND, VE or EXT</span>"
+  ],
+  [
+   "NC o sin cambio registrado</span>",
+   "NC or no recorded change</span>"
+  ],
+  [
+   ">alerta</span>reserva, pendiente o provisional</span>",
+   ">alert</span>reservation, pending or provisional</span>"
+  ],
+  [
+   ">derivado</span>vínculo o código del prototipo</span>",
+   ">derived</span>prototype link or code</span>"
+  ],
+  [
+   ">propuesta</span>pendiente de aprobación</span>",
+   ">proposal</span>pending approval</span>"
+  ],
+  [
+   "Leyenda</button>",
+   "Legend</button>"
+  ],
+  [
+   "`<span class=\"sep\"></span><span class=\"item muted\">Corte ${",
+   "`<span class=\"sep\"></span><span class=\"item muted\">Cut-off ${"
+  ],
+  [
+   "Salir del modo foco",
+   "Exit focus mode"
+  ],
+  [
+   "Mostrar todas las etiquetas",
+   "Show all labels"
+  ],
+  [
+   "'Ocultar etiquetas'",
+   "'Hide labels'"
+  ],
+  [
+   "title=\"Acercar\" aria-label=\"Acercar\"",
+   "title=\"Zoom in\" aria-label=\"Zoom in\""
+  ],
+  [
+   "title=\"Alejar\" aria-label=\"Alejar\"",
+   "title=\"Zoom out\" aria-label=\"Zoom out\""
+  ],
+  [
+   "title=\"Ajustar a la pantalla\" aria-label=\"Ajustar a la pantalla\"",
+   "title=\"Fit to screen\" aria-label=\"Fit to screen\""
+  ],
+  [
+   "'Ocultar nota'",
+   "'Hide note'"
+  ],
+  [
+   ">Ocultar nota</button>",
+   ">Hide note</button>"
+  ],
+  [
+   "'Cómo leer esta vista'",
+   "'How to read this view'"
+  ],
+  [
+   "'Cómo leer este diagrama'",
+   "'How to read this diagram'"
+  ],
+  [
+   "'Ver los hechos del caso'",
+   "'Show the case facts'"
+  ],
+  [
+   "Rutas y relaciones",
+   "Routes and relations"
+  ],
+  [
+   "'Dependencias entre dominios'",
+   "'Dependencies between domains'"
+  ],
+  [
+   "['modulos', 'Módulos']",
+   "['modulos', 'Modules']"
+  ],
+  [
+   "'Mapa de rutas del catálogo v0.2 con sus relaciones'",
+   "'Map of the v0.2 route catalog and its relations'"
+  ],
+  [
+   "evento de la fuente",
+   "source event"
+  ],
+  [
+   "Pulse una ruta para entrar en modo foco: solo quedan su vecindario y las etiquetas de sus relaciones. Columnas: familias de código en el orden del catálogo de rutas (v0.2, T288). La posición no indica secuencia obligatoria. ",
+   "Click a route to enter focus mode: only its neighborhood and relation labels remain. Columns: code families in the order of the route catalog (v0.2, T288). Position does not imply a mandatory sequence. "
+  ],
+  [
+   "Las flechas son las 21 relaciones documentadas (v0.2 §5.2, con su estado en la v0.2.1 según C6 §3). Un corchete agrupa los extremos que la fuente enuncia juntos («R-MOD-01 a 06»). Las flechas que vuelven atrás pasan por debajo.",
+   "Arrows are the 21 documented relations (v0.2 §5.2, with their v0.2.1 status per C6 §3). A bracket groups endpoints the source lists together («R-MOD-01 to 06»). Backward arrows run underneath."
+  ],
+  [
+   "'Dependencias entre dominios X-001 a X-032'",
+   "'Dependencies between domains X-001 to X-032'"
+  ],
+  [
+   "'Dominios y dependencias X-001 a X-032 de la matriz C6 (§1 y §2). Pase el cursor por un dominio para aislar sus dependencias; pulse una flecha para ver su ficha. ' +\n      'Las dependencias de R7 (X-033 a X-039) no tienen dominio de origen y destino en la fuente: están en las fichas de las decisiones R7.'",
+   "'Domains and dependencies X-001 to X-032 from matrix C6 (§1 and §2). Hover a domain to isolate its dependencies; click an arrow to open its card. ' +\n      'R7 dependencies (X-033 to X-039) have no source or target domain: they are in the R7 decision cards.'"
+  ],
+  [
+   "Módulos de ruta (Fase 2) y cuestiones de la Fase 1",
+   "Route modules (Phase 2) and Phase 1 questions"
+  ],
+  [
+   "Módulos estructurales de la v0.2.1 (M00 a M28, inventario maestro C3 §1)",
+   "Structural modules of v0.2.1 (M00 to M28, master inventory C3 §1)"
+  ],
+  [
+   "agrupación del prototipo",
+   "prototype grouping"
+  ],
+  [
+   "title=\"Decisiones por nivel\"",
+   "title=\"Decisions by level\""
+  ],
+  [
+   "} entradas · ${",
+   "} entries · ${"
+  ],
+  [
+   "sin módulo de ruta que lo declare",
+   "no route module declares it"
+  ],
+  [
+   "La cobertura M → R sale de la columna «Módulos de la v0.2.1 que cubre» (C3 §2.1) y de la tabla de R7 (C3 §7). La barra de color cuenta las entradas por nivel actual; los niveles compuestos se cuentan por su nivel más cauteloso.",
+   "M → R coverage comes from the column «v0.2.1 modules it covers» (C3 §2.1) and the R7 table (C3 §7). The color bar counts entries by current level; compound levels count by their most cautious level."
+  ],
+  [
+   "'Etapa asignada por la sección de la Fase 2 en que se registró la decisión (campo «sub»).'",
+   "'Stage assigned by the Phase 2 section where the decision was recorded (field «sub»).'"
+  ],
+  [
+   "'Etapa asignada por el rango de decisiones de la tabla de R7 (C3 §7).'",
+   "'Stage assigned by the decision range in the R7 table (C3 §7).'"
+  ],
+  [
+   "'Agrupación del prototipo por prefijo (CO, TI, FI, OP) y sección de la Fase 1.'",
+   "'Prototype grouping by prefix (CO, TI, FI, OP) and Phase 1 section.'"
+  ],
+  [
+   "'La fuente no asigna submódulo R3.x: se agrupa por el valor literal del campo «sub».'",
+   "'The source assigns no R3.x submodule: grouped by the literal value of field «sub».'"
+  ],
+  [
+   "'«Ídem» en la fuente, resuelto a la fila anterior.'",
+   "'«Ídem» in the source, resolved to the previous row.'"
+  ],
+  [
+   "'Decisión creada al dividir R4-06 (CV-287); se ubica en la etapa de R4-06.'",
+   "'Decision created by splitting R4-06 (CV-287); placed in R4-06’s stage.'"
+  ],
+  [
+   "title=\"Plazos en las filas de la matriz que cita la decisión\">⏱ ${pzs.length} en filas citadas",
+   "title=\"Deadlines in the matrix rows the decision cites\">⏱ ${pzs.length} in cited rows"
+  ],
+  [
+   "title=\"Nivel provisional\">provisional · antes ${",
+   "title=\"Provisional level\">provisional · formerly ${"
+  ],
+  [
+   "title=\"Nivel compuesto: el menor gobierna el extremo señalado\">compuesto",
+   "title=\"Compound level: the lower one governs the indicated part\">compound"
+  ],
+  [
+   " pend.</span>",
+   " pend.</span>"
+  ],
+  [
+   "title=\"Filas citadas en la fuente que no son VT plenas\">${reservas} fila(s) no VT",
+   "title=\"Rows cited in the source that are not full VT\">${reservas} non-VT row(s)"
+  ],
+  [
+   "title=\"Filas candidatas inferidas por norma y artículo\">${d.filas_inferidas.length} fila(s) inferida(s)",
+   "title=\"Candidate rows inferred by statute and article\">${d.filas_inferidas.length} inferred row(s)"
+  ],
+  [
+   "no es una secuencia aprobada",
+   "not an approved sequence"
+  ],
+  [
+   "title=\"Revisión: ",
+   "title=\"Review: "
+  ],
+  [
+   "<span>Cierre: ${",
+   "<span>Closed: ${"
+  ],
+  [
+   "<span>Cubre: ${",
+   "<span>Covers: ${"
+  ],
+  [
+   "} entradas: ${",
+   "} entries: ${"
+  ],
+  [
+   "Conexiones documentadas:",
+   "Documented connections:"
+  ],
+  [
+   "} ref.</button>",
+   "} ref.</button>"
+  ],
+  [
+   "ninguna referencia explícita a otros módulos",
+   "no explicit reference to other modules"
+  ],
+  [
+   "Carriles <select id=\"carriles\"><option value=\"\">Sin carriles (columnas por etapa)</option><option value=\"literal\">Actor literal de la fuente</option><option value=\"procesal\">Actor procesal (propuesta)</option><option value=\"perspectiva\">Perspectiva (propuesta)</option></select>",
+   "Lanes <select id=\"carriles\"><option value=\"\">No lanes (columns by stage)</option><option value=\"literal\">Literal actor from the source</option><option value=\"procesal\">Procedural actor (proposal)</option><option value=\"perspectiva\">Perspective (proposal)</option></select>"
+  ],
+  [
+   "title=\"Solo R1 a R3 tienen matriz de ruta\"",
+   "title=\"Only R1 to R3 have a route matrix\""
+  ],
+  [
+   "Numerar según la matriz de ruta",
+   "Number by route matrix"
+  ],
+  [
+   "Resaltar decisiones con plazo",
+   "Highlight decisions with a deadline"
+  ],
+  [
+   "⏱ Plazos de ${",
+   "⏱ Deadlines of ${"
+  ],
+  [
+   "Plegar todo",
+   "Collapse all"
+  ],
+  [
+   "Desplegar todo",
+   "Expand all"
+  ],
+  [
+   "aria-label=\"Reducir\"",
+   "aria-label=\"Zoom out\""
+  ],
+  [
+   "aria-label=\"Ampliar\"",
+   "aria-label=\"Zoom in\""
+  ],
+  [
+   "'(sin asignar en la propuesta)'",
+   "'(not assigned in the proposal)'"
+  ],
+  [
+   "{ literal: 'Actor literal', procesal: 'Actor procesal (propuesta)', perspectiva: 'Perspectiva (propuesta)' }",
+   "{ literal: 'Literal actor', procesal: 'Procedural actor (proposal)', perspectiva: 'Perspective (proposal)' }"
+  ],
+  [
+   "<b>Propuesta pendiente de aprobación.</b> Carriles según la tabla de equivalencias de 07_modelamiento/curaduria/actores_equivalencias.csv. Una decisión con varios actores aparece en cada carril.",
+   "<b>Proposal pending approval.</b> Lanes per the equivalence table in 07_modelamiento/curaduria/actores_equivalencias.csv. A decision with several actors appears in each lane."
+  ],
+  [
+   "Sin submódulo R3.x en la fuente.",
+   "No R3.x submodule in the source."
+  ],
+  [
+   "Rutas candidatas <span class=\"etq inferido\">propuesta</span>",
+   "Candidate routes <span class=\"etq inferido\">proposal</span>"
+  ],
+  [
+   ">Ficha de la etapa</a>",
+   ">Stage card</a>"
+  ],
+  [
+   "Sin decisiones asignadas en la fuente.",
+   "No decisions assigned in the source."
+  ],
+  [
+   "<b>Plazos de la etapa</b>",
+   "<b>Stage deadlines</b>"
+  ],
+  [
+   "} decisión(es) con plazo propio",
+   "} decision(s) with their own deadline"
+  ],
+  [
+   ">Entradas ${nE} · Salidas ${nS}<",
+   ">Inputs ${nE} · Outputs ${nS}<"
+  ],
+  [
+   "Seleccione un módulo.",
+   "Select a module."
+  ],
+  [
+   "aria-label=\"Módulos\"",
+   "aria-label=\"Modules\""
+  ],
+  [
+   "'No consta como campo en la fuente migrada.'",
+   "'Not recorded as a field in the migrated source.'"
+  ],
+  [
+   "title=\"Vínculo derivado por procedimiento, no escrito así en la fuente\"",
+   "title=\"Link derived by a procedure, not written this way in the source\""
+  ],
+  [
+   "<b>Registro de origen.</b>",
+   "<b>Source record.</b>"
+  ],
+  [
+   "'Nivel A jurídico: se afirma como regla, con su fuente y la fecha de corte (01/12/2026).'",
+   "'Level A (legal): stated as a rule, with its source and cut-off date (01/12/2026).'"
+  ],
+  [
+   "'A-diseño: regla de comportamiento del agente. No es contenido normativo.'",
+   "'A-design: an agent behavior rule. Not legal content.'"
+  ],
+  [
+   "'Nivel B: orienta y alerta; la respuesta concluyente requiere revisión humana.'",
+   "'Level B: guides and warns; a conclusive answer requires human review.'"
+  ],
+  [
+   "'Nivel C: orienta con alerta explícita de controversia, sin conclusión.'",
+   "'Level C: guides with an explicit controversy warning, no conclusion.'"
+  ],
+  [
+   "'Nivel D: no responde el fondo; deriva según la tabla por dominio.'",
+   "'Level D: does not answer the merits; refers per the domain table.'"
+  ],
+  [
+   "'Sin nivel en la fuente.'",
+   "'No level in the source.'"
+  ],
+  [
+   "<b>Nivel actual: ${",
+   "<b>Current level: ${"
+  ],
+  [
+   "<b>Nivel compuesto.</b> El nivel menor gobierna el extremo señalado (restricción 6). El color de la tarjeta sigue al nivel más cauteloso.",
+   "<b>Compound level.</b> The lower level governs the indicated part (restriction 6). The card color follows the most cautious level."
+  ],
+  [
+   "<b>Nivel provisional (antes ${esc(d.nivel_anterior)}).</b> Se aplica como nivel vigente; volver al A exige evidencia documental y una nueva validación trazable (D99).",
+   "<b>Provisional level (formerly ${esc(d.nivel_anterior)}).</b> Applied as the current level; returning to A requires documentary evidence and a new traceable validation (D99)."
+  ],
+  [
+   "<b>Sin nivel asignado en la fuente.</b> Regla operativa aprobada en D31 que la fuente no clasifica por nivel (MIG-007). No se le asigna uno.",
+   "<b>No level assigned in the source.</b> Operational rule approved in D31 that the source does not classify by level (MIG-007). None is assigned."
+  ],
+  [
+   "<b>Alerta D100.</b>",
+   "<b>D100 alert.</b>"
+  ],
+  [
+   "<b>Revisar (inferencia):</b> entre las filas candidatas inferidas hay filas no VT plenas:",
+   "<b>Check (inference):</b> among the inferred candidate rows there are non-full-VT rows:"
+  ],
+  [
+   ". No es una conclusión: el vínculo no está confirmado.",
+   ". Not a conclusion: the link is unconfirmed."
+  ],
+  [
+   "<b>Fuente con filas que no son VT plenas:</b>",
+   "<b>Source with rows that are not full VT:</b>"
+  ],
+  [
+   ". Ninguna afirmación A se apoya en ellas (restricción 7).",
+   ". No A statement relies on them (restriction 7)."
+  ],
+  [
+   "} pendiente(s) afectan a esta decisión:</b>",
+   "} pending item(s) affect this decision:</b>"
+  ],
+  [
+   "<b>Hallazgos de auditoría:</b>",
+   "<b>Audit findings:</b>"
+  ],
+  [
+   "Decisión del agente · ${",
+   "Agent decision · ${"
+  ],
+  [
+   " · etapa ${",
+   " · stage ${"
+  ],
+  [
+   "sec('Qué sucede',",
+   "sec('What happens',"
+  ],
+  [
+   "'Situación o acto' : 'Consulta o situación'",
+   "'Situation or act' : 'Query or situation'"
+  ],
+  [
+   "'La fuente no separa la situación de la respuesta en esta entrada.'",
+   "'The source does not separate situation and answer in this entry.'"
+  ],
+  [
+   "'Consecuencia o decisión' : 'Respuesta del agente'",
+   "'Consequence or decision' : 'Agent answer'"
+  ],
+  [
+   "'Actor o perspectiva (literal)'",
+   "'Actor or perspective (literal)'"
+  ],
+  [
+   "'Actor procesal y perspectiva (propuesta)'",
+   "'Procedural actor and perspective (proposal)'"
+  ],
+  [
+   "NO('Sin actor en la fuente.')",
+   "NO('No actor in the source.')"
+  ],
+  [
+   "'Posición en la matriz de ruta'",
+   "'Position in the route matrix'"
+  ],
+  [
+   ".ª fila de ${",
+   " row of ${"
+  ],
+  [
+   "). No es una secuencia aprobada.",
+   "). Not an approved sequence."
+  ],
+  [
+   "'Ubicación en la etapa'",
+   "'Placement in the stage'"
+  ],
+  [
+   "`Plazos (${pzs.length})`",
+   "`Deadlines (${pzs.length})`"
+  ],
+  [
+   "`Sin plazo en la matriz de ruta (${d.matriz_ruta.tabla}) ni en el texto de la decisión o de las filas que cita.`",
+   "`No deadline in the route matrix (${d.matriz_ruta.tabla}), in the decision text or in the rows it cites.`"
+  ],
+  [
+   "'La fuente no registra plazo para esta decisión ni en las filas que cita.'",
+   "'The source records no deadline for this decision or the rows it cites.'"
+  ],
+  [
+   "Plazos legales según la fuente; no describen la duración real. El cómputo (hábiles o calendario) solo se indica cuando la fuente lo dice.",
+   "Legal deadlines per the source; they do not describe actual duration. Counting (business or calendar days) is shown only when the source says so."
+  ],
+  [
+   "'de la fila citada' : 'extraído del texto'",
+   "'from the cited row' : 'extracted from text'"
+  ],
+  [
+   " · vía la fila ${",
+   " · via row ${"
+  ],
+  [
+   " · cómputo: ${",
+   " · counting: ${"
+  ],
+  [
+   "`Entradas y salidas (${esd.length})`",
+   "`Inputs and outputs (${esd.length})`"
+  ],
+  [
+   "Las entradas y salidas de toda la etapa están en la <a",
+   "Inputs and outputs for the whole stage are in the <a"
+  ],
+  [
+   ">ficha de la etapa ${",
+   ">stage card ${"
+  ],
+  [
+   "campo('Vía',",
+   "campo('Track',"
+  ],
+  [
+   "sec('Fundamento jurídico',",
+   "sec('Legal basis',"
+  ],
+  [
+   "'Base o fuente (texto literal)'",
+   "'Basis or source (literal text)'"
+  ],
+  [
+   "'Sin fuente registrada en la entrada.'",
+   "'No source recorded in the entry.'"
+  ],
+  [
+   "'Estado en la tabla de origen'",
+   "'Status in the source table'"
+  ],
+  [
+   "'Filas de la matriz citadas en la fuente'",
+   "'Matrix rows cited in the source'"
+  ],
+  [
+   "NO('La fuente cita la norma sin ID de fila de la matriz. El vínculo no se infiere en este prototipo (MIG-008).')",
+   "NO('The source cites the statute without a matrix row ID. The link is not inferred in this prototype (MIG-008).')"
+  ],
+  [
+   "'Filas candidatas inferidas por norma y artículo'",
+   "'Candidate rows inferred by statute and article'"
+  ],
+  [
+   "<b>Inferencia pendiente de revisión (MIG-008).</b> La fuente cita la norma sin ID de fila; estas filas tratan la misma norma y artículo. No son fundamento confirmado.",
+   "<b>Inference pending review (MIG-008).</b> The source cites the statute without a row ID; these rows cover the same statute and article. They are not a confirmed basis."
+  ],
+  [
+   "' · ambigua'",
+   "' · ambiguous'"
+  ],
+  [
+   "'Filas mencionadas en ajustes o notas'",
+   "'Rows mentioned in adjustments or notes'"
+  ],
+  [
+   "campo('Jurisprudencia', NO('La fuente no separa los fundamentos jurisprudenciales; cuando existen, figuran como filas de la matriz o en el texto de la fuente.'))",
+   "campo('Case law', NO('The source does not separate case-law grounds; when they exist, they appear as matrix rows or in the source text.'))"
+  ],
+  [
+   "'Decisiones que esta entrada menciona'",
+   "'Decisions this entry mentions'"
+  ],
+  [
+   "no existe como entrada propia",
+   "does not exist as its own entry"
+  ],
+  [
+   "NO('Ninguna.')",
+   "NO('None.')"
+  ],
+  [
+   "NO('Ninguno.')",
+   "NO('None.')"
+  ],
+  [
+   "'Decisiones que la mencionan'",
+   "'Decisions that mention it'"
+  ],
+  [
+   "'Rutas del catálogo citadas'",
+   "'Catalog routes cited'"
+  ],
+  [
+   " (código de la Fase 2, no está en el catálogo v0.2)",
+   " (Phase 2 code, not in the v0.2 catalog)"
+  ],
+  [
+   "NO('La entrada no cita rutas del catálogo. La correspondencia entre decisiones y rutas no está documentada como tabla.')",
+   "NO('The entry cites no catalog routes. The correspondence between decisions and routes is not documented as a table.')"
+  ],
+  [
+   "'Dependencias (C6)'",
+   "'Dependencies (C6)'"
+  ],
+  [
+   "NO('Ninguna que la nombre.')",
+   "NO('None names it.')"
+  ],
+  [
+   "campo('Posibles resultados', NO('La fuente no enumera resultados alternativos por decisión; la consecuencia consta en «Qué sucede».'))",
+   "campo('Possible outcomes', NO('The source does not list alternative outcomes per decision; the consequence is under «What happens».'))"
+  ],
+  [
+   "sec('Relaciones y rutas',",
+   "sec('Relations and routes',"
+  ],
+  [
+   "sec('Pendientes, hallazgos y restricciones del agente',",
+   "sec('Pending items, findings and agent restrictions',"
+  ],
+  [
+   "campo('Pendientes',",
+   "campo('Pending items',"
+  ],
+  [
+   "NO('Ninguno la nombra en «afecta».')",
+   "NO('None names it under «affects».')"
+  ],
+  [
+   "campo('Hallazgos de auditoría',",
+   "campo('Audit findings',"
+  ],
+  [
+   "'Restricciones del agente aplicables'",
+   "'Applicable agent restrictions'"
+  ],
+  [
+   "RA-01 a RA-07 se muestran por el nivel de la decisión; las demás, porque la restricción nombra la decisión.",
+   "RA-01 to RA-07 are shown by the decision’s level; the others because the restriction names the decision."
+  ],
+  [
+   "['Nivel anterior', d.nivel_anterior], ['Ajuste v0.2.1', d.ajuste], ['Ajuste D95', d.ajuste_D95], ['Ajuste D99', d.ajuste_D99], ['Precisión D99', d.precision_D99], ['Ajuste D100', d.ajuste_D100], ['Nota D100', d.nota_D100], ['Verificación', d.verificacion], ['Origen en el documento', d.origen && d.origen.origen_doc]]",
+   "['Previous level', d.nivel_anterior], ['v0.2.1 adjustment', d.ajuste], ['D95 adjustment', d.ajuste_D95], ['D99 adjustment', d.ajuste_D99], ['D99 clarification', d.precision_D99], ['D100 adjustment', d.ajuste_D100], ['D100 note', d.nota_D100], ['Verification', d.verificacion], ['Origin in the document', d.origen && d.origen.origen_doc]]"
+  ],
+  [
+   "sec('Historial y trazabilidad',",
+   "sec('History and traceability',"
+  ],
+  [
+   "'Evento o condición de la fuente' : 'Ruta del catálogo v0.2'",
+   "'Source event or condition' : 'v0.2 catalog route'"
+  ],
+  [
+   "<b>Las rutas no tienen nivel del agente.</b> El estado entre paréntesis en los presupuestos es el de la v0.2; los cambios posteriores constan en los CV y en las relaciones.",
+   "<b>Routes have no agent level.</b> The status in parentheses in the prerequisites is v0.2’s; later changes are in the CVs and relations."
+  ],
+  [
+   "sec('Qué es', campoV('Clase', r.clase) + campoV('Condiciones de entrada (presupuestos, estado en la v0.2)', r.presupuestos) + campoV('Posibles resultados (v0.2 §5.1)', r.resultados_posibles) + campoV('Cambios registrados', r.cambios_cv, 'Sin CV registrado en el catálogo.'))",
+   "sec('What it is', campoV('Class', r.clase) + campoV('Entry conditions (prerequisites, v0.2 status)', r.presupuestos) + campoV('Possible outcomes (v0.2 §5.1)', r.resultados_posibles) + campoV('Recorded changes', r.cambios_cv, 'No CV recorded in the catalog.'))"
+  ],
+  [
+   "'Etapas candidatas (propuesta)'",
+   "'Candidate stages (proposal)'"
+  ],
+  [
+   "<b>Propuesta pendiente de aprobación.</b> Correspondencia derivada de cadenas documentales; no consta como tabla en la fuente.",
+   "<b>Proposal pending approval.</b> Correspondence derived from documentary chains; not a table in the source."
+  ],
+  [
+   "` cita ${",
+   "` cites ${"
+  ],
+  [
+   "`${e.decision} cita ${e.fila}`",
+   "`${e.decision} cites ${e.fila}`"
+  ],
+  [
+   "`${e.submodulo_v02} en ${e.fila}`",
+   "`${e.submodulo_v02} in ${e.fila}`"
+  ],
+  [
+   "`<br>… y ${x.evidencias.length - 3} más`",
+   "`<br>… and ${x.evidencias.length - 3} more`"
+  ],
+  [
+   "`etapa <b>${",
+   "`stage <b>${"
+  ],
+  [
+   "} evidencia(s)`",
+   "} piece(s) of evidence`"
+  ],
+  [
+   "NO('No se encontró ninguna cadena documental que la vincule con una etapa.')",
+   "NO('No documentary chain links it to a stage.')"
+  ],
+  [
+   "sec('Decisiones que la citan',",
+   "sec('Decisions that cite it',"
+  ],
+  [
+   "NO('Ninguna decisión cita este código de ruta. No existe una tabla de correspondencia entre rutas v0.2 y decisiones R1–R7.')",
+   "NO('No decision cites this route code. There is no correspondence table between v0.2 routes and decisions R1–R7.')"
+  ],
+  [
+   "sec('Entradas y salidas', M.avisoES",
+   "sec('Inputs and outputs', M.avisoES"
+  ],
+  [
+   "sec('Rutas posteriores (relaciones que salen)', lr(sal, 'No hay relaciones documentadas que salgan de esta ruta.'))",
+   "sec('Next routes (outgoing relations)', lr(sal, 'No documented relations leave this route.'))"
+  ],
+  [
+   "sec('Rutas previas (relaciones que llegan)', lr(ent, 'No hay relaciones documentadas que lleguen a esta ruta.'))",
+   "sec('Previous routes (incoming relations)', lr(ent, 'No documented relations reach this route.'))"
+  ],
+  [
+   " · v0.2.1: ${",
+   " · v0.2.1: ${"
+  ],
+  [
+   "Relación entre rutas",
+   "Relation between routes"
+  ],
+  [
+   "código del prototipo",
+   "prototype code"
+  ],
+  [
+   "sec('Estado', campoV('Estado en la v0.2.1 (C6 §3)', x.estado_v021) + campoV('Cambios (CV)', x.cambios_cv) + campoV('Estado en la v0.2', x.estado_v02) + campoV('Fundamento (v0.2 §5.2)', x.fundamento_v02) + campoV('¿Automática? (v0.2)', x.automatica_v02) + campoV('Condición en el origen', x.condicion_origen, 'Ninguna.'))",
+   "sec('Status', campoV('Status in v0.2.1 (C6 §3)', x.estado_v021) + campoV('Changes (CV)', x.cambios_cv) + campoV('Status in v0.2', x.estado_v02) + campoV('Basis (v0.2 §5.2)', x.fundamento_v02) + campoV('Automatic? (v0.2)', x.automatica_v02) + campoV('Condition at origin', x.condicion_origen, 'None.'))"
+  ],
+  [
+   "sec('Extremos representados',",
+   "sec('Represented endpoints',"
+  ],
+  [
+   "«expandido»: el extremo se obtuvo de un rango o abreviatura de la fuente («R-MOD-01 a 06»).",
+   "«expanded»: the endpoint was obtained from a range or abbreviation in the source («R-MOD-01 to 06»)."
+  ],
+  [
+   "{ casopaso: 'Paso del caso hipotético', documento: 'Documento o acto', titulo: 'Título de la obligación alimentaria', plazo: 'Plazo', cambio: 'Registro de cambios', dusuaria: 'Decisión de la usuaria', dg: 'Diagnóstico C7', propuesta: 'Propuesta C7', bloqueante: 'Pregunta bloqueante', criterio: 'Criterio de cierre', regla: 'Regla unificada', derivacion: 'Derivación por dominio', arbol: 'Árbol de decisión', rutaetapa: 'Correspondencia ruta ↔ etapa', recnodo: 'Recorrido del caso', recarista: 'Conexión del recorrido', fila: 'Disposición de la matriz', pendiente: 'Pendiente', hallazgo: 'Hallazgo de auditoría', dependencia: 'Dependencia (C6)', modulo: 'Módulo estructural', modruta: 'Módulo de ruta', etapa: 'Etapa (submódulo)', restriccion: 'Restricción del agente' }",
+   "{ casopaso: 'Hypothetical case step', documento: 'Document or act', titulo: 'Support obligation title', plazo: 'Deadline', cambio: 'Change record', dusuaria: 'User decision', dg: 'C7 diagnosis', propuesta: 'C7 proposal', bloqueante: 'Blocking question', criterio: 'Closing criterion', regla: 'Unified rule', derivacion: 'Referral by domain', arbol: 'Decision tree', rutaetapa: 'Route ↔ stage correspondence', recnodo: 'Case flow', recarista: 'Flow connection', fila: 'Matrix provision', pendiente: 'Pending item', hallazgo: 'Audit finding', dependencia: 'Dependency (C6)', modulo: 'Structural module', modruta: 'Route module', etapa: 'Stage (submodule)', restriccion: 'Agent restriction' }"
+  ],
+  [
+   "'reserva'",
+   "'reservation'"
+  ],
+  [
+   ">VT con reserva</span>",
+   ">VT with reservation</span>"
+  ],
+  [
+   ">no cuenta: solo trazabilidad</span>",
+   ">not counted: traceability only</span>"
+  ],
+  [
+   ". El texto es un extracto de trabajo, no una transcripción completa; se coteja en SPIJ antes de producción.",
+   ". The text is a working extract, not a full transcription; it is checked against SPIJ before production."
+  ],
+  [
+   "campoV('Contenido (extracto)', x.texto) + campoV('Estado (texto literal)', x.estado) + campoV('Módulo y ruta', x.modulo_ruta, 'Sin módulo ni ruta en la exportación (MIG-010).') +",
+   "campoV('Content (extract)', x.texto) + campoV('Status (literal text)', x.estado) + campoV('Module and route', x.modulo_ruta, 'No module or route in the export (MIG-010).') +"
+  ],
+  [
+   "campoV('Origen en el documento', (x.origen_doc || []).join('; ')) + campoV('Observaciones', (x.observaciones || []).join(' · ')) + campoV('Nota de auditoría', x.nota_auditoria, 'Ninguna.')",
+   "campoV('Origin in the document', (x.origen_doc || []).join('; ')) + campoV('Observations', (x.observaciones || []).join(' · ')) + campoV('Audit note', x.nota_auditoria, 'None.')"
+  ],
+  [
+   "`Plazos en el extracto (${",
+   "`Deadlines in the extract (${"
+  ],
+  [
+   "NO('Ninguna por ID. Puede haber decisiones que citen la misma norma sin ID (MIG-008).')",
+   "NO('None by ID. Some decisions may cite the same statute without an ID (MIG-008).')"
+  ],
+  [
+   "sec('Pendientes', x.pendientes",
+   "sec('Pending items', x.pendientes"
+  ],
+  [
+   ">crítico</span>",
+   ">critical</span>"
+  ],
+  [
+   "campoV('Certeza', x.certeza) + campoV('Restricción del agente', x.restriccion) + campoV('Afecta a', x.afecta) + campoV('Qué lo resolvería', x.donde_resolverlo) + campoV('Dominio', x.dominio) + campoV('Derivación', x.derivacion)",
+   "campoV('Certainty', x.certeza) + campoV('Agent restriction', x.restriccion) + campoV('Affects', x.afecta) + campoV('What would resolve it', x.donde_resolverlo) + campoV('Domain', x.dominio) + campoV('Referral', x.derivacion)"
+  ],
+  [
+   "'Ruta de derivación por dominio (D101)'",
+   "'Referral route by domain (D101)'"
+  ],
+  [
+   "campoV('Impacto', x.impacto) + campoV('Descripción', x.descripcion) + campoV('Corrección propuesta', x.correccion_propuesta) + campoV('Responsable', x.responsable) + campoV('Fuente consultada', x.fuente_consultada) + campoV('Etapa', x.etapa)",
+   "campoV('Impact', x.impacto) + campoV('Description', x.descripcion) + campoV('Proposed correction', x.correccion_propuesta) + campoV('Owner', x.responsable) + campoV('Source consulted', x.fuente_consultada) + campoV('Stage', x.etapa)"
+  ],
+  [
+   "campoV('Qué conecta', x.que_conecta) + campoV('Fundamento', x.fundamento) + campoV('Estado', x.estado) + campoV('Revisión', x.revision) + campoV('Pendiente o hallazgo', x.pendiente_o_hallazgo, 'Ninguno.')",
+   "campoV('What it connects', x.que_conecta) + campoV('Basis', x.fundamento) + campoV('Status', x.estado) + campoV('Review', x.revision) + campoV('Pending item or finding', x.pendiente_o_hallazgo, 'None.')"
+  ],
+  [
+   "campo('Submódulos (v0.2)',",
+   "campo('Submodules (v0.2)',"
+  ],
+  [
+   "campoV('Dónde se investigó', x.donde_se_investigo) + campoV('Cambios registrados (CV)', x.n_cambios_cv)",
+   "campoV('Where it was researched', x.donde_se_investigo) + campoV('Recorded changes (CV)', x.n_cambios_cv)"
+  ],
+  [
+   "campo('Módulos de ruta que lo declaran',",
+   "campo('Route modules that declare it',"
+  ],
+  [
+   "NO('Ningún módulo de ruta lo nombra en su columna de cobertura.')",
+   "NO('No route module names it in its coverage column.')"
+  ],
+  [
+   "campo('Etapas y decisiones', NO('Las etapas de este prototipo están en los módulos de ruta; los submódulos de la v0.2 no tienen decisiones asignadas por ID.'))",
+   "campo('Stages and decisions', NO('This prototype’s stages are in the route modules; v0.2 submodules have no decisions assigned by ID.'))"
+  ],
+  [
+   "campoV('Cubre', x.cubre_v021) + campoV('Decisiones (tabla)', x.n_decisiones_tabla) + campoV('Cierre', x.cierre) + campoV('Nota', x.nota, 'Ninguna.')",
+   "campoV('Covers', x.cubre_v021) + campoV('Decisions (table)', x.n_decisiones_tabla) + campoV('Closed', x.cierre) + campoV('Note', x.nota, 'None.')"
+  ],
+  [
+   ">Abrir el módulo</button>",
+   ">Open the module</button>"
+  ],
+  [
+   "'Entradas del módulo según la matriz de títulos y la vía de ejecución'",
+   "'Module inputs per the title matrix and the enforcement track'"
+  ],
+  [
+   "campoV('Contenido', x.contenido) + campoV('Módulos de la v0.2.1', x.cubre_v021)",
+   "campoV('Content', x.contenido) + campoV('v0.2.1 modules', x.cubre_v021)"
+  ],
+  [
+   ">Abrir ${esc(x.modulo)}</button>",
+   ">Open ${esc(x.modulo)}</button>"
+  ],
+  [
+   "`Entradas y salidas de la etapa (${ese.length} registros)`",
+   "`Stage inputs and outputs (${ese.length} records)`"
+  ],
+  [
+   "`Plazos de la etapa (${pzE.length})`",
+   "`Stage deadlines (${pzE.length})`"
+  ],
+  [
+   "código del prototipo para la restricción ${x.numero}",
+   "prototype code for restriction ${x.numero}"
+  ],
+  [
+   "campoV('Texto', x.texto)",
+   "campoV('Text', x.texto)"
+  ],
+  [
+   "campoV('Pregunta', x.pregunta, 'No se localizó la pregunta.') + campoV('Resolución', x.resolucion || x.resultado) + campoV('Contenido (registro D1–D24)', x.contenido, '—')",
+   "campoV('Question', x.pregunta, 'Question not located.') + campoV('Resolution', x.resolucion || x.resultado) + campoV('Content (D1–D24 register)', x.contenido, '—')"
+  ],
+  [
+   "campo('Dónde aparece',",
+   "campo('Where it appears',"
+  ],
+  [
+   ">Decisión de la usuaria ${",
+   ">User decision ${"
+  ],
+  [
+   "sec('Cambios que aprueba',",
+   "sec('Changes it approves',"
+  ],
+  [
+   "NO('Ningún CV la cita.')",
+   "NO('No CV cites it.')"
+  ],
+  [
+   ">Hallazgo del diagnóstico ${",
+   ">Diagnosis finding ${"
+  ],
+  [
+   ">Propuesta ${x.id} (C7)</h2>",
+   ">Proposal ${x.id} (C7)</h2>"
+  ],
+  [
+   "campoV('Propuesta', x.propuesta) + campoV('Efecto si se aprueba', x.efecto)",
+   "campoV('Proposal', x.propuesta) + campoV('Effect if approved', x.efecto)"
+  ],
+  [
+   ">Pregunta bloqueante ${",
+   ">Blocking question ${"
+  ],
+  [
+   "campoV('Estado al cierre de la fase 0', x.estado_fase0) + campoV('Qué faltaba', x.que_faltaba) + campoV('Avance en la fase 1 y la fase 2', x.avance)",
+   "campoV('Status at close of phase 0', x.estado_fase0) + campoV('What was missing', x.que_faltaba) + campoV('Progress in phases 1 and 2', x.avance)"
+  ],
+  [
+   "campoV('Estado en el paso 5', x.estado_paso5) + campoV('Evidencia o lo que falta', x.evidencia) + campoV('Estado final (D101)', x.estado_final_D101)",
+   "campoV('Status at step 5', x.estado_paso5) + campoV('Evidence or what is missing', x.evidencia) + campoV('Final status (D101)', x.estado_final_D101)"
+  ],
+  [
+   ">Regla unificada ${",
+   ">Unified rule ${"
+  ],
+  [
+   "campoV('Regla', x.regla) + campoV('Sustituye o integra', x.integra) + campoV('Base', x.base)",
+   "campoV('Rule', x.regla) + campoV('Replaces or integrates', x.integra) + campoV('Basis', x.base)"
+  ],
+  [
+   ">Derivación: ${",
+   ">Referral: ${"
+  ],
+  [
+   "campoV('Ruta de derivación', x.ruta_derivacion) + campo('Pendientes',",
+   "campoV('Referral route', x.ruta_derivacion) + campo('Pending items',"
+  ],
+  [
+   "} pasos documentados en ${",
+   "} documented steps in ${"
+  ],
+  [
+   ">Abrir el árbol</button>",
+   ">Open the tree</button>"
+  ],
+  [
+   "'propuesta'",
+   "'proposal'"
+  ],
+  [
+   ">propuesta</span>",
+   ">proposal</span>"
+  ],
+  [
+   "<b>Propuesta pendiente de aprobación.</b> Use el modo revisión para aprobarla, corregirla o descartarla.",
+   "<b>Proposal pending approval.</b> Use review mode to approve, correct or discard it."
+  ],
+  [
+   "campo('Ruta',",
+   "campo('Route',"
+  ],
+  [
+   "campo('Evidencias documentales',",
+   "campo('Documentary evidence',"
+  ],
+  [
+   "`la decisión ${enlazar(e.decision)} la cita en su fuente` : `comparte el submódulo ${esc(e.submodulo_v02)}`",
+   "`decision ${enlazar(e.decision)} cites it in its source` : `shares submodule ${esc(e.submodulo_v02)}`"
+  ],
+  [
+   "Módulo / ruta de la fila: «",
+   "Row module / route: «"
+  ],
+  [
+   "{ proceso: 'proceso', subproceso: 'subproceso (abre su módulo)', decision: 'decisión (rombo)', terminador: 'inicio o fin', evento: 'evento o resultado', nota: 'nota' }",
+   "{ proceso: 'process', subproceso: 'subprocess (opens its module)', decision: 'decision (diamond)', terminador: 'start or end', evento: 'event or result', nota: 'note' }"
+  ],
+  [
+   ">fuera del POC</span>",
+   ">outside the POC</span>"
+  ],
+  [
+   "<b>Paso del recorrido propuesto, pendiente de aprobación.</b> Cada paso y conexión se apoya en la cita indicada; la fuente advierte que las rutas no se encadenan automáticamente.",
+   "<b>Proposed flow step, pending approval.</b> Each step and connection rests on the cited quote; the source warns that routes do not chain automatically."
+  ],
+  [
+   "<b>Revisión humana.</b>",
+   "<b>Human review.</b>"
+  ],
+  [
+   "campoV('Qué es', x.texto)",
+   "campoV('What it is', x.texto)"
+  ],
+  [
+   "campo('Salidas',",
+   "campo('Exits',"
+  ],
+  [
+   "esc(a.etiqueta || 'sigue')",
+   "esc(a.etiqueta || 'next')"
+  ],
+  [
+   "campo('Fundamento',",
+   "campo('Basis',"
+  ],
+  [
+   "campo('Abrir',",
+   "campo('Open',"
+  ],
+  [
+   ">Módulo ${e}</button>",
+   ">Module ${e}</button>"
+  ],
+  [
+   "NO('Ninguno registrado en este paso.')",
+   "NO('None recorded for this step.')"
+  ],
+  [
+   ">caso hipotético</span>",
+   ">hypothetical case</span>"
+  ],
+  [
+   ">alternativa no seguida</span>",
+   ">alternative not taken</span>"
+  ],
+  [
+   "<span class=\"val-sello\">✓ Validado por el equipo legal</span>",
+   "<span class=\"val-sello\">✓ Validated by the legal team</span>"
+  ],
+  [
+   " · respuesta: <b>",
+   " · answer: <b>"
+  ],
+  [
+   "<b>Queda pendiente.</b>",
+   "<b>Still pending.</b>"
+  ],
+  [
+   "<dt>Entradas (validadas)</dt>",
+   "<dt>Inputs (validated)</dt>"
+  ],
+  [
+   "<dt>Salidas (validadas)</dt>",
+   "<dt>Outputs (validated)</dt>"
+  ],
+  [
+   "'<span class=\"muted\">Ninguna</span>'",
+   "'<span class=\"muted\">None</span>'"
+  ],
+  [
+   "<dt>Plazos aportados en la validación</dt>",
+   "<dt>Deadlines provided in the validation</dt>"
+  ],
+  [
+   " · <b>por verificar</b>",
+   " · <b>to be verified</b>"
+  ],
+  [
+   "<dt>Norma o fuente</dt>",
+   "<dt>Statute or source</dt>"
+  ],
+  [
+   "<dt>Comentario</dt>",
+   "<dt>Comment</dt>"
+  ],
+  [
+   "<dt>Documentos descartados para este paso</dt>",
+   "<dt>Documents discarded for this step</dt>"
+  ],
+  [
+   "campo('Actor', esc(carril",
+   "campo('Actor', esc(carril"
+  ],
+  [
+   "campo('Plazos de la investigación',",
+   "campo('Deadlines from the research',"
+  ],
+  [
+   "`<div class=\"rel\"><span class=\"etq plazo\">⏱ ${esc(p.texto)}</span><span class=\"det\">Fuente: ${",
+   "`<div class=\"rel\"><span class=\"etq plazo\">⏱ ${esc(p.texto)}</span><span class=\"det\">Source: ${"
+  ],
+  [
+   " · fila ' + enlazar(p.fila)",
+   " · row ' + enlazar(p.fila)"
+  ],
+  [
+   "' (pendiente de validación)'",
+   "' (pending validation)'"
+  ],
+  [
+   "Plazos legales según la fuente; no describen la duración real.</div>",
+   "Legal deadlines per the source; they do not describe actual duration.</div>"
+  ],
+  [
+   "NO('La fuente no registra plazo para este paso.')",
+   "NO('The source records no deadline for this step.')"
+  ],
+  [
+   "sec('Propuesta original (historial, antes de la validación)', campo('Entradas propuestas', docs(x.entradas)) + campo('Salidas propuestas', docs(x.salidas)), false)",
+   "sec('Original proposal (history, before validation)', campo('Proposed inputs', docs(x.entradas)) + campo('Proposed outputs', docs(x.salidas)), false)"
+  ],
+  [
+   "campo('Entradas (documentos y requisitos)', docs(x.entradas)) + campo('Salidas (actos y documentos)', docs(x.salidas))",
+   "campo('Inputs (documents and requirements)', docs(x.entradas)) + campo('Outputs (acts and documents)', docs(x.salidas))"
+  ],
+  [
+   "campo('Decisiones del agente que aplican',",
+   "campo('Applicable agent decisions',"
+  ],
+  [
+   "campo('Filas de la matriz',",
+   "campo('Matrix rows',"
+  ],
+  [
+   "campoV('Nota', x.nota, '—')",
+   "campoV('Note', x.nota, '—')"
+  ],
+  [
+   "campo('Siguiente',",
+   "campo('Next',"
+  ],
+  [
+   "NO('Fin del caso.')",
+   "NO('End of the case.')"
+  ],
+  [
+   ">Documento o acto</div>",
+   ">Document or act</div>"
+  ],
+  [
+   ">catálogo del prototipo</span>",
+   ">prototype catalog</span>"
+  ],
+  [
+   "campo('Se produce en',",
+   "campo('Produced in',"
+  ],
+  [
+   "NO('No se detectó dónde se produce.')",
+   "NO('Where it is produced was not detected.')"
+  ],
+  [
+   "campo('Se exige en',",
+   "campo('Required in',"
+  ],
+  [
+   "NO('No se detectó dónde se exige.')",
+   "NO('Where it is required was not detected.')"
+  ],
+  [
+   "`Menciones (${aps.length})`",
+   "`Mentions (${aps.length})`"
+  ],
+  [
+   "{ entrada: 'entrada', salida: 'salida', entrada_discutida: 'entrada discutida', sin_determinar: 'sin rol' }",
+   "{ entrada: 'input', salida: 'output', entrada_discutida: 'disputed input', sin_determinar: 'no role' }"
+  ],
+  [
+   ">título (matriz de títulos)</span>",
+   ">title (title matrix)</span>"
+  ],
+  [
+   ">documento: ${",
+   ">document: ${"
+  ],
+  [
+   "{ Q1: '¿Puede establecer una obligación?', Q2: '¿Tiene mérito ejecutivo?', Q3: '¿Cuándo es exigible?', Q4: '¿Qué autoridad interviene?', Q5: '¿Cómo se ejecuta?', Q6: '¿Qué defensas caben?', Q7: '¿Consecuencias del incumplimiento?', Q8: '¿Habilita el REDAM?', Q9: '¿Consecuencia penal?', Q10: '¿Cómo se modifica o extingue?' }",
+   "{ Q1: 'Can it establish an obligation?', Q2: 'Is it directly enforceable?', Q3: 'When is it due?', Q4: 'Which authority acts?', Q5: 'How is it enforced?', Q6: 'What defenses apply?', Q7: 'Consequences of non-payment?', Q8: 'Does it enable REDAM?', Q9: 'Criminal consequence?', Q10: 'How is it modified or extinguished?' }"
+  ],
+  [
+   "sec('Matriz de las 10 preguntas (T263)',",
+   "sec('10-question matrix (T263)',"
+  ],
+  [
+   "V verificado · H hipótesis · CC controvertido · ? sin dato · — no aplica (valores literales).",
+   "V verified · H hypothesis · CC disputed · ? no data · — n/a (literal values)."
+  ],
+  [
+   "sec('Ejecución del título (T029)',",
+   "sec('Enforcement of the title (T029)',"
+  ],
+  [
+   ">Plazo legal según la fuente.</b> No describe la duración real del trámite. El agente no estima plazos de un caso (RU-02, OP-5).",
+   ">Legal deadline per the source.</b> It does not describe actual processing time. The agent does not estimate case durations (RU-02, OP-5)."
+  ],
+  [
+   "campoV('Naturaleza (origen del dato)', x.naturaleza) + campoV('Acto o contexto', limpio(x.acto)) + campoV('Actor', x.actor, '—') + campoV('Consecuencia', limpio(x.consecuencia || ''), '—') + campoV('Base', x.base, '—')",
+   "campoV('Nature (data origin)', x.naturaleza) + campoV('Act or context', limpio(x.acto)) + campoV('Actor', x.actor, '—') + campoV('Consequence', limpio(x.consecuencia || ''), '—') + campoV('Basis', x.base, '—')"
+  ],
+  [
+   "campo('Cómputo', x.computo.startsWith('no') ? NO('La fuente no dice si son días hábiles o calendario; no se infiere.') : esc(x.computo))",
+   "campo('Counting', x.computo.startsWith('no') ? NO('The source does not say whether business or calendar days; not inferred.') : esc(x.computo))"
+  ],
+  [
+   "campo('Ubicación',",
+   "campo('Placement',"
+  ],
+  [
+   "campo('Vínculos',",
+   "campo('Links',"
+  ],
+  [
+   "NO('Ninguno explícito.')",
+   "NO('None explicit.')"
+  ],
+  [
+   "sec('Decisiones que citan la fila de este plazo',",
+   "sec('Decisions citing this deadline’s row',"
+  ],
+  [
+   ">extraído del texto</span>",
+   ">extracted from text</span>"
+  ],
+  [
+   "data-acc=\"atras\" ${nav.puedeAtras ? '' : 'disabled'}>← Atrás</button>",
+   "data-acc=\"atras\" ${nav.puedeAtras ? '' : 'disabled'}>← Back</button>"
+  ],
+  [
+   ">Ver en ${esc(o.reg.modulo)}</button>",
+   ">View in ${esc(o.reg.modulo)}</button>"
+  ],
+  [
+   ">Cerrar</button>",
+   ">Close</button>"
+  ],
+  [
+   "No se encontró «${esc(id)}».",
+   "«${esc(id)}» not found."
+  ],
+  [
+   "`Filas originales en el DOCX (${orig.length})`",
+   "`Original rows in the DOCX (${orig.length})`"
+  ],
+  [
+   "<summary>Revisión ${",
+   "<summary>Review ${"
+  ],
+  [
+   "'<span class=\"muted\">sin marcar</span>'",
+   "'<span class=\"muted\">not marked</span>'"
+  ],
+  [
+   "placeholder=\"Nota (qué está bien, qué falta, qué corregir)\" aria-label=\"Nota de revisión\"",
+   "placeholder=\"Note (what is right, what is missing, what to fix)\" aria-label=\"Review note\""
+  ],
+  [
+   ">Guardar marca</button>",
+   ">Save mark</button>"
+  ],
+  [
+   ">Quitar</button>",
+   ">Remove</button>"
+  ],
+  [
+   "'Marca quitada.' : 'Marca guardada en este navegador.'",
+   "'Mark removed.' : 'Mark saved in this browser.'"
+  ],
+  [
+   "'Matriz de ruta (columna «Plazo»)'",
+   "'Route matrix («Deadline» column)'"
+  ],
+  [
+   "'Tablas específicas (apelación, protección, denuncia, proceso inmediato)'",
+   "'Specific tables (appeal, protection, complaint, immediate proceeding)'"
+  ],
+  [
+   "'Texto de una decisión del agente'",
+   "'Text of an agent decision'"
+  ],
+  [
+   "'Extracto de una disposición de la matriz'",
+   "'Extract of a matrix provision'"
+  ],
+  [
+   "<b>Plazos legales según la fuente.</b> No describen la duración real de los procesos (la fuente lo advierte en §24.4 y §26). El agente no estima plazos de un caso (RU-02, OP-5), y la duración real (M27.2) sigue pendiente. El cómputo en días hábiles o calendario solo se indica cuando la fuente lo dice; no se infiere.",
+   "<b>Legal deadlines per the source.</b> They do not describe actual case duration (the source warns in §24.4 and §26). The agent does not estimate case durations (RU-02, OP-5), and actual duration (M27.2) is still pending. Business vs. calendar days is shown only when the source says so; it is not inferred."
+  ],
+  [
+   ">Módulo <select id=\"pz-mod\"><option value=\"\">Todos</option>",
+   ">Module <select id=\"pz-mod\"><option value=\"\">All</option>"
+  ],
+  [
+   ">Origen <select id=\"pz-ori\"><option value=\"\">Todos</option>",
+   ">Origin <select id=\"pz-ori\"><option value=\"\">All</option>"
+  ],
+  [
+   ">Cómputo <select id=\"pz-com\"><option value=\"\">Todos</option>",
+   ">Counting <select id=\"pz-com\"><option value=\"\">All</option>"
+  ],
+  [
+   ">Carácter <select id=\"pz-car\"><option value=\"\">Todos</option>",
+   ">Character <select id=\"pz-car\"><option value=\"\">All</option>"
+  ],
+  [
+   ">Texto <input id=\"pz-q\"",
+   ">Text <input id=\"pz-q\""
+  ],
+  [
+   "placeholder=\"apelación, REDAM, 24 horas…\"",
+   "placeholder=\"appeal, REDAM, 24 horas…\""
+  ],
+  [
+   "} de ${D.plazos.length} plazos · ${",
+   "} of ${D.plazos.length} deadlines · ${"
+  ],
+  [
+   "} menciones excluidas por no ser plazos (edad, pena, horario, sanción)",
+   "} mentions excluded as non-deadlines (age, penalty, hours, sanction)"
+  ],
+  [
+   "<th>ID</th><th>Plazo (literal)</th><th>Acto o contexto</th><th>Actor</th><th>Consecuencia</th><th>Base</th><th>Cómputo</th><th>Carácter</th><th>Vínculos</th>",
+   "<th>ID</th><th>Deadline (literal)</th><th>Act or context</th><th>Actor</th><th>Consequence</th><th>Basis</th><th>Counting</th><th>Character</th><th>Links</th>"
+  ],
+  [
+   "'<span class=\"muted\">no especificado</span>'",
+   "'<span class=\"muted\">not specified</span>'"
+  ],
+  [
+   "Ningún plazo coincide con los filtros.",
+   "No deadline matches the filters."
+  ],
+  [
+   "'sin etapa explícita'",
+   "'no explicit stage'"
+  ],
+  [
+   "'en filas que citan sus decisiones'",
+   "'in rows cited by its decisions'"
+  ],
+  [
+   "'disposiciones que ninguna decisión cita por ID'",
+   "'provisions no decision cites by ID'"
+  ],
+  [
+   "{ columna_explicita: 'columna de la fuente', inferido_por_contexto: 'rol inferido del texto', mencion_sin_rol: 'mención sin rol' }",
+   "{ columna_explicita: 'source column', inferido_por_contexto: 'role inferred from text', mencion_sin_rol: 'mention without role' }"
+  ],
+  [
+   "} menciones</span>",
+   "} mentions</span>"
+  ],
+  [
+   "'Se exige después en' : 'Se produce en'",
+   "'Required later in' : 'Produced in'"
+  ],
+  [
+   "'Entradas: documentos y requisitos'",
+   "'Inputs: documents and requirements'"
+  ],
+  [
+   "'Entradas discutidas', 'La matriz de títulos marca la celda como CC, H o «?»: el título podría no habilitar esta vía.'",
+   "'Disputed inputs', 'The title matrix marks the cell CC, H or «?»: the title may not enable this track.'"
+  ],
+  [
+   "'Salidas: actos y documentos que se producen'",
+   "'Outputs: acts and documents produced'"
+  ],
+  [
+   "'Documentos mencionados sin rol determinado', 'El texto los nombra, pero no permite saber si se exigen o se producen aquí.'",
+   "'Documents mentioned without a determined role', 'The text names them but does not show whether they are required or produced here.'"
+  ],
+  [
+   "Aún no hay entradas ni salidas registradas aquí: la investigación no las anotó para este elemento. Se completan en la validación; mientras tanto, revise la ficha de la etapa o el paso equivalente del «Caso».",
+   "No inputs or outputs recorded here yet: the research did not note them for this item. They are completed during validation; meanwhile, see the stage card or the equivalent step in «Case»."
+  ],
+  [
+   "<b>Propuesta para validar.</b> La investigación registró qué debe responder el agente, no la lista de documentos de cada paso. Esta lista se armó con lo que la investigación sí dice (columnas que nombran requisitos o resultados) y con documentos que aparecen en el texto. Lo marcado «rol inferido» o «mención sin rol» es lo que más necesita revisión.",
+   "<b>Proposal to validate.</b> The research recorded what the agent should answer, not each step’s document list. This list was built from what the research does say (columns naming requirements or outcomes) and from documents appearing in the text. Items marked «inferred role» or «mention without role» most need review."
+  ],
+  [
+   "} documentos o actos con menciones · ${",
+   "} documents or acts with mentions · ${"
+  ],
+  [
+   "} registros (${",
+   "} records (${"
+  ],
+  [
+   "} de columnas de la fuente, ${",
+   "} from source columns, ${"
+  ],
+  [
+   "} con rol inferido, ${",
+   "} with inferred role, ${"
+  ],
+  [
+   "} sin rol). La columna «Título» enlaza con la matriz de títulos T01–T14.",
+   "} without role). The «Title» column links to the title matrix T01–T14."
+  ],
+  [
+   "<th>Documento o acto</th><th>Tipo</th><th>Título</th><th>Se produce en</th><th>Se exige en</th><th>Menciones</th>",
+   "<th>Document or act</th><th>Type</th><th>Title</th><th>Produced in</th><th>Required in</th><th>Mentions</th>"
+  ],
+  [
+   "Matriz de títulos (T01–T14) · fuente: T263 y T029",
+   "Title matrix (T01–T14) · source: T263 and T029"
+  ],
+  [
+   "<th>Título</th>${",
+   "<th>Title</th>${"
+  ],
+  [
+   "Q1 ¿puede establecer una obligación? · Q2 ¿mérito ejecutivo? · Q3 ¿cuándo es exigible? · Q4 ¿qué autoridad interviene? · Q5 ¿cómo se ejecuta? · Q6 ¿qué defensas caben? · Q7 ¿consecuencias del incumplimiento? · Q8 ¿habilita el REDAM? · Q9 ¿consecuencia penal? · Q10 ¿cómo se modifica o extingue? (C4 §4). Valores literales de la fuente: V, H, CC, ?, — y sus marcas (†, ‡, *).",
+   "Q1 can it establish an obligation? · Q2 directly enforceable? · Q3 when is it due? · Q4 which authority acts? · Q5 how is it enforced? · Q6 what defenses apply? · Q7 consequences of non-payment? · Q8 does it enable REDAM? · Q9 criminal consequence? · Q10 how is it modified or extinguished? (C4 §4). Literal source values: V, H, CC, ?, — and their marks (†, ‡, *)."
+  ],
+  [
+   "'Diagrama de flujo del recorrido de un caso de alimentos'",
+   "'Flowchart of a child support case'"
+  ],
+  [
+   "' · fuera del POC'",
+   "' · outside the POC'"
+  ],
+  [
+   "'Revisión humana: '",
+   "'Human review: '"
+  ],
+  [
+   "' plazos'",
+   "' deadlines'"
+  ],
+  [
+   "Vista POC: ocultar violencia, filiación, internacional y supuestos especiales",
+   "POC view: hide violence, filiation, international and special cases"
+  ],
+  [
+   "<b>Símbolos:</b> rectángulo = proceso · rectángulo con barras = subproceso (abre su módulo) · rombo = decisión (Sí/No) · óvalo = inicio o fin ·",
+   "<b>Symbols:</b> rectangle = process · rectangle with bars = subprocess (opens its module) · diamond = decision (Yes/No) · oval = start or end ·"
+  ],
+  [
+   "= requiere revisión humana · gris rayado = fuera del POC.",
+   "= requires human review · grey dashed = outside the POC."
+  ],
+  [
+   "/^(Sí|No)\\b/",
+   "/^(Sí|No|Yes)\\b/"
+  ],
+  [
+   "<b>Supuestos:</b>",
+   "<b>Assumptions:</b>"
+  ],
+  [
+   "Cada carril es un actor y cada bloque de columnas es una fase. Pulse un paso para ver sus plazos, documentos de entrada y salida, decisiones del agente y fundamento.",
+   "Each lane is an actor and each column block is a phase. Click a step to see its deadlines, input and output documents, agent decisions and basis."
+  ],
+  [
+   "= requiere revisión humana. «✓ validado» = entradas y salidas validadas por el equipo legal (D104). ⏱ = plazos · «doc» = documentos de entrada o salida. Las flechas que vuelven atrás pasan por abajo.",
+   "= requires human review. «✓ validated» = inputs and outputs validated by the legal team (D104). ⏱ = deadlines · «doc» = input or output documents. Backward arrows run underneath."
+  ],
+  [
+   "'✓ validado · pendiente' : '✓ validado'",
+   "'✓ validated · pending' : '✓ validated'"
+  ],
+  [
+   "<b>Propuesta pendiente de aprobación.</b> ",
+   "<b>Proposal pending approval.</b> "
+  ],
+  [
+   ">Ocultar nota</button>`",
+   ">Hide note</button>`"
+  ],
+  [
+   "Pulse un paso para ver su fundamento y abrir el módulo, la ruta o el árbol que lo desarrolla. Arrastre para recorrer el mapa.",
+   "Click a step to see its basis and open the module, route or tree that develops it. Drag to move around the map."
+  ],
+  [
+   "Tabla ${esc(a.tabla)} del DOCX: ${esc(a.origen.seccion)}. Se reproduce sin cambios; los ID son enlaces. El código ${esc(a.id)} es del prototipo.",
+   "DOCX table ${esc(a.tabla)}: ${esc(a.origen.seccion)}. Reproduced unchanged (in Spanish); IDs are links. Code ${esc(a.id)} is the prototype’s."
+  ],
+  [
+   "D: { t: 'Decisiones de la usuaria (D1–D103)'",
+   "D: { t: 'User decisions (D1–D104)'"
+  ],
+  [
+   "cols: [['Pregunta', (x) => x.pregunta || x.contenido], ['Resolución', (x) => x.resolucion || x.resultado]]",
+   "cols: [['Question', (x) => x.pregunta || x.contenido], ['Resolution', (x) => x.resolucion || x.resultado]]"
+  ],
+  [
+   "CV: { t: 'Registro de cambios (CV-001–CV-308)'",
+   "CV: { t: 'Change register (CV-001–CV-334)'"
+  ],
+  [
+   "cols: [['Cambio', (x) =>",
+   "cols: [['Change', (x) =>"
+  ],
+  [
+   "['Aprobado en', (x) => x.aprobado_en.join(', ')]",
+   "['Approved in', (x) => x.aprobado_en.join(', ')]"
+  ],
+  [
+   "DG: { t: 'Diagnóstico C7 (DG)'",
+   "DG: { t: 'C7 diagnosis (DG)'"
+  ],
+  [
+   "cols: [['Hallazgo', (x) =>",
+   "cols: [['Finding', (x) =>"
+  ],
+  [
+   "['Tratamiento', (x) =>",
+   "['Treatment', (x) =>"
+  ],
+  [
+   "B: { t: 'Preguntas bloqueantes (B01–B17)'",
+   "B: { t: 'Blocking questions (B01–B17)'"
+  ],
+  [
+   "cols: [['Estado al cierre de la fase 0', (x) => x.estado_fase0], ['Avance posterior', (x) => x.avance]]",
+   "cols: [['Status at close of phase 0', (x) => x.estado_fase0], ['Later progress', (x) => x.avance]]"
+  ],
+  [
+   "K: { t: 'Criterios de cierre (K1–K9)'",
+   "K: { t: 'Closing criteria (K1–K9)'"
+  ],
+  [
+   "cols: [['Criterio', (x) => x.criterio], ['Estado final (D101)', (x) => x.estado_final_D101]]",
+   "cols: [['Criterion', (x) => x.criterio], ['Final status (D101)', (x) => x.estado_final_D101]]"
+  ],
+  [
+   "RU: { t: 'Reglas unificadas (RU)'",
+   "RU: { t: 'Unified rules (RU)'"
+  ],
+  [
+   "cols: [['Regla', (x) => x.regla], ['Nivel', (x) => x.nivel]]",
+   "cols: [['Rule', (x) => x.regla], ['Level', (x) => x.nivel]]"
+  ],
+  [
+   "DER: { t: 'Derivación por dominio'",
+   "DER: { t: 'Referral by domain'"
+  ],
+  [
+   "cols: [['Dominio', (x) => x.dominio], ['Ruta de derivación', (x) => x.ruta_derivacion]]",
+   "cols: [['Domain', (x) => x.dominio], ['Referral route', (x) => x.ruta_derivacion]]"
+  ],
+  [
+   "RE: { t: 'Rutas ↔ etapas (propuesta)'",
+   "RE: { t: 'Routes ↔ stages (proposal)'"
+  ],
+  [
+   "cols: [['Ruta', (x) =>",
+   "cols: [['Route', (x) =>"
+  ],
+  [
+   "['Etapa', (x) => x.etapa], ['Evidencias', (x) => String(x.n_evidencias)]]",
+   "['Stage', (x) => x.etapa], ['Evidence', (x) => String(x.n_evidencias)]]"
+  ],
+  [
+   "REV: { t: 'Mis marcas de revisión'",
+   "REV: { t: 'My review marks'"
+  ],
+  [
+   "cols: [['Estado', (x) => M.ETQ_REV[x.estado] || '—'], ['Nota', (x) => x.nota], ['Fecha', (x) => x.fecha]]",
+   "cols: [['Status', (x) => M.ETQ_REV[x.estado] || '—'], ['Note', (x) => x.nota], ['Date', (x) => x.fecha]]"
+  ],
+  [
+   "banda('Cada fila sale de una cadena documental: una decisión de la etapa cita una fila de la matriz cuyo campo «módulo / ruta» nombra la ruta, o la etapa y la fila comparten un submódulo de la v0.2. Apruebe, corrija o descarte cada fila con el modo revisión.')",
+   "banda('Each row comes from a documentary chain: a stage decision cites a matrix row whose «module / route» field names the route, or the stage and the row share a v0.2 submodule. Approve, correct or discard each row with review mode.')"
+  ],
+  [
+   ">Copiar marcas (JSON)</button>",
+   ">Copy marks (JSON)</button>"
+  ],
+  [
+   ">Descargar JSON</button>",
+   ">Download JSON</button>"
+  ],
+  [
+   ">Importar JSON<input",
+   ">Import JSON<input"
+  ],
+  [
+   "Las marcas se guardan solo en este navegador. Expórtelas para compartirlas.",
+   "Marks are saved only in this browser. Export them to share."
+  ],
+  [
+   "} registros. Pulse una fila para abrir la ficha.",
+   "} records. Click a row to open its card."
+  ],
+  [
+   "'Marcas copiadas al portapapeles.'",
+   "'Marks copied to the clipboard.'"
+  ],
+  [
+   "'Si la descarga no empieza (por ejemplo, en la página publicada), use «Copiar marcas».'",
+   "'If the download does not start (for example, on the published page), use «Copy marks».'"
+  ],
+  [
+   "'El archivo no es un JSON de marcas válido.'",
+   "'The file is not a valid marks JSON.'"
+  ],
+  [
+   "} de ${D.decisiones.length} entradas con los filtros actuales. Pulse una fila para abrir su ficha.",
+   "} of ${D.decisiones.length} entries with current filters. Click a row to open its card."
+  ],
+  [
+   "<th>ID</th><th>Nivel</th><th>Módulo · etapa</th><th>Actor o perspectiva</th><th>Situación o consulta</th><th>Decisión o respuesta</th><th>Fuente</th><th>Alertas</th>",
+   "<th>ID</th><th>Level</th><th>Module · stage</th><th>Actor or perspective</th><th>Situation or query</th><th>Decision or answer</th><th>Source</th><th>Alerts</th>"
+  ],
+  [
+   ">provisional</span> ",
+   ">provisional</span> "
+  ],
+  [
+   "'<div class=\"vacio\" style=\"padding:12px\">Sin resultados.</div>'",
+   "'<div class=\"vacio\" style=\"padding:12px\">No results.</div>'"
+  ],
+  [
+   "tipo: 'Decisión'",
+   "tipo: 'Decision'"
+  ],
+  [
+   "tipo: 'Ruta'",
+   "tipo: 'Route'"
+  ],
+  [
+   "tipo: 'Módulo'",
+   "tipo: 'Module'"
+  ],
+  [
+   "tipo: 'Módulo de ruta'",
+   "tipo: 'Route module'"
+  ],
+  [
+   "tipo: 'Etapa'",
+   "tipo: 'Stage'"
+  ],
+  [
+   "tipo: 'Disposición'",
+   "tipo: 'Provision'"
+  ],
+  [
+   "tipo: 'Pendiente'",
+   "tipo: 'Pending item'"
+  ],
+  [
+   "tipo: 'Hallazgo'",
+   "tipo: 'Finding'"
+  ],
+  [
+   "tipo: 'Dependencia'",
+   "tipo: 'Dependency'"
+  ],
+  [
+   "tipo: 'Relación'",
+   "tipo: 'Relation'"
+  ],
+  [
+   "tipo: 'Restricción'",
+   "tipo: 'Restriction'"
+  ],
+  [
+   "tipo: 'Decisión de la usuaria'",
+   "tipo: 'User decision'"
+  ],
+  [
+   "tipo: 'Cambio'",
+   "tipo: 'Change'"
+  ],
+  [
+   "tipo: 'Diagnóstico'",
+   "tipo: 'Diagnosis'"
+  ],
+  [
+   "tipo: 'Pregunta bloqueante'",
+   "tipo: 'Blocking question'"
+  ],
+  [
+   "tipo: 'Criterio de cierre'",
+   "tipo: 'Closing criterion'"
+  ],
+  [
+   "tipo: 'Regla unificada'",
+   "tipo: 'Unified rule'"
+  ],
+  [
+   "tipo: 'Árbol'",
+   "tipo: 'Tree'"
+  ],
+  [
+   "tipo: 'Recorrido'",
+   "tipo: 'Flow'"
+  ],
+  [
+   "tipo: 'Caso'",
+   "tipo: 'Case'"
+  ],
+  [
+   "tipo: 'Documento'",
+   "tipo: 'Document'"
+  ],
+  [
+   "tipo: 'Título'",
+   "tipo: 'Title'"
+  ],
+  [
+   "tipo: 'Plazo'",
+   "tipo: 'Deadline'"
+  ],
+  [
+   "{ INI: 'Entrada', FIL: 'Filiación', AUT: 'Autocomposición', JUD: 'Judicial', CAU: 'Cautelar', VIO: 'Violencia', IMP: 'Impugnación', EJE: 'Ejecución', PEN: 'Penal', MOD: 'Modificación', ESP: 'Internacional', FIN: 'Cierre' }",
+   "{ INI: 'Entry', FIL: 'Filiation', AUT: 'Self-settlement', JUD: 'Judicial', CAU: 'Interim', VIO: 'Violence', IMP: 'Appeals', EJE: 'Enforcement', PEN: 'Criminal', MOD: 'Modification', ESP: 'International', FIN: 'Closure' }"
+  ],
+  [
+   "lista.setAttribute('aria-label', 'Módulos')",
+   "lista.setAttribute('aria-label', 'Modules')"
+  ],
+  [
+   "'(sin módulo)'",
+   "'(no module)'"
+  ],
+  [
+   "'Fase 2 §17 (R3, bloque C): valor literal del campo «sub»'",
+   "'Phase 2 §17 (R3, block C): literal value of field «sub»'"
+  ]
+ ]
+}

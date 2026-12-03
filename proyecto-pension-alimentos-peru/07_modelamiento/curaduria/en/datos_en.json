@@ -1,0 +1,789 @@
+{
+ "_nota": "English overlay for the English copy. Quotes from the Spanish source (fundamento.cita), statute names (normas) and the research corpus stay in Spanish.",
+ "aviso_corpus": "English copy for presentation. The interface, the flow, the hypothetical case and the legal team's validation are translated (unreviewed translation). The research corpus (agent decisions, matrix rows, pending items, audit findings, change records), verbatim quotes and statute names are kept in the original Spanish to preserve their legal meaning.",
+ "leyenda": {
+  "A_juridica": [
+   "A legal",
+   "Stated as a rule, with its source and cut-off date."
+  ],
+  "A_diseno": [
+   "A-design",
+   "Governs agent behavior; never presented as a legal rule."
+  ],
+  "B": [
+   "B",
+   "Guides and warns; a conclusive answer requires human review."
+  ],
+  "C": [
+   "C",
+   "Guides with an explicit controversy warning, no conclusion."
+  ],
+  "D": [
+   "D",
+   "Does not answer the merits; refers per the domain table."
+  ]
+ },
+ "recorrido": {
+  "nota": "Flowchart of a case. Rectangles: processes; rectangles with side bars: subprocesses (open their module); diamonds: decisions with Yes/No exits; ovals: start and end. Every node and arrow cites its basis. FL-* and FLX-* codes are the prototype's. The source warns that «routes do not chain automatically: each exit is triggered by a fact the agent asks about» (T005).",
+  "poc": "At the 02/12/2026 meeting it was agreed to leave the violence, filiation and international branches and the special cases out of the proof of concept. They remain on the map, marked «outside the POC», and can be hidden.",
+  "nodos": {
+   "FL-01": [
+    "Start: someone needs child support",
+    "Initial query from the claimant or the payer.",
+    ""
+   ],
+   "FL-02": [
+    "Diagnosis and classification",
+    "Profile and perspective; case status (existing files and titles); risk and referral.",
+    ""
+   ],
+   "FL-03": [
+    "Are there signs of risk or violence?",
+    "Step 0 of every tree.",
+    ""
+   ],
+   "FL-04": [
+    "Violence triage (R4.7) and parallel protection (R4)",
+    "Emergency: 105 or police station. Risk without emergency: protection route in parallel with the support route.",
+    "Triage decisions are mostly level B (guide and refer)."
+   ],
+   "FL-05": [
+    "Does either party live abroad?",
+    "The foreign element is handled with R5.",
+    ""
+   ],
+   "FL-06": [
+    "International rules (R5)",
+    "Jurisdiction, treaties, service abroad, exequatur and collection when the payer lives abroad.",
+    "Half of R5 decisions are level C (P-005, P-016 to P-018)."
+   ],
+   "FL-07": [
+    "Is there already a title or a fixed support amount?",
+    "If there is already a judgment or settlement record, R1 is not the route.",
+    ""
+   ],
+   "FL-08": [
+    "Is filiation established?",
+    "Filiation is not always a prerequisite: there are six ways to a support order.",
+    ""
+   ],
+   "FL-09": [
+    "Filiation (M02): acknowledgment or proceeding with joined support claim",
+    "Voluntary acknowledgment, special proceeding under Law 28457 with support joined, or other routes.",
+    "Choosing whether filiation goes first, in parallel or joined with support is a strategic decision: R1-70 and FI-1 to FI-5 are level C."
+   ],
+   "FL-10": [
+    "Do the parties try to agree before suing?",
+    "Conciliation is optional: suing never requires prior conciliation.",
+    ""
+   ],
+   "FL-11": [
+    "Self-settlement routes: private agreement, conciliation center or DEMUNA",
+    "They may end in a settlement record (title) or without agreement.",
+    "A private agreement is not clearly enforceable (T10 in CC; TI-6 at level C)."
+   ],
+   "FL-12": [
+    "Was there an agreement?",
+    "Conciliation ends in full agreement, partial agreement, no agreement or non-attendance.",
+    "With a partial agreement, the agent does not state how the record relates to a claim for the rest (P-063, blocking)."
+   ],
+   "FL-13": [
+    "Child support court proceeding (R1)",
+    "Claim, admission, answer, single hearing, judgment and appeal.",
+    ""
+   ],
+   "FL-14": [
+    "Title: settlement record or judgment",
+    "A settlement record with agreement is an enforceable title; the judgment is enforced even if appealed.",
+    ""
+   ],
+   "FL-15": [
+    "Does the payer pay the support?",
+    "Condition checked every period.",
+    ""
+   ],
+   "FL-16": [
+    "Enforcement and collection (R2): calculation, demand for payment, wage withholding or attachment",
+    "Calculation of arrears, demand for payment and enforcement measures.",
+    "When arrears start to accrue (R1-49, C; AH-005) and allocation of partial payments (TI-8, B) need review."
+   ],
+   "FL-17": [
+    "Was the whole debt collected?",
+    "Payment counts only when the obligation is fully performed.",
+    ""
+   ],
+   "FL-18": [
+    "REDAM and, if applicable, criminal route (R3)",
+    "Registration in REDAM with 3 unpaid installments; referral of copies to the prosecutor with a final judgment, demand and consent.",
+    "The criminal route requires the representative's express consent (R2-16, C); settlement records and orders as a criminal basis remain CC (P-002); referral when the child is an adult (P-004)."
+   ],
+   "FL-19": [
+    "Does the support need to change or end?",
+    "Increase, reduce, apportion, change the form, or stop paying.",
+    ""
+   ],
+   "FL-20": [
+    "Modification, release or termination (R6)",
+    "Only a fixed support amount can be increased, reduced or released.",
+    "When the change takes effect is unresolved (R6-25 and R6-26, C; P-008)."
+   ],
+   "FL-21": [
+    "What was the result?",
+    "New support amount or end of the obligation.",
+    ""
+   ],
+   "FL-22": [
+    "End: obligation extinguished and debt paid",
+    "Payment cancels the REDAM entry but does not by itself end criminal proceedings.",
+    ""
+   ],
+   "FL-23": [
+    "Special cases (R7) that cross the flow",
+    "Notarial agreement, payer in prison, adolescent payer, preventive attachment.",
+    ""
+   ]
+  },
+  "aristas": {
+   "FLX-03": "Yes",
+   "FLX-04": "then returns to the flow",
+   "FLX-05": "No",
+   "FLX-06": "Yes",
+   "FLX-07": "with R5 rules",
+   "FLX-08": "No",
+   "FLX-09": "Yes",
+   "FLX-10": "No",
+   "FLX-11": "No",
+   "FLX-12": "bond established or joined",
+   "FLX-13": "Yes",
+   "FLX-14": "Yes",
+   "FLX-15": "No",
+   "FLX-17": "Yes: record with agreement",
+   "FLX-18": "No (or partial: for the rest)",
+   "FLX-19": "judgment",
+   "FLX-21": "Yes",
+   "FLX-22": "No",
+   "FLX-24": "No",
+   "FLX-25": "civil enforcement continues",
+   "FLX-26": "Yes: debt paid",
+   "FLX-27": "Yes",
+   "FLX-28": "No: support continues, next period",
+   "FLX-30": "new support amount: due again",
+   "FLX-31": "release or termination"
+  }
+ },
+ "caso": {
+  "titulo": "Hypothetical case: support for Mateo",
+  "estado": "hypothetical demonstration case; inputs and outputs validated by the legal team (D104)",
+  "hechos": "Ana and Luis are married and have a son, Mateo, aged 7, with a birth certificate. They separate. They try a private agreement and then out-of-court conciliation, without success. Ana sues for support for Mateo. Luis appeals and the judgment becomes final. Luis does not pay, and Ana enforces it until she collects. A year later, Ana asks for an increase; if Luis does not pay the new amount, the case returns to enforcement.",
+  "supuestos": [
+   "Fictitious case for the proof of concept (POC). Names and facts are invented.",
+   "Mateo is a child of the marriage: filiation is established (Civil Code 361, row A-001). No filiation proceeding.",
+   "No violence, no international element and no special cases: branches outside the POC (meeting of 02/12/2026).",
+   "Support is claimed in a stand-alone proceeding (R-JUD-01), not joined to the divorce. If joined, the specialized judge would hear it (R1-69, level B).",
+   "Since the child is a minor, the single-proceeding rules apply (decisions marked «PU»).",
+   "Deadlines are legal deadlines per the source; they do not describe actual duration (§24.4, §26; OP-5)."
+  ],
+  "carriles": {
+   "L1": "Ana (mother, represents Mateo)",
+   "L2": "Luis (father, payer)",
+   "L3": "Conciliation center",
+   "L4": "Justice of the peace court (juzgado de paz letrado)",
+   "L5": "Family court (2nd instance)",
+   "L6": "Third parties (employer, bank)",
+   "L7": "REDAM (debtor registry)",
+   "LX": "Alternatives not taken in this case"
+  },
+  "fases": {
+   "F1": "Separation",
+   "F2": "Private agreement attempt",
+   "F3": "Out-of-court conciliation",
+   "F4": "Claim and admission",
+   "F5": "Answer",
+   "F6": "Single hearing and judgment",
+   "F7": "Appeal and final judgment",
+   "F8": "Enforcement and collection",
+   "F9": "Payment and closing of the debt",
+   "F10": "Increase (new proceeding)",
+   "F11": "New support amount"
+  },
+  "flujo": {
+   "No": "No",
+   "Sí": "Yes",
+   "No: alternativa": "No: alternative",
+   "en paralelo": "in parallel",
+   "No: vuelve a la ejecución con la nueva pensión": "No: back to enforcement with the new amount"
+  },
+  "pasos": {
+   "CS-01": {
+    "titulo": "Ana and Luis separate; Mateo needs support",
+    "nota": "As a child of the marriage, Luis's paternity is presumed (A-001): no filiation proceeding is needed."
+   },
+   "CS-02": {
+    "titulo": "Ana proposes a private agreement to Luis",
+    "revision_humana": "A private agreement is not clearly enforceable (T10 in CC; TI-6, level C)."
+   },
+   "CS-03": {
+    "titulo": "Does Luis accept the agreement?"
+   },
+   "CS-04": {
+    "titulo": "Ana requests conciliation at a conciliation center",
+    "nota": "Conciliation is optional: Ana could sue directly (H30, H141).",
+    "plazos": [
+     "Representation by power of attorney recorded in a document, up to one business day before the hearing"
+    ]
+   },
+   "CS-05": {
+    "titulo": "The center invites the parties and holds the hearing",
+    "nota": "If a party does not attend, the conciliator sets a new date (C-007).",
+    "plazos": [
+     "Not documented for conciliation centers: art. 12 of Law 26872 was only partly read"
+    ]
+   },
+   "CS-06": {
+    "titulo": "Is there an agreement?"
+   },
+   "CS-07": {
+    "titulo": "The center issues the no-agreement record",
+    "nota": "It is a conciliation record, but without agreement: it is not an enforceable title. Only a record with agreement is (C-013)."
+   },
+   "CS-08": {
+    "titulo": "Ana sues for support for Mateo before the justice of the peace court",
+    "revision_humana": "Whether a lawyer is needed is disputed (R1-03, C). The court's jurisdiction «without proof of the bond» is level B (R1-01, AH-003); here the bond is beyond doubt.",
+    "nota": "Ana sues on Mateo's behalf (R1-02). She pays no court fees if the support claimed does not exceed 20 URP (R1-05). She can file the form without a lawyer (R1-07)."
+   },
+   "CS-09": {
+    "titulo": "The judge admits the claim and orders advance support in the same order",
+    "revision_humana": "Whether advance support always goes in the admission order or only if requested within 3 days is under review (R1-23, B; AH-007).",
+    "plazos": [
+     "Hearing no later than 10 days after service of the claim",
+     "Third parties report income within 7 business days"
+    ]
+   },
+   "CS-10": {
+    "titulo": "Luis is served at his actual address and electronic mailbox"
+   },
+   "CS-11": {
+    "titulo": "Luis answers the claim and attaches his income statement",
+    "nota": "If he does not answer, he is declared in default. Whether the presumption of truth applies in support cases is disputed (R1-21, C).",
+    "plazos": [
+     "5 peremptory days"
+    ]
+   },
+   "CS-12": {
+    "titulo": "Single hearing: cleansing, invitation to settle, disputed points and evidence",
+    "revision_humana": "The hearing-date rule and the prosecutor's role are level C (R1-30, R1-38).",
+    "plazos": [
+     "Hearing date: 10 days (disputed rule)"
+    ]
+   },
+   "CS-13": {
+    "titulo": "Do they settle at the hearing?"
+   },
+   "CS-14": {
+    "titulo": "The judge delivers an oral judgment and sets the support",
+    "nota": "If support is set as a percentage of salary, it adjusts automatically (R1-50).",
+    "plazos": [
+     "Full written judgment within 3 days if only the operative part is read at the hearing"
+    ]
+   },
+   "CS-15": {
+    "titulo": "Does Luis appeal?"
+   },
+   "CS-16": {
+    "titulo": "Luis appeals at the hearing and files his grounds",
+    "nota": "The appeal does not suspend payment: support is enforced even if appealed (R1-47).",
+    "plazos": [
+     "3 days for the grounds from service of the full judgment"
+    ]
+   },
+   "CS-17": {
+    "titulo": "The family court decides and upholds the judgment",
+    "nota": "No cassation lies against what the family court decides on appeal (R1-57).",
+    "plazos": [
+     "At the case hearing; if complex, within 3 days"
+    ]
+   },
+   "CS-18": {
+    "titulo": "Final judgment; payments go to an exclusive savings account"
+   },
+   "CS-19": {
+    "titulo": "Does Luis pay the support?"
+   },
+   "CS-20": {
+    "titulo": "Ana requests the calculation of arrears"
+   },
+   "CS-21": {
+    "titulo": "The clerk calculates the arrears and serves them on Luis",
+    "revision_humana": "When arrears start to accrue is level C (R1-49; AH-005, TI-5).",
+    "plazos": [
+     "3 days to object"
+    ]
+   },
+   "CS-22": {
+    "titulo": "The judge approves the calculation and demands payment, warning of REDAM and referral to the prosecutor",
+    "plazos": [
+     "Approval after the 3-day period",
+     "Prove payment within 3 days"
+    ]
+   },
+   "CS-23": {
+    "titulo": "Does Luis pay within the deadline?"
+   },
+   "CS-24": {
+    "titulo": "At Ana's request, the judge orders withholding from Luis's salary",
+    "revision_humana": "The 60% cap is a rule as a cap on withholding, but whether it also caps the support is disputed (R2-20, levels A and C)."
+   },
+   "CS-25": {
+    "titulo": "The employer reports income, withholds and deposits",
+    "plazos": [
+     "7 business days to report income"
+    ]
+   },
+   "CS-26": {
+    "titulo": "Luis is registered in REDAM",
+    "nota": "Applies with 3 unpaid installments, consecutive or not (R3-01). Requested with the Annex I form (R3-06).",
+    "plazos": [
+     "Judge's official letter within 3 days; the registry registers within 3 days"
+    ]
+   },
+   "CS-27": {
+    "titulo": "The withholding covers the debt; payment is documented",
+    "revision_humana": "How partial payments are allocated among support, arrears and interest has no special rule (R2-36, B; P-003)."
+   },
+   "CS-28": {
+    "titulo": "Cancellation of the REDAM entry",
+    "plazos": [
+     "The judge decides within 3 days and sends the letter within 3; removal within 5 business days"
+    ]
+   },
+   "CS-29": {
+    "titulo": "A year later, have Mateo's needs changed?"
+   },
+   "CS-30": {
+    "titulo": "Ana sues for an increase before the justice of the peace court",
+    "revision_humana": "The increase is level B (R6-01). Whether it must be the same court is unverified (R6-06). Whether interim support is available meanwhile is unresolved (R6-43, C).",
+    "nota": "Only a fixed support amount can be increased: the earlier judgment is its title (X-008).",
+    "plazos": [
+     "Not documented: track and deadlines to be confirmed"
+    ]
+   },
+   "CS-31": {
+    "titulo": "The stages repeat: admission, answer, hearing and judgment"
+   },
+   "CS-32": {
+    "titulo": "The judge issues the increase judgment",
+    "revision_humana": "When the increase takes effect is unresolved (R6-25, C; P-008)."
+   },
+   "CS-33": {
+    "titulo": "Does Luis pay the new amount?"
+   },
+   "CS-34": {
+    "titulo": "Support is up to date and remains in force until modified or extinguished"
+   },
+   "CSX-03": {
+    "titulo": "If he accepts: private agreement (disputed title, T10)"
+   },
+   "CSX-06": {
+    "titulo": "If they agree: record with agreement, enforceable title (T01): goes to collection"
+   },
+   "CSX-13": {
+    "titulo": "If they settle: record with the effect of a judgment (T03)"
+   },
+   "CSX-15": {
+    "titulo": "If nobody appeals: the judgment is accepted and becomes final"
+   },
+   "CSX-19": {
+    "titulo": "If he pays: no enforcement; support remains in force"
+   },
+   "CSX-24": {
+    "titulo": "Criminal route: referral of copies to the prosecutor (requires Ana's express consent)",
+    "revision_humana": "The representative's consent and its form are level C (R2-16; P-004 and P-037)."
+   }
+  },
+  "validacion": {
+   "CS-01": {
+    "respuesta": "Correct",
+    "comentario": "Correct: context fact, no documents generated.",
+    "entradas": [],
+    "salidas": []
+   },
+   "CS-02": {
+    "respuesta": "Correct it",
+    "comentario": "Correct it. The output should only be 'private agreement'. 'Court settlement' does not belong here: it only exists within a proceeding (CPC arts. 334 ff.). Also, the right to claim support cannot be compromised (Civil Code art. 487), so the agreement should not be called a 'settlement'. A private agreement is not an enforceable title; if Luis does not pay, Ana must conciliate or sue.",
+    "entradas": [
+     "None (optional: Mateo's birth certificate and ID, as support for the agreement)"
+    ],
+    "salidas": [
+     "Private support agreement (private document, not directly enforceable). Remove 'Court settlement' from other documents."
+    ]
+   },
+   "CS-04": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. Besides the request, the center requires attachments. The request must state: date; Ana's name, ID, address, e-mail and phone; the representative's details, if any; Luis's name and address; facts; whether there are other support claimants; the claim; signature; and prior contact details. Attachments: plain copy of the ID; representation document, if applicable; copies of documents about the dispute; one copy of the request and attachments per invitee. For support cases, the Ministry of Justice also requires the birth certificate. Each center publishes its own request form.",
+    "entradas": [
+     "Conciliation request (center's form)",
+     "copy of Ana's ID",
+     "Mateo's birth certificate",
+     "copies of documents on expenses or needs",
+     "copies of the request and attachments for Luis"
+    ],
+    "salidas": [
+     "Receipt of the request (the center reviews it and appoints a conciliator in the next step)"
+    ]
+   },
+   "CS-05": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. Current deadlines: the center appoints the conciliator by the business day after receiving the request. The conciliator has 3 business days to send the invitations. The hearing is held within 10 business days from the day after the invitations are sent, with at least 3 business days between receipt and the hearing. If a party does not attend, a new date is set with the same deadlines. Note: the 7-business-day period of Leg. Decree 1070 no longer applies; it was changed by Law 31165.",
+    "entradas": [
+     "Conciliation request and attachments"
+    ],
+    "salidas": [
+     "Conciliator appointment notice",
+     "invitations to conciliate sent to Ana and Luis (with proof of service)",
+     "if a party does not attend: attendance certificate"
+    ],
+    "plazos": [
+     "The center appoints the conciliator by the business day after receiving the request",
+     "The conciliator sends invitations within 3 business days",
+     "Hearing within 10 business days from the day after the invitations are sent, with at least 3 business days between receipt and the hearing",
+     "If a party does not attend, a new date with the same deadlines"
+    ]
+   },
+   "CS-07": {
+    "respuesta": "Correct",
+    "comentario": "Correct, with a clarification. The output is the record ending for lack of agreement (art. 15, letter c). The attendance certificate is only issued when one party does not attend (art. 33 of the regulation); if both attend and do not agree, it is not issued. If Luis had missed two sessions, the output would be the non-attendance record (art. 15, letter d).",
+    "entradas": [
+     "Request and attachments",
+     "invitations served",
+     "attendance of both parties at the hearing"
+    ],
+    "salidas": [
+     "Conciliation record for lack of agreement (certified copy for each party)"
+    ]
+   },
+   "CS-08": {
+    "respuesta": "Correct it",
+    "comentario": "Correct it. 'Claim' is the output of this step, not the input. The inputs are the documents Ana gathers. A lawyer's signature is not required and Ana is exempt from the court fee if the support claimed does not exceed 20 URP. Prior conciliation is NOT a requirement to sue for support: it is optional (Law 26872, art. 9, letter i). Ana can sue directly; the record is attached only if she conciliated.",
+    "entradas": [
+     "Ana's ID",
+     "Mateo's birth certificate",
+     "evidence of needs and expenses",
+     "information on Luis's income or workplace",
+     "conciliation record (if any)"
+    ],
+    "salidas": [
+     "Support claim with attachments (the Judiciary's form or online support claim may be used)"
+    ]
+   },
+   "CS-09": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. The admission order must include advance support, the date of the single hearing (no later than 10 days after service of the claim) and the ex officio request for information on Luis's financial capacity. That is why official letters are also issued.",
+    "entradas": [
+     "Support claim and attachments"
+    ],
+    "salidas": [
+     "Admission order with advance support and single-hearing date",
+     "official requests for information (employer, SUNAT, SUNARP, RENIEC)"
+    ],
+    "plazos": [
+     "Information requested ex officio: 7 days"
+    ]
+   },
+   "CS-10": {
+    "respuesta": "Correct it",
+    "comentario": "Correct it. The input cannot be 'none': the admission order is served with the claim and attachments. Service of process, default and interim measures (here, the advance support contained in the order) are served by notice at the actual address, without prejudice to electronic service (LOPJ, art. 155-E, para. 1). It takes effect the day after service. Publication by edicts is only for unknown addresses; it is not an output of this case.",
+    "entradas": [
+     "Admission order",
+     "claim and attachments (copies for service)"
+    ],
+    "salidas": [
+     "Service notice with receipt at the actual address",
+     "electronic service record in the mailbox"
+    ],
+    "plazos": [
+     "Service takes effect the next day"
+    ],
+    "pendiente": "The version or update date of the El Peruano compendium used for LOPJ art. 155-E still needs to be recorded."
+   },
+   "CS-11": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. With the answer, Luis must file his income statement; without it the answer is not admitted. If he does not answer, he may be declared in default (warning in the admission order).",
+    "entradas": [
+     "Service notice",
+     "admission order",
+     "claim and attachments"
+    ],
+    "salidas": [
+     "Answer to the claim",
+     "sworn income statement",
+     "Luis's evidence"
+    ]
+   },
+   "CS-12": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. The single hearing is recorded in minutes (and audio/video if virtual). If they agree, the court settlement record issues and the proceeding ends there; if not, disputed points are fixed and evidence is admitted and taken. If Luis does not attend, the judge may decide on what has been produced.",
+    "entradas": [
+     "Claim and answer with their evidence",
+     "sworn income statement",
+     "reports received (employer, SUNAT, SUNARP, RENIEC)"
+    ],
+    "salidas": [
+     "Single-hearing minutes (cleansing, disputed points, admission and taking of evidence)",
+     "court settlement record only if there is agreement"
+    ]
+   },
+   "CS-14": {
+    "respuesta": "Correct it",
+    "comentario": "Correct it. Inputs are missing. The judgment may be read at the hearing (operative part or in full); if only the operative part is read, the written judgment is served within 3 days. The judgment ending the proceeding is also served by notice (LOPJ, art. 155-E, para. 2). Remove 'Appeal' from other documents of this step: it is the input of step CS-16.",
+    "entradas": [
+     "Single-hearing minutes",
+     "evidence taken",
+     "income reports"
+    ],
+    "salidas": [
+     "Support judgment (oral, recorded in the minutes)",
+     "written judgment served by notice"
+    ],
+    "plazos": [
+     "Written judgment: 3 days (CNA 173-A) or 5 days (CPC 555); which applies to minors is to be verified"
+    ],
+    "pendiente": "To verify: the relation between CNA 173-A (written judgment within 3 days) and CPC 555 (5 days) for minors."
+   },
+   "CS-16": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. The appeal may be filed orally at the hearing, with 3 days to state the grounds from service of the written judgment. The brief must specify the error of fact or law and support the grievance. Fee: the exemption of CPC art. 562 and the 50% reduction (claims over 20 URP) benefit the claimant, so Luis pays the full appeal fee: S/ 220 in the first value bracket in 2026 (40% of the URP of S/ 550); the amount rises by bracket. Lawyer: CNA art. 164 says a lawyer is not required 'for support cases', which supports arguing that Luis can appeal without a lawyer, but no rule or criterion says so expressly for appeals. Partial closure: remains under human review.",
+    "entradas": [
+     "Support judgment served"
+    ],
+    "salidas": [
+     "Appeal (oral at the hearing) and brief stating the grounds",
+     "receipt for the appeal fee"
+    ],
+    "plazos": [
+     "3 days to state the grounds from service of the written judgment"
+    ],
+    "pendiente": "Open: whether Luis can appeal without a lawyer. CNA 164 supports it, but no rule or criterion says so expressly for appeals. Human review."
+   },
+   "CS-17": {
+    "respuesta": "Correct it",
+    "comentario": "Correct it. The output is the appellate judgment, not the 'support judgment'. Then the file is returned to the justice of the peace court. The 'Report' among other documents does not belong to this step. Since the appeal has no suspensive effect, the judgment can already be enforced meanwhile.",
+    "entradas": [
+     "Appeal and grounds",
+     "judgment appealed",
+     "copy of the file sent up"
+    ],
+    "salidas": [
+     "Appellate judgment (upholds the judgment), served by notice (LOPJ, art. 155-E, para. 2)",
+     "official letter or order returning the file to the court of origin"
+    ]
+   },
+   "CS-18": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. When the file returns, the court of origin issues the order to comply with the final ruling.",
+    "entradas": [
+     "Appellate judgment",
+     "file returned"
+    ],
+    "salidas": [
+     "Order to 'comply with the final ruling' (the judgment becomes final)"
+    ],
+    "pendiente": "To verify: the name «cúmplase lo ejecutoriado» comes from court practice, not an express rule."
+   },
+   "CS-20": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. Ana files a proposed calculation; it is advisable to attach the statement of the support account (Banco de la Nación) to prove payments.",
+    "entradas": [
+     "Final judgment",
+     "bank statement of the support account"
+    ],
+    "salidas": [
+     "Request with a proposed calculation of arrears"
+    ]
+   },
+   "CS-21": {
+    "respuesta": "Correct it",
+    "comentario": "Correct it. The clerk calculates on the basis of the parties' proposal and the calculation is served on Luis, who may object. Remove 'Appeal' from this step: the remedy here is an objection; the appeal lies later against the order approving it.",
+    "entradas": [
+     "Proposed calculation",
+     "account statement",
+     "advance-support file"
+    ],
+    "salidas": [
+     "Calculation of arrears and interest",
+     "order serving it on Luis",
+     "possible objection"
+    ]
+   },
+   "CS-22": {
+    "respuesta": "Correct it",
+    "comentario": "Correct it. The output cannot be the same as the input: what comes out is the order approving the calculation and demanding payment. To refer copies to the prosecutor, the judge also needs the express consent of Mateo's representative (Ana).",
+    "entradas": [
+     "Calculation of arrears",
+     "Luis's response or objection"
+    ],
+    "salidas": [
+     "Order approving the calculation and demanding payment, warning of REDAM registration and referral to the prosecutor",
+     "record of Ana's express consent to the referral"
+    ]
+   },
+   "CS-24": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. Withholding is ordered by court order and communicated to the employer by official letter.",
+    "entradas": [
+     "Ana's request",
+     "final judgment",
+     "approved and unpaid calculation"
+    ],
+    "salidas": [
+     "Order for withholding (attachment by withholding)",
+     "official letter to the employer"
+    ]
+   },
+   "CS-25": {
+    "respuesta": "Correct",
+    "comentario": "Correct, with a clarification. The employer also reports income if asked (if it does not report or reports falsely, it is liable).",
+    "entradas": [
+     "Court letter with the withholding order"
+    ],
+    "salidas": [
+     "Employer's income report",
+     "withholding records",
+     "deposits to the support account or judicial deposit certificates"
+    ]
+   },
+   "CS-26": {
+    "respuesta": "Correct it",
+    "comentario": "Correct it. The input is the request form for a declaration of delinquent support debtor (Annex I), filed with the court that issued the order. Before ordering registration, the judge notifies Luis to report within 3 days. Then the judge sends a letter to REDAM, which is the output. If the judge does not process the registration, since Law 31932 Ana can request it directly from REDAM the day after the deadline expires, attaching the unprocessed order and a certified copy of the decision. Substantive requirement (art. 1 of Law 28970, verified): owing three installments, consecutive or not, set in a final judgment or in a conciliation agreement with res judicata effect. There is a second case: not paying arrears accrued during the court proceeding within three months from when they are due. Registration is never automatic: it always follows the art. 4 procedure.",
+    "entradas": [
+     "Request for a declaration of delinquent support debtor (Annex I)",
+     "approved calculation",
+     "order demanding payment, served"
+    ],
+    "salidas": [
+     "Notice to Luis (3 days to report)",
+     "order for registration",
+     "official letter to REDAM",
+     "registration in REDAM"
+    ],
+    "plazos": [
+     "Luis has 3 days to report before registration is ordered"
+    ],
+    "pendiente": "To verify: whether REDAM adapted its procedure to Law 31932 (no later directive found). Registration also follows the procedure of art. 4 of Law 28970: it should be modeled as its own route."
+   },
+   "CS-27": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. To close the debt, it is advisable that the file shows the debt was covered.",
+    "entradas": [
+     "Withholding and deposit records"
+    ],
+    "salidas": [
+     "Brief proving payment or a new calculation showing a zero balance (per the court's practice)"
+    ],
+    "pendiente": "To verify: the brief proving payment or the zero-balance calculation comes from court practice."
+   },
+   "CS-28": {
+    "respuesta": "Correct it",
+    "comentario": "Correct it. Luis files the cancellation request with the court that ordered the registration, using the Annex II form. If he reliably proves full payment, removal is immediate; otherwise it follows the registration procedure. The judge sends a letter to REDAM, and that letter is the output.",
+    "entradas": [
+     "Cancellation request (Annex II)",
+     "records of payment or deposit of the full amount owed"
+    ],
+    "salidas": [
+     "Order for cancellation",
+     "official letter to REDAM",
+     "cancellation of the registration"
+    ]
+   },
+   "CS-30": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. The inputs supporting the increase are missing. It is a new proceeding before the justice of the peace court, under the same rules as the support claim.",
+    "entradas": [
+     "Earlier judgment (copy)",
+     "evidence of increased needs of Mateo or of Luis's income",
+     "ID and birth certificate"
+    ],
+    "salidas": [
+     "Claim for increased support and attachments"
+    ]
+   },
+   "CS-31": {
+    "respuesta": "Correct it",
+    "comentario": "Correct it. If the stages repeat, so do their documents: it cannot be 'none'. Summarized as the same inputs and outputs as CS-08 to CS-14.",
+    "entradas": [
+     "Increase claim and attachments",
+     "Luis's answer with sworn income statement"
+    ],
+    "salidas": [
+     "Admission order",
+     "service notice",
+     "single-hearing minutes"
+    ]
+   },
+   "CS-32": {
+    "respuesta": "Complete it",
+    "comentario": "Complete it. The output is correct; inputs are missing. The increase judgment is also appealable without suspensive effect.",
+    "entradas": [
+     "Single-hearing minutes",
+     "evidence taken",
+     "earlier judgment"
+    ],
+    "salidas": [
+     "Modifying judgment (increase)"
+    ]
+   },
+   "CS-34": {
+    "respuesta": "Correct",
+    "comentario": "Correct: no document is generated; the support applies until a judgment modifies or extinguishes it.",
+    "entradas": [
+     "Final modifying judgment"
+    ],
+    "salidas": []
+   }
+  }
+ },
+ "documentos": {
+  "DOC-DEM": "Claim",
+  "DOC-CON": "Answer to the claim",
+  "DOC-APE": "Appeal",
+  "DOC-FOR": "Official form",
+  "DOC-PLQ": "Parties' proposed calculation",
+  "DOC-DEN": "Criminal complaint",
+  "DOC-SOL": "Party request",
+  "DOC-NAC": "Birth certificate",
+  "DOC-DJI": "Sworn income tax return or income statement",
+  "DOC-ADN": "DNA test",
+  "DOC-CPG": "Payment or deposit records",
+  "DOC-CCE": "Certified copies",
+  "DOC-APO": "Apostille, legalization or official translation",
+  "DOC-POD": "Power of attorney",
+  "DOC-FVR": "Risk assessment form",
+  "DOC-INF": "Report (police, social, technical team or agencies)",
+  "DOC-AAD": "Admission order",
+  "DOC-INA": "Inadmissibility or dismissal order",
+  "DOC-SEN": "Support judgment",
+  "DOC-SMO": "Modifying judgment",
+  "DOC-SPE": "Criminal judgment",
+  "DOC-SEX": "Foreign judgment",
+  "DOC-EXQ": "Exequatur decision",
+  "DOC-ASA": "Advance support",
+  "DOC-LIQ": "Calculation of arrears",
+  "DOC-REQ": "Demand for payment with warning",
+  "DOC-MEJ": "Enforcement order",
+  "DOC-EMB": "Attachment or withholding order",
+  "DOC-MPR": "Protection order",
+  "DOC-CVI": "Interim support order in a violence proceeding",
+  "DOC-AEE": "Emergency financial allowance",
+  "DOC-OFI": "Official letter",
+  "DOC-NOT": "Service (notice, electronic mailbox, edicts)",
+  "DOC-EXH": "Letter rogatory",
+  "DOC-RCF": "Referral of copies to the prosecutor",
+  "DOC-RED": "REDAM registration or cancellation",
+  "DOC-ACC": "Out-of-court conciliation record",
+  "DOC-ADN2": "DEMUNA record",
+  "DOC-ACJ": "Court settlement record",
+  "DOC-TRJ": "Court settlement (transaction)",
+  "DOC-APR": "Private agreement or out-of-court settlement",
+  "DOC-ESC": "Public deed (notarial agreement)",
+  "DOC-AAU": "Hearing minutes"
+ }
+}

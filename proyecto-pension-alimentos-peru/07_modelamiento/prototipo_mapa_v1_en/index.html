@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Child Support AS-IS Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<div class="app">
+  <header class="barra">
+    <div class="marca"><b>AS-IS Map · Child Support (Peru)</b><span>Prototype v1 · representation of research v0.2.1, no new legal validation</span></div>
+    <nav class="vistas" aria-label="Views">
+      <button type="button" data-vista="recorrido" aria-pressed="true">Flow</button>
+      <button type="button" data-vista="caso" aria-pressed="false">Case</button>
+      <button type="button" data-vista="panorama" aria-pressed="false">Overview</button>
+      <button type="button" data-vista="modulo" aria-pressed="false">Modules</button>
+      <button type="button" data-vista="arboles" aria-pressed="false">Trees</button>
+      <button type="button" data-vista="plazos" aria-pressed="false">Deadlines</button>
+      <button type="button" data-vista="documentos" aria-pressed="false">Documents</button>
+      <button type="button" data-vista="indice" aria-pressed="false">Index</button>
+      <button type="button" data-vista="registros" aria-pressed="false">Records and review</button>
+    </nav>
+    <div class="busqueda" role="search">
+      <input id="buscar" type="search" placeholder="Search by ID or text (R1-03, REDAM, CPC 566-A…)" aria-label="Search" autocomplete="off">
+      <div id="resultados" class="resultados" hidden></div>
+    </div>
+    <button type="button" class="btn" id="inicio">Overview home</button>
+  </header>
+  <div class="aviso-idioma" role="note"><b>English copy.</b> Interface, flow, hypothetical case and the legal team’s validation are translated (unreviewed translation). Research records (decisions, matrix rows, pending items, findings), verbatim quotes and statute names stay in the original Spanish.</div>
+  <div class="filtros" id="filtros" hidden>
+    <span class="titulo">Filters</span>
+    <label>Module <select id="f-modulo"></select></label>
+    <label>Literal actor <select id="f-actor"></select></label>
+    <label>Perspective (proposal) <select id="f-perspectiva"></select></label>
+    <span class="grupo" id="f-niveles" aria-label="Levels"></span>
+    <button type="button" class="btn" id="f-limpiar">Clear filters</button>
+  </div>
+  <main class="cuerpo" id="cuerpo">
+    <div class="lienzo" id="lienzo"></div>
+    <aside class="ficha" id="ficha" hidden aria-label="Item card"></aside>
+  </main>
+  <footer class="leyenda" id="leyenda" aria-label="Legend"></footer>
+</div>
+<script src="datos/datos.js"></script>
+<script src="datos/filas_originales.js"></script>
+<script src="js/base.js"></script>
+<script src="js/panorama.js"></script>
+<script src="js/modulos.js"></script>
+<script src="js/ficha.js"></script>
+<script src="js/recorrido.js"></script>
+<script src="js/plazos.js"></script>
+<script src="js/documentos.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
