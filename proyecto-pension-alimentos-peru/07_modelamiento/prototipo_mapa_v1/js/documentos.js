@@ -30,9 +30,9 @@
       lista(grupos.entrada_discutida, 'Entradas discutidas', 'La matriz de títulos marca la celda como CC, H o «?»: el título podría no habilitar esta vía.') +
       lista(grupos.salida, 'Salidas: actos y documentos que se producen') +
       lista(grupos.sin_determinar, 'Documentos mencionados sin rol determinado', 'El texto los nombra, pero no permite saber si se exigen o se producen aquí.');
-    return html || '<span class="nodoc">La fuente no menciona documentos ni requisitos en este elemento.</span>';
+    return html || '<span class="nodoc">Aún no hay entradas ni salidas registradas aquí: la investigación no las anotó para este elemento. Se completan en la validación; mientras tanto, revise la ficha de la etapa o el paso equivalente del «Caso».</span>';
   };
-  M.avisoES = '<div class="banda-propuesta"><b>Capa en construcción, pendiente de validación.</b> La fuente no tiene un campo de documentos y requisitos (REP-04). Esta capa sale de dos lugares: las columnas que sí los registran (presupuestos y resultados de las rutas, requisitos del proceso inmediato, documentos extranjeros, matriz de títulos) y la detección de menciones en el texto con un catálogo controlado. El rol inferido del texto se marca y debe revisarse.</div>';
+  M.avisoES = '<div class="banda-propuesta"><b>Propuesta para validar.</b> La investigación registró qué debe responder el agente, no la lista de documentos de cada paso. Esta lista se armó con lo que la investigación sí dice (columnas que nombran requisitos o resultados) y con documentos que aparecen en el texto. Lo marcado «rol inferido» o «mención sin rol» es lo que más necesita revisión.</div>';
 
   M.vistaDocumentos = function (cont, ctx) {
     const tipos = [...new Set(D.documentos.map((d) => d.tipo))];
