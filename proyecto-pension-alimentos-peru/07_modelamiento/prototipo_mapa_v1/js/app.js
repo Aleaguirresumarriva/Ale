@@ -74,6 +74,7 @@
   D.documentos.forEach((r) => corpus.push({ id: r.id, tipo: 'Documento', t: r.nombre, x: [r.id, r.nombre, r.tipo].join(' ') }));
   D.titulos.forEach((r) => corpus.push({ id: r.id, tipo: 'Título', t: r.nombre, x: [r.id, r.nombre].join(' ') }));
   D.plazos.forEach((r) => corpus.push({ id: r.id, tipo: 'Plazo', t: r.literal + ' · ' + limpio(r.acto), x: [r.id, r.literal, r.acto, r.base].join(' ') }));
+  D.caso.pasos.forEach((r) => corpus.push({ id: r.id, tipo: 'Caso', t: r.titulo, x: [r.id, r.titulo, r.nota || ''].join(' ') }));
   D.recorrido.nodos.forEach((r) => corpus.push({ id: r.id, tipo: 'Recorrido', t: r.titulo, x: [r.id, r.titulo, r.texto].join(' ') }));
   const norm = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   corpus.forEach((c) => { c.n = norm(c.x); c.ni = norm(c.id); });
@@ -160,6 +161,7 @@
     $('#filtros').hidden = !(v.startsWith('modulo') || v === 'indice');
     ctx.marcarSeleccion = () => {};
     if (v === 'recorrido') M.recorrido(lienzo, ctx);
+    else if (v === 'caso') M.caso(lienzo, ctx);
     else if (v.startsWith('arboles')) M.arboles(lienzo, ctx, v.slice(8));
     else if (v === 'plazos') M.vistaPlazos(lienzo, ctx);
     else if (v === 'documentos') M.vistaDocumentos(lienzo, ctx);
@@ -171,8 +173,8 @@
   }
   function desdeHash() {
     const h = decodeURIComponent(location.hash.slice(1));
-    if (h.startsWith('nodo-')) { const id = h.slice(5).replace(/^(R4-06)-1$/, '$1.1'); const o = M.obtener(id); if (o) { if (o.tipo === 'decision') estado.vista = 'modulo-' + o.reg.modulo; render(); abrir(id); return; } }
-    estado.vista = /^(recorrido|panorama(-\w+)?|modulo-[\w]+|indice|plazos|documentos|arboles(-[\w-]+)?|registros(-\w+)?)$/.test(h) ? h : 'recorrido';
+    if (h.startsWith('nodo-')) { const id = h.slice(5).replace(/^(R4-06)-1$/, '$1.1'); const o = M.obtener(id); if (o) { if (o.tipo === 'decision') estado.vista = 'modulo-' + o.reg.modulo; if (o.tipo === 'casopaso') estado.vista = 'caso'; if (o.tipo === 'recnodo' || o.tipo === 'recarista') estado.vista = 'recorrido'; render(); abrir(id); return; } }
+    estado.vista = /^(recorrido|caso|panorama(-\w+)?|modulo-[\w]+|indice|plazos|documentos|arboles(-[\w-]+)?|registros(-\w+)?)$/.test(h) ? h : 'recorrido';
     render();
   }
   document.querySelectorAll('.vistas [data-vista]').forEach((b) => { b.onclick = () => ir(b.dataset.vista === 'modulo' ? 'modulo-' + (estado.filtros.modulo || 'R1') : b.dataset.vista === 'panorama' ? 'panorama-rutas' : b.dataset.vista === 'arboles' ? 'arboles-ARB-R4' : b.dataset.vista === 'registros' ? 'registros-D' : b.dataset.vista); });

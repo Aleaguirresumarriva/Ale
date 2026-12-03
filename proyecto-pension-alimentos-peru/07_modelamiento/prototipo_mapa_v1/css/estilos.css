@@ -344,3 +344,33 @@ details.sec[open] > summary::after { content: "−"; }
 .celda-q { text-align: center; font-variant-numeric: tabular-nums; }
 .celda-q.q-CC { color: var(--lv-c); font-weight: 600; }
 .celda-q.q-H, .celda-q.q-\? { color: var(--lv-b); }
+
+/* ---------- diagramas de flujo (recorrido v2 y caso) ---------- */
+.fl-decision path.caja { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.fl-terminador rect.caja { fill: var(--surface-2); stroke: var(--ink-2); stroke-width: 1.5; }
+.fl-subproceso rect.caja { stroke: var(--ink-2); stroke-width: 1.4; }
+.barra-sub { stroke: var(--ink-2); stroke-width: 1.2; }
+.fl-evento rect.caja { fill: var(--surface-2); stroke-dasharray: 5 3; }
+.fl-nota rect.caja { fill: var(--surface-2); stroke-dasharray: 2 3; }
+.fl-alternativa rect.caja { fill: transparent; stroke: var(--ink-3); stroke-dasharray: 4 3; }
+.fl-alternativa .nom { fill: var(--ink-2); font-weight: 500; }
+.fuera-poc .caja { fill: repeating-linear-gradient(0deg, transparent, transparent); }
+.fuera-poc { opacity: .55; }
+.fuera-poc rect.caja, .fuera-poc path.caja { stroke-dasharray: 3 3; }
+.insignia-humana circle { fill: var(--lv-b); stroke: var(--surface); stroke-width: 1.5; }
+.insignia-humana text { fill: var(--surface); font: 700 10px var(--font-ui); }
+.insignia-txt { display: inline-flex; width: 16px; height: 16px; border-radius: 50%; background: var(--lv-b); color: var(--surface); font-size: 10px; font-weight: 700; align-items: center; justify-content: center; }
+.arista.flujo path.linea { stroke: var(--edge-vt); stroke-width: 1.6; fill: none; }
+.arista.flujo.bucle path.linea { stroke: var(--accent); stroke-dasharray: 6 3; }
+.arista.flujo.alternativa path.linea { stroke: var(--ink-3); stroke-dasharray: 3 3; }
+.arista.flujo text { font-size: 11px; }
+.arista.flujo text.etq-sino { font-weight: 700; fill: var(--accent); }
+.carril-fondo { fill: var(--surface); }
+.carril-fondo.par { fill: var(--surface-2); opacity: .6; }
+.carril-fondo.alt { fill: var(--bg); }
+.carril-nombre { font-size: 12px; font-weight: 600; fill: var(--ink-2); }
+.fase-cab { fill: var(--accent-soft); }
+.fase-cab.par { fill: var(--surface-2); }
+.fase-nombre { font-size: 12px; font-weight: 700; fill: var(--ink); }
+.fase-linea { stroke: var(--line); stroke-dasharray: 2 4; }
+.subvistas label.btn { display: inline-flex; gap: 6px; align-items: center; font-size: 12px; }

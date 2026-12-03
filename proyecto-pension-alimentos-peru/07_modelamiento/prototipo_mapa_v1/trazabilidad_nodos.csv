@@ -1145,39 +1145,140 @@ ficha,Búsqueda y fichas vinculadas,RA-11,restricción (código RA del prototipo
 ficha,Búsqueda y fichas vinculadas,RA-12,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
 ficha,Búsqueda y fichas vinculadas,RA-13,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
 ficha,Búsqueda y fichas vinculadas,RA-14,restricción (código RA del prototipo),,explicito,archivo: ZIP restricciones_agente.md (F-002) · seccion: Informe final §15.2
-nodo SVG,Recorrido,RC-00,paso del recorrido (código del prototipo; propuesta),entrada,curado_con_fundamento,T286: M00 · Diagnóstico y clasificación: 00.1 Perfil y perspectiva · 00.2 Estado del caso (expedientes y títulos existentes) · 00.3 Riesgo y derivación
-nodo SVG,Recorrido,RC-01,paso del recorrido (código del prototipo; propuesta),triaje,curado_con_fundamento,"T292: RU-03: «Paso 0 de todos los árboles. Si hay indicadores de riesgo o violencia, el triaje de R4.7 antecede a cualquier otro recorrido» (A, regla de diseño) | Fase 2 §34.1: «El triaje se activa en cualquier conversación, también dentro de las rutas R1 a R3, cuando aparece una señal de violencia»"
-nodo SVG,Recorrido,RC-02,paso del recorrido (código del prototipo; propuesta),pregunta,curado_con_fundamento,"T002: R1.1: «relación con títulos previos (si ya hay acta o sentencia, R1 no es la ruta: se va a R2 o a modificación)» | T005: M05, títulos: «Si ya existe un título, R1 no es la ruta» | T244: Paso 1: «¿Ya hay una pensión fijada?» No → «Fuera de R6: va a R1 (fijación)»"
-nodo SVG,Recorrido,RC-03,paso del recorrido (código del prototipo; propuesta),condicion,curado_con_fundamento,"T319: R-FIL-01, 02, 04 → R-JUD-01, R-AUT-01 a 03 · Presupuesto · v0.2.1: «VT y CC: la filiación no siempre es presupuesto; seis vías a una pensión (Fase 1, 4.2)» | T005: M02, filiación: «Vías sin filiación previa y acumulación con la Ley 28457»"
-nodo SVG,Recorrido,RC-04,paso del recorrido (código del prototipo; propuesta),ruta,curado_con_fundamento,"T319: R-AUT-02, 03 → R-JUD-01 · Alternativa o requisito · v0.2.1: «VT: la conciliación es facultativa; demandar nunca exige conciliar antes (H30, H141)» | T286: Bloque «Constitución del título»: M08 Acuerdo privado, M09 Conciliación extrajudicial, M10 DEMUNA, M12 Otros mecanismos"
-nodo SVG,Recorrido,RC-05,paso del recorrido (código del prototipo; propuesta),ruta,curado_con_fundamento,"T287: R1 · Proceso judicial de alimentos · cubre M13 (núcleo), M06, M07, M14.1, M11, M16, M03 | T006: Bloques A (R1.1 a R1.4), B (R1.5 a R1.8) y C (R1.9 a R1.11)"
-nodo SVG,Recorrido,RC-06,paso del recorrido (código del prototipo; propuesta),evento,curado_con_fundamento,T005: Salidas hacia R2 a R5: «Sentencia o acta → R2» | T286: M05 · Títulos y obligaciones: 05.1 Catálogo T01–T13
-nodo SVG,Recorrido,RC-07,paso del recorrido (código del prototipo; propuesta),ruta,curado_con_fundamento,"T287: R2 · Ejecución y cobro · cubre M17, M18, M19, M25.1–25.2"
-nodo SVG,Recorrido,RC-08,paso del recorrido (código del prototipo; propuesta),ruta,curado_con_fundamento,T005: Salidas hacia R2 a R5: «incumplimiento → R3» | T318: X-016: «Ni la inscripción ni su cancelación son presupuesto o consecuencia del proceso penal»
-nodo SVG,Recorrido,RC-09,paso del recorrido (código del prototipo; propuesta),ruta,curado_con_fundamento,"T244: Árbol de R6, paso 1: «¿Ya hay una pensión fijada?»; «¿De dónde viene?» | T318: X-008: «Solo una pensión fijada (sentencia, acta, acuerdo) puede aumentarse, reducirse o exonerarse; la fuente de la pensión cambia la ruta»"
-nodo SVG,Recorrido,RC-10,paso del recorrido (código del prototipo; propuesta),evento,curado_con_fundamento,"T319: Pago → R-FIN-01 y R-PEN-04 · Evento · v0.2.1: «VT: cancelación del REDAM por pago (RU-01); el pago no extingue por sí solo la acción penal (Fase 2, 19.1); imputación en CC»"
-nodo SVG,Recorrido,RC-11,paso del recorrido (código del prototipo; propuesta),transversal,curado_con_fundamento,"T005: Salidas hacia R2 a R5: «violencia → R4» | T319: R-VIO-01 → R-JUD-01 · Paralela · v0.2.1: «VT: protección y alimentos en paralelo (R4-01, H116)»"
-nodo SVG,Recorrido,RC-12,paso del recorrido (código del prototipo; propuesta),transversal,curado_con_fundamento,T005: Salidas hacia R2 a R5: «obligado en el extranjero → R5» | C4 §1: «el elemento extranjero se trata con R5 y sus tres preguntas separadas (R-G2)»
-nodo SVG,Recorrido,RC-13,paso del recorrido (código del prototipo; propuesta),transversal,curado_con_fundamento,T297: «R7 no es una ruta nueva: son supuestos que cruzan las rutas existentes» (C3 §7)
-flecha SVG,Recorrido,RCX-01,conexión del recorrido (código del prototipo; propuesta),Interrupción,curado_con_fundamento,T292: RU-03: paso 0 de todos los árboles
-flecha SVG,Recorrido,RCX-02,conexión del recorrido (código del prototipo; propuesta),Secuencia,curado_con_fundamento,C4 §1: Orden de triaje común (RU-03): riesgo o violencia primero; luego el estado del caso (si hay título y de qué tipo); luego la ruta (R1 a R6)
-flecha SVG,Recorrido,RCX-03,conexión del recorrido (código del prototipo; propuesta),Paralela,curado_con_fundamento,T144: Nivel 1: «Ofrece la ruta de protección en paralelo a la de alimentos y deriva a atención especializada»
-flecha SVG,Recorrido,RCX-04,conexión del recorrido (código del prototipo; propuesta),Condicionada,curado_con_fundamento,"T319: R-FIL-01, 02, 04 → R-JUD-01, R-AUT-01 a 03 · Presupuesto (no siempre)"
-flecha SVG,Recorrido,RCX-05,conexión del recorrido (código del prototipo; propuesta),Alternativa,curado_con_fundamento,"T319: R-AUT-02, 03 → R-JUD-01 · Alternativa o requisito (la conciliación es facultativa)"
-flecha SVG,Recorrido,RCX-06,conexión del recorrido (código del prototipo; propuesta),Secuencia,curado_con_fundamento,T244: «¿Ya hay una pensión fijada?» No → «va a R1 (fijación)»
-flecha SVG,Recorrido,RCX-07,conexión del recorrido (código del prototipo; propuesta),Alternativa,curado_con_fundamento,"T319: R-FIL-03 → R-JUD-01 · Alternativa · VT, con nodos nuevos de la Ley 28457 (H23)"
-flecha SVG,Recorrido,RCX-08,conexión del recorrido (código del prototipo; propuesta),Complemento,curado_con_fundamento,T447: R-AUT-02 (parcial) → R-JUD-01 · Complemento · «Por lo no acordado» (v0.2.1: sin cambio registrado)
-flecha SVG,Recorrido,RCX-09,conexión del recorrido (código del prototipo; propuesta),Resultado,curado_con_fundamento,T005: «Sentencia o acta → R2»
-flecha SVG,Recorrido,RCX-10,conexión del recorrido (código del prototipo; propuesta),Resultado,curado_con_fundamento,T005: «Sentencia o acta → R2»
-flecha SVG,Recorrido,RCX-11,conexión del recorrido (código del prototipo; propuesta),Condicionada,curado_con_fundamento,"T002: R1.1: «si ya hay acta o sentencia, R1 no es la ruta: se va a R2 o a modificación»"
-flecha SVG,Recorrido,RCX-12,conexión del recorrido (código del prototipo; propuesta),Condicionada,curado_con_fundamento,T005: «Sentencia o acta → R2» | T319: R-IMP-01 → R-EJE-01 · Paralela: la sentencia se ejecuta aunque haya apelación (CPC 566)
-flecha SVG,Recorrido,RCX-13,conexión del recorrido (código del prototipo; propuesta),Condicionada,curado_con_fundamento,T002: R1.1: «se va a R2 o a modificación» | T319: Título previo → R-MOD-01 a 05 · Presupuesto
-flecha SVG,Recorrido,RCX-14,conexión del recorrido (código del prototipo; propuesta),Condicionada,curado_con_fundamento,T005: «incumplimiento → R3» | T318: X-013 (tres cuotas impagas habilitan el REDAM) y X-014 (remisión de oficio al fiscal)
-flecha SVG,Recorrido,RCX-15,conexión del recorrido (código del prototipo; propuesta),Retroalimentación,curado_con_fundamento,"T318: X-029: «La pensión fijada sigue exigible hasta que se modifique; desde cuándo rige el cambio y qué pasa con la deuda anterior, sin regla»"
-flecha SVG,Recorrido,RCX-16,conexión del recorrido (código del prototipo; propuesta),Retroalimentación,curado_con_fundamento,"T319: R-PEN-02 → R-EJE-03 · Retroalimentación · «CC crítico (B13, P-003)»"
-flecha SVG,Recorrido,RCX-17,conexión del recorrido (código del prototipo; propuesta),Evento,curado_con_fundamento,T319: Pago → R-FIN-01 y R-PEN-04 · Evento
-flecha SVG,Recorrido,RCX-18,conexión del recorrido (código del prototipo; propuesta),Evento,curado_con_fundamento,T288: R-FIN-01 · Satisfacción y cierre · Terminal · «Pago total o extinción»
-flecha SVG,Recorrido,RCX-19,conexión del recorrido (código del prototipo; propuesta),Secuencia,curado_con_fundamento,T244: Paso 0: «Primero R4.7; luego vuelve aquí» | T205: Paso 0: «Primero el triaje de violencia de R4.7; luego vuelve a este árbol»
+nodo SVG,Recorrido,FL-01,paso del recorrido (código del prototipo; propuesta),terminador,curado_con_fundamento,C4 §1: Orden de triaje común (RU-03): riesgo o violencia primero; luego el estado del caso; luego la ruta (R1 a R6)
+nodo SVG,Recorrido,FL-02,paso del recorrido (código del prototipo; propuesta),proceso,curado_con_fundamento,T286: M00 · Diagnóstico y clasificación: 00.1 Perfil y perspectiva · 00.2 Estado del caso · 00.3 Riesgo y derivación
+nodo SVG,Recorrido,FL-03,paso del recorrido (código del prototipo; propuesta),decision,curado_con_fundamento,"T292: RU-03: «Paso 0 de todos los árboles. Si hay indicadores de riesgo o violencia, el triaje de R4.7 antecede a cualquier otro recorrido»"
+nodo SVG,Recorrido,FL-04,paso del recorrido (código del prototipo; propuesta),subproceso,curado_con_fundamento,T144: Nivel 0: «Detiene las demás preguntas; indica llamar al 105». Nivel 1: «Ofrece la ruta de protección en paralelo a la de alimentos»
+nodo SVG,Recorrido,FL-05,paso del recorrido (código del prototipo; propuesta),decision,curado_con_fundamento,C4 §1: «el elemento extranjero se trata con R5 y sus tres preguntas separadas (R-G2)» | T205: Paso 3: «Sin sentencia: ¿dónde vive el obligado?»
+nodo SVG,Recorrido,FL-06,paso del recorrido (código del prototipo; propuesta),subproceso,curado_con_fundamento,T205: Árbol de triaje internacional (R5.6)
+nodo SVG,Recorrido,FL-07,paso del recorrido (código del prototipo; propuesta),decision,curado_con_fundamento,"T002: R1.1: «si ya hay acta o sentencia, R1 no es la ruta: se va a R2 o a modificación» | T244: Paso 1: «¿Ya hay una pensión fijada?» No → «va a R1 (fijación)»"
+nodo SVG,Recorrido,FL-08,paso del recorrido (código del prototipo; propuesta),decision,curado_con_fundamento,"T319: R-FIL-01, 02, 04 → R-JUD-01, R-AUT-01 a 03 · v0.2.1: «la filiación no siempre es presupuesto; seis vías a una pensión (Fase 1, 4.2)»"
+nodo SVG,Recorrido,FL-09,paso del recorrido (código del prototipo; propuesta),subproceso,curado_con_fundamento,"T319: R-FIL-03 → R-JUD-01 · Alternativa · VT, con nodos nuevos de la Ley 28457 (H23) | T005: M02: «Vías sin filiación previa y acumulación con la Ley 28457»"
+nodo SVG,Recorrido,FL-10,paso del recorrido (código del prototipo; propuesta),decision,curado_con_fundamento,"T319: R-AUT-02, 03 → R-JUD-01 · v0.2.1: «VT: la conciliación es facultativa; demandar nunca exige conciliar antes (H30, H141)»"
+nodo SVG,Recorrido,FL-11,paso del recorrido (código del prototipo; propuesta),subproceso,curado_con_fundamento,"T286: Bloque «Constitución del título»: M08 Acuerdo privado, M09 Conciliación extrajudicial, M10 DEMUNA | T263: T10 Acuerdo privado: Q1 CC, Q2 CC"
+nodo SVG,Recorrido,FL-12,paso del recorrido (código del prototipo; propuesta),decision,curado_con_fundamento,"C-009: Ley 26872, art. 15: «a) acuerdo total; b) parcial; c) falta de acuerdo; d) inasistencia…» | C-012: «Si la Conciliación concluye con acuerdo parcial, sólo puede solicitarse tutela jurisdiccional efectiva por las diferencias no resueltas»"
+nodo SVG,Recorrido,FL-13,paso del recorrido (código del prototipo; propuesta),subproceso,curado_con_fundamento,"T287: R1 · Proceso judicial de alimentos | T006: Bloques A (R1.1 a R1.4), B (R1.5 a R1.8) y C (R1.9 a R1.11)"
+nodo SVG,Recorrido,FL-14,paso del recorrido (código del prototipo; propuesta),evento,curado_con_fundamento,C-013: «El Acta con acuerdo conciliatorio constituye título ejecutivo» | T005: «Sentencia o acta → R2»
+nodo SVG,Recorrido,FL-15,paso del recorrido (código del prototipo; propuesta),decision,curado_con_fundamento,T005: «Sentencia o acta → R2; incumplimiento → R3»
+nodo SVG,Recorrido,FL-16,paso del recorrido (código del prototipo; propuesta),subproceso,curado_con_fundamento,"T319: R-JUD-01 → R-EJE-03 · Secuencia · «VT; procedimiento de liquidación detallado (H82, H83)»"
+nodo SVG,Recorrido,FL-17,paso del recorrido (código del prototipo; propuesta),decision,curado_con_fundamento,R2-31: «Se entiende pagado solo cuando se ejecutó íntegramente la prestación»
+nodo SVG,Recorrido,FL-18,paso del recorrido (código del prototipo; propuesta),subproceso,curado_con_fundamento,T318: X-013: tres cuotas impagas habilitan la inscripción; X-014: remisión de oficio con seis elementos y consentimiento expreso
+nodo SVG,Recorrido,FL-19,paso del recorrido (código del prototipo; propuesta),decision,curado_con_fundamento,T244: Paso 2: «¿Qué se quiere?» Subir la pensión · Bajarla · Dejar de pagar · Repartirla · Pagar de otra forma
+nodo SVG,Recorrido,FL-20,paso del recorrido (código del prototipo; propuesta),subproceso,curado_con_fundamento,"T318: X-008: «Solo una pensión fijada (sentencia, acta, acuerdo) puede aumentarse, reducirse o exonerarse»"
+nodo SVG,Recorrido,FL-21,paso del recorrido (código del prototipo; propuesta),decision,curado_con_fundamento,"T288: R-MOD-01 a R-MOD-05 (aumento, reducción, prorrateo, forma, exoneración) y R-MOD-06 (extinción por evento)"
+nodo SVG,Recorrido,FL-22,paso del recorrido (código del prototipo; propuesta),terminador,curado_con_fundamento,T288: R-FIN-01 · Satisfacción y cierre · «Pago total o extinción» | T319: Pago → R-FIN-01 y R-PEN-04: cancelación del REDAM por pago (RU-01); el pago no extingue por sí solo la acción penal
+nodo SVG,Recorrido,FL-23,paso del recorrido (código del prototipo; propuesta),nota,curado_con_fundamento,T297: «R7 no es una ruta nueva: son supuestos que cruzan las rutas existentes»
+flecha SVG,Recorrido,FLX-01,conexión del recorrido (código del prototipo; propuesta),Secuencia,curado_con_fundamento,C4 §1: Orden de triaje común (RU-03)
+flecha SVG,Recorrido,FLX-02,conexión del recorrido (código del prototipo; propuesta),Secuencia,curado_con_fundamento,T292: RU-03: paso 0 de todos los árboles
+flecha SVG,Recorrido,FLX-03,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,T292: RU-03: el triaje de R4.7 antecede a cualquier otro recorrido
+flecha SVG,Recorrido,FLX-04,conexión del recorrido (código del prototipo; propuesta),Retorno,curado_con_fundamento,T244: Paso 0: «Primero R4.7; luego vuelve aquí» | T205: Paso 0: «Primero el triaje de violencia de R4.7; luego vuelve a este árbol»
+flecha SVG,Recorrido,FLX-05,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,"C4 §1: Orden de triaje común: después del riesgo, el estado del caso"
+flecha SVG,Recorrido,FLX-06,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,T005: «obligado en el extranjero → R5»
+flecha SVG,Recorrido,FLX-07,conexión del recorrido (código del prototipo; propuesta),Retorno,curado_con_fundamento,C4 §1: «el elemento extranjero se trata con R5»
+flecha SVG,Recorrido,FLX-08,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,C4 §1: Luego el estado del caso (si hay título y de qué tipo)
+flecha SVG,Recorrido,FLX-09,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,"T002: «si ya hay acta o sentencia, R1 no es la ruta: se va a R2 o a modificación»"
+flecha SVG,Recorrido,FLX-10,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,T244: «¿Ya hay una pensión fijada?» No → «va a R1 (fijación)»
+flecha SVG,Recorrido,FLX-11,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,T005: M02: «Vías sin filiación previa y acumulación con la Ley 28457»
+flecha SVG,Recorrido,FLX-12,conexión del recorrido (código del prototipo; propuesta),Retorno,curado_con_fundamento,"T319: R-FIL-01, 02, 04 → R-JUD-01, R-AUT-01 a 03 · Presupuesto"
+flecha SVG,Recorrido,FLX-13,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,T319: Con filiación determinada se abren las vías R-JUD-01 y R-AUT-01 a 03
+flecha SVG,Recorrido,FLX-14,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,"T319: R-AUT-02, 03 → R-JUD-01 · Alternativa o requisito"
+flecha SVG,Recorrido,FLX-15,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,"T319: «demandar nunca exige conciliar antes (H30, H141)»"
+flecha SVG,Recorrido,FLX-16,conexión del recorrido (código del prototipo; propuesta),Secuencia,curado_con_fundamento,C-009: Formas de conclusión de la conciliación
+flecha SVG,Recorrido,FLX-17,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,C-013: «El Acta con acuerdo conciliatorio constituye título ejecutivo»
+flecha SVG,Recorrido,FLX-18,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,C-012: Acuerdo parcial: tutela jurisdiccional solo por las diferencias no resueltas | C-009: c) falta de acuerdo
+flecha SVG,Recorrido,FLX-19,conexión del recorrido (código del prototipo; propuesta),Resultado,curado_con_fundamento,T005: «Sentencia o acta → R2»
+flecha SVG,Recorrido,FLX-20,conexión del recorrido (código del prototipo; propuesta),Secuencia,curado_con_fundamento,T005: «Sentencia o acta → R2»: la salida se activa si hay incumplimiento
+flecha SVG,Recorrido,FLX-21,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,T244: Árbol de R6: con pensión fijada se pregunta qué se quiere
+flecha SVG,Recorrido,FLX-22,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,T319: R-JUD-01 → R-EJE-03 · Secuencia; R-IMP-01 → R-EJE-01: la sentencia se ejecuta aunque haya apelación (CPC 566)
+flecha SVG,Recorrido,FLX-23,conexión del recorrido (código del prototipo; propuesta),Secuencia,curado_con_fundamento,R2-31: Se entiende pagado solo con la prestación íntegra
+flecha SVG,Recorrido,FLX-24,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,T005: «incumplimiento → R3» | R2-15: La resolución que aprueba la liquidación se notifica con apercibimiento de REDAM y de remisión al fiscal
+flecha SVG,Recorrido,FLX-25,conexión del recorrido (código del prototipo; propuesta),Bucle,curado_con_fundamento,"T318: X-016: «Ni la inscripción ni su cancelación son presupuesto o consecuencia del proceso penal» | T319: R-PEN-02 → R-EJE-03 · Retroalimentación · CC crítico (B13, P-003)"
+flecha SVG,Recorrido,FLX-26,conexión del recorrido (código del prototipo; propuesta),Bucle,curado_con_fundamento,T319: Pago → R-FIN-01 y R-PEN-04 · Evento; cancelación del REDAM por pago (RU-01)
+flecha SVG,Recorrido,FLX-27,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,"T244: Paso 2: subir, bajar, dejar de pagar, repartir, cambiar la forma"
+flecha SVG,Recorrido,FLX-28,conexión del recorrido (código del prototipo; propuesta),Bucle,curado_con_fundamento,T318: X-029: «La pensión fijada sigue exigible hasta que se modifique»
+flecha SVG,Recorrido,FLX-29,conexión del recorrido (código del prototipo; propuesta),Secuencia,curado_con_fundamento,T288: Rutas R-MOD-01 a R-MOD-06
+flecha SVG,Recorrido,FLX-30,conexión del recorrido (código del prototipo; propuesta),Bucle,curado_con_fundamento,T319: R-MOD-01 a 06 → R-EJE-01 a 05 · Retroalimentación · «VT en la exigibilidad hasta la modificación (RU-02)»
+flecha SVG,Recorrido,FLX-31,conexión del recorrido (código del prototipo; propuesta),Condición,curado_con_fundamento,T288: R-FIN-01: «Pago total o extinción»
+nodo SVG,"Caso (carril L1, F1)",CS-01,paso del caso hipotético (código del prototipo),evento,curado_con_fundamento,A-001: CC 361: el hijo nacido durante el matrimonio tiene como padre al marido
+nodo SVG,"Caso (carril L1, F2)",CS-02,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,"T263: T10 Acuerdo privado o transacción extrajudicial: Q1 CC, Q2 CC"
+nodo SVG,"Caso (carril L2, F2)",CS-03,paso del caso hipotético (código del prototipo),decision,curado_con_fundamento,Caso: Hecho del caso hipotético
+nodo SVG,"Caso (carril L1, F3)",CS-04,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,"T319: R-AUT-02, 03 → R-JUD-01: «la conciliación es facultativa; demandar nunca exige conciliar antes»"
+nodo SVG,"Caso (carril L3, F3)",CS-05,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,"C-006: Ley 26872, art. 10: audiencia única, con una o más sesiones; también por medios electrónicos"
+nodo SVG,"Caso (carril L3, F3)",CS-06,paso del caso hipotético (código del prototipo),decision,curado_con_fundamento,"C-009: Ley 26872, art. 15: acuerdo total, parcial o falta de acuerdo"
+nodo SVG,"Caso (carril L3, F3)",CS-07,paso del caso hipotético (código del prototipo),evento,curado_con_fundamento,"C-009: c) falta de acuerdo | C-010: Ley 26872, art. 16: requisitos del acta"
+nodo SVG,"Caso (carril L1, F4)",CS-08,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,R1-02: Representación del alimentista: padre o madre | R1-06: Requisitos y anexos de la demanda: CPC 424 y 425
+nodo SVG,"Caso (carril L4, F4)",CS-09,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,R1-23: El auto admisorio contiene la asignación anticipada a favor del niño o adolescente
+nodo SVG,"Caso (carril L4, F4)",CS-10,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,R1-14: Notificación del auto admisorio en el domicilio real y en la casilla electrónica
+nodo SVG,"Caso (carril L2, F5)",CS-11,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,R1-18: Anexo obligatorio de la contestación: última declaración jurada del impuesto a la renta o certificación jurada de ingresos
+nodo SVG,"Caso (carril L4, F6)",CS-12,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,"R1-32: En la audiencia: tachas, excepciones, actuación, saneamiento, invitación a conciliar"
+nodo SVG,"Caso (carril L4, F6)",CS-13,paso del caso hipotético (código del prototipo),decision,curado_con_fundamento,R1-60: Conciliación en la audiencia: el acta tiene efecto de sentencia si no lesiona al niño
+nodo SVG,"Caso (carril L4, F6)",CS-14,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,"R1-45: Sentencia oral, en su parte resolutiva o íntegra"
+nodo SVG,"Caso (carril L2, F7)",CS-15,paso del caso hipotético (código del prototipo),decision,curado_con_fundamento,R1-45: Decisión de apelar o consentir en la propia audiencia
+nodo SVG,"Caso (carril L2, F7)",CS-16,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,"R1-53: Apelación oral en la audiencia, con 3 días para los agravios | T019: PU · Sentencia de alimentos · Sin efecto suspensivo"
+nodo SVG,"Caso (carril L5, F7)",CS-17,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,R1-56: Segunda instancia: juez de familia si conoció el juez de paz letrado
+nodo SVG,"Caso (carril L4, F7)",CS-18,paso del caso hipotético (código del prototipo),evento,curado_con_fundamento,R1-47: Con sentencia firme se abre una cuenta de ahorros
+nodo SVG,"Caso (carril L2, F8)",CS-19,paso del caso hipotético (código del prototipo),decision,curado_con_fundamento,T005: «Sentencia o acta → R2; incumplimiento → R3»
+nodo SVG,"Caso (carril L1, F8)",CS-20,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,R2-02: La liquidación puede iniciarse de oficio o a pedido de parte
+nodo SVG,"Caso (carril L4, F8)",CS-21,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,R2-01: El secretario practica la liquidación sobre la propuesta de las partes
+nodo SVG,"Caso (carril L4, F8)",CS-22,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,R2-15: La resolución que aprueba la liquidación se notifica con apercibimiento de inscripción en el REDAM y de remisión de copias
+nodo SVG,"Caso (carril L2, F8)",CS-23,paso del caso hipotético (código del prototipo),decision,curado_con_fundamento,R3-05: Notifica al obligado para que acredite el pago en 3 días
+nodo SVG,"Caso (carril L4, F8)",CS-24,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,"R2-21: Embargo en forma de retención sobre créditos en poder de terceros (empleador, bancos)"
+nodo SVG,"Caso (carril L6, F8)",CS-25,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,R2-23: Quien paga al demandado debe informar sus ingresos en 7 días hábiles
+nodo SVG,"Caso (carril L7, F8)",CS-26,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,"R3-01: Se inscribe a quien adeuda 3 cuotas, sucesivas o no"
+nodo SVG,"Caso (carril L1, F9)",CS-27,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,R2-31: Se entiende pagado solo cuando se ejecutó íntegramente la prestación
+nodo SVG,"Caso (carril L7, F9)",CS-28,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,RU-01: La cancelación procede solo si se acredita haber pagado la deuda alimentaria
+nodo SVG,"Caso (carril L1, F10)",CS-29,paso del caso hipotético (código del prototipo),decision,curado_con_fundamento,"T244: Árbol de R6, paso 2: «Subir la pensión»"
+nodo SVG,"Caso (carril L1, F10)",CS-30,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,"T318: X-008: «Solo una pensión fijada puede aumentarse, reducirse o exonerarse»"
+nodo SVG,"Caso (carril L4, F10)",CS-31,paso del caso hipotético (código del prototipo),subproceso,curado_con_fundamento,R1-65: Las reglas del subcapítulo de alimentos del CPC se aplican al aumento
+nodo SVG,"Caso (carril L4, F10)",CS-32,paso del caso hipotético (código del prototipo),proceso,curado_con_fundamento,"R6-25: Me aumentaron la pensión, ¿desde cuándo?: la ley no lo dice expresamente"
+nodo SVG,"Caso (carril L2, F11)",CS-33,paso del caso hipotético (código del prototipo),decision,curado_con_fundamento,T318: X-029: «La pensión fijada sigue exigible hasta que se modifique»
+nodo SVG,"Caso (carril L1, F11)",CS-34,paso del caso hipotético (código del prototipo),terminador,curado_con_fundamento,RU-02: La pensión fijada es exigible como regla general hasta que la autoridad competente la modifique
+nodo SVG,"Caso (carril LX, F2)",CSX-03,paso del caso hipotético (código del prototipo),alternativa,curado_con_fundamento,T263: T10: Q2 (mérito ejecutivo) CC
+nodo SVG,"Caso (carril LX, F3)",CSX-06,paso del caso hipotético (código del prototipo),alternativa,curado_con_fundamento,C-013: «El Acta con acuerdo conciliatorio constituye título ejecutivo»
+nodo SVG,"Caso (carril LX, F6)",CSX-13,paso del caso hipotético (código del prototipo),alternativa,curado_con_fundamento,R1-60: El acta tiene efecto de sentencia si no lesiona al niño
+nodo SVG,"Caso (carril LX, F7)",CSX-15,paso del caso hipotético (código del prototipo),alternativa,curado_con_fundamento,R1-45: Decisión de apelar o consentir en la propia audiencia
+nodo SVG,"Caso (carril LX, F8)",CSX-19,paso del caso hipotético (código del prototipo),alternativa,curado_con_fundamento,T318: X-029: la pensión fijada sigue exigible hasta que se modifique
+nodo SVG,"Caso (carril LX, F8)",CSX-24,paso del caso hipotético (código del prototipo),alternativa,curado_con_fundamento,R3-17: Remisión al fiscal: obligado notificado para la ejecución de sentencia firme que no paga
+flecha SVG,Caso,CS-01 → CS-02,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-02 → CS-03,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-03 → CS-04,flujo del caso hipotético,No,curado,
+flecha SVG,Caso,CS-03 → CSX-03,flujo del caso hipotético,Sí,curado,
+flecha SVG,Caso,CS-04 → CS-05,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-05 → CS-06,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-06 → CS-07,flujo del caso hipotético,No,curado,
+flecha SVG,Caso,CS-06 → CSX-06,flujo del caso hipotético,Sí,curado,
+flecha SVG,Caso,CS-07 → CS-08,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-08 → CS-09,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-09 → CS-10,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-10 → CS-11,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-11 → CS-12,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-12 → CS-13,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-13 → CS-14,flujo del caso hipotético,No,curado,
+flecha SVG,Caso,CS-13 → CSX-13,flujo del caso hipotético,Sí,curado,
+flecha SVG,Caso,CS-14 → CS-15,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-15 → CS-16,flujo del caso hipotético,Sí,curado,
+flecha SVG,Caso,CS-15 → CSX-15,flujo del caso hipotético,No,curado,
+flecha SVG,Caso,CS-16 → CS-17,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-17 → CS-18,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-18 → CS-19,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-19 → CS-20,flujo del caso hipotético,No,curado,
+flecha SVG,Caso,CS-19 → CSX-19,flujo del caso hipotético,Sí,curado,
+flecha SVG,Caso,CS-20 → CS-21,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-21 → CS-22,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-22 → CS-23,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-23 → CS-24,flujo del caso hipotético,No,curado,
+flecha SVG,Caso,CS-23 → CSX-24,flujo del caso hipotético,No: alternativa,curado,
+flecha SVG,Caso,CS-24 → CS-25,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-24 → CS-26,flujo del caso hipotético,en paralelo,curado,
+flecha SVG,Caso,CS-25 → CS-27,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-27 → CS-28,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-28 → CS-29,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-29 → CS-30,flujo del caso hipotético,Sí,curado,
+flecha SVG,Caso,CS-30 → CS-31,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-31 → CS-32,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-32 → CS-33,flujo del caso hipotético,,curado,
+flecha SVG,Caso,CS-33 → CS-34,flujo del caso hipotético,Sí,curado,
+flecha SVG,Caso,CS-33 → CS-20,flujo del caso hipotético,No: vuelve a la ejecución con la nueva pensión,curado,
 árbol,Árboles,ARB-R4,árbol documentado (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T144 · seccion: Fase 2. Módulos de ruta > 34. R4.7: triaje del agente y cierre del módulo R4 > 34.1 Árbol de triaje
 árbol,Árboles,ARB-R5,árbol documentado (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T205 · seccion: Fase 2. Módulos de ruta > 47. R5.6: triaje internacional y cierre de R5 (investigación) > 47.1 Árbol de triaje internacional (PI-11a y PI-11b)
 árbol,Árboles,ARB-R6,árbol documentado (código del prototipo),,explicito,archivo: DOCX maestro (F-018) · tabla: T244 · seccion: Fase 2 (continuación) > 60. R6.6: triaje y cierre de R6 (investigación) > 60.1 Árbol de triaje de R6 (PD-31 y PD-33)

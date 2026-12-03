@@ -710,6 +710,7 @@ for dd in documentos:
 
 # --- recorrido (propuesta curada) ---
 recorrido = json.load(open(os.path.join(CURA, 'recorrido.json'), encoding='utf-8'))
+caso = json.load(open(os.path.join(CURA, 'caso_ejemplo.json'), encoding='utf-8'))
 
 # ---------- leyendas y metadatos ----------
 leyenda = {
@@ -732,7 +733,7 @@ meta = {'generado': datetime.date.today().isoformat(), 'corte_normativo': '01/12
 datos = {'meta': meta, 'leyenda': leyenda, 'restricciones': restricciones, 'modulos_estructurales': mod_est, 'modulos_ruta': mod_ruta, 'submodulos': submodulos,
          'decisiones': decisiones, 'rutas': rutas, 'relaciones': relaciones, 'dependencias': dependencias, 'matriz': matriz, 'pendientes': pendientes, 'hallazgos': hallazgos,
          'cambios': cambios, 'decisiones_usuaria': decisiones_usuaria, 'diagnostico': diagnostico, 'propuestas_c7': propuestas_c7, 'bloqueantes': bloqueantes,
-         'criterios': criterios, 'reglas_unificadas': reglas_unificadas, 'derivacion': derivacion, 'arboles': arboles, 'rutas_etapas': rutas_etapas, 'recorrido': recorrido, 'plazos': plazos, 'documentos': documentos, 'entradas_salidas': es_registros, 'titulos': titulos}
+         'criterios': criterios, 'reglas_unificadas': reglas_unificadas, 'derivacion': derivacion, 'arboles': arboles, 'rutas_etapas': rutas_etapas, 'recorrido': recorrido, 'plazos': plazos, 'documentos': documentos, 'entradas_salidas': es_registros, 'titulos': titulos, 'caso': caso}
 
 # ---------- controles de integridad: detienen la construcción si fallan ----------
 TODOS = set()
@@ -752,6 +753,16 @@ for n in recorrido['nodos']:
     for e in n['enlaces']:
         if e not in TODOS: PROBLEMAS.append(('error', 'recorrido %s enlaza %s, que no existe' % (n['id'], e)))
     if not n.get('fundamento'): PROBLEMAS.append(('error', 'recorrido %s sin fundamento' % n['id']))
+TODOS |= {p['id'] for p in caso['pasos']} | set(DOCS)
+for pso in caso['pasos']:
+    for i in pso['decisiones'] + pso['filas'] + pso['entradas'] + pso['salidas']:
+        if i not in TODOS: PROBLEMAS.append(('error', 'caso %s remite a %s, que no existe' % (pso['id'], i)))
+    for pl in pso['plazos']:
+        if pl['fuente'] not in TODOS and not pl['fuente'].startswith(('PZV-', 'P-')): PROBLEMAS.append(('error', 'caso %s: fuente de plazo %s inexistente' % (pso['id'], pl['fuente'])))
+    if not pso.get('fundamento'): PROBLEMAS.append(('error', 'caso %s sin fundamento' % pso['id']))
+ids_caso = {p['id'] for p in caso['pasos']}
+for a, b, _ in caso['flujo']:
+    if a not in ids_caso or b not in ids_caso: PROBLEMAS.append(('error', 'flujo del caso con paso inexistente: %s → %s' % (a, b)))
 for a in recorrido['aristas']:
     if a['de'] not in TODOS or a['a'] not in TODOS: PROBLEMAS.append(('error', 'arista %s con extremo inexistente' % a['id']))
     if not a.get('fundamento'): PROBLEMAS.append(('error', 'arista %s sin fundamento' % a['id']))

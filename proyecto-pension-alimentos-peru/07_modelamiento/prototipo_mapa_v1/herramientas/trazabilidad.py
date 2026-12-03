@@ -22,6 +22,9 @@ for k, lst in (('disposición', mat), ('pendiente', pen), ('hallazgo', hal), ('r
 rec = L('recorrido')
 for n in rec['nodos']: fil.append(['nodo SVG', 'Recorrido', n['id'], 'paso del recorrido (código del prototipo; propuesta)', n['tipo'], 'curado_con_fundamento', ' | '.join(f['ref'] + ': ' + f['cita'] for f in n['fundamento'])])
 for a in rec['aristas']: fil.append(['flecha SVG', 'Recorrido', a['id'], 'conexión del recorrido (código del prototipo; propuesta)', a['tipo'], 'curado_con_fundamento', ' | '.join(f['ref'] + ': ' + f['cita'] for f in a['fundamento'])])
+cs = L('caso')
+for pso in cs['pasos']: fil.append(['nodo SVG', 'Caso (carril ' + pso['carril'] + ', ' + pso['fase'] + ')', pso['id'], 'paso del caso hipotético (código del prototipo)', pso['tipo'], 'curado_con_fundamento', ' | '.join(f['ref'] + ': ' + f['cita'] for f in pso['fundamento'])])
+for a, b, e in cs['flujo']: fil.append(['flecha SVG', 'Caso', a + ' → ' + b, 'flujo del caso hipotético', e, 'curado', ''])
 for a in L('arboles'): fil.append(['árbol', 'Árboles', a['id'], 'árbol documentado (código del prototipo)', '', 'explicito', o2s(a['origen'])])
 for x in L('rutas_etapas'): fil.append(['vínculo', 'Ficha de ruta · columna de etapa · Registros', x['id'], 'ruta ↔ etapa (propuesta)', '', 'cadena_documental', '; '.join(e.get('decision', e.get('submodulo_v02', '')) + '→' + e['fila'] for e in x['evidencias'])])
 for d in dec:
