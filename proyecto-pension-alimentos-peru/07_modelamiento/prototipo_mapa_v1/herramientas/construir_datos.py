@@ -711,6 +711,28 @@ for dd in documentos:
 # --- recorrido (propuesta curada) ---
 recorrido = json.load(open(os.path.join(CURA, 'recorrido.json'), encoding='utf-8'))
 caso = json.load(open(os.path.join(CURA, 'caso_ejemplo.json'), encoding='utf-8'))
+# Validación de la usuaria (D104): se agrega a cada paso; la propuesta original se conserva.
+VAL = json.load(open(os.path.join(CURA, 'validacion_caso_respuestas.json'), encoding='utf-8'))
+for pso in caso['pasos']:
+    r = VAL['pasos'].get(pso['id'])
+    if not r: continue
+    pso['propuesta_original'] = {'entradas': pso['entradas'], 'salidas': pso['salidas'], 'plazos': pso['plazos']}
+    pso['validacion'] = dict(r, fecha=VAL['fecha'], archivo=VAL['archivo'], decision='D104',
+                             cv='CV-%03d' % (309 + sorted(VAL['pasos'], key=lambda x: int(x[3:])).index(pso['id'])),
+                             pendiente=VAL['pendientes_paso'].get(pso['id'], ''), descartes=VAL['descartes'].get(pso['id'], []),
+                             plazos=VAL['plazos'].get(pso['id'], []))
+caso['criterio_entradas_salidas'] = VAL['criterio_entradas_salidas']
+caso['notas_validacion'] = VAL['notas']
+# Registros posteriores a la migración (CV-309 en adelante y D104 en adelante).
+TRZ = os.path.join(RAIZ, '06_trazabilidad')
+for r in leer_csv(os.path.join(TRZ, 'registro_cambios_posteriores.csv')):
+    cambios.append({'id': r['id'], 'campos': {'Fecha': r['fecha'], 'Cambio': r['cambio'], 'Aprobado en': r['aprobado_en'], 'Afecta a': r['afecta']},
+                    'aprobado_en': [r['aprobado_en']], 'posterior_a_la_migracion': True, 'vinculos': [{'id': i, 'metodo': mt} for i, mt in ids_en(r['cambio'] + ' ' + r['afecta'])],
+                    'origen': {'archivo': '06_trazabilidad/registro_cambios_posteriores.csv', 'id': r['id'], 'fuente': r['fuente']}})
+for r in leer_csv(os.path.join(TRZ, 'decisiones_posteriores.csv')):
+    decisiones_usuaria.append({'id': r['id'], 'pregunta': r['pregunta'], 'resolucion': r['resolucion'] + ' (' + r['fecha'] + ')', 'contenido': '', 'resultado': '',
+                               'apariciones': ['Posterior a la migración: ' + r['fuente']], 'posterior_a_la_migracion': True, 'vinculos': [],
+                               'origen': {'archivo': '06_trazabilidad/decisiones_posteriores.csv', 'id': r['id']}})
 
 # ---------- leyendas y metadatos ----------
 leyenda = {

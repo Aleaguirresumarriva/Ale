@@ -162,16 +162,18 @@
       const ps = pos[p.id];
       const n = { ...p }; if (p.tipo === 'alternativa') n.tipo = 'alternativa';
       nodoFlujo(gN, n, ps.x, ps.y, ctx, { extra: (ng, w, h) => {
-        const chips = [];
-        if (p.plazos.length) chips.push('⏱ ' + p.plazos.length);
-        if (p.entradas.length || p.salidas.length) chips.push('doc ' + (p.entradas.length + p.salidas.length));
+        const chips = [], v = p.validacion;
+        const nPz = p.plazos.length + (v ? v.plazos.length : 0), nDoc = v ? v.entradas.length + v.salidas.length : p.entradas.length + p.salidas.length;
+        if (nPz) chips.push('⏱ ' + nPz);
+        if (nDoc) chips.push('doc ' + nDoc);
+        if (v) { const vb = el('text', { class: 'val-nodo' + (v.pendiente ? ' con-pend' : ''), x: 44, y: -5, 'text-anchor': 'start' }, ng); vb.textContent = v.pendiente ? '✓ validado · pendiente' : '✓ validado'; }
         if (chips.length) { const t = el('text', { class: 'cod', x: w / 2, y: h + 13, 'text-anchor': 'middle' }, ng); t.textContent = chips.join('  '); }
       } });
     });
     ctx.marcarSeleccion = () => {};
     M.hacerNavegable(wrap, svg, g, 'altura');
     const nota = document.createElement('div'); nota.className = 'nota-vista';
-    nota.innerHTML = `<div class="cuerpo-nota">${banda(esc(C.estado + '. ' + C.hechos))}<p><b>Supuestos:</b> ${C.supuestos.map(esc).join(' · ')}</p><p>Cada carril es un actor y cada bloque de columnas es una fase. Pulse un paso para ver sus plazos, documentos de entrada y salida, decisiones del agente y fundamento. <span class="insignia-txt">H</span> = requiere revisión humana. ⏱ = plazos · «doc» = documentos de entrada o salida. Las flechas que vuelven atrás pasan por abajo.</p></div><button type="button" class="nota-boton">Ocultar nota</button>`;
+    nota.innerHTML = `<div class="cuerpo-nota">${banda(esc(C.estado + '. ' + C.hechos))}<p><b>Supuestos:</b> ${C.supuestos.map(esc).join(' · ')}</p><p>Cada carril es un actor y cada bloque de columnas es una fase. Pulse un paso para ver sus plazos, documentos de entrada y salida, decisiones del agente y fundamento. <span class="insignia-txt">H</span> = requiere revisión humana. «✓ validado» = entradas y salidas validadas por el equipo legal (D104). ⏱ = plazos · «doc» = documentos de entrada o salida. Las flechas que vuelven atrás pasan por abajo.</p></div><button type="button" class="nota-boton">Ocultar nota</button>`;
     const bn = nota.querySelector('.nota-boton'), cn = nota.querySelector('.cuerpo-nota');
     bn.onclick = () => { cn.hidden = !cn.hidden; bn.textContent = cn.hidden ? 'Ver los hechos del caso' : 'Ocultar nota'; };
     cont.appendChild(nota);

@@ -7515,5 +7515,499 @@
    "archivo": "ZIP datos/registro_cambios.json (F-017)",
    "id": "CV-308"
   }
+ },
+ {
+  "id": "CV-309",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-01 validadas por la usuaria (correcto). Normas: No aplica",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-01"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-309",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-310",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-02 validadas por la usuaria (corregir). Normas: Código Civil, art. 487 (alimentos intransigibles); CPC, arts. 334-337 (transacción judicial); Ley 26872, art. 18 (el acta de conciliación sí es título de ejecución)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-02"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-310",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-311",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-04 validadas por la usuaria (completar). Normas: TUO del Reglamento de la Ley 26872, D.S. 017-2021-JUS (El Peruano, 17/11/2021), art. 18 (contenido de la solicitud) y art. 23 (anexos); gob.pe/MINJUSDH, ficha 'Solicitar conciliación extrajudicial' (partida de nacimiento en conflictos de familia)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-04"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-311",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-312",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-05 validadas por la usuaria (completar). Normas: Ley 26872, art. 12, modificado por Ley 31165 (El Peruano, 13/04/2021); D.S. 017-2021-JUS, arts. 24, 25 y 33; formatos tipo aprobados por el MINJUS en 2009: B (esquela de designación), C (invitación), D (constancia de asistencia e invitación)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-05"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-312",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-313",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-07 validadas por la usuaria (correcto). Normas: Ley 26872, art. 15 (formas de conclusión) y art. 16 (contenido del acta); D.S. 017-2021-JUS, art. 33 (constancia de asistencia)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-07"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-313",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-314",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-08 validadas por la usuaria (corregir). Normas: Ley 26872, art. 9, literal i (incorporado por Ley 29876, 05/06/2012): conciliación no exigible y facultativa en alimentos; art. 7 (alimentos son conciliables) [compendio Editora Perú, El Peruano]; CNA, art. 164 (requisitos de los arts. 424 y 425 CPC; no es exigible abogado), modificado por Ley 31464 (El Peruano, 04/05/2022); CPC, art. 562 (exoneración de tasas del demandante, hasta 20 URP)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-08"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-314",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-315",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-09 validadas por la usuaria (completar). Normas: CNA, art. 167-A (contenido del auto admisorio), incorporado por Ley 31464 (04/05/2022); CPC, art. 564 (información solicitada de oficio, plazo de 7 días); CPC, art. 675 (asignación anticipada)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-09"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-315",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-316",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-10 validadas por la usuaria (corregir). Normas: TUO de la LOPJ, art. 155-E, inc. 1 (emplazamiento, rebeldía y medida cautelar: solo por cédula, sin perjuicio de la notificación electrónica) [texto corroborado por el equipo en El Peruano, Normas Legales Actualizadas]; CPC, art. 165 (edictos cuando se ignora el domicilio)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-10"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-316",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-317",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-11 validadas por la usuaria (completar). Normas: CPC, art. 565 (declaración jurada de ingresos con la contestación); CNA, art. 167-A (apercibimiento de rebeldía)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-11"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-317",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-318",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-12 validadas por la usuaria (completar). Normas: CNA, art. 170-A (audiencia única en alimentos), incorporado por Ley 31464 (04/05/2022); CNA, art. 170 (saneamiento y conciliación)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-12"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-318",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-319",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-14 validadas por la usuaria (corregir). Normas: CNA, art. 173-A (sentencia y apelación), incorporado por Ley 31464 (04/05/2022); CPC, art. 555 (sentencia oral; notificación escrita en 5 días) [verificar cuál rige el caso]",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-14"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-319",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-320",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-16 validadas por la usuaria (completar). Normas: CNA, art. 173-A (apelación oral y 3 días para fundamentar) y art. 178 (en alimentos la sentencia es apelable sin efecto suspensivo), Ley 31464; CPC, arts. 366-367 (requisitos de la apelación); CPC, art. 562 (exoneración solo del demandante); R.A. 000481-2025-CE-PJ (El Peruano, 29/12/2025): URP 2026 = S/ 550 y cuadro de valores de aranceles 2026 (apelación de sentencia, primer tramo S/ 220; apelación de auto S/ 55)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-16"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-320",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-321",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-17 validadas por la usuaria (corregir). Normas: CNA, art. 178-A (sentencia de segunda instancia, leída en audiencia), incorporado por Ley 31464; CNA, art. 178 y CPC, art. 556 (apelación sin efecto suspensivo en alimentos)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-17"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-321",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-322",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-18 validadas por la usuaria (completar). Normas: CPC, art. 123 (cosa juzgada). Práctica judicial; verificar",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-18"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-322",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-323",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-20 validadas por la usuaria (completar). Normas: CPC, art. 568 (liquidación sobre la base de la propuesta de las partes; devengados e intereses desde el día siguiente de notificada la demanda)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-20"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-323",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-324",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-21 validadas por la usuaria (corregir). Normas: CPC, art. 568 (liquidación, considerando lo ocurrido en el cuaderno de asignación anticipada); CPC, art. 567 (intereses)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-21"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-324",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-325",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-22 validadas por la usuaria (corregir). Normas: CPC, art. 566-A, modificado por Ley 31960 (El Peruano, 18/12/2023); Ley 28970, art. 4 (REDAM)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-22"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-325",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-326",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-24 validadas por la usuaria (completar). Normas: CPC, art. 648, numeral 6 (inembargabilidad de remuneraciones salvo alimentos, hasta 60%); CPC, art. 566 (pago y ejecución de la pensión)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-24"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-326",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-327",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-25 validadas por la usuaria (correcto). Normas: CPC, art. 564 (informe del centro de trabajo y responsabilidad); CPC, art. 648, numeral 6",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-25"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-327",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-328",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-26 validadas por la usuaria (corregir). Normas: Ley 28970, art. 1 (texto original, El Peruano 27/01/2007; dos supuestos); D.S. 008-2019-JUS, art. 4.1 (tres cuotas sucesivas o alternadas, o tres pensiones devengadas en procesos en trámite); Ley 28970, art. 4, modificado por Ley 31932 (El Peruano, 14/11/2023); D.S. 008-2019-JUS, Reglamento de la Ley 28970, Anexo I; R.A. 000091-2022-CE-PJ (procedimiento de inscripción o cancelación en el REDAM); Poder Judicial, página REDAM 'Formato de solicitud'",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-26"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-328",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-329",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-27 validadas por la usuaria (completar). Normas: CPC, arts. 566 y 568. Práctica judicial; verificar",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-27"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-329",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-330",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-28 validadas por la usuaria (corregir). Normas: Ley 28970 (cancelación: levantamiento inmediato si se acredita el pago total); D.S. 008-2019-JUS, Anexo II; R.A. 000091-2022-CE-PJ",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-28"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-330",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-331",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-30 validadas por la usuaria (completar). Normas: Código Civil, art. 482 (aumento o reducción de la pensión); CPC, art. 571 (las reglas del proceso de alimentos se aplican al aumento); CNA, art. 164",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-30"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-331",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-332",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-31 validadas por la usuaria (corregir). Normas: CPC, art. 571; CNA, arts. 167-A y 170-A (Ley 31464); CPC, art. 565",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-31"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-332",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-333",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-32 validadas por la usuaria (completar). Normas: Código Civil, art. 482; CNA, arts. 173-A y 178 (Ley 31464)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-32"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-333",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
+ },
+ {
+  "id": "CV-334",
+  "campos": {
+   "Fecha": "03/12/2026",
+   "Cambio": "Entradas y salidas de CS-34 validadas por la usuaria (correcto). Normas: Código Civil, arts. 482 (variación) y 483 (exoneración); Código Civil, art. 473 y 424 (hijos mayores de edad)",
+   "Aprobado en": "D104",
+   "Afecta a": "CS-34"
+  },
+  "aprobado_en": [
+   "D104"
+  ],
+  "posterior_a_la_migracion": true,
+  "vinculos": [],
+  "origen": {
+   "archivo": "06_trazabilidad/registro_cambios_posteriores.csv",
+   "id": "CV-334",
+   "fuente": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx"
+  }
  }
 ]

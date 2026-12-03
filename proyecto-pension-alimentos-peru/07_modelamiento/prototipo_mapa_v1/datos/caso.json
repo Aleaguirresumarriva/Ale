@@ -136,7 +136,29 @@
      "ref": "A-001",
      "cita": "CC 361: el hijo nacido durante el matrimonio tiene como padre al marido"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-NAC"
+    ],
+    "salidas": [],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Correcto",
+    "comentario": "Correcto: hecho de contexto, no genera documentos.",
+    "entradas": [],
+    "salidas": [],
+    "normas": "No aplica",
+    "sin_documentos": true,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-309",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-02",
@@ -160,7 +182,35 @@
      "ref": "T263",
      "cita": "T10 Acuerdo privado o transacción extrajudicial: Q1 CC, Q2 CC"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [],
+    "salidas": [
+     "DOC-APR"
+    ],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Corregir",
+    "comentario": "Corregir. La salida debería ser solo 'acuerdo privado'. La 'Transacción judicial' no corresponde aquí: solo existe dentro de un proceso (art. 334 y ss. CPC). Además, el derecho de pedir alimentos es intransigible (art. 487 CC), así que no conviene llamar 'transacción' al acuerdo. Un acuerdo privado no es título ejecutivo; si Luis no paga, Ana debe conciliar o demandar.",
+    "entradas": [
+     "Ninguna (opcional: partida de nacimiento de Mateo y DNI, como soporte del acuerdo)"
+    ],
+    "salidas": [
+     "Acuerdo privado de pensión (documento privado, sin mérito ejecutivo). Quitar 'Transacción judicial' de otros documentos."
+    ],
+    "normas": "Código Civil, art. 487 (alimentos intransigibles); CPC, arts. 334-337 (transacción judicial); Ley 26872, art. 18 (el acta de conciliación sí es título de ejecución)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-310",
+    "pendiente": "",
+    "descartes": [
+     "DOC-TRJ"
+    ],
+    "plazos": []
+   }
   },
   {
    "id": "CS-03",
@@ -209,7 +259,43 @@
      "ref": "T319",
      "cita": "R-AUT-02, 03 → R-JUD-01: «la conciliación es facultativa; demandar nunca exige conciliar antes»"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-SOL"
+    ],
+    "salidas": [],
+    "plazos": [
+     {
+      "texto": "Representación con poder por acta, hasta un día hábil antes de la audiencia",
+      "fuente": "PZ-108",
+      "fila": "C-041"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. Además de la solicitud, el centro pide anexos. La solicitud debe contener: fecha; nombre, DNI, domicilio, correo y teléfono de Ana; datos del representante, si lo hay; nombre y domicilio de Luis; hechos; si hay otros alimentistas; la pretensión; firma; y datos de contacto previo. Anexos: copia simple de DNI; documento de representación, si aplica; copias de documentos del conflicto; una copia de la solicitud y anexos por cada invitado. En alimentos, el MINJUSDH pide además la partida de nacimiento. El centro publica su propio formato de solicitud.",
+    "entradas": [
+     "Solicitud de conciliación (formato del centro)",
+     "copia de DNI de Ana",
+     "partida de nacimiento de Mateo",
+     "copias de documentos sobre gastos o necesidades",
+     "copias de la solicitud y anexos para Luis"
+    ],
+    "salidas": [
+     "Cargo de recepción de la solicitud (el centro la califica y designa conciliador en el paso siguiente)"
+    ],
+    "normas": "TUO del Reglamento de la Ley 26872, D.S. 017-2021-JUS (El Peruano, 17/11/2021), art. 18 (contenido de la solicitud) y art. 23 (anexos); gob.pe/MINJUSDH, ficha 'Solicitar conciliación extrajudicial' (partida de nacimiento en conflictos de familia)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-311",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-05",
@@ -238,7 +324,56 @@
      "ref": "C-006",
      "cita": "Ley 26872, art. 10: audiencia única, con una o más sesiones; también por medios electrónicos"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [],
+    "salidas": [],
+    "plazos": [
+     {
+      "texto": "No documentado para los centros de conciliación: el art. 12 de la Ley 26872 se leyó solo en parte",
+      "fuente": "P-073",
+      "fila": "C-007"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. Plazos vigentes: el centro designa al conciliador hasta el día hábil siguiente de recibida la solicitud. El conciliador tiene 3 días hábiles para cursar las invitaciones. La audiencia se realiza dentro de 10 días hábiles contados desde el día siguiente de cursadas las invitaciones, con al menos 3 días hábiles entre la recepción y la audiencia. Si una parte no asiste, se fija nueva fecha con los mismos plazos. Nota: el plazo de 7 días hábiles del D. Leg. 1070 ya no rige; lo cambió la Ley 31165.",
+    "entradas": [
+     "Solicitud de conciliación y anexos"
+    ],
+    "salidas": [
+     "Esquela de designación del conciliador",
+     "invitaciones para conciliar a Ana y a Luis (con cargo de notificación)",
+     "si una parte no asiste: constancia de asistencia"
+    ],
+    "normas": "Ley 26872, art. 12, modificado por Ley 31165 (El Peruano, 13/04/2021); D.S. 017-2021-JUS, arts. 24, 25 y 33; formatos tipo aprobados por el MINJUS en 2009: B (esquela de designación), C (invitación), D (constancia de asistencia e invitación)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-312",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": [
+     {
+      "texto": "El centro designa al conciliador hasta el día hábil siguiente de recibida la solicitud",
+      "fuente": "D.S. 017-2021-JUS, arts. 24 y 25"
+     },
+     {
+      "texto": "El conciliador cursa las invitaciones en 3 días hábiles",
+      "fuente": "Ley 26872, art. 12 (Ley 31165); D.S. 017-2021-JUS"
+     },
+     {
+      "texto": "Audiencia dentro de 10 días hábiles desde el día siguiente de cursadas las invitaciones, con al menos 3 días hábiles entre la recepción y la audiencia",
+      "fuente": "Ley 26872, art. 12, modificado por la Ley 31165 (El Peruano, 13/04/2021)"
+     },
+     {
+      "texto": "Si una parte no asiste, nueva fecha con los mismos plazos",
+      "fuente": "D.S. 017-2021-JUS, art. 33"
+     }
+    ]
+   }
   },
   {
    "id": "CS-06",
@@ -289,7 +424,35 @@
      "ref": "C-010",
      "cita": "Ley 26872, art. 16: requisitos del acta"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [],
+    "salidas": [
+     "DOC-ACC"
+    ],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Correcto",
+    "comentario": "Correcto, con precisión. La salida es el acta que concluye por falta de acuerdo (art. 15, literal c). La constancia de asistencia solo se emite cuando una de las partes no asiste (art. 33 del reglamento); si ambas asisten y no hay acuerdo, no se emite. Si Luis no hubiera asistido a dos sesiones, la salida sería el acta por inasistencia (art. 15, literal d).",
+    "entradas": [
+     "Solicitud y anexos",
+     "invitaciones notificadas",
+     "asistencia de ambas partes a la audiencia"
+    ],
+    "salidas": [
+     "Acta de conciliación por falta de acuerdo (copia certificada para cada parte)"
+    ],
+    "normas": "Ley 26872, art. 15 (formas de conclusión) y art. 16 (contenido del acta); D.S. 017-2021-JUS, art. 33 (constancia de asistencia)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-313",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-08",
@@ -325,7 +488,39 @@
      "ref": "R1-06",
      "cita": "Requisitos y anexos de la demanda: CPC 424 y 425"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-DEM",
+     "DOC-NAC",
+     "DOC-FOR"
+    ],
+    "salidas": [],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Corregir",
+    "comentario": "Corregir. 'Demanda' es la salida de este paso, no la entrada. Las entradas son los documentos que Ana reúne. No es exigible firma de abogado y Ana está exonerada de la tasa judicial si la pensión pedida no excede 20 URP. La conciliación previa NO es requisito para demandar alimentos: es facultativa (Ley 26872, art. 9, literal i). Ana puede demandar directamente; el acta solo se adjunta si concilió.",
+    "entradas": [
+     "DNI de Ana",
+     "partida de nacimiento de Mateo",
+     "pruebas de necesidades y gastos",
+     "información sobre ingresos o centro de trabajo de Luis",
+     "acta de conciliación (si la hubo)"
+    ],
+    "salidas": [
+     "Demanda de alimentos con sus anexos (puede usarse el formulario del Poder Judicial o la demanda de alimentos web)"
+    ],
+    "normas": "Ley 26872, art. 9, literal i (incorporado por Ley 29876, 05/06/2012): conciliación no exigible y facultativa en alimentos; art. 7 (alimentos son conciliables) [compendio Editora Perú, El Peruano]; CNA, art. 164 (requisitos de los arts. 424 y 425 CPC; no es exigible abogado), modificado por Ley 31464 (El Peruano, 04/05/2022); CPC, art. 562 (exoneración de tasas del demandante, hasta 20 URP)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-314",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-09",
@@ -364,7 +559,51 @@
      "ref": "R1-23",
      "cita": "El auto admisorio contiene la asignación anticipada a favor del niño o adolescente"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-DEM"
+    ],
+    "salidas": [
+     "DOC-AAD",
+     "DOC-ASA"
+    ],
+    "plazos": [
+     {
+      "texto": "Audiencia no posterior a 10 días de notificada la demanda",
+      "fuente": "R1-12"
+     },
+     {
+      "texto": "Los terceros informan los ingresos en 7 días hábiles",
+      "fuente": "R1-13"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. El auto admisorio debe incluir la asignación anticipada, la fecha de la audiencia única (no posterior a 10 días de notificada la demanda) y el requerimiento de oficio de información sobre la capacidad económica de Luis. Por eso también salen oficios.",
+    "entradas": [
+     "Demanda de alimentos y anexos"
+    ],
+    "salidas": [
+     "Auto admisorio con asignación anticipada y fecha de audiencia única",
+     "oficios de información (empleador, SUNAT, SUNARP, RENIEC)"
+    ],
+    "normas": "CNA, art. 167-A (contenido del auto admisorio), incorporado por Ley 31464 (04/05/2022); CPC, art. 564 (información solicitada de oficio, plazo de 7 días); CPC, art. 675 (asignación anticipada)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-315",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": [
+     {
+      "texto": "Información solicitada de oficio: 7 días",
+      "fuente": "CPC, art. 564"
+     }
+    ]
+   }
   },
   {
    "id": "CS-10",
@@ -387,7 +626,40 @@
      "ref": "R1-14",
      "cita": "Notificación del auto admisorio en el domicilio real y en la casilla electrónica"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [],
+    "salidas": [
+     "DOC-NOT"
+    ],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Corregir",
+    "comentario": "Corregir. La entrada no puede ser 'ninguna': se notifica el auto admisorio con la demanda y anexos. El emplazamiento con la demanda, la rebeldía y la medida cautelar (aquí, la asignación anticipada contenida en el auto) se notifican por cédula en el domicilio real, sin perjuicio de la notificación electrónica (LOPJ, art. 155-E, inc. 1). Surte efecto desde el día siguiente de notificada. Los edictos solo proceden si se desconoce el domicilio; no son salida de este caso.",
+    "entradas": [
+     "Auto admisorio",
+     "demanda y anexos (copias para el traslado)"
+    ],
+    "salidas": [
+     "Cédula de notificación con cargo en el domicilio real",
+     "constancia de notificación electrónica en casilla"
+    ],
+    "normas": "TUO de la LOPJ, art. 155-E, inc. 1 (emplazamiento, rebeldía y medida cautelar: solo por cédula, sin perjuicio de la notificación electrónica) [texto corroborado por el equipo en El Peruano, Normas Legales Actualizadas]; CPC, art. 165 (edictos cuando se ignora el domicilio)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-316",
+    "pendiente": "Falta registrar la versión o la fecha de actualización del compendio de El Peruano usado para el art. 155-E de la LOPJ.",
+    "descartes": [],
+    "plazos": [
+     {
+      "texto": "La notificación surte efecto desde el día siguiente",
+      "fuente": "TUO de la LOPJ, art. 155-E"
+     }
+    ]
+   }
   },
   {
    "id": "CS-11",
@@ -420,7 +692,43 @@
      "ref": "R1-18",
      "cita": "Anexo obligatorio de la contestación: última declaración jurada del impuesto a la renta o certificación jurada de ingresos"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-CON",
+     "DOC-DJI"
+    ],
+    "salidas": [],
+    "plazos": [
+     {
+      "texto": "5 días perentorios",
+      "fuente": "R1-16"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. Con la contestación, Luis debe presentar su declaración jurada de ingresos; sin ella la contestación no se admite. Si no contesta, puede ser declarado rebelde (apercibimiento del auto admisorio).",
+    "entradas": [
+     "Cédula de notificación",
+     "auto admisorio",
+     "demanda y anexos"
+    ],
+    "salidas": [
+     "Contestación de la demanda",
+     "declaración jurada de ingresos",
+     "medios probatorios de Luis"
+    ],
+    "normas": "CPC, art. 565 (declaración jurada de ingresos con la contestación); CNA, art. 167-A (apercibimiento de rebeldía)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-317",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-12",
@@ -450,7 +758,39 @@
      "ref": "R1-32",
      "cita": "En la audiencia: tachas, excepciones, actuación, saneamiento, invitación a conciliar"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [],
+    "salidas": [],
+    "plazos": [
+     {
+      "texto": "Fecha de la audiencia: 10 días (regla discutida)",
+      "fuente": "R1-30"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. La audiencia única se registra en un acta (y en audio/video si es virtual). Si hay acuerdo, sale el acta de conciliación judicial y el proceso concluye ahí; si no, se fijan puntos controvertidos, se admiten y actúan pruebas. Si Luis no asiste, el juez puede resolver con lo actuado.",
+    "entradas": [
+     "Demanda y contestación con sus pruebas",
+     "declaración jurada de ingresos",
+     "informes recibidos (empleador, SUNAT, SUNARP, RENIEC)"
+    ],
+    "salidas": [
+     "Acta de audiencia única (saneamiento, puntos controvertidos, admisión y actuación de pruebas)",
+     "acta de conciliación judicial solo si hay acuerdo"
+    ],
+    "normas": "CNA, art. 170-A (audiencia única en alimentos), incorporado por Ley 31464 (04/05/2022); CNA, art. 170 (saneamiento y conciliación)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-318",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-13",
@@ -502,7 +842,49 @@
      "ref": "R1-45",
      "cita": "Sentencia oral, en su parte resolutiva o íntegra"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [],
+    "salidas": [
+     "DOC-SEN"
+    ],
+    "plazos": [
+     {
+      "texto": "Sentencia íntegra en 3 días si en la audiencia solo se dicta la parte resolutiva",
+      "fuente": "R1-45"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Corregir",
+    "comentario": "Corregir. Faltan entradas. La sentencia puede leerse en audiencia (fallo o íntegra); si solo se lee el fallo, la sentencia escrita se notifica en 3 días. La sentencia que pone fin al proceso también se notifica por cédula (LOPJ, art. 155-E, inc. 2). Sacar 'Recurso de apelación' de otros documentos de este paso: es la entrada del paso CS-16.",
+    "entradas": [
+     "Acta de audiencia única",
+     "pruebas actuadas",
+     "informes sobre ingresos"
+    ],
+    "salidas": [
+     "Sentencia de alimentos (oral, registrada en el acta)",
+     "sentencia escrita notificada por cédula"
+    ],
+    "normas": "CNA, art. 173-A (sentencia y apelación), incorporado por Ley 31464 (04/05/2022); CPC, art. 555 (sentencia oral; notificación escrita en 5 días) [verificar cuál rige el caso]",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-319",
+    "pendiente": "Por verificar: relación entre el CNA 173-A (sentencia escrita en 3 días) y el CPC 555 (5 días) para menores de edad.",
+    "descartes": [
+     "DOC-APE"
+    ],
+    "plazos": [
+     {
+      "texto": "Sentencia escrita: 3 días (CNA 173-A) o 5 días (CPC 555); cuál rige para menores está por verificar",
+      "fuente": "CNA, art. 173-A; CPC, art. 555",
+      "pendiente": true
+     }
+    ]
+   }
   },
   {
    "id": "CS-15",
@@ -557,7 +939,44 @@
      "ref": "T019",
      "cita": "PU · Sentencia de alimentos · Sin efecto suspensivo"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-APE"
+    ],
+    "salidas": [],
+    "plazos": [
+     {
+      "texto": "3 días para los agravios desde notificada la sentencia íntegra",
+      "fuente": "R1-53"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. La apelación puede interponerse oralmente en la audiencia, con 3 días para fundamentarla desde la notificación de la sentencia escrita. El escrito debe precisar el error de hecho o de derecho y sustentar el agravio. Tasa: la exoneración del art. 562 CPC y la reducción del 50 % (pretensión de más de 20 URP) son beneficios del demandante, así que Luis paga el arancel completo de apelación de sentencia: S/ 220 en el primer tramo de cuantía en 2026 (40 % de la URP de S/ 550); el monto sube según el tramo. Abogado: el art. 164 CNA dice que no es exigible abogado 'para los casos de alimentos', lo que permite sostener que Luis puede apelar sin abogado, pero no hay norma ni criterio que lo diga expresamente para la apelación. Cierre parcial: queda en revisión humana.",
+    "entradas": [
+     "Sentencia de alimentos notificada"
+    ],
+    "salidas": [
+     "Recurso de apelación (oral en audiencia) y escrito de fundamentación de agravios",
+     "comprobante de pago del arancel de apelación de sentencia"
+    ],
+    "normas": "CNA, art. 173-A (apelación oral y 3 días para fundamentar) y art. 178 (en alimentos la sentencia es apelable sin efecto suspensivo), Ley 31464; CPC, arts. 366-367 (requisitos de la apelación); CPC, art. 562 (exoneración solo del demandante); R.A. 000481-2025-CE-PJ (El Peruano, 29/12/2025): URP 2026 = S/ 550 y cuadro de valores de aranceles 2026 (apelación de sentencia, primer tramo S/ 220; apelación de auto S/ 55)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-320",
+    "pendiente": "Abierto: si Luis puede apelar sin abogado. El CNA 164 permite sostenerlo, pero no hay norma ni criterio expreso para la apelación. Revisión humana.",
+    "descartes": [],
+    "plazos": [
+     {
+      "texto": "3 días para fundamentar la apelación desde la notificación de la sentencia escrita",
+      "fuente": "CNA, art. 173-A (Ley 31464)"
+     }
+    ]
+   }
   },
   {
    "id": "CS-17",
@@ -591,7 +1010,45 @@
      "ref": "R1-56",
      "cita": "Segunda instancia: juez de familia si conoció el juez de paz letrado"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-APE"
+    ],
+    "salidas": [
+     "DOC-SEN"
+    ],
+    "plazos": [
+     {
+      "texto": "En la vista de la causa; si el caso es complejo, en 3 días",
+      "fuente": "R1-54"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Corregir",
+    "comentario": "Corregir. La salida es la sentencia de vista, no la 'sentencia de alimentos'. Luego sale la devolución del expediente al juzgado de paz letrado. El 'Informe' de otros documentos no corresponde a este paso. Como la apelación es sin efecto suspensivo, mientras tanto la sentencia ya se puede ejecutar.",
+    "entradas": [
+     "Recurso de apelación y escrito de agravios",
+     "sentencia apelada",
+     "copia del expediente elevada"
+    ],
+    "salidas": [
+     "Sentencia de vista (confirma la sentencia), notificada por cédula (LOPJ, art. 155-E, inc. 2)",
+     "oficio o resolución de devolución del expediente al juzgado de origen"
+    ],
+    "normas": "CNA, art. 178-A (sentencia de segunda instancia, leída en audiencia), incorporado por Ley 31464; CNA, art. 178 y CPC, art. 556 (apelación sin efecto suspensivo en alimentos)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-321",
+    "pendiente": "",
+    "descartes": [
+     "DOC-INF"
+    ],
+    "plazos": []
+   }
   },
   {
    "id": "CS-18",
@@ -614,7 +1071,32 @@
      "ref": "R1-47",
      "cita": "Con sentencia firme se abre una cuenta de ahorros"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [],
+    "salidas": [],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. Al volver el expediente, el juzgado de origen dicta la resolución que ordena cumplir lo ejecutoriado.",
+    "entradas": [
+     "Sentencia de vista",
+     "expediente devuelto"
+    ],
+    "salidas": [
+     "Resolución de 'cúmplase lo ejecutoriado' (la sentencia queda firme)"
+    ],
+    "normas": "CPC, art. 123 (cosa juzgada). Práctica judicial; verificar",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-322",
+    "pendiente": "Por verificar: el nombre «cúmplase lo ejecutoriado» viene de la práctica judicial, no de una norma expresa.",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-19",
@@ -658,7 +1140,35 @@
      "ref": "R2-02",
      "cita": "La liquidación puede iniciarse de oficio o a pedido de parte"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-SOL",
+     "DOC-PLQ"
+    ],
+    "salidas": [],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. Ana presenta una propuesta de liquidación; conviene adjuntar el estado de cuenta de la cuenta de alimentos (Banco de la Nación) para acreditar los pagos.",
+    "entradas": [
+     "Sentencia firme",
+     "estado de cuenta bancario de la cuenta de alimentos"
+    ],
+    "salidas": [
+     "Solicitud con propuesta de liquidación de pensiones devengadas"
+    ],
+    "normas": "CPC, art. 568 (liquidación sobre la base de la propuesta de las partes; devengados e intereses desde el día siguiente de notificada la demanda)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-323",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-21",
@@ -691,7 +1201,46 @@
      "ref": "R2-01",
      "cita": "El secretario practica la liquidación sobre la propuesta de las partes"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-PLQ"
+    ],
+    "salidas": [
+     "DOC-LIQ"
+    ],
+    "plazos": [
+     {
+      "texto": "Traslado de 3 días para observarla",
+      "fuente": "R2-08"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Corregir",
+    "comentario": "Corregir. El secretario practica la liquidación sobre la propuesta de las partes y se corre traslado a Luis, que puede observarla. Sacar 'Recurso de apelación' de este paso: el medio aquí es la observación; la apelación procede luego contra el auto que la aprueba.",
+    "entradas": [
+     "Propuesta de liquidación",
+     "estado de cuenta",
+     "cuaderno de asignación anticipada"
+    ],
+    "salidas": [
+     "Liquidación de pensiones devengadas e intereses",
+     "resolución que corre traslado a Luis",
+     "eventual escrito de observación"
+    ],
+    "normas": "CPC, art. 568 (liquidación, considerando lo ocurrido en el cuaderno de asignación anticipada); CPC, art. 567 (intereses)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-324",
+    "pendiente": "",
+    "descartes": [
+     "DOC-APE"
+    ],
+    "plazos": []
+   }
   },
   {
    "id": "CS-22",
@@ -728,7 +1277,47 @@
      "ref": "R2-15",
      "cita": "La resolución que aprueba la liquidación se notifica con apercibimiento de inscripción en el REDAM y de remisión de copias"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-LIQ"
+    ],
+    "salidas": [
+     "DOC-LIQ",
+     "DOC-REQ"
+    ],
+    "plazos": [
+     {
+      "texto": "Aprobación vencidos los 3 días del traslado",
+      "fuente": "R2-09"
+     },
+     {
+      "texto": "Acreditar el pago en 3 días",
+      "fuente": "R3-05"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Corregir",
+    "comentario": "Corregir. La salida no puede ser igual a la entrada: lo que sale es la resolución que aprueba la liquidación y requiere el pago. Para remitir copias al fiscal, el juez necesita además el consentimiento expreso del representante de Mateo (Ana).",
+    "entradas": [
+     "Liquidación de devengados",
+     "absolución u observación de Luis"
+    ],
+    "salidas": [
+     "Resolución que aprueba la liquidación y requiere el pago bajo apercibimiento de inscripción en el REDAM y de remisión al fiscal",
+     "constancia del consentimiento expreso de Ana para la remisión"
+    ],
+    "normas": "CPC, art. 566-A, modificado por Ley 31960 (El Peruano, 18/12/2023); Ley 28970, art. 4 (REDAM)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-325",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-23",
@@ -778,7 +1367,39 @@
      "ref": "R2-21",
      "cita": "Embargo en forma de retención sobre créditos en poder de terceros (empleador, bancos)"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-SOL"
+    ],
+    "salidas": [
+     "DOC-EMB",
+     "DOC-OFI"
+    ],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. La retención se ordena por resolución y se comunica al empleador por oficio.",
+    "entradas": [
+     "Solicitud de Ana",
+     "sentencia firme",
+     "liquidación aprobada e impaga"
+    ],
+    "salidas": [
+     "Resolución que ordena la retención (embargo en forma de retención)",
+     "oficio al empleador"
+    ],
+    "normas": "CPC, art. 648, numeral 6 (inembargabilidad de remuneraciones salvo alimentos, hasta 60%); CPC, art. 566 (pago y ejecución de la pensión)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-326",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-25",
@@ -809,7 +1430,42 @@
      "ref": "R2-23",
      "cita": "Quien paga al demandado debe informar sus ingresos en 7 días hábiles"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-OFI"
+    ],
+    "salidas": [
+     "DOC-CPG"
+    ],
+    "plazos": [
+     {
+      "texto": "7 días hábiles para informar los ingresos",
+      "fuente": "R2-23"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Correcto",
+    "comentario": "Correcto, con precisión. El empleador también informa los ingresos si se lo piden (si no informa o informa falsamente, responde).",
+    "entradas": [
+     "Oficio del juzgado con la orden de retención"
+    ],
+    "salidas": [
+     "Informe de ingresos del empleador",
+     "constancias de retención",
+     "depósitos en la cuenta de alimentos o certificados de depósito judicial"
+    ],
+    "normas": "CPC, art. 564 (informe del centro de trabajo y responsabilidad); CPC, art. 648, numeral 6",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-327",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-26",
@@ -842,7 +1498,50 @@
      "ref": "R3-01",
      "cita": "Se inscribe a quien adeuda 3 cuotas, sucesivas o no"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-SOL"
+    ],
+    "salidas": [
+     "DOC-RED"
+    ],
+    "plazos": [
+     {
+      "texto": "Oficio del juez en 3 días; el registro inscribe en 3 días",
+      "fuente": "R3-07"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Corregir",
+    "comentario": "Corregir. La entrada es el formato de solicitud de declaración de deudor alimentario moroso (Anexo I), que se presenta ante el juzgado que emitió la orden judicial. Antes de ordenar la inscripción, el juez notifica a Luis para que informe en 3 días. Luego oficia al REDAM, y esa es la salida. Si el juez no tramita la inscripción, desde la Ley 31932 Ana puede pedirla directamente al REDAM al día siguiente de vencido el plazo, adjuntando el mandato no tramitado y copia certificada de la resolución. Requisito sustantivo (art. 1 de la Ley 28970, verificado): deber tres cuotas, sucesivas o no, fijadas en sentencia consentida o ejecutoriada o en acuerdo conciliatorio con calidad de cosa juzgada. Hay un segundo supuesto: no pagar pensiones devengadas durante el proceso judicial dentro de los tres meses desde que son exigibles. La inscripción nunca es automática: siempre pasa por el procedimiento del art. 4.",
+    "entradas": [
+     "Solicitud de declaración de deudor alimentario moroso (Anexo I)",
+     "liquidación aprobada",
+     "resolución de requerimiento de pago notificada"
+    ],
+    "salidas": [
+     "Notificación a Luis (3 días para informar)",
+     "resolución que ordena la inscripción",
+     "oficio al REDAM",
+     "inscripción en el REDAM"
+    ],
+    "normas": "Ley 28970, art. 1 (texto original, El Peruano 27/01/2007; dos supuestos); D.S. 008-2019-JUS, art. 4.1 (tres cuotas sucesivas o alternadas, o tres pensiones devengadas en procesos en trámite); Ley 28970, art. 4, modificado por Ley 31932 (El Peruano, 14/11/2023); D.S. 008-2019-JUS, Reglamento de la Ley 28970, Anexo I; R.A. 000091-2022-CE-PJ (procedimiento de inscripción o cancelación en el REDAM); Poder Judicial, página REDAM 'Formato de solicitud'",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-328",
+    "pendiente": "Por verificar: si el REDAM adecuó su procedimiento a la Ley 31932 (no se encontró directiva posterior). Además, la inscripción sigue el procedimiento del art. 4 de la Ley 28970: conviene modelarla como ruta propia.",
+    "descartes": [],
+    "plazos": [
+     {
+      "texto": "Luis tiene 3 días para informar antes de que se ordene la inscripción",
+      "fuente": "Ley 28970, art. 4; D.S. 008-2019-JUS"
+     }
+    ]
+   }
   },
   {
    "id": "CS-27",
@@ -868,7 +1567,33 @@
      "ref": "R2-31",
      "cita": "Se entiende pagado solo cuando se ejecutó íntegramente la prestación"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-CPG"
+    ],
+    "salidas": [],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. Para cerrar la deuda conviene que quede acreditado en el expediente que la deuda se cubrió.",
+    "entradas": [
+     "Constancias de retención y depósito"
+    ],
+    "salidas": [
+     "Escrito que acredita el pago o nueva liquidación que muestra saldo cero (según práctica del juzgado)"
+    ],
+    "normas": "CPC, arts. 566 y 568. Práctica judicial; verificar",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-329",
+    "pendiente": "Por verificar: el escrito que acredita el pago o la liquidación en cero vienen de la práctica judicial.",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-28",
@@ -899,7 +1624,43 @@
      "ref": "RU-01",
      "cita": "La cancelación procede solo si se acredita haber pagado la deuda alimentaria"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-CPG"
+    ],
+    "salidas": [
+     "DOC-RED"
+    ],
+    "plazos": [
+     {
+      "texto": "El juez resuelve en 3 días y oficia en 3; exclusión en 5 días hábiles",
+      "fuente": "R3-15"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Corregir",
+    "comentario": "Corregir. El pedido de cancelación lo presenta Luis ante el juzgado que ordenó la inscripción, con el formato del Anexo II. Si acredita fehacientemente que pagó el total, el levantamiento es inmediato; si no, se tramita como la inscripción. El juez oficia al REDAM, y ese oficio es la salida.",
+    "entradas": [
+     "Solicitud de cancelación (Anexo II)",
+     "constancias de pago o depósito del total adeudado"
+    ],
+    "salidas": [
+     "Resolución que ordena la cancelación",
+     "oficio al REDAM",
+     "cancelación de la inscripción"
+    ],
+    "normas": "Ley 28970 (cancelación: levantamiento inmediato si se acredita el pago total); D.S. 008-2019-JUS, Anexo II; R.A. 000091-2022-CE-PJ",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-330",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-29",
@@ -953,7 +1714,41 @@
      "ref": "T318",
      "cita": "X-008: «Solo una pensión fijada puede aumentarse, reducirse o exonerarse»"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [
+     "DOC-DEM",
+     "DOC-SEN"
+    ],
+    "salidas": [],
+    "plazos": [
+     {
+      "texto": "No documentado: vía y plazos por confirmar",
+      "fuente": "PZV-02"
+     }
+    ]
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. Faltan las entradas que sustentan el aumento. Es un proceso nuevo ante el juez de paz letrado, con las mismas reglas que la demanda de alimentos.",
+    "entradas": [
+     "Sentencia anterior (copia)",
+     "pruebas del aumento de las necesidades de Mateo o de los ingresos de Luis",
+     "DNI y partida de nacimiento"
+    ],
+    "salidas": [
+     "Demanda de aumento de alimentos y anexos"
+    ],
+    "normas": "Código Civil, art. 482 (aumento o reducción de la pensión); CPC, art. 571 (las reglas del proceso de alimentos se aplican al aumento); CNA, art. 164",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-331",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-31",
@@ -974,7 +1769,34 @@
      "ref": "R1-65",
      "cita": "Las reglas del subcapítulo de alimentos del CPC se aplican al aumento"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [],
+    "salidas": [],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Corregir",
+    "comentario": "Corregir. Si se repiten las etapas, se repiten sus documentos: no puede ser 'ninguna'. Se resume en las mismas entradas y salidas de CS-08 a CS-14.",
+    "entradas": [
+     "Demanda de aumento y anexos",
+     "contestación de Luis con declaración jurada de ingresos"
+    ],
+    "salidas": [
+     "Auto admisorio",
+     "cédula de notificación",
+     "acta de audiencia única"
+    ],
+    "normas": "CPC, art. 571; CNA, arts. 167-A y 170-A (Ley 31464); CPC, art. 565",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-332",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-32",
@@ -998,7 +1820,35 @@
      "ref": "R6-25",
      "cita": "Me aumentaron la pensión, ¿desde cuándo?: la ley no lo dice expresamente"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [],
+    "salidas": [
+     "DOC-SMO"
+    ],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Completar",
+    "comentario": "Completar. La salida es correcta; faltan entradas. La sentencia de aumento también es apelable sin efecto suspensivo.",
+    "entradas": [
+     "Acta de audiencia única",
+     "pruebas actuadas",
+     "sentencia anterior"
+    ],
+    "salidas": [
+     "Sentencia modificatoria (de aumento)"
+    ],
+    "normas": "Código Civil, art. 482; CNA, arts. 173-A y 178 (Ley 31464)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-333",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CS-33",
@@ -1038,7 +1888,29 @@
      "ref": "RU-02",
      "cita": "La pensión fijada es exigible como regla general hasta que la autoridad competente la modifique"
     }
-   ]
+   ],
+   "propuesta_original": {
+    "entradas": [],
+    "salidas": [],
+    "plazos": []
+   },
+   "validacion": {
+    "respuesta": "Correcto",
+    "comentario": "Correcto: no se genera documento; la pensión rige hasta que una sentencia la modifique o la extinga.",
+    "entradas": [
+     "Sentencia modificatoria firme"
+    ],
+    "salidas": [],
+    "normas": "Código Civil, arts. 482 (variación) y 483 (exoneración); Código Civil, art. 473 y 424 (hijos mayores de edad)",
+    "sin_documentos": false,
+    "fecha": "03/12/2026",
+    "archivo": "05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx",
+    "decision": "D104",
+    "cv": "CV-334",
+    "pendiente": "",
+    "descartes": [],
+    "plazos": []
+   }
   },
   {
    "id": "CSX-03",
@@ -1379,5 +2251,18 @@
    "CS-20",
    "No: vuelve a la ejecución con la nueva pensión"
   ]
- ]
+ ],
+ "criterio_entradas_salidas": "Criterio de la usuaria (CS-08): el escrito que presenta una parte es la salida de su paso y la entrada del paso del juzgado. Las entradas de un paso son los documentos que el actor reúne o recibe.",
+ "notas_validacion": {
+  "Cómo leer": "Las cuatro columnas amarillas son las respuestas. 'Corregir' = la propuesta tiene un error; 'Completar' = es correcta pero le faltan documentos; 'Correcto' = no requiere cambios.",
+  "CS-08 · VT": "Cerrado. La conciliación previa no es exigible para demandar alimentos y es facultativa (Ley 26872, art. 9, literal i, incorporado por Ley 29876). No representar la conciliación como etapa obligatoria.",
+  "CS-10 · VT, pendiente trazabilidad de versión": "Texto del art. 155-E LOPJ corroborado por el equipo en El Peruano. Impacto adicional: la sentencia y el auto que ponen fin al proceso también van por cédula (inc. 2), lo que se reflejó en CS-14 y CS-17. Falta registrar la versión o fecha de actualización del compendio.",
+  "CS-16 · Cierre parcial": "Arancel 2026 verificado (R.A. 000481-2025-CE-PJ; URP S/ 550). Ojo: la reducción del 50 % es para el demandante, no para Luis. Abogado para apelar: sigue abierto. El art. 155-G LOPJ (notificación cuando no hay abogado) trata de notificaciones, no de quién puede apelar, y no lo verifiqué; no sirve para cerrar este punto.",
+  "CS-26 · VT": "Art. 1 Ley 28970 verificado: dos supuestos (tres cuotas en sentencia o conciliación con cosa juzgada; devengadas del proceso impagas a los tres meses). La inscripción requiere el procedimiento del art. 4: modelarlo como ruta propia.",
+  "Pendiente de verificar (CS-14)": "Relación entre el art. 173-A del CNA (sentencia escrita en 3 días) y el art. 555 del CPC (5 días) para menores de edad.",
+  "Pendiente de verificar (CS-18, CS-27)": "Los nombres de las resoluciones ('cúmplase lo ejecutoriado', liquidación en cero) vienen de la práctica judicial, no de una norma expresa.",
+  "Pendiente de verificar (CS-26)": "Si el REDAM ya adecuó su procedimiento a la Ley 31932 (no se encontró directiva posterior).",
+  "Pasos de la columna 'otros documentos' que no corresponden": "CS-02: 'Transacción judicial'; CS-14: 'Recurso de apelación' (va en CS-16); CS-17: 'Informe'; CS-21: 'Recurso de apelación' (aquí procede observación).",
+  "Cambio normativo relevante (CS-05)": "El plazo de audiencia de 7 días hábiles del D. Leg. 1070 fue reemplazado por 10 días hábiles con la Ley 31165 (13/04/2021)."
+ }
 }

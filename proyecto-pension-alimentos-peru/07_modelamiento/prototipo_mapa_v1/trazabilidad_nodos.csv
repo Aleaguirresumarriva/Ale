@@ -1317,7 +1317,7 @@ vínculo,Ficha de ruta · columna de etapa · Registros,RE-030,ruta ↔ etapa (p
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-031,ruta ↔ etapa (propuesta),,cadena_documental,R7-15→D-001
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-032,ruta ↔ etapa (propuesta),,cadena_documental,M02.5→A-046
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-033,ruta ↔ etapa (propuesta),,cadena_documental,M13.2→A-052
-vínculo,Ficha de ruta · columna de etapa · Registros,RE-034,ruta ↔ etapa (propuesta),,cadena_documental,M04.4→A-056; M02.5→A-045; M02.5→A-046; M02.5→A-051; M02.5→A-056
+vínculo,Ficha de ruta · columna de etapa · Registros,RE-034,ruta ↔ etapa (propuesta),,cadena_documental,M02.5→A-045; M02.5→A-046; M02.5→A-051; M02.5→A-056; M04.4→A-056
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-035,ruta ↔ etapa (propuesta),,cadena_documental,M13.2→A-052
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-036,ruta ↔ etapa (propuesta),,cadena_documental,M02.5→A-016
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-037,ruta ↔ etapa (propuesta),,cadena_documental,R2-32→D-022
@@ -1325,7 +1325,7 @@ vínculo,Ficha de ruta · columna de etapa · Registros,RE-038,ruta ↔ etapa (p
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-039,ruta ↔ etapa (propuesta),,cadena_documental,R3-13→D-010; R3-15→D-015; R3-15→D-022
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-040,ruta ↔ etapa (propuesta),,cadena_documental,M13.7→B-010
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-041,ruta ↔ etapa (propuesta),,cadena_documental,R2-01→B-010
-vínculo,Ficha de ruta · columna de etapa · Registros,RE-042,ruta ↔ etapa (propuesta),,cadena_documental,M13.3→B-006; M13.2→B-004; M13.2→B-005; M13.2→B-031
+vínculo,Ficha de ruta · columna de etapa · Registros,RE-042,ruta ↔ etapa (propuesta),,cadena_documental,M13.2→B-004; M13.2→B-005; M13.2→B-031; M13.3→B-006
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-043,ruta ↔ etapa (propuesta),,cadena_documental,M13.4→B-007
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-044,ruta ↔ etapa (propuesta),,cadena_documental,M13.5→B-008; M13.5→B-033
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-045,ruta ↔ etapa (propuesta),,cadena_documental,M14.1→B-007
@@ -1337,7 +1337,7 @@ vínculo,Ficha de ruta · columna de etapa · Registros,RE-050,ruta ↔ etapa (p
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-051,ruta ↔ etapa (propuesta),,cadena_documental,R7-06→A-027
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-052,ruta ↔ etapa (propuesta),,cadena_documental,R7-20→B-031
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-053,ruta ↔ etapa (propuesta),,cadena_documental,M13.1→B-028
-vínculo,Ficha de ruta · columna de etapa · Registros,RE-054,ruta ↔ etapa (propuesta),,cadena_documental,M04.4→A-056; M04.4→A-057; M02.5→A-056
+vínculo,Ficha de ruta · columna de etapa · Registros,RE-054,ruta ↔ etapa (propuesta),,cadena_documental,M02.5→A-056; M04.4→A-056; M04.4→A-057
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-055,ruta ↔ etapa (propuesta),,cadena_documental,R7-09→A-026; R7-09→A-039; R7-10→A-026; R7-10→A-039; M01.3→A-024
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-056,ruta ↔ etapa (propuesta),,cadena_documental,R2-16→B-022
 vínculo,Ficha de ruta · columna de etapa · Registros,RE-057,ruta ↔ etapa (propuesta),,cadena_documental,R3-17→B-022
@@ -1851,6 +1851,32 @@ ficha y registro,Registros y revisión,CV-305,cambio CV,,explicito,archivo: ZIP 
 ficha y registro,Registros y revisión,CV-306,cambio CV,,explicito,archivo: ZIP datos/registro_cambios.json (F-017) · id: CV-306
 ficha y registro,Registros y revisión,CV-307,cambio CV,,explicito,archivo: ZIP datos/registro_cambios.json (F-017) · id: CV-307
 ficha y registro,Registros y revisión,CV-308,cambio CV,,explicito,archivo: ZIP datos/registro_cambios.json (F-017) · id: CV-308
+ficha y registro,Registros y revisión,CV-309,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-309 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-310,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-310 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-311,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-311 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-312,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-312 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-313,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-313 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-314,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-314 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-315,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-315 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-316,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-316 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-317,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-317 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-318,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-318 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-319,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-319 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-320,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-320 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-321,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-321 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-322,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-322 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-323,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-323 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-324,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-324 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-325,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-325 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-326,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-326 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-327,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-327 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-328,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-328 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-329,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-329 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-330,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-330 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-331,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-331 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-332,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-332 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-333,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-333 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
+ficha y registro,Registros y revisión,CV-334,cambio CV,,explicito,archivo: 06_trazabilidad/registro_cambios_posteriores.csv · id: CV-334 · fuente: 05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx
 ficha y registro,Registros y revisión,D1,decisión de la usuaria,,explicito,archivo: DOCX maestro (F-018) · tabla: T428 · seccion: Informe de cierre de la fase 0 y cambios para la v0.2.1 > 5. Registro de decisiones
 ficha y registro,Registros y revisión,D2,decisión de la usuaria,,explicito,archivo: DOCX maestro (F-018) · tabla: T428 · seccion: Informe de cierre de la fase 0 y cambios para la v0.2.1 > 5. Registro de decisiones
 ficha y registro,Registros y revisión,D3,decisión de la usuaria,,explicito,archivo: DOCX maestro (F-018) · tabla: T428 · seccion: Informe de cierre de la fase 0 y cambios para la v0.2.1 > 5. Registro de decisiones
@@ -1954,6 +1980,7 @@ ficha y registro,Registros y revisión,D100,decisión de la usuaria,,explicito,a
 ficha y registro,Registros y revisión,D101,decisión de la usuaria,,explicito,archivo: DOCX maestro (F-018) · seccion: 8. Auditoría transversal y criterios de cierre (C8) > 12. Balance de K1 a K9 (paso 5) > 12.1 Asuntos que requieren validación humana antes del cierre
 ficha y registro,Registros y revisión,D102,decisión de la usuaria,,explicito,archivo: DOCX maestro (F-018) · seccion: 8. Auditoría transversal y criterios de cierre (C8) > 14. D101 aplicada y balance actualizado de K1 a K9
 ficha y registro,Registros y revisión,D103,decisión de la usuaria,,explicito,"archivo: DOCX maestro (F-018) · seccion: 8. Auditoría transversal y criterios de cierre (C8) > 15. Informe final de cierre de Claude Chat (paso 6, D102) > 15.5 Condiciones para la migración a Claude Code"
+ficha y registro,Registros y revisión,D104,decisión de la usuaria,,explicito,archivo: 06_trazabilidad/decisiones_posteriores.csv · id: D104
 ficha y registro,Registros y revisión,DG-001,diagnóstico DG,,explicito,archivo: DOCX maestro (F-018) · tabla: T277 · seccion: 2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)
 ficha y registro,Registros y revisión,DG-002,diagnóstico DG,,explicito,archivo: DOCX maestro (F-018) · tabla: T277 · seccion: 2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)
 ficha y registro,Registros y revisión,DG-003,diagnóstico DG,,explicito,archivo: DOCX maestro (F-018) · tabla: T277 · seccion: 2. Registro de cambios (C1) > 3. Hallazgos para el diagnóstico (DG-001 a DG-009)

@@ -1,0 +1,2 @@
+id,fecha,pregunta,resolucion,fuente
+D104,03/12/2026,¿Son correctas y completas las entradas y salidas propuestas para los pasos del caso hipotético CASO-01?,"Validadas por la usuaria, paso por paso (26 pasos): 4 correctas, 10 a corregir y 12 a completar, con su norma. Quedan pendientes señalados en CS-10, CS-14, CS-16, CS-18, CS-26 y CS-27.",05_auditoria/respuestas_usuaria/2026-12-03_validacion_entradas_salidas_caso_respondido.xlsx

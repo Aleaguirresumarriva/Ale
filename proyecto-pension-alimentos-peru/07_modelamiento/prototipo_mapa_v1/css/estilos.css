@@ -374,3 +374,10 @@ details.sec[open] > summary::after { content: "−"; }
 .fase-nombre { font-size: 12px; font-weight: 700; fill: var(--ink); }
 .fase-linea { stroke: var(--line); stroke-dasharray: 2 4; }
 .subvistas label.btn { display: inline-flex; gap: 6px; align-items: center; font-size: 12px; }
+
+/* ---------- validación de la usuaria ---------- */
+.val-bloque { border: 1.5px solid var(--lv-a); background: var(--lv-a-soft); border-radius: var(--r); padding: 8px 10px; display: grid; gap: 2px; }
+.val-sello { font-weight: 700; color: var(--lv-a); }
+.val-lista { margin: 2px 0 0; padding-left: 18px; }
+.val-nodo { font-size: 10px; font-weight: 700; fill: var(--lv-a); }
+.val-nodo.con-pend { fill: var(--lv-b); }
